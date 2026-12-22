@@ -4,6 +4,7 @@
   var data = window.QUIZ, config = window.CONFIG, engine = window.createEngine(data), motion = window.MOTION;
   var people = data.people, questions = data.questions;
   var STORE = "philosopher-quiz-1";
+  var VERSION = (/\?v=\w+/.exec((document.currentScript || {}).src) || [""])[0];   // from tools/stamp.py, passed on to the people files
   var WORDS = { "-3": "Strongly disagree", "-2": "Disagree", "-1": "Lean disagree", "0": "Torn", "1": "Lean agree", "2": "Agree", "3": "Strongly agree" };
   var RED = "#a61c35", BLUE = "#1b468f", INK = "#16202e", COVER = "#bfd8ea";
   var $ = function (id) { return document.getElementById(id); };
@@ -431,7 +432,7 @@
     $("intro").hidden = true; $("quiz").hidden = true;
     window.PERSON = function (id, note) { got[id] = note; };
     ids.forEach(function (id) {
-      var s = el("script", { src: "people/" + id + ".js" });
+      var s = el("script", { src: "people/" + id + ".js" + VERSION });
       s.onload = s.onerror = function () { s.remove(); if (!--left) done(); };
       document.head.append(s);
     });

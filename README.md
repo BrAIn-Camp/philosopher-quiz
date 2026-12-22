@@ -30,6 +30,7 @@ The Associates tracking ID is `amazonTag` in `docs/config.js`. Every book link c
 | The 16 scales on the results page | `SCALES` in `tools/build_data.py` |
 | Book covers | `python tools/find_covers.py`, then look at them; bad ones go in `data/cover-fixes.json`. They are shown straight from Open Library, as it asks, and a plain cover is drawn for books it has no picture of |
 | How often each philosopher is looked up on Wikipedia | `python tools/find_readers.py` |
+| Tag the site's files with a new version, after any change in `docs/` | `python tools/stamp.py` |
 | See how many people have landed on each philosopher | `node tools/landings.mjs` |
 | Books | `data/books/<id>.json`, then run `python tools/check_books.py` |
 

@@ -13,6 +13,8 @@ import re
 
 import numpy as np
 
+from stamp import stamp
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OPENERS = ["H01", "L07", "M03", "E01", "C01"]
 
@@ -259,6 +261,7 @@ def main():
         (docs / "people" / f"{pid}.js").write_text(
             f"window.PERSON({compact(pid)},{compact(note)});\n", encoding="utf-8")
 
+    stamp()
     size = (docs / "data.js").stat().st_size / 1024
     print(f"{len(people)} philosophers, {len(questions)} statements, data.js {size:.0f} KB")
 

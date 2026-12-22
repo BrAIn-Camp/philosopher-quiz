@@ -2,7 +2,7 @@
 //   node tools/e2e.mjs flow [size]   full play-through with checks (sizes: phone, small, desktop)
 //   node tools/e2e.mjs shots <folder>         screenshots of every screen
 //   node tools/e2e.mjs share                  rebuild docs/share.png
-import { spawn } from "node:child_process";
+import { execFileSync, spawn } from "node:child_process";
 import fs from "node:fs";
 import http from "node:http";
 import os from "node:os";
@@ -104,6 +104,12 @@ async function flow(size) {
   landed.counts = {}; landed.down = false;
   const t = await open(size), wide = "return document.documentElement.scrollWidth <= document.documentElement.clientWidth";
   await t.goto(site);
+  if (!process.env.SITE) {
+    const page = () => fs.readFileSync(path.join(root, "docs/index.html"), "utf8"), was = page();
+    execFileSync("python", [path.join(root, "tools/stamp.py")]);
+    check("the version tag is up to date", was === page(), "it was old; tools/stamp.py has now been run");
+  }
+  check("every file carries the version tag", await t.js(`const all = [...document.querySelectorAll("script[src], link[href='style.css'], link[href^='style.css?']")].map(e => (e.src || e.href).split("?v=")[1]); return all.length === 6 && !!all[0] && new Set(all).size === 1;`));
   check("cover shows a first question", await t.js(`return !!document.querySelector("#statement").textContent && document.body.classList.contains("cover")`));
   check("cover does not scroll sideways", await t.js(wide));
   check("every philosopher is listed on the cover", await t.js(`return QUIZ.people.every(p => document.querySelector("#names").textContent.includes(p.n))`));
