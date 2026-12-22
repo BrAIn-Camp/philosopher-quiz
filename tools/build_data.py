@@ -164,6 +164,7 @@ def main():
     listing = load(ROOT / "data" / "philosophers.json")
     books_path = ROOT / "data" / "books.json"
     books = load(books_path) if books_path.exists() else {}
+    covers = load(ROOT / "data" / "covers.json")
     questions = bank["questions"]
     fixes = load(ROOT / "data" / "corrections.json")
     lines = (ROOT / "data" / "descriptions.txt").read_text(encoding="utf-8").splitlines()
@@ -205,7 +206,7 @@ def main():
         lines_for = better["books"] or [b["why"] for b in books.get(pid, [])]
         notes[entry["id"]] = {
             "blurb": curly(blurbs[pid]),
-            "books": [{**b, "title": curly(b["title"].translate(PLAIN)), "author": curly(b["author"]), "why": curly(american(line))}
+            "books": [{**b, "title": curly(b["title"].translate(PLAIN)), "author": curly(b["author"]), "why": curly(american(line)), **({"cover": covers[b["asin"]]} if covers.get(b.get("asin")) else {})}
                       for b, line in zip(books.get(pid, []), lines_for)],
             "why": {i: curly(american(re.sub(r" ?\([^()]*our reading[^()]*\)", "", text))) for i, text in better["why"].items()},
         }

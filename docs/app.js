@@ -418,13 +418,35 @@
     if (book.asin) return config.amazonHost + "/dp/" + book.asin + (tag ? "?tag=" + encodeURIComponent(tag) : "");
     return config.amazonHost + "/s?k=" + encodeURIComponent(book.title + " " + book.author) + "&i=stripbooks" + (tag ? "&tag=" + encodeURIComponent(tag) : "");
   }
+  // The book itself, standing a little open. The plain cover is always there; the real one goes over it once it loads.
+  function volume(b) {
+    var title = b.title.split(":")[0], by = b.author.split(/,| and |;/)[0].replace(/^(Edited|Translated)( and translated)? by /, "");
+    function long(text) { return "--long:" + Math.max.apply(null, text.split(/[\s-]+/).map(function (w) { return w.length; })); }
+    var face = el("span", { class: "face" }, [
+      el("span", { class: "drawn" }, [el("b", { text: title, style: long(title) }), el("small", { text: by, style: long(by) })])
+    ]), book = el("span", { class: "volume" }, [face]);
+    if (b.cover) {
+      var at = "https://covers.openlibrary.org/b/id/" + b.cover, img = new Image();
+      img.alt = ""; img.referrerPolicy = "no-referrer";
+      img.onload = function () {
+        if (img.naturalWidth < 40) return;
+        book.style.aspectRatio = Math.max(0.58, Math.min(0.8, img.naturalWidth / img.naturalHeight));
+        face.append(img); motion.fade(img, 0, 500);
+      };
+      img.srcset = at + "-M.jpg, " + at + "-L.jpg 2x";
+    }
+    return book;
+  }
   function bookList(note) {
     if (!note || !note.books || !note.books.length) return null;
     return el("ul", { class: "books" }, note.books.map(function (b) {
+      var to = { href: amazon(b), rel: "sponsored noopener", target: "_blank" };
       return el("li", {}, [
-        el("cite", { text: b.title }),
-        el("p", { text: b.author + (b.why ? ". " + b.why : "") }),
-        el("p", {}, [el("a", { href: amazon(b), rel: "sponsored noopener", target: "_blank", text: "Find it on Amazon" })])
+        el("a", { href: to.href, rel: to.rel, target: to.target, class: "stand", tabindex: "-1", "aria-hidden": "true" }, [volume(b)]),
+        el("div", {}, [
+          el("cite", { text: b.title }), el("p", { text: b.author }), b.why ? el("p", { class: "why", text: b.why }) : null,
+          el("a", { href: to.href, rel: to.rel, target: to.target, class: "button buy", text: "Find it on Amazon", "aria-label": "Find " + b.title + " on Amazon" })
+        ])
       ]);
     }));
   }
@@ -529,7 +551,7 @@
   }
   function reading(title, note) {
     var list = bookList(note);
-    return list ? el("section", {}, [el("h2", { text: title }), list]) : null;
+    return list ? el("section", { class: "reading" }, [el("h2", { text: title }), list]) : null;
   }
 
   function showResult(answers, r, notes) {
@@ -730,7 +752,7 @@
     var here = people.filter(function (p) { return p.t === ti; });
     if (here.length) $("names").append(el("section", {}, [el("h3", { text: t }), el("p", {}, here.reduce(function (list, p, i) { return list.concat(i ? ", " : "", el("span", { "data-id": p.pic ? p.id : "", text: p.n })); }, []))]));
   });
-  $("foot").append(el("p", {}, ["Portraits from Wikimedia Commons (", el("a", { href: "portraits.html", text: "credits" }), ")."]), config.madeBy || config.contact ? el("p", { text: (config.madeBy ? "Made by " + config.madeBy + ". " : "") + (config.contact ? "Spotted a mistake? Write to " + config.contact + "." : "") }) : "",
+  $("foot").append(el("p", {}, ["Portraits from Wikimedia Commons (", el("a", { href: "portraits.html", text: "credits" }), "). Book covers from ", el("a", { href: "https://openlibrary.org", rel: "noopener", text: "Open Library" }), "."]), config.madeBy || config.contact ? el("p", { text: (config.madeBy ? "Made by " + config.madeBy + ". " : "") + (config.contact ? "Spotted a mistake? Write to " + config.contact + "." : "") }) : "",
     config.amazonTag ? el("p", { text: "As an Amazon Associate we earn from qualifying purchases." }) : "");
 
   restore();

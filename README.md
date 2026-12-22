@@ -28,6 +28,7 @@ The Associates tracking ID is `amazonTag` in `docs/config.js`. Every book link c
 | The notes shown under a statement, and the line about each book | `data/notes/<id>.json` |
 | Portraits | `data/portraits/crops.json` for the framing, then `python tools/make_portraits.py`. To look for new ones: `tools/find_portraits.py`, then `tools/get_portraits.py` |
 | The 16 scales on the results page | `SCALES` in `tools/build_data.py` |
+| Book covers | `python tools/find_covers.py`, then look at them; bad ones go in `data/cover-fixes.json`. They are shown straight from Open Library, as it asks, and a plain cover is drawn for books it has no picture of |
 | Books | `data/books/<id>.json`, then run `python tools/check_books.py` |
 
 Positions that are weak or rest on little evidence have no note, so nothing is shown under them.

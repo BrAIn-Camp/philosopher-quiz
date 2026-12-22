@@ -251,6 +251,11 @@
     // Landing on the same spot sends out a ring.
     run(li.querySelector(".line.same i"), [{ boxShadow: "0 0 0 0 rgba(27,70,143,.55)" }, { boxShadow: "0 0 0 22px rgba(27,70,143,0)" }], 700, wait + 760, "ease-out");
   }
+  function shelve(li, wait) {   // a book swings round from its spine to face you
+    fade(li, wait, 300);
+    run(li.querySelector(".volume"), [{ transform: "rotateY(-88deg) translateX(-30px)" }, { transform: "rotateY(-16deg)" }], 1100, wait, "cubic-bezier(.2, 1.2, .4, 1)");
+    rise(li.lastElementChild, wait + 220);
+  }
   // One person's line on the chart is a string: it is pulled out to its places from the top down, and rings before it settles.
   function pluck(line, from, to, wait, each) {
     var poly = line.querySelector("polyline"), dots = line.querySelectorAll("circle"), n = to.length, ms = 1900, lag = 32;
@@ -323,10 +328,11 @@
     if (first) hold(first, band);
     page.querySelectorAll(".front.red").forEach(function (n) { hold(n, wipe); });
     page.querySelectorAll(".points li").forEach(function (n) { hold(n, point); });
+    page.querySelectorAll(".books li").forEach(function (n, i) { hold(n, shelve, i % 2 * 160); });
     page.querySelectorAll(".chart").forEach(function (n) { hold(n, chart); });
     page.querySelectorAll(".near button").forEach(function (n, i) { hold(n, rise, i * 70); });
     page.querySelectorAll(".share canvas").forEach(function (n) { hold(n, card); });
-    page.querySelectorAll(".split h2, .books li, .split p:not(li p), .profile > h2, .profile > h3, .profile > .lead, .key, .finder, .share > div, .after > *, .row.wide, h1.small, .small ~ *")
+    page.querySelectorAll(".split h2, .split p:not(li p), .profile > h2, .profile > h3, .profile > .lead, .key, .finder, .share > div, .after > *, .row.wide, h1.small, .small ~ *")
       .forEach(function (n) { if (!n.closest(".hold")) hold(n, rise); });
     return function (from) { if (first) first.from = from; watch(page); };
   }

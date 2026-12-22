@@ -136,7 +136,11 @@ async function flow(size) {
       for (const w of p.h.split(/[ -]/)) { const s = document.createElement("span"); s.style.whiteSpace = "nowrap"; s.textContent = w; h.replaceChildren(s); if (s.getBoundingClientRect().width > room + 1) bad.push(w); } }
     h.className = cls; h.replaceChildren(...keep); return bad;`);
   check("no philosopher's name has to break mid-word", !wideNames.length, wideNames);
-  const links = await t.js(`return [...document.querySelectorAll(".books a")].map(a => a.href)`);
+  const links = await t.js(`return [...document.querySelectorAll(".books .buy")].map(a => a.href)`);
+  check("each cover leads to the same book as its button", await t.js(`return [...document.querySelectorAll(".books li")].every(l => l.querySelector(".stand").href === l.querySelector(".buy").href)`));
+  for (let i = 0; i < 100 && await t.js(`return !!document.querySelector("#curtain")`); i++) await sleep(100);   // the dots cover the page until they finish
+  check("every book can be clicked", await t.js(`return [...document.querySelectorAll(".books .stand, .books .buy")].every(e => { e.scrollIntoView({ block: "center", behavior: "instant" }); const r = e.getBoundingClientRect(); return e.contains(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)); })`));
+  check("books stay inside the page", await t.js(`const w = document.documentElement.clientWidth; return [...document.querySelectorAll(".books li > *, .books cite, .buy")].every(e => { const r = e.getBoundingClientRect(); return r.left >= -1 && r.right <= w + 1; })`));
   check("four Amazon links", links.length === 4 && links.every(l => /^https:\/\/www\.amazon\.com\/(dp\/[A-Z0-9]{10}|s\?k=)/.test(l)), links);
   check("nothing overflows its line", await t.js(`return [...document.querySelectorAll(".line span")].every(s => { const a = s.getBoundingClientRect(), b = s.parentNode.getBoundingClientRect(); return a.left >= b.left - 1 && a.right <= b.right + 1; })`));
   const longTags = await t.js(`const s = document.querySelector(".line .them") || document.querySelector(".line span"), keep = s.textContent, room = s.parentNode.getBoundingClientRect().width;

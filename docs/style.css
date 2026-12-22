@@ -173,9 +173,26 @@ h1.small { font-size: clamp(2rem, 7vw, 3.5rem); font-weight: 800; line-height: 1
 .line span { position: absolute; white-space: nowrap; }
 .line .you { top: 0.25rem; } .line .them { top: 3.1rem; }
 
-.books { list-style: none; margin-top: 1rem; display: grid; gap: 1.5rem; }
-.books cite { font-family: var(--display); font-weight: 600; font-size: 1.125rem; font-style: normal; display: block; line-height: 1.3; }
-.books p { margin-top: 0.25rem; }
+/* The books, as objects: covers in their own colors, a block of pages behind, standing slightly open */
+.books { list-style: none; margin-top: 1.75rem; display: grid; gap: 2.5rem; }
+.books li { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 1.5rem; align-items: center; }
+.books cite { font-family: var(--display); font-weight: 600; font-size: 1.1875rem; font-style: normal; display: block; line-height: 1.25; overflow-wrap: break-word; }
+.books p { margin-top: 0.35rem; line-height: 1.4; font-size: 1rem; }
+.stand { display: block; height: 13rem; perspective: 900px; perspective-origin: 30% 50%; color: inherit; text-decoration: none; }
+.volume { position: relative; display: block; height: 100%; max-width: 100%; aspect-ratio: 0.66; transform: rotateY(-16deg); transform-style: preserve-3d; }
+.volume::before { content: ""; position: absolute; inset: 3px -7px 3px 5px; background: repeating-linear-gradient(to right, #fff 0 2px, #d9dee4 2px 3px); border: 1px solid #c3cad2; border-left: 0; box-shadow: 8px 14px 18px rgb(22 32 46 / 0.3); }
+.face { position: absolute; inset: 0; overflow: hidden; transform-origin: 0 50%; background: var(--cover); }
+.face::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to right, rgb(0 0 0 / 0.22), rgb(255 255 255 / 0.22) 3%, rgb(0 0 0 / 0.1) 6%, transparent 9%); }
+.face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.drawn { position: absolute; inset: 0.55rem 0.55rem 0.55rem 0.9rem; display: flex; flex-direction: column; justify-content: space-between; padding: 0.6rem 0.5rem; border: 2px solid var(--agree); color: var(--agree); font-family: var(--display); overflow: hidden; }
+.drawn { container-type: inline-size; }
+.drawn b { font-weight: 800; font-size: min(1rem, 150cqi / var(--long)); line-height: 1.15; }   /* the longest word always fits */
+.drawn small { font-weight: 600; font-size: min(0.8125rem, 150cqi / var(--long)); line-height: 1.2; }
+.front.red + .split .face { background: var(--disagree); }
+.front.red + .split .drawn { border-color: #fff; color: #fff; }
+.button { display: inline-block; text-decoration: none; }
+.buy { margin-top: 0.9rem; min-height: 0; white-space: nowrap; padding: 0.6rem 0.65rem; font-size: 1rem; background-color: var(--agree); border-color: var(--agree); color: #fff; }
+.buy:hover { border-color: var(--ink); }
 
 .profile { margin-top: clamp(3rem, 8vw, 5.5rem); }
 .profile .lead { max-width: 46rem; }
@@ -208,6 +225,10 @@ select { font: inherit; color: inherit; background: var(--page); border: 2px sol
 #foot { max-width: 68rem; margin: 0 auto; padding: 3rem 1.25rem 2.5rem; color: var(--soft); }
 #foot p { max-width: 46rem; }
 
+@media (min-width: 56.01rem) {
+  .reading { position: sticky; top: 2rem; align-self: start; }   /* the books keep the reader company down the column */
+  .split { grid-template-columns: minmax(0, 1fr) minmax(0, 25rem); }
+}
 @media (max-width: 56rem) {
   #quiz { display: block; }
   #statement { font-size: clamp(1.4rem, 6.6vw, 2rem); min-height: calc(7.2em + 1.5rem); padding-bottom: 1.5rem; }
@@ -223,6 +244,7 @@ select { font: inherit; color: inherit; background: var(--page); border: 2px sol
   #running { position: absolute; width: 1px; min-height: 0; height: 1px; overflow: hidden; clip-path: inset(50%); }   /* already said at the top */
   #sides { margin-top: 0; }
   .split, .share, .front { grid-template-columns: minmax(0, 1fr); }
+  .books li { align-items: start; }
   .pictured { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1fr); grid-template-rows: none; column-gap: 1.25rem; row-gap: 1.25rem; }
   .pictured > .lead, .pictured > h1, .pictured > h2, .pictured > .about { grid-column: 1 / -1; }
   .pictured > .about { order: 3; }
@@ -234,6 +256,10 @@ select { font: inherit; color: inherit; background: var(--page); border: 2px sol
   .share canvas { max-width: 20rem; }
 }
 @media (max-width: 23rem) {
+  .books li { grid-template-columns: 7.25rem minmax(0, 1fr); gap: 1.1rem; }
+  .stand { height: 10.5rem; }
+  .books cite { font-size: 1rem; }
+  .buy { padding-inline: 0.5rem; font-size: 0.9375rem; }
   .pictured dd { font-size: 1rem; }
   #care { gap: 0.35rem; grid-template-columns: 1fr 1.3fr 1fr; }
 }
@@ -281,6 +307,9 @@ select { font: inherit; color: inherit; background: var(--page); border: 2px sol
   #care [aria-pressed] { transition-property: color, border-color, background-color, background-size, transform, box-shadow; }
   #bar { transition: transform 0.6s var(--out); }
   #dots circle { transition: r 0.35s, fill 0.35s; }
+  .volume { transition: transform 0.6s var(--out); }
+  .face { transition: transform 0.6s var(--out); }
+  .buy { background-image: linear-gradient(var(--ink), var(--ink)); background-repeat: no-repeat; background-size: 0 100%; }
   .near img { transition: transform 0.45s var(--out); }
   .near i { overflow: hidden; }
   .near b { text-decoration: underline transparent 2px; text-underline-offset: 0.35em; transition: text-decoration-color 0.2s, text-underline-offset 0.2s; }
@@ -294,6 +323,9 @@ select { font: inherit; color: inherit; background: var(--page); border: 2px sol
     button:not(.plain, .near button):hover { background-color: transparent; background-size: 100% 100%; }
     button.main:hover { background-color: var(--agree); }
     a:hover, button.plain:hover { text-underline-offset: 0.32em; }
+    .books li:hover .volume { transform: rotateY(-6deg) translateY(-6px) scale(1.03); }   /* the cover lifts open */
+    .books li:hover .face { transform: rotateY(-32deg); }
+    .buy:hover { background-size: 100% 100%; }
     select:hover { background-color: var(--cover); }
     #care button[value="1"]:hover { animation: sway 0.9s ease-in-out; transform-origin: 12% 0; }
     #care button[value="2"]:hover { animation: teeter 0.8s ease-in-out; }
