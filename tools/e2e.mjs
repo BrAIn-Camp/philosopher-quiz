@@ -122,10 +122,10 @@ async function flow(size) {
   check("skipping moves on", before !== await t.js(`return document.querySelector("#statement").textContent`));
   await t.js(play("epictetus"));
   check("a Stoic-minded player gets a Stoic", /Epictetus|Marcus|Seneca|Zeno/.test(await t.js(`return document.querySelector("#result h1").textContent`)), await t.js(`return document.querySelector("#result h1")?.textContent`));
-  const rare = await t.js(`const r = document.querySelector(".rare"), P = QUIZ.people, st = [...r.querySelectorAll("li")].map(l => ({ q: QUIZ.questions.findIndex(x => x.t === l.querySelector(":scope > span").textContent), no: /disagree/.test(l.firstChild.textContent) }));
-    await new Promise(done => setTimeout(done, 100)); const me = P.find(p => p.n === document.querySelector("#result h1").textContent), split = p => st.some(x => p.s[x.q] !== null && (x.no ? p.s[x.q] > 0 : p.s[x.q] < 0));
-    return { n: st.length, said: r.querySelector(".field").getAttribute("aria-label"), real: Math.floor(100 * P.filter(split).length / P.length), me: me && split(me) };`);
-  check("the rarity figure is true for the three statements shown", rare.n === 3 && rare.said.includes(" " + rare.real + "% ") && rare.me === false, rare);
+  const views = JSON.parse(fs.readFileSync(path.join(root, "data/readers.json"), "utf8")), all = Object.values(views).reduce((a, b) => a + b, 0);
+  const rare = await t.js(`await new Promise(done => setTimeout(done, 100)); const r = document.querySelector(".rare"); return { id: QUIZ.people.find(p => p.n === document.querySelector("#result h1").textContent)?.id, said: r.querySelector(".lead").textContent, few: r.querySelectorAll(".field .one").length, dots: r.querySelectorAll(".field circle").length };`);
+  const claim = parseFloat(rare.said.replace(/^Less than /, "")), share = 100 * views[rare.id] / all;
+  check("the rarity figure is small and true", /^Less than [\d.]+% of people who/.test(rare.said) && share < claim && claim <= 10 && rare.dots === 1000 && rare.few === Math.max(1, Math.round(claim * 10)), { ...rare, share });
   check("results do not scroll sideways", await t.js(wide));
   check("profile has a row for each scale and three lines", await t.js(`return document.querySelectorAll(".chart .marks").length === QUIZ.scales.length && document.querySelectorAll(".chart polyline").length === 3`));
   await t.js(`document.querySelector(".near button").click()`);

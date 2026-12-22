@@ -554,27 +554,20 @@
     return list ? el("section", { class: "reading" }, [el("h2", { text: title }), list]) : null;
   }
 
-  function percent(share) { return Math.floor(100 * share) + "%"; }   // rounded down, so it never claims too much
-  // How unusual the result is: first the person's own mix of views, then how little read the philosopher is.
-  function rareBlock(rare, match, note) {
-    var m = people[match], who = capital(short(m).replace(/^(early|late) /, "")), known = note && note.known;
-    if (!rare) return null;
-    var field = svg("svg", { viewBox: "0 0 300 " + (Math.ceil(people.length / 25) * 12 + 4), "class": "field", role: "img", "aria-label": "A dot for each philosopher. " + percent(rare.share) + " of them are red." });
-    people.forEach(function (p, i) {
-      var foe = rare.rows.some(function (x) { return p.s[x.q] !== null && p.s[x.q] * x.a < 0; });
-      field.append(svg("circle", { cx: 6 + (i % 25) * 12, cy: 8 + Math.floor(i / 25) * 12, r: i === match ? 5.6 : 3.8, "class": i === match ? "one" : foe ? "foe" : "" }));
-    });
+  function surname(p) { return capital(short(p).replace(/^(early|late) /, "")); }
+  // How few people go looking for this philosopher. The dots are a thousand lookups, with this one's in blue.
+  function rareBlock(match, note) {
+    if (!note || !note.rare) return null;
+    var who = surname(people[match]), ours = Math.max(1, Math.round(note.rare * 10)), lit = {};
+    for (var k = 0; k < ours; k++) lit[(match * 37 + 412 + k * 619) % 1000] = 1;
+    var field = svg("svg", { viewBox: "0 0 400 252", "class": "field", "aria-hidden": "true" });
+    for (var i = 0; i < 1000; i++) field.append(svg("circle", { cx: 5 + (i % 40) * 10, cy: 6 + Math.floor(i / 40) * 10, r: lit[i] ? 5 : 3, "class": lit[i] ? "one" : "" }));
     return el("section", { class: "rare" }, [
       el("div", {}, [
         el("h2", { text: "You’re in rare company" }),
-        el("p", { class: "lead" }, [el("b", { class: "big", text: percent(rare.share) }), " of the philosophers here disagree with you on at least one of these three. " + who + " is with you on all of them."]),
-        el("ul", {}, rare.rows.map(function (x) { return el("li", {}, [el("b", { class: x.a < 0 ? "no" : "yes", text: "You " + wording(x.a).toLowerCase() }), el("span", {}, whole(questions[x.q].t))]); }))
+        el("p", { class: "lead" }, [el("span", { class: "less", text: "Less than " }), el("b", { class: "big", text: note.rare + "%" }), " of people who look up a philosopher on Wikipedia are looking for " + who + "."])
       ]),
-      el("div", {}, [
-        field,
-        el("p", { class: "note", text: "Every dot is a philosopher. The red ones disagree with you somewhere in those three. The big one is " + who + "." }),
-        known && known.more >= 50 ? el("p", { class: "lead unsung" }, [el("strong", { text: "Hardly a household name, either." }), " " + known.more + "% of the philosophers here get looked up on Wikipedia more often than " + who + ". For every visit to " + who + "’s page, Nietzsche’s gets " + known.times + "."]) : null
-      ])
+      field
     ]);
   }
 
@@ -589,7 +582,7 @@
     if (r.lead < 0.08) extra.push("It was close. " + capital(people[r.order[1]].say) + " came a near second, and more questions would help tell them apart.");
 
     page.append(front("The philosopher who agrees with you most is", "h1", m, mNote, extra, [["With you on", sideCount(answers, r.match, count)]]));
-    page.append(rareBlock(engine.rarest(answers, r.match), r.match, mNote) || "");
+    page.append(rareBlock(r.match, mNote) || "");
     page.append(el("div", { class: "split" }, [
       el("section", {}, [
         agree.length ? el("h2", { text: "Where you agree" }) : null, points(agree, m, mNote),
@@ -656,7 +649,7 @@
     var shared = { head: "We strongly agree:", rows: varied(strong, 3).map(mine) };
     if (strong.length < 2) shared = { head: "We agree:", rows: varied(firm.length ? firm : yes, 3).map(mine) };
     var face = null;
-    function paint() { drawCard(canvas, m, shared, face, note && note.face); }
+    function paint() { drawCard(canvas, m, shared, face, note); }
     if (note && note.face) { var img = new Image(); img.onload = function () { face = img; paint(); }; img.src = note.face.src; }
     paint();
     if (document.fonts) Promise.all([document.fonts.load("800 90px Besley"), document.fonts.load("600 40px Besley"), document.fonts.load("400 34px 'Libre Franklin'")])
@@ -701,7 +694,7 @@
     ])]);
   }
 
-  function drawCard(canvas, m, shared, face, about) {
+  function drawCard(canvas, m, shared, face, note) {
     var c = canvas.getContext("2d"), W = 1080, H = 1350, pad = 72, wide = W - 2 * pad;
     var display = "px Besley, Georgia, serif", plain = "px 'Libre Franklin', sans-serif";
     function wrap(text, font, width) {
@@ -748,7 +741,7 @@
       c.globalCompositeOperation = "multiply";
       c.drawImage(face, pad, top, fw, fh);
       c.restore();
-      if (about.credit) write(about.credit, "400 20" + plain, pad, top + fh + 28);
+      if (note.face.credit) write(note.face.credit, "400 20" + plain, pad, top + fh + 28);
       left = pad + fw + 48; room = W - pad - left;
     }
     // What you share, in the largest type that fits beside the portrait.
@@ -765,8 +758,12 @@
         b.forEach(function (l) { write(l, "600 " + t + display, left, at); at += t * 1.2; });
         at += t * 0.85;
       });
-      var split = engine.against(shared.rows.slice(0, blocks.length));
-      if (split >= 0.5) write(percent(split) + " of the quiz’s philosophers disagree with part of this.", "600 32" + plain, pad, H - 134, BLUE);
+    }
+
+    if (note && note.rare) {
+      var line = "Less than " + note.rare + "% of Wikipedia’s philosopher lookups are for " + surname(m) + ".", px = 33;
+      do c.font = "600 " + --px + plain; while (px > 22 && c.measureText(line).width > wide);
+      write(line, "600 " + px + plain, pad, H - 134, BLUE);
     }
 
     var site = /^http/.test(location.protocol) && !/^(localhost|127\.)/.test(location.host) ? location.host + location.pathname.replace(/(index\.html)?$/, "").replace(/\/$/, "") : "";

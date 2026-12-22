@@ -157,17 +157,12 @@ h1.small { font-size: clamp(2rem, 7vw, 3.5rem); font-weight: 800; line-height: 1
 .lead { font-size: 1.25rem; line-height: 1.45; max-width: 41rem; }
 .lead + .lead, .lead + p, p + p, h2 + p { margin-top: 0.9rem; }
 /* How unusual the result is */
-.rare { display: grid; grid-template-columns: minmax(0, 34rem) minmax(0, 1fr); gap: 2rem 4rem; margin-top: clamp(2.5rem, 6vw, 4.5rem); align-items: start; }
-.rare .big { display: block; font: 800 clamp(4.5rem, 20vw, 8.5rem)/1 var(--display); letter-spacing: -0.03em; color: var(--agree); font-variant-numeric: tabular-nums; }
-.rare ul { list-style: none; margin-top: 1.5rem; }
-.rare li { border-top: 1px solid var(--ink); padding: 0.7rem 0 0.85rem; }
-.rare li b { display: block; font-size: 1rem; font-weight: 600; color: var(--c); }
-.rare li span:not(.whole) { font-family: var(--display); font-weight: 600; font-size: 1.1875rem; line-height: 1.35; }
-.field { display: block; width: 100%; max-width: 30rem; height: auto; overflow: visible; }
-.field circle { fill: var(--agree); transform-box: fill-box; transform-origin: center; transition: fill 0.25s, scale 0.25s; }
-.field .foe { fill: var(--disagree); scale: 0.55; }
-.rare .note { color: var(--soft); margin-top: 0.75rem; max-width: 30rem; }
-.rare .unsung { margin-top: 1.75rem; }
+.rare { display: grid; grid-template-columns: minmax(0, 34rem) minmax(0, 1fr); gap: 2rem 4rem; margin-top: clamp(2.5rem, 6vw, 4.5rem); align-items: center; }
+.rare .less { display: block; margin-top: 1.75rem; font: 800 clamp(1.6rem, 6vw, 2.5rem)/1 var(--display); color: var(--agree); }
+.rare .big { display: block; margin: 0.05em 0 0.12em; font: 800 clamp(5rem, 24vw, 10rem)/1 var(--display); letter-spacing: -0.03em; color: var(--agree); }
+.field { display: block; width: 100%; max-width: 34rem; height: auto; overflow: visible; }
+.field circle { fill: var(--cover); transform-box: fill-box; transform-origin: center; transition: fill 0.35s; }
+.field .here, .field .one { fill: var(--agree); }
 .split { display: grid; grid-template-columns: minmax(0, 40rem) minmax(0, 1fr); gap: 3rem 4rem; margin-top: clamp(2.5rem, 6vw, 4.5rem); }
 .points { list-style: none; margin-top: 1.5rem; display: grid; gap: 2.25rem; }
 .why { color: var(--soft); margin-top: 0.6rem; }

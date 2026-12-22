@@ -52,7 +52,7 @@ The final ranking gives equal weight to two things: that evidence, and how well 
 
 ## How the rarity figures work
 
-"You're in rare company" picks three things the visitor and their match agree on, from three areas, that the most other philosophers are known to disagree with. The percentage is the share who disagree with at least one of them. The line about Wikipedia compares visits to each philosopher's English article over sixty days, and shows only when at least half of the others are looked up more. Neither is about other people who took the quiz: the site collects nothing, so it has no such figures.
+"You're in rare company" shows how few people look for the philosopher someone matched with. It is that philosopher's share of all visits to the English Wikipedia articles of the philosophers in the quiz over sixty days, rounded up to the next easy number, so "less than 0.5%" is always true. It is not a share of the people who took the quiz: the site collects nothing, so it has no such figure.
 
 The ratings were made by AI research agents from the philosophers' works and standard scholarship: two separate passes, with a third settling the clear disagreements. They are careful readings, not settled facts, and no human scholar has checked them.
 

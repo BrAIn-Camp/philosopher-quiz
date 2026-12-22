@@ -251,18 +251,19 @@
     // Landing on the same spot sends out a ring.
     run(li.querySelector(".line.same i"), [{ boxShadow: "0 0 0 0 rgba(27,70,143,.55)" }, { boxShadow: "0 0 0 22px rgba(27,70,143,0)" }], 700, wait + 760, "ease-out");
   }
-  function dwindle(node) {   // everyone starts out in blue; one by one they turn red as the number climbs
+  function dwindle(node) {   // a full crowd in blue thins out as the number falls, until only the few are left
     rise(node);
-    var big = node.querySelector(".big"), end = parseInt(big.textContent, 10), foes = Array.from(node.querySelectorAll(".foe")), gone = 0;
+    var big = node.querySelector(".big"), last = big.textContent, end = parseFloat(last), places = (last.split(".")[1] || "%").length - 1;
+    var crowd = Array.from(node.querySelectorAll(".field circle:not(.one)")), gone = 0;
     if (!ok()) return;
-    foes.sort(function () { return Math.random() - 0.5; }).forEach(function (d) { d.classList.remove("foe"); });
-    clock(1600, function (t) {
-      var part = 1 - Math.pow(1 - t, 2.2);
-      big.textContent = Math.round(part * end) + "%";
-      while (gone < Math.round(part * foes.length)) foes[gone++].classList.add("foe");
+    crowd.sort(function () { return Math.random() - 0.5; }).forEach(function (d) { d.classList.add("here"); });
+    clock(2200, function (t) {
+      var part = 1 - Math.pow(1 - t, 2), now = 100 * Math.pow(end / 100, part);
+      big.textContent = t === 1 ? last : now.toFixed(now >= 10 ? 0 : now >= 1 ? Math.min(1, places) : places) + "%";
+      var left = t === 1 ? 0 : crowd.length * now / 100;
+      while (gone < crowd.length - left) crowd[gone++].classList.remove("here");
     });
-    run(node.querySelector(".one"), [{ transform: "scale(1)" }, { transform: "scale(2.1)" }, { transform: "scale(1)" }], 700, 1500, SPRING);
-    node.querySelectorAll("li").forEach(function (li, i) { rise(li, 350 + i * 220); });
+    node.querySelectorAll(".one").forEach(function (d, i) { run(d, [{ transform: "scale(1)" }, { transform: "scale(2.6)" }, { transform: "scale(1)" }], 800, 1900 + i * 25, SPRING); });
   }
   function shelve(li, wait) {   // a book swings round from its spine to face you
     fade(li, wait, 300);

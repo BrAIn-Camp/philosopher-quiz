@@ -227,25 +227,6 @@
       return a.map(function (x, i) { return x + b[i]; });
     }
 
-    // The share of philosophers known to take the other side on at least one of these answers.
-    function against(rows) {
-      return P.filter(function (p) { return rows.some(function (x) { return p.s[x.q] !== null && p.s[x.q] * x.a < 0; }); }).length / np;
-    }
-
-    // Three things the person and philosopher p agree on, from three areas, that the fewest others would let pass.
-    function rarest(answers, p) {
-      var list = given(answers).filter(function (x) { return Math.abs(x.a) >= 1 && P[p].s[x.q] !== null && P[p].s[x.q] * x.a >= 1; });
-      var foes = list.map(function (x) { return P.map(function (o) { return o.s[x.q] !== null && o.s[x.q] * x.a < 0; }); });
-      var best = null, most = 0;
-      for (var i = 0; i < list.length; i++) for (var j = i + 1; j < list.length; j++) for (var k = j + 1; k < list.length; k++) {
-        var a = Q[list[i].q].d, b = Q[list[j].q].d, c = Q[list[k].q].d, n = 0;
-        if (a === b || b === c || a === c) continue;
-        for (var o = 0; o < np; o++) if (foes[i][o] || foes[j][o] || foes[k][o]) n++;
-        if (n > most) { most = n; best = [list[i], list[j], list[k]]; }
-      }
-      return best && { rows: best, share: most / np };
-    }
-
     function result(answers) {
       var score = ranking(answers), post = posterior(answers);
       var order = score.map(function (s, i) { return i; })
@@ -295,7 +276,7 @@
 
     return {
       nextQuestion: nextQuestion, isDone: isDone, inRunning: inRunning, posterior: posterior,
-      result: result, compare: compare, fit: fit, against: against, rarest: rarest, profile: profile, given: given,
+      result: result, compare: compare, fit: fit, profile: profile, given: given,
       MIN_ASKED: MIN_ASKED, MAX_ASKED: MAX_ASKED
     };
   }

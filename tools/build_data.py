@@ -178,6 +178,8 @@ def main():
     faces = load(faces_path) if faces_path.exists() else {}
 
     readers = load(ROOT / "data" / "readers.json")   # from tools/find_readers.py
+    article = {i: s["title"] for i, s in load(ROOT / "data" / "portraits" / "sources.json").items()}
+    lookups = sum({article.get(i, i): n for i, n in readers.items()}.values())   # two entries can share an article
 
     people, notes = [], {}
     for entry in listing["philosophers"]:
@@ -215,9 +217,9 @@ def main():
             "why": {i: curly(american(re.sub(r" ?\([^()]*our reading[^()]*\)", "", text))) for i, text in better["why"].items()},
         }
 
-        # How many of the others are looked up more often, and how that compares with a famous one.
-        notes[pid]["known"] = {"more": 100 * sum(v > readers[pid] for v in readers.values()) // len(readers),
-                               "times": round(readers["friedrich-nietzsche"] / readers[pid])}
+        # This philosopher's share of all the lookups, rounded up to the next easy number: "less than 0.5%".
+        share = 100 * readers[pid] / lookups
+        notes[pid]["rare"] = next(step for step in (0.01, 0.05, 0.1, 0.2, 0.3, 0.5, 1, 2, 3, 4, 5, 10) if share < step)
 
         if pid in faces:
             people[-1]["pic"] = 1
