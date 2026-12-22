@@ -565,7 +565,7 @@
     return el("section", { class: "rare" }, [
       el("div", {}, [
         el("h2", { text: "You’re in rare company" }),
-        el("p", { class: "lead" }, [el("span", { class: "less", text: "Less than " }), el("b", { class: "big", text: note.rare + "%" }), " of people who look up a philosopher on Wikipedia are looking for " + who + "."])
+        el("p", { class: "lead" }, [el("span", { class: "less", text: "Less than " }), el("b", { class: "big", text: note.rare + "%" }), " of people who look up a philosopher are looking for " + who + "."])
       ]),
       field
     ]);
@@ -581,7 +581,7 @@
     var count = engine.given(answers).length, extra = [];
     if (r.lead < 0.08) extra.push("It was close. " + capital(people[r.order[1]].say) + " came a near second, and more questions would help tell them apart.");
 
-    page.append(front("The philosopher who agrees with you most is", "h1", m, mNote, extra, [["With you on", sideCount(answers, r.match, count)]]));
+    page.append(front("Your philosophical twin is", "h1", m, mNote, extra, [["With you on", sideCount(answers, r.match, count)]]));
     page.append(rareBlock(r.match, mNote) || "");
     page.append(el("div", { class: "split" }, [
       el("section", {}, [
@@ -761,7 +761,7 @@
     }
 
     if (note && note.rare) {
-      var line = "Less than " + note.rare + "% of Wikipedia’s philosopher lookups are for " + surname(m) + ".", px = 33;
+      var line = "Less than " + note.rare + "% of philosopher lookups are for " + surname(m) + ".", px = 33;
       do c.font = "600 " + --px + plain; while (px > 22 && c.measureText(line).width > wide);
       write(line, "600 " + px + plain, pad, H - 134, BLUE);
     }
