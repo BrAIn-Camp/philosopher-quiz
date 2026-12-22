@@ -1,4 +1,4 @@
-# Which philosopher agrees with you?
+# Who’s your philosophical twin?
 
 An adaptive quiz that matches a person to the one philosopher who thinks most like them. It is a plain static site: no server, accounts, build step or tracking. Everything in `docs/` is the site.
 

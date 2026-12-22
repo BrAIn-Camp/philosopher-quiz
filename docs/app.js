@@ -153,7 +153,7 @@
     $("ahead").hidden = state.pos >= state.asked.length - 1;
     var skipped = state.asked.slice(Math.max(0, state.pos - 5), state.pos);
     if (skipped.length === 5 && skipped.every(function (y) { return y.a === null; })) $("prompt").textContent = "Even a slight lean one way helps.";
-    document.title = "Which philosopher agrees with you?";
+    document.title = "Who’s your philosophical twin?";
     if (!first) drawField(moved);
     if (moved) {
       window.scrollTo(0, 0);
@@ -497,7 +497,7 @@
     var answers = answered();
     if (engine.given(answers).length < 5) {
       turn++;
-      openPage("Which philosopher agrees with you?").append(
+      openPage("Who’s your philosophical twin?").append(
         el("h1", { class: "small", text: "Too few answers to go on", tabindex: "-1" }),
         el("p", { class: "lead", text: "You skipped nearly everything, so any name we gave you would be a guess. Try again and answer when you lean even slightly one way." }),
         el("div", { class: "row" }, [el("button", { type: "button", text: "Start again", onclick: restart })]));
@@ -573,7 +573,7 @@
 
   function showResult(answers, r, notes) {
     var m = people[r.match], o = people[r.opposite], mNote = notes[m.id], oNote = notes[o.id];
-    var page = openPage("I think like " + m.say);
+    var page = openPage("My philosophical twin is " + m.say);
     var same = engine.compare(answers, r.match), other = engine.compare(answers, r.opposite);
     // What you both say yes to is easier to take in than what you both reject, so that comes first.
     var yes = same.agree.filter(function (x) { return x.you > 0; }), no = same.agree.filter(function (x) { return x.you < 0; });
@@ -602,7 +602,7 @@
     var left = questions.length - state.asked.filter(function (x) { return x.a !== undefined; }).length, more = Math.min(10, left);
     page.append(el("div", { class: "after" }, [
       el("h2", { text: more ? "Not convinced?" : "That was every question we have" }),
-      more ? el("p", { class: "lead", text: "Answer a few more and see whether " + m.say + " stays on top." }) : null,
+      more ? el("p", { class: "lead", text: "Answer a few more and see whether " + m.say + " is still your twin." }) : null,
       el("div", { class: "row" }, [
         more ? el("button", { type: "button", text: more === 10 ? "Answer ten more" : "Answer the last " + more, onclick: function () { state.target = count + more; carryOn(); } }) : null,
         el("button", { type: "button", class: "plain", text: "Start again", onclick: restart })
@@ -615,13 +615,13 @@
   function showShared(i, j) {
     var m = people[i], o = people[j];
     loadNotes([m.id, o.id], function (notes) {
-      var page = openPage("Someone you know thinks like " + m.say), begun = answered().length > 0;
+      var page = openPage("Someone you know has a philosophical twin: " + m.say), begun = answered().length > 0;
       page.append(
-        front("Whoever sent you this thinks like", "h1", m, notes[m.id], [], [["Would argue most with", capital(o.say)]]),
+        front("Whoever sent you this is the philosophical twin of", "h1", m, notes[m.id], [], [["Would argue most with", capital(o.say)]]),
         el("div", { class: "row wide" }, begun ? [
           el("button", { type: "button", text: state.done ? "Go back to your result" : "Carry on with your quiz", onclick: function () { if (state.done) finish(true); else carryOn(true); } }),
           el("button", { type: "button", text: "Start again", onclick: restart })
-        ] : [el("button", { type: "button", text: "Find out who agrees with you", onclick: restart })]),
+        ] : [el("button", { type: "button", text: "Find your own twin", onclick: restart })]),
         drawProfile(null, i, j),
         el("div", { class: "split" }, [reading("Read " + short(m).replace(/^(early|late) /, ""), notes[m.id]), reading("Read " + short(o).replace(/^(early|late) /, ""), notes[o.id])]));
       page.querySelector("h1").focus({ preventScroll: true });
@@ -641,7 +641,7 @@
 
   function shareBlock(m, o, yes, note) {
     var link = location.href.split("#")[0] + "#" + m.id + "/" + o.id;
-    var canvas = el("canvas", { width: 1080, height: 1350, role: "img", "aria-label": "Picture of your result: you think like " + m.say });
+    var canvas = el("canvas", { width: 1080, height: 1350, role: "img", "aria-label": "Picture of your result: your philosophical twin is " + m.say });
     motion.lean(canvas);
     var said = el("p", { "aria-live": "polite" });
     function mine(x) { return { q: x.q, a: x.you }; }
@@ -670,7 +670,7 @@
       var button = this;
       motion.run(canvas, [{ transform: "none" }, { transform: "scale(.97)" }, { transform: "none" }], 420);
       canvas.toBlob(function (blob) {
-        var a = el("a", { href: URL.createObjectURL(blob), download: "i-think-like-" + m.id + ".png" });
+        var a = el("a", { href: URL.createObjectURL(blob), download: "my-philosophical-twin-" + m.id + ".png" });
         a.click();
         done(button, "Saved");
         setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
@@ -683,10 +683,10 @@
       navigator.clipboard.writeText(link).then(function () { said.className = "unseen"; said.textContent = "Link copied."; done(button, "Copied"); }, function () { said.textContent = link; });
     }
     return el("section", { class: "share" }, [canvas, el("div", {}, [
-      el("h2", { text: "Send it to someone who’ll disagree" }),
+      el("h2", { text: "See who your friends get" }),
       el("div", { class: "row" }, [
         navigator.share ? el("button", { type: "button", class: "main", text: "Share", onclick: function () {
-          navigator.share({ title: document.title, text: "Apparently I think like " + m.say + ". Who do you think like?", url: link }).catch(function () {});
+          navigator.share({ title: document.title, text: "My philosophical twin is " + m.say + ". Who’s yours?", url: link }).catch(function () {});
         } }) : null,
         el("button", { type: "button", class: navigator.share ? "" : "main", text: "Copy link", onclick: copy }),
         el("button", { type: "button", text: "Save picture", onclick: savePicture })
@@ -722,7 +722,7 @@
     c.textBaseline = "alphabetic";
 
     // The name, as large as it will go on one line or two.
-    write("I think like", "600 50" + display, pad, 118);
+    write("My philosophical twin is", "600 50" + display, pad, 118);
     var name = m.id.indexOf("ludwig") && m.say.slice(0, 4) === "the " ? m.say : m.h, parts = name.split(" "), size = 196, lines;
     c.font = "800 100" + display;
     var fixed = name.length <= 11 ? [name] : parts.length === 2 ? parts : parts.length === 3 ? balanced(name, "800 100" + display, Math.max(c.measureText(parts[0] + " " + parts[1]).width, c.measureText(parts[1] + " " + parts[2]).width) + 1) : null;
@@ -767,7 +767,7 @@
     }
 
     var site = /^http/.test(location.protocol) && !/^(localhost|127\.)/.test(location.host) ? location.host + location.pathname.replace(/(index\.html)?$/, "").replace(/\/$/, "") : "";
-    write("Which philosopher agrees with you?", "600 36" + display, pad, site ? H - 78 : H - 56);
+    write("Who’s your philosophical twin?", "600 36" + display, pad, site ? H - 78 : H - 56);
     if (site) write(site, "400 30" + plain, pad, H - 36);
   }
 

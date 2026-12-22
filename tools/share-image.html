@@ -1,10 +1,17 @@
 <!DOCTYPE html><meta charset="utf-8">
-<!-- Source of docs/share.png, the picture shown when the site is linked. Rebuild: node tools/e2e.mjs share -->
+<!-- Source of docs/share.png, the picture shown when the site is linked. Rebuild: node tools/e2e.mjs share
+     Only portraits in the public domain belong here, because the picture has no room for credits. -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@600;800&display=swap">
 <style>body{margin:0;width:1200px;height:630px;background:#bfd8ea;color:#16202e;font-family:Besley,serif;position:relative;overflow:hidden}
-h1{position:absolute;left:70px;top:58px;margin:0;font-size:104px;line-height:1;font-weight:800;letter-spacing:-.02em;width:1080px}
-p{position:absolute;left:74px;top:322px;margin:0;font-size:38px;font-weight:600}
-div{position:absolute;left:74px;right:74px;bottom:62px;height:150px;display:grid;grid-template-columns:repeat(7,1fr);gap:10px;align-items:end}
-i{border:5px solid var(--c)}i.on{background:var(--c)}</style>
-<h1>Which philosopher agrees with you?</h1><p>People are inherently good.</p>
-<div><i style="--c:#a61c35;height:140px"></i><i style="--c:#a61c35;height:101px"></i><i style="--c:#a61c35;height:65px"></i><i style="--c:#16202e;height:35px"></i><i class="on" style="--c:#1b468f;height:65px"></i><i class="on" style="--c:#1b468f;height:101px"></i><i style="--c:#1b468f;height:140px"></i></div>
+h1{position:absolute;left:58px;top:50px;margin:0;font-size:100px;line-height:1.02;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+div{position:absolute;left:62px;right:62px;bottom:58px;height:262px;display:grid;grid-template-columns:1.25fr repeat(5,1fr);gap:14px}
+b{box-sizing:border-box;border:6px solid #1b468f;color:#1b468f;font-size:62px;font-weight:800;display:grid;place-items:center}
+img{display:block;width:100%;height:262px;object-fit:cover;mix-blend-mode:multiply}</style>
+<h1>Who’s your<br>philosophical twin?</h1>
+<div><b>You</b></div>
+<script>
+var row = document.querySelector("div"), ids = ["friedrich-nietzsche", "mary-wollstonecraft", "socrates", "frederick-douglass", "simone-weil"], faces = {};
+window.PERSON = function (id, about) { faces[id] = about.face.src; };
+ids.forEach(function (id) { document.write('<script src="../docs/people/' + id + '.js"><\/script>'); });
+window.onload = function () { ids.forEach(function (id) { var img = new Image(); img.src = faces[id]; row.append(img); }); };
+</script>

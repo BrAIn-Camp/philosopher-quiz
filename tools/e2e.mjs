@@ -170,7 +170,7 @@ async function flow(size) {
   await t.goto(site + "#epictetus/friedrich-nietzsche"); await t.js("location.reload()"); await sleep(300);
   for (let i = 0; i < 80 && !await t.js(`return !!document.querySelector("#result h1")`).catch(() => false); i++) await sleep(100);
   check("shared link shows the sender's match", await t.js(`return document.querySelector("#result h1")?.textContent`) === "Epictetus" && await t.js(wide));
-  await t.js(`[...document.querySelectorAll("button")].find(b => b.textContent === "Carry on with your quiz" || b.textContent === "Find out who agrees with you").click()`); await sleep(80);
+  await t.js(`[...document.querySelectorAll("button")].find(b => b.textContent === "Carry on with your quiz" || b.textContent === "Find your own twin").click()`); await sleep(80);
   check("shared page leads into the quiz", await t.js(`return !document.querySelector("#quiz").hidden`));
   await t.js(`document.querySelector("#back").click()`); await sleep(200);
   check("Back works after coming from a shared link", await at() === "6", await at());
