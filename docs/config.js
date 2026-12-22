@@ -5,6 +5,10 @@ window.CONFIG = {
   amazonTag: "conduitapp-20",
   amazonHost: "https://www.amazon.com",
 
+  // Where landings are counted: one public counter per philosopher, plus "all". Only visits to "site" count,
+  // so trying the quiz on your own computer changes nothing. Remove this block to stop counting.
+  counter: { url: "https://abacus.jasoncameron.dev", space: "b9fb1e92f4bd9b0339ca", site: "brain-camp.github.io" },
+
   // Shown at the foot of the page when filled in: "Made by ... Spotted a mistake? Write to ..."
   madeBy: "",
   contact: ""

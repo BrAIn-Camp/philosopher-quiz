@@ -1,6 +1,6 @@
 # Who’s your philosophical twin?
 
-An adaptive quiz that matches a person to the one philosopher who thinks most like them. It is a plain static site: no server, accounts, build step or tracking. Everything in `docs/` is the site.
+An adaptive quiz that matches a person to the one philosopher who thinks most like them. It is a plain static site: no accounts or build step, and no server of its own. Everything in `docs/` is the site.
 
 Live at https://brain-camp.github.io/philosophical-twin/. GitHub Pages serves the `docs/` folder of the `main` branch, so pushing a change there updates the site within a minute or two.
 
@@ -30,6 +30,7 @@ The Associates tracking ID is `amazonTag` in `docs/config.js`. Every book link c
 | The 16 scales on the results page | `SCALES` in `tools/build_data.py` |
 | Book covers | `python tools/find_covers.py`, then look at them; bad ones go in `data/cover-fixes.json`. They are shown straight from Open Library, as it asks, and a plain cover is drawn for books it has no picture of |
 | How often each philosopher is looked up on Wikipedia | `python tools/find_readers.py` |
+| See how many people have landed on each philosopher | `node tools/landings.mjs` |
 | Books | `data/books/<id>.json`, then run `python tools/check_books.py` |
 
 Positions that are weak or rest on little evidence have no note, so nothing is shown under them.
@@ -52,7 +53,11 @@ The final ranking gives equal weight to two things: that evidence, and how well 
 
 ## How the rarity figures work
 
-"You're in rare company" shows how few people look for the philosopher someone matched with. It is that philosopher's share of all visits to the English Wikipedia articles of the philosophers in the quiz over sixty days, rounded up to the next easy number, so "less than 0.5%" is always true. It is not a share of the people who took the quiz: the site collects nothing, so it has no such figure.
+"You're in rare company" shows how few people land on the philosopher someone matched with. Each finished quiz adds one to that philosopher's counter and one to the total, once per browser, at [Abacus](https://v2.jasoncameron.dev/abacus), a free public counting service that needs no account. Nothing else is sent: no answers and no identifier, though the service necessarily sees the visitor's internet address. `counter` in `docs/config.js` sets this up, and removing it stops the counting.
+
+Everyone starts with a share of 1,000 landings, in proportion to visits to their English Wikipedia article over sixty days (`data/readers.json`), and real landings are added to those, so the real ones count for more and more. The head start is kept in the site's own files; the counters hold only real people. Until 200 people have finished, the page gives the share of lookups and says so. After that it speaks of quiz takers. The figure is rounded up to the next easy number and never set below the true share of quiz takers, so "less than 0.5%" stays true.
+
+The counters are public, so someone determined could add false landings. A counter nobody touches for about six months is dropped.
 
 The ratings were made by AI research agents from the philosophers' works and standard scholarship: two separate passes, with a third settling the clear disagreements. They are careful readings, not settled facts, and no human scholar has checked them.
 

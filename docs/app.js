@@ -398,8 +398,32 @@
 
   /* ---------- result ---------- */
 
-  function loadNotes(ids, then) {
-    var got = {}, left = ids.length, mine = ++turn, over = false;
+  // Counts this person's landing, once per browser, and fetches how many people have landed here and in all.
+  // Gives null if the counter is slow or away; the result never waits long for it.
+  function landings(id, fresh, then) {
+    var c = config.counter, got = {}, left = 2, over = false, first = false;
+    function done() { if (!over) then(left ? null : { here: got[id], all: got.all }); over = true; }
+    if (!c || !window.fetch || location.host !== c.site) return done();
+    try { first = fresh && !localStorage.getItem(STORE + "-counted"); if (first) localStorage.setItem(STORE + "-counted", "1"); } catch (e) { first = false; }
+    [id, "all"].forEach(function (key) {
+      fetch(c.url + (first ? "/hit/" : "/get/") + c.space + "/" + key, { credentials: "omit", referrerPolicy: "no-referrer", keepalive: true })
+        .then(function (r) { if (!r.ok && r.status !== 404) throw r; return r.status === 404 ? { value: 0 } : r.json(); })   // 404: nobody yet
+        .then(function (v) { if (!(v.value >= 0)) throw v; got[key] = v.value; if (!--left) done(); }).catch(done);
+    });
+    setTimeout(done, 1500);
+  }
+  // Everyone starts with a share of a thousand landings, in proportion to how often they are looked up, and real ones
+  // are added to those. Once enough people have taken the quiz the figure is about them, and never below their true share.
+  var HEAD_START = 1000, ENOUGH = 200;
+  function rarity(note, count) {
+    var share = note.share;
+    note.takers = !!count && count.all >= ENOUGH;
+    if (note.takers) share = Math.max(100 * count.here / count.all, (HEAD_START * share + 100 * count.here) / (HEAD_START + count.all));
+    note.rare = [0.01, 0.05, 0.1, 0.2, 0.3, 0.5, 1, 2, 3, 4, 5, 7, 10, 15, 20, 30, 50, 100].filter(function (step) { return share < step; })[0];
+  }
+
+  function loadNotes(ids, then, also) {
+    var got = {}, left = ids.length + (also ? 1 : 0), mine = ++turn, over = false;
     function done() { if (!over && mine === turn) then(got); over = true; }
     document.body.classList.remove("cover");
     $("intro").hidden = true; $("quiz").hidden = true;
@@ -409,6 +433,7 @@
       s.onload = s.onerror = function () { s.remove(); if (!--left) done(); };
       document.head.append(s);
     });
+    if (also) also(function () { if (!--left) done(); });
     setTimeout(function () { if (!over && mine === turn) openPage(document.title).append(el("p", { class: "lead wait", role: "status", text: state.done && !location.hash ? "Working out your match…" : "Opening the match…" })); }, 400);
     setTimeout(done, 6000);   // show the match without the notes if they never arrive
   }
@@ -507,7 +532,11 @@
     }
     var r = engine.result(answers);
     if (push) motion.narrow(lasted(answers), r.match, share);
-    loadNotes([people[r.match].id, people[r.opposite].id], function (notes) { showResult(answers, r, notes); });
+    var id = people[r.match].id, count = null;
+    loadNotes([id, people[r.opposite].id], function (notes) {
+      if (notes[id]) rarity(notes[id], count);
+      showResult(answers, r, notes);
+    }, function (ready) { landings(id, push, function (c) { count = c; ready(); }); });
   }
 
   function openPage(title) {
@@ -555,7 +584,7 @@
   }
 
   function surname(p) { return capital(short(p).replace(/^(early|late) /, "")); }
-  // How few people go looking for this philosopher. The dots are a thousand lookups, with this one's in blue.
+  // How few people land on this philosopher or, until enough have, go looking for them. The dots are a thousand people.
   function rareBlock(match, note) {
     if (!note || !note.rare) return null;
     var who = surname(people[match]), ours = Math.max(1, Math.round(note.rare * 10)), lit = {};
@@ -565,7 +594,7 @@
     return el("section", { class: "rare" }, [
       el("div", {}, [
         el("h2", { text: "You’re in rare company" }),
-        el("p", { class: "lead" }, [el("span", { class: "less", text: "Less than " }), el("b", { class: "big", text: note.rare + "%" }), " of people who look up a philosopher are looking for " + who + "."])
+        el("p", { class: "lead" }, [el("span", { class: "less", text: "Less than " }), el("b", { class: "big", text: note.rare + "%" }), (note.takers ? " of quiz takers land on " : " of people who look up a philosopher are looking for ") + who + "."])
       ]),
       field
     ]);
@@ -761,7 +790,7 @@
     }
 
     if (note && note.rare) {
-      var line = "Less than " + note.rare + "% of philosopher lookups are for " + surname(m) + ".", px = 33;
+      var line = "Less than " + note.rare + (note.takers ? "% of quiz takers land on " : "% of philosopher lookups are for ") + surname(m) + ".", px = 33;
       do c.font = "600 " + --px + plain; while (px > 22 && c.measureText(line).width > wide);
       write(line, "600 " + px + plain, pad, H - 134, BLUE);
     }
@@ -777,7 +806,7 @@
     var here = people.filter(function (p) { return p.t === ti; });
     if (here.length) $("names").append(el("section", {}, [el("h3", { text: t }), el("p", {}, here.reduce(function (list, p, i) { return list.concat(i ? ", " : "", el("span", { "data-id": p.pic ? p.id : "", text: p.n })); }, []))]));
   });
-  $("foot").append(el("p", {}, ["Portraits from Wikimedia Commons (", el("a", { href: "portraits.html", text: "credits" }), "). Book covers from ", el("a", { href: "https://openlibrary.org", rel: "noopener", text: "Open Library" }), "."]), config.madeBy || config.contact ? el("p", { text: (config.madeBy ? "Made by " + config.madeBy + ". " : "") + (config.contact ? "Spotted a mistake? Write to " + config.contact + "." : "") }) : "",
+  $("foot").append(el("p", {}, ["Portraits from Wikimedia Commons (", el("a", { href: "portraits.html", text: "credits" }), "). Book covers from ", el("a", { href: "https://openlibrary.org", rel: "noopener", text: "Open Library" }), ".", config.counter ? " We count how many people land on each philosopher, and nothing about who they are." : ""]), config.madeBy || config.contact ? el("p", { text: (config.madeBy ? "Made by " + config.madeBy + ". " : "") + (config.contact ? "Spotted a mistake? Write to " + config.contact + "." : "") }) : "",
     config.amazonTag ? el("p", { text: "As an Amazon Associate we earn from qualifying purchases." }) : "");
 
   restore();

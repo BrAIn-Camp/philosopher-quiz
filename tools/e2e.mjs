@@ -16,11 +16,21 @@ const SIZES = { phone: [375, 780, 2, true], small: [320, 640, 2, true], desktop:
 
 // Serve docs/ under a sub-path, the way GitHub Pages serves a project site.
 const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png" };
+// It also stands in for the landing counter, so testing never changes the real figures.
+const landed = { counts: {}, down: false };
 const server = http.createServer((req, res) => {
+  const [, hit, key] = /^\/count\/(hit|get)\/[^/]+\/(.+)$/.exec(req.url) || [];
+  if (key) {
+    if (landed.down) return;   // never answers
+    if (hit === "hit") landed.counts[key] = (landed.counts[key] || 0) + 1;
+    res.writeHead(key in landed.counts ? 200 : 404, { "content-type": "application/json" });
+    return res.end(JSON.stringify(key in landed.counts ? { value: landed.counts[key] } : { error: "Key not found" }));
+  }
   const name = decodeURIComponent(req.url.split("?")[0]).replace(/^\/quiz\//, "");
   const file = path.join(root, "docs", name || "index.html");
   if (!req.url.startsWith("/quiz/") || !file.startsWith(path.join(root, "docs")) || !fs.existsSync(file)) { res.writeHead(404); return res.end(); }
   res.writeHead(200, { "content-type": types[path.extname(file)] || "application/octet-stream", "cache-control": "no-store" });
+  if (name === "config.js") return res.end(fs.readFileSync(file, "utf8").replace(/url: "[^"]*"/, `url: "http://${req.headers.host}/count"`).replace(/site: "[^"]*"/, `site: "${req.headers.host}"`));
   fs.createReadStream(file).pipe(res);
 });
 await new Promise(r => server.listen(0, "127.0.0.1", r));
@@ -49,12 +59,13 @@ async function open(size) {
     if (m.id) { waiting.get(m.id)?.(m); waiting.delete(m.id); }
     else if (m.method === "Runtime.exceptionThrown") errors.push(m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text);
     else if (m.method === "Runtime.consoleAPICalled" && m.params.type === "error") errors.push(JSON.stringify(m.params.args.map(a => a.value)));
-    else if (m.method === "Network.responseReceived" && m.params.response.status >= 400) errors.push(m.params.response.status + " " + m.params.response.url);
+    else if (m.method === "Network.responseReceived" && m.params.response.status >= 400 && !m.params.response.url.includes("/count/")) errors.push(m.params.response.status + " " + m.params.response.url);
   });
   const { browserContextId } = await send("Target.createBrowserContext");
   const { targetId } = await send("Target.createTarget", { url: "about:blank", browserContextId });
   session = (await send("Target.attachToTarget", { targetId, flatten: true })).sessionId;
   for (const d of ["Page", "Runtime", "Network"]) await send(d + ".enable");
+  if (process.env.SITE) await send("Network.setBlockedURLs", { urls: ["*abacus.jasoncameron.dev*"] });
   const [width, height, deviceScaleFactor, mobile] = SIZES[size];
   await send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor, mobile });
   const js = async code => {
@@ -90,6 +101,7 @@ const check = (name, ok, detail = "") => { if (!ok) bad++; console.log(`${ok ? "
 
 async function flow(size) {
   console.log("--", size);
+  landed.counts = {}; landed.down = false;
   const t = await open(size), wide = "return document.documentElement.scrollWidth <= document.documentElement.clientWidth";
   await t.goto(site);
   check("cover shows a first question", await t.js(`return !!document.querySelector("#statement").textContent && document.body.classList.contains("cover")`));
@@ -180,6 +192,24 @@ async function flow(size) {
   for (let i = 0; i < 3; i++) { await ready(); await t.js(again); await sleep(80); await t.js("history.back()"); await sleep(250); if (await t.js(`return document.querySelector("#result").hidden`)) { await t.js(`document.querySelector("#ahead").click()`); await sleep(150); await t.js("history.back()"); await sleep(150); await t.goto(site); break; } }
   const asked = await t.js(`return JSON.parse(localStorage.getItem("philosopher-quiz-1")).asked.map(x => x.q)`);
   check("no statement is ever asked twice", new Set(asked).size === asked.length, asked);
+  if (!process.env.SITE) {
+    const calm = value => t.send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value }] });
+    await calm("reduce");   // or the figure would be read while it is still falling
+    const { all, ...each } = landed.counts;
+    check("one person is counted once, however often they come back", all === 1 && Object.values(each).join() === "1", landed.counts);
+    await t.goto(site); await ready();
+    const read = async () => { await t.goto(site); await t.js("location.reload()"); await sleep(400); await ready(); return t.js(`return document.querySelector(".rare .lead").textContent`); };
+    const id = await t.js(`return QUIZ.people.find(p => p.n === document.querySelector("#result h1").textContent)?.id`);
+    landed.counts = { all: 199, [id]: 1 }; const early = await read();
+    landed.counts = { all: 500, [id]: 30 }; const later = await read();
+    landed.counts = { all: 50000, [id]: 40 }; const settled = await read();
+    landed.down = true; const from = Date.now(), away = await read(), took = Date.now() - from; landed.down = false;
+    await calm("no-preference");
+    check("few landings yet: the figure is about lookups", /people who look up/.test(early), early);
+    check("enough landings: the figure is about quiz takers, and true", /^Less than 7% of quiz takers land on /.test(later), later);
+    check("many landings outweigh the head start", /^Less than 0\.1% of quiz takers/.test(settled), settled);
+    check("counter away: the result still arrives", /people who look up/.test(away) && took < 6000, [away, took]);
+  }
   await t.js(`localStorage.clear(); location.hash = ""`); await t.goto(site + "?y");
   await t.js(`for (let i = 0; i < 116; i++) document.querySelector("#skip").click()`); await sleep(150);
   check("skipping everything gives no match", /Too few/.test(await t.js(`return document.querySelector("#result h1")?.textContent`)));

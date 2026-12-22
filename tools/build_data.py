@@ -217,9 +217,8 @@ def main():
             "why": {i: curly(american(re.sub(r" ?\([^()]*our reading[^()]*\)", "", text))) for i, text in better["why"].items()},
         }
 
-        # This philosopher's share of all the lookups, rounded up to the next easy number: "less than 0.5%".
-        share = 100 * readers[pid] / lookups
-        notes[pid]["rare"] = next(step for step in (0.01, 0.05, 0.1, 0.2, 0.3, 0.5, 1, 2, 3, 4, 5, 10) if share < step)
+        # This philosopher's share of all the lookups, in percent. The rarity figure starts from it.
+        notes[pid]["share"] = float(f"{100 * readers[pid] / lookups:.3g}")
 
         if pid in faces:
             people[-1]["pic"] = 1
