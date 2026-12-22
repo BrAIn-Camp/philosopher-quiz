@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var data = window.QUIZ, config = window.CONFIG, engine = window.createEngine(data);
+  var data = window.QUIZ, config = window.CONFIG, engine = window.createEngine(data), motion = window.MOTION;
   var people = data.people, questions = data.questions;
   var STORE = "philosopher-quiz-1";
   var WORDS = { "-3": "Strongly disagree", "-2": "Disagree", "-1": "Lean disagree", "0": "Torn", "1": "Lean agree", "2": "Agree", "3": "Strongly agree" };
@@ -67,24 +67,33 @@
     var input = el("input", { type: "radio", name: "a", value: v, "aria-label": WORDS[v] });
     var side = v < 0 ? "no" : v > 0 ? "yes" : "mid";
     $("scale").append(el("label", { class: side + " s" + Math.abs(v) }, [input, el("i")]));
-    input.addEventListener("change", function () { choose(v); showCare(); });
+    input.addEventListener("change", function () { choose(v, true); showCare(); });
   });
   function showCare() {
     var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     $("care").scrollIntoView({ block: "nearest", behavior: still ? "auto" : "smooth" });
   }
 
-  function choose(v) {
+  function choose(v, byHand) {
+    var was = $("chosen").textContent;
     $("scale").querySelectorAll("label").forEach(function (label, i) {
       var here = i - 3, input = label.firstChild;
       input.checked = here === v;
+      label.style.setProperty("--wait", byHand ? Math.abs(here) * 45 + "ms" : "0ms");   // the ink runs outward from the middle
       label.classList.toggle("on", v !== null && (here === v || (v * here > 0 && Math.abs(here) < Math.abs(v))));
     });
     var chosen = $("chosen"), across = v === null ? 50 : (v + 3) / 6 * 100;
     chosen.textContent = v === null ? "" : WORDS[v];
-    chosen.style.cssText = "left:" + across + "%;transform:translateX(-" + across + "%);color:" + (v < 0 ? RED : v > 0 ? BLUE : INK);
-    $("ends").firstChild.style.visibility = v !== null && v <= 0 ? "hidden" : "";
-    $("ends").children[1].style.visibility = v !== null && v >= 0 ? "hidden" : "";
+    chosen.style.cssText = (was && v !== null ? "" : "transition:none;") + "left:" + across + "%;transform:translateX(-" + across + "%);color:" + (v < 0 ? RED : v > 0 ? BLUE : INK);
+    $("ends").firstChild.classList.toggle("gone", v !== null && v <= 0);
+    $("ends").children[1].classList.toggle("gone", v !== null && v >= 0);
+    if (byHand) {
+      if (!was) motion.fade(chosen);
+      if ($("care").classList.contains("wait")) $("care").querySelectorAll("button").forEach(function (b, i) {
+        motion.run(b, [{ transform: "none" }, { transform: "translateY(-5px)" }, { transform: "none" }], 360, i * 60);
+      });
+    }
+    $("budge").textContent = v === 0 ? "Could someone tip you one way?" : "Could someone talk you out of that?";
     $("care").classList.toggle("wait", v === null);
     $("go").textContent = state.pos ? "" : v === null ? " Choose a box first." : " Pick one to go on.";
     $("prompt").textContent = "";
@@ -92,6 +101,11 @@
   function current() {
     var on = $("scale").querySelector("input:checked");
     return on ? Number(on.value) : null;
+  }
+
+  function refuse() {
+    $("prompt").textContent = "First, say how far you agree.";
+    motion.shake($("scale")); motion.fade($("prompt"));
   }
 
   function submit(a, w) {
@@ -115,8 +129,15 @@
     showQuestion(true);
   }
 
+  var shown = null;   // the question last on screen, to tell which way to move
   function showQuestion(moved) {
     var x = state.asked[state.pos], first = state.asked.length === 1 && state.pos === 0;
+    var wasCover = document.body.classList.contains("cover"), live = moved && !$("quiz").hidden, way = shown !== null && state.pos < shown ? -1 : 1;
+    var leave = live ? motion.ghost($("statement"), [{ opacity: 1 }, { opacity: 0, transform: "translateX(" + -28 * way + "px)" }], 170) : null;
+    var lift = live && wasCover && !first ? motion.ghost($("intro"), [{ opacity: 1 }, { opacity: 0, transform: "translateY(-40px)" }], 170) : null;
+    var settle = live && wasCover !== first ? motion.flip([$("scale"), $("ends"), $("care")], $("scale")) : null;
+    shown = state.pos;
+    motion.clear();
     document.body.classList.toggle("cover", first);
     turn++;
     $("intro").hidden = !first;
@@ -134,11 +155,28 @@
     var skipped = state.asked.slice(Math.max(0, state.pos - 5), state.pos);
     if (skipped.length === 5 && skipped.every(function (y) { return y.a === null; })) $("prompt").textContent = "Even a slight lean one way helps.";
     document.title = "Which philosopher agrees with you?";
-    if (!first) drawField();
+    if (!first) drawField(moved);
     if (moved) {
       window.scrollTo(0, 0);
       $("ask").focus({ preventScroll: true });   // so the new statement is read out, and Tab goes to its answers
+      if (leave) leave();
+      if (lift) lift();
+      if (settle) { settle(); motion.fade($("nav"), 320); if (!first) { motion.fade($("top"), 220); motion.rise($("field"), 300); } }
+      motion.run($("statement"), [{ opacity: 0, transform: "translateX(" + 28 * way + "px)" }, { opacity: 1, transform: "none" }], 380, lift ? 170 : 60);
+      if (!live) ["scale", "ends", "care", "nav", "field"].forEach(function (id, i) { motion.rise($(id), 60 + i * 50); });
+      if (first) opening();
     }
+  }
+
+  // The cover: title first, then the bars growing up out of their baseline.
+  function opening() {
+    motion.rise($("intro").firstElementChild, 0, 40);
+    motion.rise($("intro").lastElementChild, 140);
+    motion.rise($("ask"), 240);
+    $("scale").querySelectorAll("i").forEach(function (bar, i) {
+      motion.run(bar, [{ transform: "scaleY(0)" }, { transform: "none" }], 700, 320 + Math.abs(i - 3) * 60, motion.SPRING);
+    });
+    motion.fade($("ends"), 640); motion.rise($("care"), 620); motion.fade($("nav"), 760);
   }
 
   // Skipped statements don't count toward either limit.
@@ -148,22 +186,42 @@
     return "Question " + n + (n <= engine.MIN_ASKED ? " of at least " + engine.MIN_ASKED : " of " + engine.MAX_ASKED + " at most");
   }
 
-  function drawField() {
+  // How many still fit, as a share of everyone.
+  function share(n) { var p = 100 * n / people.length; return p < 1 ? "Under 1%" : Math.round(p) + "%"; }
+  function size(list) { return list.filter(Boolean).length; }
+
+  // For each philosopher, the last answer after which they still fit.
+  function lasted(answers) {
+    var stay = people.map(function () { return 0; });
+    answers.forEach(function (x, n) { engine.inRunning(answers.slice(0, n + 1)).forEach(function (on, i) { if (on) stay[i] = n + 1; }); });
+    return stay;
+  }
+
+  var counted = null, stopCount = null;
+  function drawField(moved) {
     var past = state.asked.slice(0, state.pos).filter(function (x) { return x.a !== undefined; });
-    var alive = engine.inRunning(past), left = alive.filter(Boolean).length;
+    var alive = engine.inRunning(past), left = size(alive), before = past.length ? size(engine.inRunning(past.slice(0, -1))) : left;
     var box = $("dots");
     if (!box.firstChild) {
       var pic = svg("svg", { viewBox: "0 0 300 180" });
-      people.forEach(function (p, i) { pic.append(svg("circle", { cx: 6 + (i % 25) * 12, cy: 10 + Math.floor(i / 25) * 20, r: 4 })); });
+      people.forEach(function (p, i) { pic.append(svg("circle", { cx: 6 + (i % 25) * 12, cy: 10 + Math.floor(i / 25) * 20, r: 4, style: "transition-delay:" + (i * 97) % 229 * 1.3 + "ms" })); });
       box.append(pic);
     }
     box.querySelectorAll("circle").forEach(function (c, i) {
       c.setAttribute("r", alive[i] ? 5 : 1.8);
       c.setAttribute("fill", alive[i] ? INK : "#9fb0c0");
     });
-    $("running").textContent = left === people.length ? "Nobody is ahead yet."
-      : left === 1 ? "One philosopher is well ahead. A few more questions will check it." : left + " of " + people.length + " philosophers are close to you so far.";
+    var from = counted === null ? left : counted;
+    counted = left;
+    function say(n) { $("percent").textContent = share(n); $("left").textContent = n === 1 ? "Down to one" : share(n) + " still fit"; }
+    if (stopCount) stopCount();
+    if (moved && from !== left) stopCount = motion.tween(600, function (t) { say(Math.round(from + (left - from) * t)); });
+    else say(left);
+    $("bar").style.transform = "scaleX(" + Math.max(0.004, left / people.length) + ")";
+    $("running").lastElementChild.textContent = left === 1 ? "Down to one philosopher. A few more answers will make sure."
+      : "of philosophers still fit your answers." + (left > before + 1 ? " That last one let a few back in." : "");
     $("sides").textContent = sidesOf(past[past.length - 1]);
+    if (moved) motion.fade($("sides"), 250, 500);
   }
 
   // Who the last answer put you beside. Shown only afterwards, so it can’t sway the answer.
@@ -187,7 +245,8 @@
   $("quiz").addEventListener("submit", function (e) {
     e.preventDefault();
     var a = current();
-    if (a === null) { $("prompt").textContent = "First, say how far you agree."; return; }
+    if (a === null) { refuse(); return; }
+    if (e.submitter) motion.press(e.submitter, BLUE);
     submit(a, Number((e.submitter && e.submitter.value) || 2));
   });
   $("skip").addEventListener("click", function () { submit(null, 2); });
@@ -207,15 +266,15 @@
   }
   document.addEventListener("keydown", function (e) {
     if ($("quiz").hidden || e.ctrlKey || e.metaKey || e.altKey || e.key < "1" || e.key > "7" || e.key.length > 1) return;
-    choose(Number(e.key) - 4);
+    choose(Number(e.key) - 4, true);
     showCare();
     $("care").querySelector("[value='2']").focus();
   });
-  // Enter on the scale would otherwise press the first button, "A little".
+  // Enter on the scale would otherwise press the first button, "Easily".
   $("scale").addEventListener("keydown", function (e) {
     if (e.key !== "Enter") return;
     e.preventDefault();
-    if (current() === null) $("prompt").textContent = "First, say how far you agree.";
+    if (current() === null) refuse();
     else $("care").querySelector("[value='2']").focus();
   });
   window.addEventListener("popstate", function (e) {
@@ -262,8 +321,8 @@
         words.append(svg("text", narrow ? { x: w - 2, y: y(i) - 15, "text-anchor": "end" } : { x: w - side + 18, y: y(i) + 5 }, s.r));
       });
       function lay(values, colour, cls) {
-        var g = svg("g", { "class": cls || "" });
-        g.append(svg("polyline", { points: values.map(function (v, i) { return x(v).toFixed(1) + "," + y(i); }).join(" "), fill: "none", stroke: colour, "stroke-width": cls === "you" ? 3.5 : 2.5, "stroke-linejoin": "round" }));
+        var g = svg("g", { "class": "lay " + (cls || "") });
+        g.append(svg("polyline", { points: values.map(function (v, i) { return x(v).toFixed(1) + "," + y(i); }).join(" "), fill: "none", stroke: colour, pathLength: 1, "stroke-width": cls === "you" ? 3.5 : 2.5, "stroke-linejoin": "round" }));
         values.forEach(function (v, i) {
           g.append(svg("circle", { cx: x(v), cy: y(i), r: cls === "you" ? 6 : 5.5, fill: cls === "you" ? "#fff" : colour, stroke: colour, "stroke-width": cls === "you" ? 3.5 : 0 }));
         });
@@ -274,7 +333,19 @@
       pic.append(over);
       if (you) pic.append(lay(you, INK, "you"));
       pic.append(words);
-      place = function () { over.replaceChildren.apply(over, extra === null ? [] : [lay(people[extra].x, "#8a5a00")]); };
+      var at = null, stop = null;   // where the overlaid line is now, so the next name moves it from there
+      place = function (move) {
+        if (stop) stop();
+        if (extra === null) { over.replaceChildren(); at = null; return; }
+        var to = people[extra].x, from = at, line = over.firstChild;
+        if (!from || !move) { line = lay(to, "#8a5a00"); over.replaceChildren(line); at = to; if (move) motion.draw(line, 0); return; }
+        var dots = line.querySelectorAll("circle");
+        stop = motion.tween(420, function (t) {
+          at = to.map(function (v, i) { return from[i] + (v - from[i]) * t; });
+          line.firstChild.setAttribute("points", at.map(function (v, i) { return x(v).toFixed(1) + "," + y(i); }).join(" "));
+          at.forEach(function (v, i) { dots[i].setAttribute("cx", x(v)); });
+        });
+      };
       place();
       function nearest(e) {
         var b = pic.getBoundingClientRect(), px = (e.clientX - b.left) * w / b.width, py = (e.clientY - b.top) * h / b.height;
@@ -294,7 +365,8 @@
     }
     function show(i) {
       extra = i === match || i === opposite ? null : i;
-      place();
+      place(true);
+      motion.fade(note);
       note.textContent = people[i].n + " (" + people[i].y + "): " + people[i].k + ".";
       note.classList.toggle("over", extra !== null);
       find.value = i;
@@ -314,7 +386,7 @@
     note.textContent = hint();
     return el("section", { class: "profile" }, [
       el("h2", { text: you ? "Your whole outlook, side by side" : "The two of them, side by side" }),
-      el("p", { class: "lead", text: "The match weighs " + questions.length + " statements, each a dimension of its own. Here they’re gathered into " + scales.length + " of philosophy’s longest arguments. Every fine mark is one of the " + people.length + " philosophers." }),
+      el("p", { class: "lead", text: "The match weighs " + questions.length + " statements, each a dimension of its own. Here they’re gathered into " + scales.length + " of philosophy’s longest arguments. Every fine mark is a philosopher." }),
       el("p", { class: "key" }, [you ? el("span", { class: "k-you", text: "You" }) : null, el("span", { class: "k-match", text: capital(short(people[match])) }), el("span", { class: "k-opposite", text: capital(short(people[opposite])) })]),
       draw(),
       el("div", { class: "finder" }, [el("label", { "for": "find", text: "Compare with" }), find, note]),
@@ -397,6 +469,7 @@
     $("quiz").hidden = true;   // at once, so a quick extra tap can't answer again while the notes load
     save();
     if (push) history.pushState({ done: true, run: state.run }, "", location.pathname);
+    shown = null;
     var answers = answered();
     if (engine.given(answers).length < 5) {
       turn++;
@@ -405,9 +478,11 @@
         el("p", { class: "lead", text: "You skipped nearly everything, so any name we gave you would be a guess. Try again and answer when you lean even slightly one way." }),
         el("div", { class: "row" }, [el("button", { type: "button", text: "Start again", onclick: restart })]));
       $("result").querySelector("h1").focus({ preventScroll: true });
+      motion.stage($("result"))();
       return;
     }
     var r = engine.result(answers);
+    if (push) motion.narrow(lasted(answers), r.match, share);
     loadNotes([people[r.match].id, people[r.opposite].id], function (notes) { showResult(answers, r, notes); });
   }
 
@@ -492,6 +567,7 @@
       ])
     ]));
     page.querySelector("h1").focus({ preventScroll: true });
+    motion.open(motion.stage(page));
   }
 
   function showShared(i, j) {
@@ -507,11 +583,13 @@
         drawProfile(null, i, j),
         el("div", { class: "split" }, [reading("Read " + short(m).replace(/^(early|late) /, ""), notes[m.id]), reading("Read " + short(o).replace(/^(early|late) /, ""), notes[o.id])]));
       page.querySelector("h1").focus({ preventScroll: true });
+      motion.stage(page)();
     });
   }
 
   function restart() {
     state = { asked: [{ q: engine.nextQuestion([]) }], pos: 0, target: 0, done: false, run: Date.now() };
+    counted = null;
     save();
     history.pushState({ pos: 0, run: state.run }, "", location.pathname);
     showQuestion(true);
@@ -533,16 +611,32 @@
     if (document.fonts) Promise.all([document.fonts.load("800 90px Besley"), document.fonts.load("600 40px Besley"), document.fonts.load("400 34px 'Libre Franklin'")])
       .then(paint);
 
+    // The button itself says it worked, then goes back to what it was.
+    function done(button, text) {
+      var was = button.dataset.was || button.textContent;
+      button.dataset.was = was;
+      button.style.minWidth = button.offsetWidth + "px";
+      button.replaceChildren(svg("svg", { viewBox: "0 0 16 16", "class": "tick", "aria-hidden": "true" }), text);
+      button.firstChild.append(svg("path", { d: "M2 9l4 4 8-10", pathLength: 1 }));
+      motion.run(button.firstChild.firstChild, [{ strokeDasharray: "1 1", strokeDashoffset: 1 }, { strokeDasharray: "1 1", strokeDashoffset: 0 }], 380, 60);
+      clearTimeout(button.back);
+      button.back = setTimeout(function () { button.textContent = was; motion.fade(button.firstChild.parentNode, 0, 200); }, 1800);
+    }
     function savePicture() {
+      var button = this;
+      motion.run(canvas, [{ transform: "none" }, { transform: "scale(.97)" }, { transform: "none" }], 420);
       canvas.toBlob(function (blob) {
         var a = el("a", { href: URL.createObjectURL(blob), download: "i-think-like-" + m.id + ".png" });
         a.click();
+        done(button, "Saved");
         setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
       });
     }
     function copy() {
+      var button = this;
+      said.className = "";
       if (!navigator.clipboard) { said.textContent = link; return; }
-      navigator.clipboard.writeText(link).then(function () { said.textContent = "Link copied."; }, function () { said.textContent = link; });
+      navigator.clipboard.writeText(link).then(function () { said.className = "unseen"; said.textContent = "Link copied."; done(button, "Copied"); }, function () { said.textContent = link; });
     }
     return el("section", { class: "share" }, [canvas, el("div", {}, [
       el("h2", { text: "Send it to someone who’ll disagree" }),
@@ -649,6 +743,9 @@
         save();
       }
       showQuestion(false);
+      if (document.body.classList.contains("cover")) opening(); else motion.rise($("quiz"));
     }
   }
+  $("names").querySelectorAll("section").forEach(function (s) { motion.hold(s, motion.rise); });
+  motion.watch($("names"));
 })();

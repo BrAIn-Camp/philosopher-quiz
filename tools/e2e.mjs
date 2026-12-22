@@ -101,6 +101,7 @@ async function flow(size) {
   check("keyboard: number then Enter answers", await t.js(`return document.querySelector("#count").textContent .startsWith("Question 2 of")`));
   await t.js(play("epictetus", 4));
   const before = await t.js(`return document.querySelector("#statement").textContent`);
+  await sleep(700);   // the bars glide into place after the cover
   const spots = await t.js(`const y = () => Math.round(document.querySelector("#scale").getBoundingClientRect().top + scrollY); const out = [y()];
     for (let i = 0; i < 5; i++) { document.querySelector('input[value="1"]').click(); document.querySelector("#care [value='1']").click(); await new Promise(r => setTimeout(r, 30)); out.push(y()); } return out;`);
   check("answer buttons stay put between questions", new Set(spots).size === 1, spots);
@@ -176,14 +177,47 @@ async function flow(size) {
   check("skipping everything gives no match", /Too few/.test(await t.js(`return document.querySelector("#result h1")?.textContent`)));
   await t.js(`localStorage.clear()`);
   await t.goto(site + "?x#nobody/at-all"); check("broken shared link falls back to the quiz", await t.js(`return !document.querySelector("#quiz").hidden`));
+  await motion(t);
   check("no script errors or missing files", !t.errors.length, t.errors);
   t.close();
+}
+
+async function motion(t) {
+  const still = on => t.send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value: on ? "reduce" : "no-preference" }] });
+  const text = `return document.body.textContent`;
+  check("the size of the pool is never given as a number", !/\b225\b/.test(await t.js(text) + await t.js(`return [...document.querySelectorAll("meta")].map(m => m.content).join()`)));
+  await t.js(`localStorage.clear()`); await t.goto(site + "?m");
+  await t.js(play("epictetus", 1)); await sleep(800);
+  const first = await t.js(`return document.querySelector("#left").textContent`);
+  await t.js(play("epictetus", 6)); await sleep(900);
+  const later = await t.js(`return document.querySelector("#left").textContent`);
+  check("the share who still fit goes down as you answer", parseInt(first) > parseInt(later) || /Under|one/.test(later), [first, later]);
+  check("nothing from the last question is left behind", await t.js(`return !document.querySelector(".ghost")`));
+  await t.js(`document.querySelector("#care button").click()`);
+  check("asks for an answer first, whichever button", await t.js(`return document.querySelector("#prompt").textContent.length > 0`));
+  // Answer to the end by hand, so the narrowing-down plays.
+  await t.js(play("epictetus").replace(/for \(let i = 0; i < 40[^;]*;[^;]*;[^)]*\)[^;]*;/, ""));
+  check("the field narrows before the result", await t.js(`return !!document.querySelector("#curtain")`));
+  for (let i = 0; i < 60 && await t.js(`return !!document.querySelector("#curtain")`); i++) await sleep(100);
+  check("and then gets out of the way", await t.js(`return !document.querySelector("#curtain") && !!document.querySelector("#result h1")`));
+  await t.js(`for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight / 2) { scrollTo(0, y); await new Promise(r => setTimeout(r, 60)); } scrollTo(0, document.documentElement.scrollHeight);`);
+  await sleep(2600);
+  check("everything has appeared by the time you reach it", await t.js(`return document.querySelectorAll("#result .hold").length === 0 && document.getAnimations().filter(a => a.playState === "running").length === 0`),
+    await t.js(`return [[...document.querySelectorAll("#result .hold")].map(n => n.className), document.getAnimations().filter(a => a.playState === "running").length]`));
+  await t.js(`history.back()`); await sleep(200);
+  await t.js(play("epictetus").replace(/for \(let i = 0; i < 40[^;]*;[^;]*;[^)]*\)[^;]*;/, "")); await t.js(`history.back()`); await sleep(400);
+  check("Back during the narrowing returns to the question", await t.js(`return !document.querySelector("#curtain") && !document.querySelector("#quiz").hidden`));
+  await still(true); await t.js(`localStorage.clear()`); await t.goto(site + "?r");
+  await t.js(play("epictetus")); await sleep(300);
+  check("with reduced motion, nothing moves and nothing is hidden", await t.js(`return !!document.querySelector("#result h1") && !document.querySelector("#result .hold, #curtain, .ghost") && document.getAnimations().length === 0`));
+  await still(false);
 }
 
 async function shots(dir) {
   fs.mkdirSync(dir, { recursive: true });
   await Promise.all([["desktop", "epictetus"], ["phone", "simone-de-beauvoir"], ["small", "ludwig-wittgenstein-late"], ["desktop", "the-buddha-siddhartha-gautama"], ["phone", "john-stuart-mill"]].map(async ([size, who], i) => {
     const t = await open(size), f = n => path.join(dir, `${i + 1}-${size}-${n}.png`);
+    await t.send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value: "reduce" }] });   // full-page pictures need everything in place
     await t.goto(site); await t.shot(f("1-cover")); if (i < 2) await t.shot(f("1-cover-full"), true);
     await t.js(play(who, 7)); await t.js(`document.querySelector('input[value="2"]').click()`); await sleep(400); await t.shot(f("2-question"));
     await t.js(play(who)); await sleep(700); await t.shot(f("3-result")); await t.shot(f("3-result-full"), true);

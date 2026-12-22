@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Which philosopher agrees with you?</title>
-<meta name="description" content="Say how far you agree with some statements about the world and find the philosopher, out of 225, whose views are closest to yours.">
+<meta name="description" content="Say how far you agree with some statements about the world. Each answer rules philosophers out, until you reach the one who thinks most like you.">
 <meta name="theme-color" content="#bfd8ea">
 <meta property="og:title" content="Which philosopher agrees with you?">
-<meta property="og:description" content="Say how far you agree with some big claims. Find the philosopher, out of 225, whose views are closest to yours, and the one who’d dispute them.">
+<meta property="og:description" content="Say how far you agree with some big claims. Each answer rules philosophers out, until you reach the one who thinks most like you.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://brain-camp.github.io/philosopher-quiz/share.png">
 <meta property="og:url" content="https://brain-camp.github.io/philosopher-quiz/">
@@ -24,21 +24,21 @@
 <main>
   <header id="intro">
     <h1>Which philosopher agrees with you?</h1>
-    <p>Say how far you agree with each statement and how much it matters to you. After 15 to 40 of them, we’ll pick your closest match from 225 philosophers.</p>
+    <p>Say how far you agree with each statement, and whether anyone could talk you out of it. Every answer rules philosophers out. After 15 to 40, you’ll be down to the one who thinks most like you.</p>
   </header>
 
   <form id="quiz" novalidate>
-    <p id="count" aria-hidden="true"></p>
+    <div id="top" aria-hidden="true"><p id="count"></p><p id="left"></p><i id="bar"></i></div>
     <fieldset id="agree">
       <legend id="ask" tabindex="-1"><span id="number" class="unseen"></span><span id="statement"></span></legend>
       <div id="scale"></div>
       <div id="ends" aria-hidden="true"><span>Strongly disagree</span><span>Strongly agree</span><b id="chosen"></b></div>
     </fieldset>
     <fieldset id="care">
-      <legend>How much does this matter to you?<span id="go"></span></legend>
-      <button type="submit" value="1">A little</button>
-      <button type="submit" value="2">Somewhat</button>
-      <button type="submit" value="3">A lot</button>
+      <legend><span id="budge"></span><span id="go"></span></legend>
+      <button type="submit" value="1">Easily</button>
+      <button type="submit" value="2">Maybe</button>
+      <button type="submit" value="3">No chance</button>
     </fieldset>
     <p id="prompt" role="alert"></p>
     <div id="nav">
@@ -49,7 +49,7 @@
     <aside id="field">
       <div id="dots" aria-hidden="true"></div>
       <div>
-        <p id="running"></p>
+        <p id="running"><b id="percent"></b> <span></span></p>
         <p id="sides"></p>
       </div>
     </aside>
@@ -69,6 +69,7 @@
 <script src="config.js"></script>
 <script src="data.js"></script>
 <script src="engine.js"></script>
+<script src="motion.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

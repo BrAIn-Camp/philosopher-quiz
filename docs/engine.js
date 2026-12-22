@@ -11,7 +11,7 @@
   "use strict";
 
   var ANSWERS = [-3, -2, -1, 0, 1, 2, 3];
-  var WEIGHT = { 1: 0.5, 2: 1, 3: 1.7 };   // how much the statement matters to the person
+  var WEIGHT = { 1: 0.5, 2: 1, 3: 1.7 };   // how firmly the person holds the answer
   var SIGMA = { 1: 1.75, 2: 1.4, 3: 1.2 }; // spread by confidence in the philosopher's position
   var STRAY = 0.07;    // share of answers that say nothing about anyone (slips, misreadings)
   var CAUTION = 0.8;   // statements overlap, so count each one as a little less than independent
@@ -134,10 +134,10 @@
       return top >= SURE && fit(answers, post.indexOf(top)).shared >= MIN_SHARED;
     }
 
-    // Philosophers who still have a real chance: within a factor of 50 of the leader.
+    // Philosophers who still fit: within a factor of 20 of the leader.
     function inRunning(answers) {
       var post = posterior(answers), top = Math.max.apply(null, post);
-      return post.map(function (x) { return x >= top / 50; });
+      return post.map(function (x) { return x >= top / 20; });
     }
 
     // 100 = same answer on every statement both have a view on; 0 = opposite ends every time.

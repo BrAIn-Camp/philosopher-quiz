@@ -1,6 +1,6 @@
 # Which philosopher agrees with you?
 
-An adaptive quiz that matches a person to one of 225 philosophers. It is a plain static site: no server, accounts, build step or tracking. Everything in `docs/` is the site.
+An adaptive quiz that matches a person to the one philosopher who thinks most like them. It is a plain static site: no server, accounts, build step or tracking. Everything in `docs/` is the site.
 
 Live at https://brain-camp.github.io/philosopher-quiz/. GitHub Pages serves the `docs/` folder of the `main` branch, so pushing a change there updates the site within a minute or two.
 
@@ -11,6 +11,10 @@ If the address ever changes, update the two full addresses near the top of `docs
 ## Amazon links
 
 The Associates tracking ID is `amazonTag` in `docs/config.js`. Every book link carries it, and the disclosure Amazon requires shows at the foot of the page.
+
+## Movement
+
+`docs/motion.js` holds the animations; hover and press effects are at the end of `docs/style.css`. The page always changes first and the movement is laid over it, so nothing waits for an animation. With "reduce motion" switched on in the visitor's system settings, none of it runs.
 
 ## Change the content
 
