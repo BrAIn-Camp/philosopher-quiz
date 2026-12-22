@@ -190,6 +190,7 @@ async function flow(size) {
     const over = QUIZ.people.filter(p => { s.textContent = p.f + ": strongly disagree"; return s.getBoundingClientRect().width > room + 1; }).map(p => p.f); s.textContent = keep; return over;`);
   check("every philosopher's label fits the comparison line", !longTags.length, longTags);
   const posts = await t.js(`return [...document.querySelectorAll(".share a.button")].map(a => { const u = new URL(a.href); return [a.textContent, u.host, u.searchParams.get("u") || u.searchParams.get("url"), u.searchParams.get("text") || "", a.target]; })`);
+  check("each share button has its logo", await t.js(`const b = [...document.querySelectorAll(".post")]; return b.length === 3 && b.every(a => a.querySelector("svg path").getBBox().width > 20 && a.querySelector("svg").getBoundingClientRect().width > 15) && new Set(b.map(a => getComputedStyle(a).backgroundColor)).size === 3`));
   const twin = posts[0]?.[2], twinPage = twin && await (await fetch(twin)).text();
   check("share buttons for three sites, all with the link to this result", posts.map(p => p[0] + p[1]).join() === "Facebookwww.facebook.com,Twittertwitter.com,LinkedInwww.linkedin.com" && posts.every(p => p[2] === twin && p[4] === "_blank") && twin.startsWith(site + "twin/") && /^My philosophical twin is .+ Who’s yours\?$/.test(posts[1][3]), posts);
   check("the shared page is titled for this result", twinPage.includes(`og:title" content="${posts[1][3]}"`), twinPage);
