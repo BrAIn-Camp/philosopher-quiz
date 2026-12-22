@@ -79,8 +79,8 @@
     $("scale").querySelectorAll("label").forEach(function (label, i) {
       var here = i - 3, input = label.firstChild;
       input.checked = here === v;
-      label.style.setProperty("--wait", byHand ? Math.abs(here) * 45 + "ms" : "0ms");   // the ink runs outward from the middle
       label.classList.toggle("on", v !== null && (here === v || (v * here > 0 && Math.abs(here) < Math.abs(v))));
+      motion.scribble(input.nextSibling, label.classList.contains("on"), byHand ? Math.max(0, Math.abs(here) - 1) * 110 : 0);   // the pen works outward from the middle
     });
     var chosen = $("chosen"), across = v === null ? 50 : (v + 3) / 6 * 100;
     chosen.textContent = v === null ? "" : WORDS[v];
@@ -133,9 +133,8 @@
   function showQuestion(moved) {
     var x = state.asked[state.pos], first = state.asked.length === 1 && state.pos === 0;
     var wasCover = document.body.classList.contains("cover"), live = moved && !$("quiz").hidden, way = shown !== null && state.pos < shown ? -1 : 1;
-    var leave = live ? motion.ghost($("statement"), [{ opacity: 1 }, { opacity: 0, transform: "translateX(" + -28 * way + "px)" }], 170) : null;
-    var lift = live && wasCover && !first ? motion.ghost($("intro"), [{ opacity: 1 }, { opacity: 0, transform: "translateY(-40px)" }], 170) : null;
-    var settle = live && wasCover !== first ? motion.flip([$("scale"), $("ends"), $("care")], $("scale")) : null;
+    var just = shown !== null && state.pos === shown + 1 && state.asked[shown] ? state.asked[shown].a || 0 : 0;
+    var cover = live && wasCover && !first ? motion.leaf() : null, leave = live && !cover ? motion.ghost($("statement"), just) : null;
     shown = state.pos;
     motion.clear();
     document.body.classList.toggle("cover", first);
@@ -144,7 +143,7 @@
     $("quiz").hidden = false;
     $("result").hidden = true;
     $("foot").hidden = true;
-    $("statement").replaceChildren(el("span", {}, whole(questions[x.q].t)));
+    $("statement").replaceChildren(el("span", {}, [el("span", { class: "ink" }, whole(questions[x.q].t))]));
     var number = countLine();
     $("count").textContent = number;
     $("number").textContent = number + ". ";
@@ -160,23 +159,26 @@
       window.scrollTo(0, 0);
       $("ask").focus({ preventScroll: true });   // so the new statement is read out, and Tab goes to its answers
       if (leave) leave();
-      if (lift) lift();
-      if (settle) { settle(); motion.fade($("nav"), 320); if (!first) { motion.fade($("top"), 220); motion.rise($("field"), 300); } }
-      motion.run($("statement"), [{ opacity: 0, transform: "translateX(" + 28 * way + "px)" }, { opacity: 1, transform: "none" }], 380, lift ? 170 : 60);
-      if (!live) ["scale", "ends", "care", "nav", "field"].forEach(function (id, i) { motion.rise($(id), 60 + i * 50); });
-      if (first) opening();
+      if (first) motion.swing(motion.leaf(), true);   // the book closes on the way back to the cover
+      else {
+        motion.swing(cover);
+        if (way < 0 && x.a) motion.stroke($("statement").querySelector(".ink"), x.a, true, 520);   // going back takes the pen line off again
+        else motion.soak($("statement"), cover ? 330 : just ? 250 : 60, 24);
+        if (cover) { motion.rise($("field"), 420); motion.fade($("top"), 300); }
+      }
+      if (!live && !first) ["scale", "ends", "care", "nav", "field"].forEach(function (id, i) { motion.rise($(id), 60 + i * 50); });
     }
   }
 
   // The cover: title first, then the bars growing up out of their baseline.
   function opening() {
-    motion.rise($("intro").firstElementChild, 0, 40);
-    motion.rise($("intro").lastElementChild, 140);
-    motion.rise($("ask"), 240);
+    motion.soak($("intro").firstElementChild, 0, 130);
+    motion.soak($("intro").lastElementChild, 480, 14);
+    motion.soak($("statement"), 900, 30);
     $("scale").querySelectorAll("i").forEach(function (bar, i) {
-      motion.run(bar, [{ transform: "scaleY(0)" }, { transform: "none" }], 700, 320 + Math.abs(i - 3) * 60, motion.SPRING);
+      motion.run(bar, [{ transform: "scaleY(0)" }, { transform: "none" }], 800, 700 + Math.abs(i - 3) * 90, motion.SPRING);
     });
-    motion.fade($("ends"), 640); motion.rise($("care"), 620); motion.fade($("nav"), 760);
+    motion.fade($("ends"), 1150); motion.rise($("care"), 1100); motion.fade($("nav"), 1300);
   }
 
   // Skipped statements don't count toward either limit.
@@ -207,10 +209,13 @@
       people.forEach(function (p, i) { pic.append(svg("circle", { cx: 6 + (i % 25) * 12, cy: 10 + Math.floor(i / 25) * 20, r: 4, style: "transition-delay:" + (i * 97) % 229 * 1.3 + "ms" })); });
       box.append(pic);
     }
+    var out = [];
     box.querySelectorAll("circle").forEach(function (c, i) {
+      if (moved && !alive[i] && c.getAttribute("r") === "5") out.push(c);
       c.setAttribute("r", alive[i] ? 5 : 1.8);
       c.setAttribute("fill", alive[i] ? INK : "#9fb0c0");
     });
+    motion.drop(out);
     var from = counted === null ? left : counted;
     counted = left;
     function say(n) { $("percent").textContent = share(n); $("left").textContent = n === 1 ? "Down to one" : share(n) + " still fit"; }
@@ -246,7 +251,7 @@
     e.preventDefault();
     var a = current();
     if (a === null) { refuse(); return; }
-    if (e.submitter) motion.press(e.submitter, BLUE);
+    if (e.submitter) motion.press(e.submitter, Number(e.submitter.value), a < 0 ? RED : a > 0 ? BLUE : INK, $("agree"));
     submit(a, Number((e.submitter && e.submitter.value) || 2));
   });
   $("skip").addEventListener("click", function () { submit(null, 2); });
@@ -270,7 +275,7 @@
     showCare();
     $("care").querySelector("[value='2']").focus();
   });
-  // Enter on the scale would otherwise press the first button, "Easily".
+  // Enter on the scale would otherwise press the first button, "Likely".
   $("scale").addEventListener("keydown", function (e) {
     if (e.key !== "Enter") return;
     e.preventDefault();
@@ -333,18 +338,15 @@
       pic.append(over);
       if (you) pic.append(lay(you, INK, "you"));
       pic.append(words);
-      var at = null, stop = null;   // where the overlaid line is now, so the next name moves it from there
+      var at = null, stop = null;   // where the overlaid line is now, so the next name pulls it from there
       place = function (move) {
         if (stop) stop();
         if (extra === null) { over.replaceChildren(); at = null; return; }
-        var to = people[extra].x, from = at, line = over.firstChild;
-        if (!from || !move) { line = lay(to, "#8a5a00"); over.replaceChildren(line); at = to; if (move) motion.draw(line, 0); return; }
-        var dots = line.querySelectorAll("circle");
-        stop = motion.tween(420, function (t) {
-          at = to.map(function (v, i) { return from[i] + (v - from[i]) * t; });
-          line.firstChild.setAttribute("points", at.map(function (v, i) { return x(v).toFixed(1) + "," + y(i); }).join(" "));
-          at.forEach(function (v, i) { dots[i].setAttribute("cx", x(v)); });
-        });
+        var to = people[extra].x.map(x), line = lay(people[extra].x, "#8a5a00");
+        over.replaceChildren(line);
+        if (!move || !motion.ok()) { at = to; return; }
+        if (!at) motion.fade(line, 0, 200);
+        stop = motion.pluck(line, at || to.map(function () { return w / 2; }), to, 0, function (now) { at = now; });
       };
       place();
       function nearest(e) {
@@ -600,6 +602,7 @@
   function shareBlock(m, o, yes, note) {
     var link = location.href.split("#")[0] + "#" + m.id + "/" + o.id;
     var canvas = el("canvas", { width: 1080, height: 1350, role: "img", "aria-label": "Picture of your result: you think like " + m.say });
+    motion.lean(canvas);
     var said = el("p", { "aria-live": "polite" });
     var strong = yes.filter(function (x) { return x.you === 3 && snap(x.them) === 3; }), firm = yes.filter(function (x) { return x.you > 1 && snap(x.them) > 1; });
     var shared = { head: "We strongly agree:", rows: varied(strong, 3) };
@@ -725,7 +728,7 @@
 
   data.traditions.forEach(function (t, ti) {
     var here = people.filter(function (p) { return p.t === ti; });
-    if (here.length) $("names").append(el("section", {}, [el("h3", { text: t }), el("p", { text: here.map(function (p) { return p.n; }).join(", ") })]));
+    if (here.length) $("names").append(el("section", {}, [el("h3", { text: t }), el("p", {}, here.reduce(function (list, p, i) { return list.concat(i ? ", " : "", el("span", { "data-id": p.pic ? p.id : "", text: p.n })); }, []))]));
   });
   $("foot").append(el("p", {}, ["Portraits from Wikimedia Commons (", el("a", { href: "portraits.html", text: "credits" }), ")."]), config.madeBy || config.contact ? el("p", { text: (config.madeBy ? "Made by " + config.madeBy + ". " : "") + (config.contact ? "Spotted a mistake? Write to " + config.contact + "." : "") }) : "",
     config.amazonTag ? el("p", { text: "As an Amazon Associate we earn from qualifying purchases." }) : "");
@@ -748,4 +751,6 @@
   }
   $("names").querySelectorAll("section").forEach(function (s) { motion.hold(s, motion.rise); });
   motion.watch($("names"));
+  motion.peek($("names"), function (name) { return name.dataset.id && "portraits/" + name.dataset.id + ".jpg"; });
+  motion.keys($("scale"));
 })();

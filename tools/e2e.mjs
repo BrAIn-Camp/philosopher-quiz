@@ -189,10 +189,13 @@ async function motion(t) {
   await t.js(`localStorage.clear()`); await t.goto(site + "?m");
   await t.js(play("epictetus", 1)); await sleep(800);
   const first = await t.js(`return document.querySelector("#left").textContent`);
-  await t.js(play("epictetus", 6)); await sleep(900);
+  await t.js(play("epictetus", 6)); await sleep(1600);
   const later = await t.js(`return document.querySelector("#left").textContent`);
   check("the share who still fit goes down as you answer", parseInt(first) > parseInt(later) || /Under|one/.test(later), [first, later]);
-  check("nothing from the last question is left behind", await t.js(`return !document.querySelector(".ghost")`));
+  check("nothing from the last question is left behind", await t.js(`return !document.querySelector(".ghost, #leaf, #under") && !document.querySelector("#statement .ink span:not(.whole)")`));
+  check("choosing scribbles in the right boxes", await t.js(`const n = () => [...document.querySelectorAll("#scale i")].map(i => i.querySelectorAll("svg:not(.off)").length).join(""), out = [];
+    for (const v of [3, 1, -2, 0]) { document.querySelector('input[value="' + v + '"]').click(); await new Promise(r => setTimeout(r, 250)); out.push(n()); } return out.join() === "0000111,0000100,0110000,0001000"`));
+  await t.js(`document.querySelector("#skip").click()`); await sleep(300);
   await t.js(`document.querySelector("#care button").click()`);
   check("asks for an answer first, whichever button", await t.js(`return document.querySelector("#prompt").textContent.length > 0`));
   // Answer to the end by hand, so the narrowing-down plays.
@@ -204,12 +207,13 @@ async function motion(t) {
   await sleep(2600);
   check("everything has appeared by the time you reach it", await t.js(`return document.querySelectorAll("#result .hold").length === 0 && document.getAnimations().filter(a => a.playState === "running").length === 0`),
     await t.js(`return [[...document.querySelectorAll("#result .hold")].map(n => n.className), document.getAnimations().filter(a => a.playState === "running").length]`));
+  check("both portraits end up as the real print", await t.js(`return !document.querySelector(".front .dots") && [...document.querySelectorAll(".front img")].every(i => getComputedStyle(i).opacity === "1")`));
   await t.js(`history.back()`); await sleep(200);
   await t.js(play("epictetus").replace(/for \(let i = 0; i < 40[^;]*;[^;]*;[^)]*\)[^;]*;/, "")); await t.js(`history.back()`); await sleep(400);
   check("Back during the narrowing returns to the question", await t.js(`return !document.querySelector("#curtain") && !document.querySelector("#quiz").hidden`));
   await still(true); await t.js(`localStorage.clear()`); await t.goto(site + "?r");
   await t.js(play("epictetus")); await sleep(300);
-  check("with reduced motion, nothing moves and nothing is hidden", await t.js(`return !!document.querySelector("#result h1") && !document.querySelector("#result .hold, #curtain, .ghost") && document.getAnimations().length === 0`));
+  check("with reduced motion, nothing moves and nothing is hidden", await t.js(`return !!document.querySelector("#result h1") && !document.querySelector("#result .hold, #curtain, .ghost, .dots, #leaf") && document.getAnimations().length === 0`));
   await still(false);
 }
 
