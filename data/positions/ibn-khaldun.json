@@ -1,0 +1,598 @@
+{
+ "id": "ibn-khaldun",
+ "profile": {
+  "displayName": "Ibn Khaldun",
+  "dates": "1332–1406",
+  "blurb": "Societies follow natural laws: group solidarity forged in hardship wins power, then luxury dissolves it and the cycle begins again. Reason can explain this human world, but God and the afterlife are known only through revelation.",
+  "primaryWork": {
+   "title": "The Muqaddimah",
+   "note": "His introduction to history; the abridged Rosenthal translation is readable and complete in argument."
+  },
+  "introBook": {
+   "title": "Ibn Khaldun: An Intellectual Biography",
+   "author": "Robert Irwin"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Muqaddimah's account of prophecy and the chain of being affirms a spiritual world of souls and angels above bodies."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He affirms a higher spiritual world, but treats the sensible and social world as fully real and knowable."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Muqaddimah: the conditions of nations and the world do not persist in one form but change with the passing of time."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Muqaddimah's chapter on Sufism attacks the monism of Ibn Arabi and Ibn Sab'in; he urged that such books be destroyed."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He describes arithmetic and geometry as certain sciences but takes no position on what numbers are."
+  },
+  "R06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Speaks of the natures of things and of civilization having a natural end and lifespan, within an Ash'arite view of God's wisdom."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his realist view of bodies, climate and material conditions alongside spiritual beings."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Muqaddimah: a dynasty's senility is natural and cannot be cured; causes follow in ordered sequence under God's decree."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The created world shows order and causal coherence that reason can study, but the intellect cannot weigh God or ultimate causes."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His new science rests on things having natures, and civilization having essential accidents."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his realist test for historical reports: conformity with the facts and with what is naturally possible."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "A Maliki judge and Ash'arite Muslim; God's creation and decree frame the whole Muqaddimah."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Orthodox Islamic transcendence; the Muqaddimah condemns doctrines of union and incarnation that blur Creator and creation."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Muqaddimah on kalam and against philosophy: the intellect is a scale for gold, unfit to weigh metaphysical matters."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Muqaddimah: prophecy and the Law convey what lies beyond the intellect's range."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Ash'arite position he accepts: good and evil are known through the religious law, not established by reason alone."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Orthodox belief in the soul's survival and resurrection, stated in his discussions of prophecy and the soul."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his orthodox Sunni creed, which has one life followed by judgement."
+  },
+  "G08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his Ash'arite acceptance of God's wisdom; injustice and ruin are explained by natural social causes."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Muqaddimah: religion doubles the strength of group feeling and is needed for great dynasties and for the afterlife."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Chapter on Sufism: mystical tasting is real and words cannot express it, but the deepest truths come through revelation."
+  },
+  "K01": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Muqaddimah: worldly sciences rest on sense and experience, but prophetic revelation gives certain knowledge that observation cannot reach."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Muqaddimah: man is by nature ignorant and becomes knowing through acquisition."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Holds mathematics and sound transmitted religion to be certain; doubts only speculative metaphysics."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Truth of a report is its conformity with what actually happened, not its usefulness."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Customs vary by people and era, but facts and the laws of civilization are the same for all."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Revelation is a source beyond rational science, which cannot reach God or the afterlife."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sciences grow cumulatively with civilization and grasp real natures, though speculative physics and metaphysics remain doubtful."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He says our perception is limited, like the deaf to sound, but not that the mind shapes what it knows."
+  },
+  "K09": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Muqaddimah: historical reports must be tested by reasoning about what is possible; intuition surpasses reason only in spiritual matters, for prophets and mystics."
+  },
+  "K10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Rejects alchemy, astrology and philosophers' abstractions; says men of plain sense handle politics better than scholars."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Muqaddimah: sciences flourish where dynasties and cities thrive, historians flatter the powerful, and the vanquished imitate the victor."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Demands critical scrutiny of historical reports, yet accepts revealed doctrine on faith."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The soul is a spiritual substance joined to the body and able to perceive without it."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Muqaddimah: the soul is an enduring spiritual substance that survives death."
+  },
+  "M03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Ash'arite acquisition doctrine plus strong social necessity, though he says humans act through thought and choice."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "As judge and Ash'arite he holds people accountable under the Law though God creates all acts."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in any form that settles this."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Rejects the framing: 'man is the child of his customs, not of his nature', so habit and conditions, not choice, make us."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Muqaddimah: the ability to think distinguishes man, and intellect with religious law must restrain the animal appetites."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He notes social change goes unnoticed, but offers no view on hidden psychological drives."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "He condemns the Sufi doctrines of union and absolute oneness as error."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Says man as human is nearer to good than evil, yet aggression and injustice are in his animal nature."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Group feeling rests on natural affection for kin and willingness to die for them, though rulers seek their own glory."
+  },
+  "H03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cites the hadith that every child is born in the natural state; habit, livelihood and climate form character."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Muqaddimah: the ability to think sets humans above animals, at the top of the visible chain of being."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Opens with the premise that human social organization is necessary; no individual can secure food or defence alone."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Bedouins are closer to goodness and braver than city people; yet sedentary culture is civilization's goal and the home of sciences."
+  },
+  "H07": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Central premise: because of human aggressiveness, a restraining authority (wazi') is indispensable."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; his stress on custom and his traditional views pull in different directions."
+  },
+  "H09": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Muqaddimah: leadership goes to whoever has the strongest group feeling, and people's character comes from habit and circumstance more than inborn nature."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Conditions and customs change, but the same nature of civilization recurs: the past resembles the future like drops of water."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The religious Law fixes right and wrong for all."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He records variety of customs but judges them by the Law and by their effects on civilization."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He often reasons from public interest (maslaha), but within the bounds of the revealed Law."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Good qualities fit a group for rule; imposed laws break fortitude where inner restraint and habit preserve it."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his deriving morality from the Law and habituation, though group loyalty rests on natural affection."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Respect for blood ties is natural, and group feeling for one's own is the basis of social life."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ranking of humans above animals, which exist for human use."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for the Law and for restraining authority."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Muqaddimah praises willingness to fight and die for one's group; religion and solidarity require sacrifice."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Justice, restraint and solidarity matter most in his account; mildness in rulers is useful."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Muqaddimah: war is natural among humans; royal authority is won by force and holy war is legitimate."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Wrongdoing springs from animal aggressiveness, luxury and habit, not from lack of knowledge."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Luxury and pleasure-seeking corrupt character and bring dynasties to ruin."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his ranking of spiritual and intellectual perception above bodily enjoyment."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Appetite for luxury ruins groups, but he does not trace all suffering to desire."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Law's purpose, he says, is people's welfare here and their happiness in the other world."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his religious resignation before the inevitable decay of dynasties."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Muqaddimah: God created man for a purpose, to be His representative and attain felicity through religion."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L10": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Muqaddimah, refutation of philosophy: happiness does not lie in intellectual understanding, though thought is what distinguishes human beings."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Desert hardship breeds courage, self-reliance and solidarity; ease destroys them within a few generations."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Admires the virtues of simple desert life but treats sedentary culture as civilization's natural goal."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that people are formed by custom and thrive through solidarity and the Law."
+  },
+  "L14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Respects sober Sufi asceticism, but holds that God made humans to build civilization on earth."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Kin affection grounds group feeling, but he does not rank it as life's deepest value."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Muqaddimah: labour is the source of profit and value, and practising crafts sharpens the intellect."
+  },
+  "P01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Muqaddimah: royal authority is necessary because people need a restrainer to keep them from one another."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Muqaddimah: the caliphate enforces religious law for people's welfare in this world and the next, not merely preventing harm."
+  },
+  "P03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Treats differences of rank and wealth as natural and useful for cooperation, while condemning rulers' confiscations."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Low taxes raise revenue and confiscation is ruinous injustice, but the Law's own taxes are legitimate."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Attacks on property destroy the incentive to work and so ruin civilization."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rule belongs to the group with superior solidarity; the masses follow and imitate."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Conservative in religion, yet he blames uncritical acceptance of transmitted reports and founded a new science."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Muqaddimah: reformers who rise against unjust rulers without group feeling merely perish, and deserve blame."
+  },
+  "P10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Royal authority by nature involves domination and force; he accepts stratagem in war but wants rulers mild."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The caliphate guides people by religious law toward their good in both worlds, above merely rational politics."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Solidarity with one's own group is the necessary engine of political life."
+  },
+  "P13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Muqaddimah: a ruler's trading harms subjects and revenue; light taxes and secure property bring prosperity."
+  },
+  "P14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "History is a contest for domination, but between solidarity groups in a cycle, not oppressors and oppressed."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Authority rests on superiority through group feeling; the caliph's oath of allegiance follows power."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He treats laws and penalties chiefly as restraint on aggression, within a Law that also assigns deserts."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "History runs in cycles of rise, luxury and decay; no cumulative moral improvement."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dynasties cycle through fixed stages with no worldly goal; only religious eschatology gives an end."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He treats poetry and music as crafts and does not address this."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Even prophets need group feeling to succeed; social forces, not individuals, drive history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Has a theory of teaching, but decline comes from the dynastic cycle, which instruction cannot stop."
+  },
+  "C08": {
+   "score": -2,
+   "confidence": 1,
+   "basis": "Inferred from the Muqaddimah on making a living: God created everything in the world for human beings and made it serve them."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His science of civilization aims only at establishing what is true in historical reports."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of philosophy as a body of doctrine to be assessed, mostly unfavourably."
+  },
+  "S03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He built an ordered new science of civilization, but rejects philosophers' all-embracing metaphysical systems."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Muqaddimah demands critical testing of historical reports, but accepts religious tradition on authority."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Scholars' habit of abstraction unfits them for politics; overlong study of auxiliary sciences wastes life."
+  }
+ }
+}

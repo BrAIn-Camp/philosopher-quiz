@@ -1,0 +1,40 @@
+{
+ "why": {
+  "R01": "A Catholic, he believed that God made the world and that matter itself rests on points without size or body (On the Most Ancient Wisdom of the Italians).",
+  "R05": "Mathematics is certain because we made it up ourselves, he argued: points and units exist only in the human mind.",
+  "R08": "The Stoics had fate and the Epicureans had chance, and he rejected both in favor of free people guided by providence (New Science).",
+  "G01": "Providence runs through all of history, and he described his science as a reasoned study of how it works (New Science).",
+  "G02": "Spinoza and the Stoics mix God up with the world, he complained, and he kept the two firmly apart.",
+  "G04": "Sacred history is known by revelation, he thought, so he set it aside and let his new science explain only the pagan nations.",
+  "G05": "Law and morality began with fear of the gods, he argued against Grotius and Bayle, who thought people could manage without.",
+  "G06": "Every nation buries its dead, he noted, and he took this as a sign that all humanity believes the soul lives on.",
+  "G08": "Providence turns our vices to good use, he thought, and can draw a livable order even out of disasters.",
+  "G09": "No society of atheists has ever existed, he answered Bayle, because every nation was built on religion first.",
+  "K06": "Students taught only the methods of science, he warned, grow up unable to speak well or judge human affairs (On the Study Methods of Our Time).",
+  "K07": "God made nature, so only God fully understands it, and our physics can be no more than probable.",
+  "K10": "Common sense is what a whole people judges without having to think about it, and he trusted it as a gift of providence (New Science).",
+  "M03": "Human choice is weak but free, he held, and it can turn passions into virtues (New Science).",
+  "H01": "Since the Fall, he held, people have loved themselves first and mostly looked to their own advantage.",
+  "H04": "Early humans roamed the forests like beasts, he imagined, until religion, marriage and burial made them something higher.",
+  "H05": "We became human through shared customs such as marriage, and the lone natural man of Hobbes and Grotius never existed.",
+  "H07": "Thunder frightened the first giants into behaving, on his telling, and laws have gone on turning greed and violence to some public use.",
+  "H10": "The first people thought in poetry and later ones in reasons, so human nature itself changes from age to age.",
+  "E01": "One eternal justice stands behind the laws of all nations, and history slowly brings it out.",
+  "E02": "Customs suit their own age, he agreed, but one natural law runs beneath them all and develops toward fairness.",
+  "E03": "Usefulness may be the occasion on which people discover justice, he argued, but it is never what makes something just (New Science).",
+  "L01": "Epicureans, who made bodily pleasure the highest good, drew his scorn again and again.",
+  "L07": "History already has an order and a meaning, because providence gives it one.",
+  "P01": "When a free people splits into warring factions, providence sends a monarch to restore order.",
+  "P06": "Dividing up the fields and burying the dead in them is how civil life began, so property was one of its foundations.",
+  "P08": "A people's customs and laws hold more wisdom than its scholars do, because scholars are too proud of what they know.",
+  "P11": "Good laws make virtues out of vices, as when greed is turned into trade, and he wanted schooling to form sensible citizens.",
+  "P15": "Authority began with religion and with fathers ruling their families, and nobody ever sat down to sign a contract.",
+  "C04": "The first people understood the world in myths and images, and he counted that poetry as a real kind of wisdom.",
+  "C05": "Homer and Romulus were names that whole peoples gave to their own doings, he argued, and nations are what make history.",
+  "S04": "Start from common sense and tradition, he urged, and drop Descartes's plan of doubting everything first."
+ },
+ "books": [
+  "Giants, thunder and Homer in a long, strange theory of history.",
+  "Berlin on why history isn't physics."
+ ]
+}

@@ -1,0 +1,60 @@
+# Which philosopher agrees with you?
+
+An adaptive quiz that matches a person to one of 225 philosophers. It is a plain static site: no server, accounts, build step or tracking. Everything in `docs/` is the site.
+
+Live at https://brain-camp.github.io/philosopher-quiz/. GitHub Pages serves the `docs/` folder of the `main` branch, so pushing a change there updates the site within a minute or two.
+
+To try it on your own computer, open `docs/index.html` in a browser.
+
+If the address ever changes, update the two full addresses near the top of `docs/index.html`; some apps only show a link's picture when its address is complete.
+
+## Amazon links
+
+The Associates tracking ID is `amazonTag` in `docs/config.js`. Every book link carries it, and the disclosure Amazon requires shows at the foot of the page.
+
+## Change the content
+
+| What | Where |
+|---|---|
+| Statements | `data/questions.json` |
+| Philosophers and their labels | `data/philosophers.json` |
+| The short description of each philosopher | `data/descriptions.txt` |
+| Corrections to answers after review | `data/corrections.json` (wins over `data/positions`) |
+| Each philosopher's answers, with reasons | `data/positions/<id>.json` |
+| The notes shown under a statement, and the line about each book | `data/notes/<id>.json` |
+| Portraits | `data/portraits/crops.json` for the framing, then `python tools/make_portraits.py`. To look for new ones: `tools/find_portraits.py`, then `tools/get_portraits.py` |
+| The 16 scales on the results page | `SCALES` in `tools/build_data.py` |
+| Books | `data/books/<id>.json`, then run `python tools/check_books.py` |
+
+Positions that are weak or rest on little evidence have no note, so nothing is shown under them.
+
+To sign the site, fill in `madeBy` and `contact` in `docs/config.js`; both appear at the foot of the page.
+
+Then rebuild the site's data (needs Python with NumPy):
+
+```
+python tools/build_data.py
+```
+
+A new or reworded statement needs a rating from every philosopher before it means anything, so treat those edits as research, not copy-editing.
+
+## How the matching works
+
+Each philosopher is rated from -3 (strongly disagree) to 3 (strongly agree) on 116 statements, with a confidence for each rating. The engine (`docs/engine.js`) asks which philosopher's ratings best explain the visitor's answers, counting statements the visitor cares about more heavily. After each answer it picks the statement that best separates the philosophers still in the running, and it stops between 15 and 40 answers, once one is clearly ahead. A philosopher with no known view on a statement neither gains nor loses by it.
+
+The ratings were made by AI research agents from the philosophers' works and standard scholarship: two separate passes, with a third settling the clear disagreements. They are careful readings, not settled facts, and no human scholar has checked them.
+
+The profile on the results page gathers the statements into 16 scales. A visitor sees only some of the statements, so the rest are estimated from how answers go together across all the philosophers (a ten-factor model). In simulated quizzes the estimated places correlate 0.77 to 0.94 with the true ones.
+
+## Portraits
+
+They come from Wikimedia Commons, public domain or under a license that allows reuse. `docs/portraits.html` credits each one, and pictures whose license asks for it are also credited beside the picture and on the share card. Keep both if you change the design. Philosophers with no freely licensed portrait are shown without one.
+
+## Tests
+
+```
+node tools/simulate.mjs 1.0        # do simulated followers of a philosopher get that philosopher?
+node tools/simulate.mjs crowd      # does anyone come up too often?
+node tools/e2e.mjs flow phone      # play the whole quiz in a real browser (also: small, desktop)
+python tools/check_neighbours.py   # which philosophers are hardest to tell apart?
+```

@@ -1,0 +1,598 @@
+{
+ "id": "sor-juana-ines-de-la-cruz",
+ "profile": {
+  "displayName": "Sor Juana Inés de la Cruz",
+  "dates": "c. 1648–1695",
+  "blurb": "The desire to understand is planted in us by God, in women as much as in men, and no custom has the right to forbid it. Every branch of learning is linked to the others, though the mind never grasps the whole.",
+  "primaryWork": {
+   "title": "The Answer (Respuesta a Sor Filotea)",
+   "note": "Her witty, autobiographical defence of a woman's right to study."
+  },
+  "introBook": {
+   "title": "Sor Juana: Or, the Traps of Faith",
+   "author": "Octavio Paz"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Catholic nun; First Dream follows the immaterial soul as it rises while the body sleeps."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Primero Sueño and her sonnets treat appearances as shadow and deceit beside eternal truth, though creatures are real works of God."
+  },
+  "R03": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Her sonnets on the rose and on her portrait dwell on the decay of all worldly things, though God and the soul endure."
+  },
+  "R04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Orthodox distinction of creator and creatures; things are linked in a chain, not merged into one."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed directly, despite her interest in music and mathematics."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Scholastic teleology; the Answer argues that God gave her the inclination to learn for a reason."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Scholastic framework: God is spirit, but created matter is real."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Carta Atenagórica and the Answer assume and defend human free will."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Answer: the sciences form one ordered chain; First Dream: the intellect fails to take it all in."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Scholastic substances with natures of their own, though the Answer stresses how everything is linked."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; creation depends on God's mind, so the statement does not fit cleanly."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Catholic faith throughout her sacred plays, villancicos and the Answer."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Orthodox Catholic: God is the transcendent creator; the Divine Narcissus sees his image reflected in nature, not identical with it."
+  },
+  "G03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Thomist theology she studied and cites, which holds God's existence demonstrable."
+  },
+  "G04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Her sacramental plays present mysteries known by faith; First Dream shows unaided intellect falling short."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Catholic natural-law framework she accepts: moral order comes from God."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Catholic doctrine of the immortal soul, assumed across her religious writing."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Catholic doctrine: one life, then judgment."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from her faith; Carta Atenagórica reads even God's withheld favours as love."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from her life as a professed nun and religious poet, despite her conflict with churchmen."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Paz and others stress she was no mystic: First Dream is an intellectual quest, and its wordless intuition fails."
+  },
+  "K01": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Answer delights in learning from kitchens and spinning tops, but also relies on reasoning, books and revelation as sources of knowledge."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She speaks of an inborn inclination to learn, not inborn knowledge."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "First Dream ends in the intellect's defeat and 'Finjamos que soy feliz' says all is opinion; faith stays certain."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her Scholastic view of truth as grasping how things are."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her disputation in Carta Atenagórica, where argument from Scripture and reason judges truth whatever the author's rank."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Answer: all human sciences are steps toward theology, queen of the sciences."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Answer shows eager trust in natural inquiry; First Dream shows its limits."
+  },
+  "K08": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "First Dream shows the intellect failing to grasp the world, and her poems stress deceptive senses and clashing opinions; she stops short of idealism."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "First Dream: the single intuitive glance fails, and the soul falls back on step-by-step reasoning."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Answer: men's custom and their reading of St Paul, not ability, keep women from learning."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "First Dream: in sleep the soul, nearly freed from the body, attempts to know the universe."
+  },
+  "M02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Catholic doctrine of a substantial, immortal soul."
+  },
+  "M03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Carta Atenagórica: God holds back favours out of respect for our freedom to respond."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Answer: her bent for study was given by God from infancy and could not be undone by will or rebuke."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Scholastic psychology; her love poems repeatedly set reason to judge passion."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Orthodox distinction between the created soul and God."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Catholic view she shares: human nature is created good but fallen."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her writing on love and divine favour, which assumes disinterested love is possible."
+  },
+  "H03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Respuesta says God gave her an inclination to letters from the first light of reason, despite upbringing."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "First Dream: the human being is the summit and hinge of creation, joining matter and spirit."
+  },
+  "H05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Answer: she entered the convent wishing to live alone with her books, and found community life a hindrance."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Answer and 'Hombres necios': women's minds are as capable as men's; custom and men's double standards make the difference."
+  },
+  "H09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: she accepts the hierarchy of her world and says study of Scripture suits only the able."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Catholic natural law, assumed throughout."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from her Catholic framework, though she writes with sympathy for indigenous customs."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her Scholastic moral theology."
+  },
+  "E04": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from the Catholic moral teaching she accepted, which condemns lying; her own writing uses irony and tactful silence instead."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Scholastic ethics of virtue she was formed in."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her Scholastic view that reason discerns the good."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Catholic order of charity, which ranks duties to those nearest us."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from First Dream's chain of being with humans above the animals."
+  },
+  "E09": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "The Answer says those who excel are persecuted, but blames envy and ignorance; she defends Christian morality and appeals to it."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Christian ethic of charity and sacrifice, though she defends her own pursuit of learning."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Charity and Christ's love are central in the Carta Atenagórica; she interrupts study for her sisters' sake."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Catholic just-war teaching and her praise of rulers and martyrs."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Catholic teaching that sin lies in the will; yet the Answer says ignorance breeds error and heresy."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her belief in a single divinely ordered good."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from her Christian and Scholastic outlook; the Answer treats learning and virtue as goods."
+  },
+  "L02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Answer and her sonnet on putting riches into her understanding rather than her understanding into riches."
+  },
+  "L03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Her verse warns against vain worldly hopes, but she holds the desire to know to be God-given."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: the end of life is God, and she doubts happiness in this world."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Christian praise of martyrs such as St Catherine, calm under persecution."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Her late renunciation and some poems counsel resignation; much of her life was resistance."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Catholic view that God made each person for an end."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Baroque disillusion in her verse and the Answer's account of how much her gift cost her."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The rose sonnet \"Miró Celia una rosa\" prefers dying young to old age; Christian hope also moderates fear."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Answer: study was her ruling passion from childhood, pursued above every other good."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Respuesta presents persecution and lack of teachers as companions of excellence, but not as its sole cause."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Sonnet \"En perseguirme, Mundo\" rejects riches and vanities; as nun she professed poverty, though she kept a large library."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Answer defends following her God-given bent against what was expected of women, though she finally submitted."
+  },
+  "L14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "She professed the religious ideal of leaving the world, but Paz and others show her heart stayed with worldly learning."
+  },
+  "L15": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Her poems to the Countess of Paredes prize devoted friendship, but The Answer puts God and the pursuit of understanding first."
+  },
+  "L16": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "The Respuesta makes study and writing her lifelong vocation, finding learning even in household work."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her loyalty to viceroys and the established order."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Answer: interpreting hard matters belongs to the learned and able, not to everyone."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Reveres Scripture and Church Fathers, but the Respuesta questions customary exclusion of women from learning."
+  },
+  "P09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from her acceptance of crown and Church; she argued and then submitted."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Neptuno Alegórico and the Catholic ideal of rulers governing by wisdom and virtue."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "She accepted obedience to religious superiors while disputing their right to forbid her to think."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "\"Hombres necios\" and the Respuesta expose men's unnoticed double standards; villancicos give enslaved Africans a critical voice."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Loa to the Divine Narcissus: history moves providentially, with pagan rites preparing for Christianity."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Uses poetry and allegory to convey sacred and intellectual insight, but treats arts as cooperating with reason."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Answer: ignorance causes harm and heresy; learned older women should teach girls."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a question of value."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Answer: she studies not to teach or write but only to be less ignorant."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: for her, learning is desire for truth, and it brought her more trouble than calm."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Answer: all the sciences are links of one chain, each shedding light on the others."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "She deferred to the Church's teaching, though she felt free to refute a famous preacher in Carta Atenagórica."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "First Dream ends unresolved, and her verse lives in paradox; inferred, not stated as doctrine."
+  },
+  "S06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "A romance laments that excessive discourse harms and praises ignorance, but the Respuesta defends study as irresistible good."
+  }
+ }
+}

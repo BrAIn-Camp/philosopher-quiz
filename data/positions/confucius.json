@@ -1,0 +1,598 @@
+{
+ "id": "confucius",
+ "profile": {
+  "displayName": "Confucius",
+  "dates": "551–479 BCE",
+  "blurb": "A good life and a good society grow from cultivated character, family devotion and the careful practice of inherited ritual. Rulers should lead by moral example rather than by force, and anyone can improve through lifelong learning.",
+  "primaryWork": {
+   "title": "Analects",
+   "note": "Short sayings and exchanges recorded by his followers; the closest we get to him."
+  },
+  "introBook": {
+   "title": "Confucianism: A Very Short Introduction",
+   "author": "Daniel K. Gardner"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Analects: reveres Heaven and sacrifices to spirits, though he avoids metaphysical talk altogether."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Analects: wholly this-worldly focus on human relationships; no contrast between appearance and a truer realm."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Analects 9: standing by the river he remarks that everything passes on like this, day and night; not developed into doctrine."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the Analects offer no metaphysics of unity or plurality."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Heaven has intentions for culture and persons, but he says nothing about purposes throughout nature."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Analects: ming (fate) settles life, death and success, yet moral effort is entirely up to us."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Analects: Heaven and the Way give a moral order; at fifty he understood Heaven's decree."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Persons are defined by roles, but he makes no general claim about the nature of things."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Reading God as Tian (Heaven): Analects treat Heaven as a supreme moral power that knows him and gave him his virtue."
+  },
+  "G02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Analects 17: Heaven does not speak, the seasons simply run; yet Heaven also wills and knows. Neither nature-god nor transcendent being."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; he never argues for Heaven's existence."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The faith-versus-reason contrast has no counterpart in the Analects."
+  },
+  "G05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Analects: Heaven is the source of virtue, yet ethics is worked out through human relationships, ritual and learning."
+  },
+  "G06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Analects 11: you do not yet understand life, how could you understand death; sacrifices as if spirits were present. Declines to say."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Rebirth has no counterpart in his thought."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a problem, despite his laments to Heaven."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reading religion as ritual and sacrifice: Analects treat reverent ritual, mourning and ancestral rites as essential to a humane order."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Analects 15: a day and night of solitary thought gained nothing; better to study. The Way is learned and practised."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Analects 7: he was not born knowing but loves antiquity and seeks it; learning from study, hearing and seeing much."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Analects 16 ranks those born knowing highest, but he denies it of himself and stresses learning."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Analects 2: knowledge is knowing what you know and admitting what you do not; presupposes we know some things."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Analects 13: courtesy, reverence and loyalty hold even among the Yi and Di tribes; one Way for all."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Science as a distinct method has no counterpart in his thought."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He pairs learning with reflection and does not set intuition against reasoning."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Rectifying names (Analects 13) concerns social order, not philosophical puzzles."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Analects 2 and 3: hear much and set aside the doubtful; he will not speak of Xia rites without sufficient records."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Analects 7 and 9: if I want humaneness it is here; a commoner's will cannot be taken away."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Analects 17: by nature people are close, by practice they grow far apart; the self is made by cultivation."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Analects 12: overcome the self and return to ritual; desires are trained by ritual and learning rather than by reason alone."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; that identification belongs to later Neo-Confucians."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Analects leave nature open (alike by nature), but assume anyone who wants humaneness can reach it."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Analects 4: the gentleman understands rightness, the petty person profit; acting from rightness is real and expected."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Analects: alike by nature, set apart by practice; yet the wisest and most foolish do not change."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Analects 18: one cannot flock with birds and beasts; after the stable fire he asked about people, not horses."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Analects: humaneness is realised in filial piety, brotherly respect, friendship and ritual; he refuses the hermits' withdrawal."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Analects 3 and 18: he follows Zhou culture in its splendour and rejects recluses who abandon society."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Analects: led by laws and punishments people evade them without shame; led by virtue and ritual they reform."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; a single disparaging remark about women gives no theory."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Analects 12: the gentleman's virtue is wind, the people's is grass; yet gentlemen are made by cultivation, not birth."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Analects: natures are alike and ancient sage-kings remain models for every age."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Analects: the Way holds whether or not it prevails in the world or anyone follows it."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Analects 9 and 13: the same virtues apply among the tribes; a gentleman would civilise where he dwelt."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Analects 4: the gentleman attends to rightness, not profit; one acts rightly whatever the outcome."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Analects 13: a father covers for his son and a son for his father; uprightness lies in that."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Analects throughout: the aim is becoming a junzi with ren; laws and penalties are inferior to virtue."
+  },
+  "E06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Analects: ren is loving others and starts in family affection, but needs learning, ritual and judgment to go right."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Analects 1 and 13: filial piety is the root of humaneness; family comes first."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Analects 3 and 10: you love the sheep, I love the rite; asks after people, not horses."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Analects 12: excellence is achieved by submitting the self to ritual, not by breaking from shared norms."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Analects 15: the humane will give up life to fulfil humaneness; profit-seeking marks the petty person."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Analects 12 and 15: ren is to love others; reciprocity (shu) is the one word to practise for life."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Analects 14 and 16: he urged a punitive attack on a regicide; proper campaigns come from the Son of Heaven."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Analects 6 and 9: knowing it is not equal to loving it; he never met anyone who loved virtue like beauty."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Analects 4: one thread runs through his Way, though situations need weighing."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Analects 7: wealth and rank gained wrongly are floating clouds to me; the Way outranks comfort."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Analects 16: beneficial delights (ritual and music, worthy friends) versus harmful ones (extravagance, idleness, feasting)."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Analects 4: wealth and rank are what people desire and are acceptable if gained by the Way."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Analects: the point is the Way and humaneness; joy accompanies them but is not the goal."
+  },
+  "L05": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Analects 6 and 7: Yan Hui's joy unchanged in a mean alley; coarse rice, water, a bent arm for pillow."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Analects 14 and 20: whether the Way prevails is fate; without understanding fate one cannot be a gentleman."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Analects: Heaven's decree and the inherited Way give life its task; meaning is received, not invented."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Analects 4: hearing the Way in the morning, one could die content that evening; yet he grieved deeply."
+  },
+  "L10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Analects: he prizes love of learning above all, but learning is for conduct and service, not contemplation."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Analects 9: only in the cold of winter do we see that pine and cypress are last to fade."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Analects 3, 4, 6: frugality over extravagance and joy in poverty, but honest wealth and office are welcome."
+  },
+  "L13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Analects 9 and 13: he follows the Way against current fashion on some rites, yet demands submission to ritual."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Analects 18: he rejects the recluses; if not with fellow humans, with whom should I associate."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Analects 1: filial and brotherly devotion is the root of humaneness; friends are among life's joys."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Analects: serving in office and teaching give the gentleman his role, though he is no mere tool."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Analects 2 and 12: government is needed, but rule by virtue like the pole star, not by force or killing."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Analects 2 and 12: to govern is to correct; rulers shape the people's character through ritual and example."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Analects 6 and 16: worry about uneven distribution, not poverty; help the needy, do not enrich the rich."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Analects 13: first make the people prosperous, then teach them; no explicit priority for the worst-off."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Analects 12: taxation is assumed legitimate; the advice is a light tithe so that the people have enough."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Analects 8 and 16: the people can be made to follow; when the Way prevails commoners do not debate policy."
+  },
+  "P08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Analects 7 and 3: I transmit and do not create, trusting and loving antiquity; I follow Zhou."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Analects 3 and 17: King Wu's music is not perfectly good; he was tempted by rebels but did not join."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Analects 12: give up arms and food before the people's trust; why should governing need killing."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Analects 2 and 12: lead by virtue and ritual so people have shame and reform; governing is correcting."
+  },
+  "P12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Analects 12: all within the four seas are brothers; but duties run outward from family, not from humanity."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Analects: history turns on rulers keeping or losing the Way; the ideal is harmony between ranks."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Analects 12: authority rests on Heaven, virtue and proper roles, though rule cannot stand without the people's trust."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Analects 12 and 20: the aim is no lawsuits at all; executing people without first teaching them is cruelty."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he accepts hierarchy of roles and has no concept of structural oppression."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Analects: the Way has declined since the early Zhou and the sage-kings; he seeks restoration."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Analects 2 and 9: dynasties adjust ritual in a continuous pattern; Heaven preserves this culture, but no final goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Analects 8 and 3: one is roused by the Odes and completed by music; Shao music is perfectly good."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Analects 8 and 15: Yao, Shun, Yu and the Duke of Zhou shaped civilisation; people enlarge the Way."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Analects 13 and 15: enrich the people, then teach them; in teaching there are no class distinctions."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "A few remarks on restraint in fishing and hunting give no view."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Analects: learning is for practice and office; he spent his life trying to restore the Way in government."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Analects: learning aims at moral cultivation and social order, not at relief of mental distress."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He claims one thread through his teaching but offers no systematic account of the world."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Analects 7: he trusts and loves antiquity and transmits rather than innovates."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Analects 5 and 2: thinking twice is enough; but learning without thinking is wasted."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "elizabeth-anscombe",
+ "profile": {
+  "displayName": "Elizabeth Anscombe",
+  "dates": "1919–2001",
+  "blurb": "Anscombe holds that some acts are forbidden whatever the consequences, and that ethics must rest on a sound account of human action and virtue. A Catholic and a student of Wittgenstein, she thought much modern moral philosophy was confused at its roots.",
+  "primaryWork": {
+   "title": "Modern Moral Philosophy",
+   "note": "A short, fierce essay that restarted virtue ethics and named consequentialism."
+  },
+  "introBook": {
+   "title": "The Philosophy of Elizabeth Anscombe",
+   "author": "Roger Teichmann"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Catholic theism and her essays on the spirituality of man deny that thought and soul are material."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her Aristotelian realism: ordinary substances such as living human beings are fully real, not copies."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general thesis."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Catholic doctrine of creation, which she held, keeps creator and distinct creatures really separate."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote on Wittgenstein's philosophy of mathematics without committing to a clear position."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Aristotelian-Thomist outlook: living things have ends, and creation is ordered by providence."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "A realist about material substances and human animals; no sympathy for idealism in her metaphysical papers."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Causality and Determination, her Cambridge inaugural lecture, argues that causes need not necessitate and rejects determinism."
+  },
+  "R09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from her Catholic and Thomist commitments: creation is intelligible to human reason."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her Aristotelian essentialism about substances and kinds, for instance in Three Philosophers."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from her realism; she examines and resists linguistic idealism in The Question of Linguistic Idealism."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "A devout Catholic convert whose religious essays and public stands presuppose God's existence throughout."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Orthodox Catholic belief in a transcendent creator distinct from the world."
+  },
+  "G03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "She defended the causal principle against Hume and accepted Catholic teaching that reason can know God, though cautious about particular proofs."
+  },
+  "G04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Her essay Faith: faith is believing God on his word, giving access to revealed truths."
+  },
+  "G05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Modern Moral Philosophy: the moral ought needs a divine lawgiver, though talk of justice and virtue can survive without one."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Held Catholic teaching on the soul and resurrection; her paper on the immortality of the soul is cautious about philosophical proofs."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Catholic doctrine of one life followed by judgment excludes rebirth."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her firm theism; she never treated evil as counting against God."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Her whole ethics and public life were shaped by Catholic teaching, which she defended as true."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her insistence on argument and doctrine; she accepts mystery in faith but not wordless experience as the deepest knowing."
+  },
+  "K01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Intention: an agent knows what she is doing without observation, so practical knowledge is not observational."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; her views do not settle the question of innate knowledge."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Followed Wittgenstein, whose On Certainty she edited and translated, in holding that much is certain."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Treats truth as correspondence with how things are; her essays on truth and faith reject usefulness as the test."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Held that truths of faith and morals bind everyone; she criticises relativising moves in The Question of Linguistic Idealism."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Defends testimony, faith, practical knowledge and philosophy as sources of knowledge beyond science."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her realism; she respected physics while denying that it shows determinism or the whole truth."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her Aristotelian realism: we perceive and know real substances, not mere appearances."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Dismissed appeals to moral intuition and feeling; insisted on argument and description."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: she defended some ordinary convictions against theory but freely overturned received opinion elsewhere."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Wittgensteinian who diagnosed grammatical illusions, as in The First Person, but who also did substantive metaphysics and ethics."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is It to Believe Someone? defends believing on testimony and trust, including faith, rather than only on evidence."
+  },
+  "M01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The First Person rejects a Cartesian ego, yet she also denies that thinking is a bodily or brain process."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The First Person: I am this living human being, not a Cartesian self and not a bundle of experiences."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Causality and Determination and Soft Determinism: freedom requires that actions not be predetermined."
+  },
+  "M04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Causality and Determination dismisses compatibilist accounts of freedom as inadequate."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that thinking is not a material process at all."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from her denial that thought is a physical process open to physical explanation."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Modern Moral Philosophy grounds virtue in what a human being needs by nature in order to flourish."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her Aristotelian-Thomist account of virtue and practical reason governing appetite."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Intention, where agents typically know their own reasons for acting without observation."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The First Person identifies me with a living human body, so memory loss would not end me."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Catholic doctrine of creation rules out identity between the human self and God."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Catholic teaching she held: human nature is created good but damaged by original sin."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Intention and her ethics allow people to act for justice, truth and others' good, not only for themselves."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her Aristotelian belief in a given human nature with natural needs and ends."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Her essays on human dignity and the spirituality of man set humans apart as rational, spiritual creatures."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Aristotelian ethics and her stress on family, practices such as promising, and civil society."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Thought modern society morally corrupt but said nothing favouring a natural state."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from On the Source of the Authority of the State and belief in original sin: coercive authority is needed."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Catholic sexual ethics, rooted in the nature of marriage, despite her own unconventional life."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her appeal to a constant human nature as the basis of the virtues."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Modern Moral Philosophy and War and Murder insist some acts are wrong whatever anyone thinks."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "She held absolute moral prohibitions binding on all people and cultures."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Modern Moral Philosophy coined the word consequentialism in order to condemn the view."
+  },
+  "E04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Augustinian and Thomist tradition she followed, which forbids all lying though some lies are minor."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Modern Moral Philosophy urges a return to the virtues, yet she also defends exceptionless prohibitions."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Her criticism of Hume in Modern Moral Philosophy and her account of practical reason place ethics within reason."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her traditional ethics of justice and particular duties, and her rejection of impartial maximising."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Human dignity is unique; killing an innocent human is in a different class from harming animals."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from her defence of traditional Christian morality as binding on everyone."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Her Christian ethics treats justice and charity as virtues and praises martyrdom."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her emphasis on justice and absolute prohibitions; she attacked sentimental appeals to compassion over principle."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "War and Murder argues at length that pacifism is a false doctrine and that just force is legitimate."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Her work on Aristotle's practical reason and her Catholic view of sin allow knowing wrongdoing."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her belief in a unified moral law in which certain prohibitions are never overridden."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Modern Moral Philosophy and Intention criticise the utilitarian concept of pleasure and reject it as the good."
+  },
+  "L02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: she thought the concept of pleasure too confused to bear such rankings."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Intention, where wanting is the normal starting point of action aimed at goods."
+  },
+  "L04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: as a Thomist she held beatitude to be our final end, but not happiness in the ordinary sense."
+  },
+  "L05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Modern Moral Philosophy notes the difficulty of saying a just man in extreme suffering flourishes; her faith pulls the other way."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Catholic belief that human life has a God-given end, and her Aristotelian view of human flourishing."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "L09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Catholic teaching on death as an evil followed by judgment."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Thomist view that contemplation of God is our highest end."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in her philosophy; nothing clearly implies an answer."
+  },
+  "L13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: she defied convention readily, as over Truman's degree, but for truth's sake, not for authenticity."
+  },
+  "L14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Catholic teaching: the highest good is God, and created goods are to be loved rightly, not abandoned."
+  },
+  "L15": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from her faith: love of God comes first, though family love is a great good."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On the Source of the Authority of the State: civil authority is necessary to protect people from violence."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her support for laws upholding traditional morality, which goes beyond a harm principle."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from On the Source of the Authority of the State, which grants governments legitimate authority to command."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Catholic social teaching, which she accepted, upholding private property."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her defence of the Hebrew-Christian ethical tradition against modern moral philosophy."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Accepted just war by rightful authority; did not address revolution."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Mr Truman's Degree: no reason of state can justify murdering the innocent."
+  },
+  "P11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from her Aristotelian-Thomist outlook and support for law reflecting morality."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On the Source of the Authority of the State grounds authority in a necessary task, not in consent."
+  },
+  "P16": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Modern Moral Philosophy treats punishing the innocent as the paradigm of injustice; desert is essential to punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Modern Moral Philosophy and her writings on Truman, contraception and abortion describe modern moral corruption."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Christian belief in providence and a final judgment."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she acted publicly on her convictions, but treated philosophy as the pursuit of truth."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she used Wittgenstein's methods without adopting his view of philosophy as therapy."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Her work is piecemeal, problem by problem, and she distrusted systematic moral theories."
+  },
+  "S04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "What Is It to Believe Someone? and Faith defend relying on teachers, testimony and authority."
+  },
+  "S05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: she accepted mysteries of faith but did not regard them as contradictions."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from a life of relentless philosophical inquiry which she saw as serving right living."
+  }
+ }
+}

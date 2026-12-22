@@ -1,0 +1,598 @@
+{
+ "id": "epictetus",
+ "profile": {
+  "displayName": "Epictetus",
+  "dates": "c. 50–c. 135 CE",
+  "blurb": "Some things are up to us, namely our judgments, desires and choices, and everything else is not. Freedom and happiness come from caring only about the first and accepting the rest as the will of a wise, providential God.",
+  "primaryWork": {
+   "title": "Enchiridion (Handbook)",
+   "note": "A short manual distilling his teaching; readable in a single sitting."
+  },
+  "introBook": {
+   "title": "Epictetus: A Stoic and Socratic Guide to Life",
+   "author": "A. A. Long"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Stoic corporealism he inherits; he rarely discusses physics and speaks of mind as a fragment of God set against mere flesh."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The visible cosmos is itself God's well-ordered work and our one city (Discourses 1.6, 2.5); no higher realm behind it."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Discourses stress that all things perish and are transformed in cosmic cycles, though the governing reason stays constant."
+  },
+  "R04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Discourses 1.14 and 2.10: all things are united and we are parts of a whole; the parts are nonetheless real."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his teaching has almost nothing on the status of mathematical objects."
+  },
+  "R06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourses 1.6 and 1.16 on providence: every creature and feature is fitted by God to a purpose."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Stoic physics: God's reason pervades matter but is not a non-material mind-stuff; he does not argue the point."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enchiridion 53 quotes Cleanthes on following destiny; Zeus orders all events, though our choice is unconstrained."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourses 1.6: God made humans spectators and interpreters of his works; our reason is kin to the reason ordering the world."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: each thing has a nature given by God (Discourses 1.6); relations fix our duties, not what we are."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: externals are what they are regardless of our judgments about them; yet the world is never without Zeus's mind."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourses 1.6, 1.16, 2.14: God exists, governs the whole well, and sees everything we do."
+  },
+  "G02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Stoic theology identifies Zeus with the rational nature pervading the cosmos, though Epictetus speaks of him in personal terms."
+  },
+  "G03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourses 1.6 and 1.16: the fit of things to their uses shows a craftsman to anyone who reflects."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: reason is God's own gift and the faculty that judges everything else (Discourses 1.1); nothing stands above it."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Discourses 2.14: the philosopher must first learn there is a God; goodness is following God. Not a divine-command theory, however."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourses 3.13 and 3.24: at death we are resolved into the elements we came from; no personal survival."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "No rebirth in his teaching; death is dissolution into the elements (Discourses 3.13, 4.7)."
+  },
+  "G08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Discourses 1.6, 1.12: nothing outside our choice is evil; blaming providence is the fault of bad judgment."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Enchiridion 31: piety means right beliefs about the gods and making offerings by ancestral custom."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He teaches by argument and spoken discourse; truths about the good are stated, examined and trained in, not ineffable."
+  },
+  "K01": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Discourses 2.11: unlike geometry, basic notions of good and bad are inborn; experience teaches us how to apply them."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourses 2.11 and 1.22: everyone has inborn preconceptions of good, just and fitting; error lies in applying them."
+  },
+  "K03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Discourses attack the Academic sceptics as self-refuting; Stoics hold that some impressions are graspable and certain."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he demands that philosophy show in conduct, but truth is agreement with nature, not usefulness."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourses 1.22: preconceptions are common to all peoples; Jews, Syrians, Egyptians and Romans differ only in applying them."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "A fragment preserved by Stobaeus treats inquiry into the world's elements as perhaps beyond us and useless; ethics matters."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No notion of cumulative science; he treats questions of physical theory as of little concern."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Enchiridion 5: our judgments, not things, disturb us; but impressions rightly tested do show things as they are."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Every impression must be tested by reason before assent (Enchiridion 1, Discourses 3.12); passions are errors."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Common preconceptions are sound, but ordinary opinion about what is good and bad is badly mistaken."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; tyrants control bodies in his examples, not what counts as knowledge."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Education begins with examining terms (Discourses 1.17), but the real problems are of judgment and conduct, not words."
+  },
+  "K13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Discourses 3.12: as Socrates refused the unexamined life, accept no unexamined impression; rash assent is the root fault."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A saying Marcus attributes to him: a little soul carrying a corpse. Self is choice, not flesh; Stoic soul is still bodily."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Discourses 3.1: you are not flesh or hair but your faculty of choice; a stable self to be guarded."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Discourses 1.1: not even Zeus can overpower my choice. Scholars read this as freedom from constraint within a fated order."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Assent is ours although Zeus orders all things; hence each is answerable for his own judgments (Enchiridion 1, 5)."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his teaching implies an answer."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Discourses 2.18: acts build character; you are your choice. But nature and God assign our rational nature and role (Enchiridion 17)."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourses 1.1 and Enchiridion 1–2: the reasoning faculty governs desire and aversion; passions are to be removed."
+  },
+  "M09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: every impulse rests on an assent that is ours and open to inspection; nothing in us is beyond self-scrutiny."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never discusses memory and identity; identifying self with choice does not settle it."
+  },
+  "M11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourses 2.8 and 1.14: you are a fragment of God and carry him within you; a part, not the whole."
+  },
+  "H01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Humans are by nature trustworthy, modest and affectionate (Discourses 1.11, 2.10); most ruin this through bad judgments."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Discourses 1.19 and 2.22: every creature does everything for its own sake; but our true interest includes others' good."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Discourses 2.11: we arrive with inborn moral preconceptions and natural endowments, though training decides how they turn out."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Discourses 1.6, 1.16, 2.8: animals merely use impressions and exist to serve; humans understand and share reason with God."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Discourses 2.5 and 2.10: a person is a part of a city as a foot of a body; yet one's good depends on oneself alone."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Admires the Cynic's stripped-down life (Discourses 3.22) and blames conventional values, but offers no thesis about civilisation."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Discourses 1.18: wrongdoers err about good and evil and need to be shown their error, not hated or simply punished."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Discourses 1.16 and 3.1: nature marks the sexes apart and we should keep her signs; Enchiridion 40 blames custom for women's vanity."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Discourses 1.13: slaves are brothers, offspring of Zeus. Yet only the trained philosopher is fit to guide others."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: human nature, its preconceptions and its typical errors are the same for all peoples and times."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The good lies in right choice, by nature and for everyone; Discourses 1.22, 2.11 seek a fixed standard like a carpenter's rule."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Discourses 1.22 and 2.11: peoples conflict about food and custom, but there is one standard that settles who is right."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Outcomes are not up to us and are indifferent; rightness lies in the choice itself (Discourses 2.5, 2.16)."
+  },
+  "E04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Enchiridion 52 uses not lying as the model precept; trustworthiness is central. He never rules on protective lies."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The good is a rightly disposed faculty of choice; philosophy trains character, not rule-reciting."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Virtue is right reason; pity and other passions are faults of judgment."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Discourses 2.10: duties follow from roles as son, brother, citizen; all are kin through Zeus, but obligations differ."
+  },
+  "E08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Discourses 1.6, 1.16, 2.8: animals are made for human use and have no share in reason."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He rejects popular values, but his aim is virtue open to all, not freedom for the exceptional."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Discourses 1.19: each seeks his own good, but that good is virtue, which demands duty and even dying for friends."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pity is a passion; help and be gentle without sharing the distress (Enchiridion 16). Correct judgment is the core."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Urges patience and non-retaliation toward wrongdoers (Discourses 1.18) but never condemns soldiering or lawful force as such."
+  },
+  "E13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourses 1.18 and 1.28: every soul is deprived of truth unwillingly; the thief has simply gone astray about the good."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "One good only, right choice; conflicts are misapplied preconceptions that a single standard resolves (Discourses 2.11)."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Discourses 2.20 and 3.7 attack Epicurus; the good lies in choice, not in the flesh's pleasure."
+  },
+  "L02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: contemplating God's works is our proper activity and bodily pleasures are trivial; strictly, pleasure is not a good at all."
+  },
+  "L03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enchiridion 2 and Discourses 4.1: freedom comes by removing desire, not satisfying it; desire for externals makes us wretched."
+  },
+  "L04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "God made everyone for happiness and serenity (Discourses 3.24); but it consists in virtue and following God."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourses 2.19: show me someone sick and happy, in danger and happy, exiled and happy; that is a Stoic."
+  },
+  "L06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Enchiridion 1 and 8: distinguish what is up to us, and wish events to happen as they do."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Discourses 1.6 and 1.16: God brought us in to witness and praise his works; our task is assigned, not invented."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Life is a festival God invites us to (Discourses 4.1, 3.5); misery comes only from our own judgments."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Enchiridion 5: death is nothing terrible; the terror is in the judgment that it is."
+  },
+  "L10": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Discourses 1.4 and 3.21: progress shows in conduct, not in reading or expounding Chrysippus, though we are also born to contemplate."
+  },
+  "L11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Discourses: difficulties show what men are; Heracles would be nothing without his labours."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Lived and taught plain living (Enchiridion 33, 39; Discourses 3.22), though possessions are indifferent, to be used without clinging."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourses 1.2: keep your own character like the purple thread in the toga, as Helvidius Priscus did before Vespasian."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enchiridion 3 and Discourses 3.24, 4.1: hold nothing external as your own. The good itself is right choice, not detachment."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourses 3.24 and Enchiridion 3: love family as mortals on loan; natural affection matters but the good is in choice."
+  },
+  "L16": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Play the part assigned to you well (Enchiridion 17); value lies in how the role is performed, not in the work."
+  },
+  "P01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Discourses 3.13: Caesar gives peace from war and bandits, but not from grief or envy; real harm is self-inflicted."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political theory of liberty; freedom for him is an inner condition (Discourses 4.1)."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wealth and poverty are indifferent to him; he states no view on just distribution."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; no principle of distributive justice in his teaching."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; property is an external that was never truly ours."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: the root of evils is false judgment about externals, not any institution."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed politically; he distrusts the opinions of the many but offers no constitutional view."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Enchiridion 31 follows ancestral custom in worship, yet conventional valuations are just what philosophy must overturn."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Discourses 1.19, 1.29, 4.1: defy the tyrant by refusing assent and not fearing him; freedom is inward, not won by revolt."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: nothing is worth the loss of one's trustworthiness and decency (Discourses 1.2, 2.4); no reasons of state."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he assigns moral formation to philosophy, not explicitly to government."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourses 1.9 and 2.10: say not Athenian or Corinthian but citizen of the universe."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he has no theory of history."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; rulers command the body, and legitimacy is not his question."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Discourses 1.18: the thief is blind in judgment; correct and pity him rather than rage or demand that he suffer."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "A former slave, he treats slavery of the mind as the real slavery and offers no structural analysis."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he has no view of historical moral change."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Stoic cosmology: providence orders each event, but in recurring cycles, not toward a goal of history."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his teaching."
+  },
+  "C04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: tragedy merely displays people who valued externals (Discourses 1.4, 1.28); truth comes by reason."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; Socrates and Diogenes are moral models, not movers of history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; he treats freedom as inner."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Discourses 2.1: only the educated are free; wrongdoing is error to be cured by teaching. He means philosophical training."
+  },
+  "C08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The cosmos is God's admirable work, but Discourses 1.6 and 1.16 say animals and plants exist for human use."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Enchiridion 8: do not seek that events happen as you wish. Philosophy changes oneself, not the world."
+  },
+  "S02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourses 3.23: the philosopher's school is a surgery; you should leave it in pain, not pleasure."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He presupposes the Stoic system of logic, physics and ethics, but teaches almost only what bears on conduct."
+  },
+  "S04": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Discourses 2.11 and 2.17: philosophy begins by dropping conceit and testing opinions, yet he scorns sceptics and relies on shared preconceptions."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the cosmos is rationally ordered and conflicts in belief must be resolved by a standard (Discourses 2.11)."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Living well is correct use of impressions, which requires constant examination; he faults bookishness, not thinking."
+  }
+ }
+}

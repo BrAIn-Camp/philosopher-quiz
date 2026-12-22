@@ -1,0 +1,31 @@
+{
+ "why": {
+  "R01": "A living creature that sees and moves makes sense of its surroundings, and physics alone cannot tell you how (The Structure of Behavior).",
+  "R02": "The world we perceive is the real one, and everything else we know, science included, is built on top of it (Phenomenology of Perception).",
+  "R05": "We understand a triangle because we have bodies that can move and draw, and because others handed geometry down to us (Phenomenology of Perception).",
+  "R07": "Making the world a product of mind was as big a mistake, in his view, as making the mind a product of things (Phenomenology of Perception).",
+  "R08": "Our past and our circumstances give us reasons and leanings, but they do not push us around like billiard balls (Phenomenology of Perception).",
+  "R11": "A world seen from nowhere makes no sense to him, since everything we call the world is the one our bodies live in (Phenomenology of Perception).",
+  "G03": "He had no use for a God brought in to explain things, or for a necessary being that thought could reach all by itself (In Praise of Philosophy).",
+  "G05": "Our values come out of living together and out of history, and no God guarantees them (Sense and Non-Sense).",
+  "K05": "Everyone sees from somewhere, and he thought we get at the truth through our own place in the world, never from high above it.",
+  "K06": "A map helps only someone who already knows what a forest or a river is, and science depends on the lived world in the same way (Phenomenology of Perception, preface).",
+  "K07": "Science builds models that work, but they are simplified pictures, and plain seeing keeps us closer to what is there (Eye and Mind).",
+  "M01": "Your hand finds the light switch before you think about it. The body itself understands, and Descartes was wrong to split us in two (Phenomenology of Perception).",
+  "M06": "Scientists have to see, feel and live in the world before they can study it, so science cannot fully explain that experience from outside (Phenomenology of Perception).",
+  "H05": "He ended his main book with Saint-Exupéry's line that a person is a network of relationships, and held that others are part of us from the start (Phenomenology of Perception).",
+  "H10": "'Man is a historical idea and not a natural species': what we are has been made over time and can change (Phenomenology of Perception).",
+  "E12": "Clean hands are not on offer, he argued, because even doing nothing leaves some violence in place, so we have to choose between kinds (Humanism and Terror).",
+  "L14": "We belong to the world through and through, as bodies among other bodies, and there is no way of stepping back out of it (Phenomenology of Perception).",
+  "P03": "All his life he was on the left, even after he broke with Sartre over communism (Adventures of the Dialectic).",
+  "P10": "Politics can never be pure, and he defended Machiavelli as someone who faced this honestly out of concern for people (A Note on Machiavelli).",
+  "P17": "Liberal countries talk of freedom while living off colonies, unemployment and racism, and he wanted this hidden violence seen (Humanism and Terror).",
+  "C04": "Cezanne spent his life trying to paint how a mountain comes into view, and showed us something about seeing that science passes over (Cezanne's Doubt).",
+  "S03": "Philosophy is always starting over, he said, because we can never step far enough back from the world to take in all of it (Phenomenology of Perception, preface).",
+  "S05": "He is remembered as the philosopher of ambiguity, and in his last years he was still refusing to tie things up in a final answer."
+ },
+ "books": [
+  "Seven short radio talks for ordinary listeners.",
+  "A clear student guide, with a glossary."
+ ]
+}

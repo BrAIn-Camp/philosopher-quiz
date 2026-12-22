@@ -1,0 +1,598 @@
+{
+ "id": "muhammad-iqbal",
+ "profile": {
+  "displayName": "Muhammad Iqbal",
+  "dates": "1877–1938",
+  "blurb": "Reality is a free, creative life made up of selves, with God as the supreme Self and the universe still unfinished. Each person's task is to strengthen their selfhood through love and action, as a co-worker with God.",
+  "primaryWork": {
+   "title": "The Reconstruction of Religious Thought in Islam",
+   "note": "Seven lectures giving the fullest prose statement of his philosophy of self and God."
+  },
+  "introBook": {
+   "title": "Iqbal",
+   "author": "Mustansir Mir"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Reconstruction: matter is spirit in space-time reference; reality is ultimately spiritual, a system of egos."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Asrar-i Khudi attacks Plato's flight from the sensible world; Reconstruction stresses the Qur'an's affirmation of the concrete."
+  },
+  "R03": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Reconstruction, drawing on Bergson: reality is pure duration and creative flow; the universe is not a finished act."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "He rejects pantheistic unity of being; finite egos are real and distinct, even before God."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing clear follows from his writings."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Reconstruction rejects a fixed preordained plan as veiled mechanism, but holds that life is purposive in a forward-looking, creative sense."
+  },
+  "R07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Reconstruction: from the Ultimate Ego only egos proceed; all reality, down to the atom, is ego in some degree."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Reconstruction: the future is an open possibility, not a fixed order of events; he rejects mechanism and fatalism."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The universe is rationally directed creative life, but discursive thought sees it piecemeal and needs intuition."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of egos as real self-centred individuals, though he reads matter as events and relations."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nature is the habit or behaviour of the Ultimate Self; nothing exists outside mind."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "God as the Ultimate Ego is the centre of the Reconstruction."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God is a personal Ego to whom nature stands as character to self; neither identical with it nor wholly apart."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Reconstruction's second lecture finds the cosmological, teleological and ontological arguments all wanting."
+  },
+  "G04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Reconstruction: religious experience and intuition, the heart, give knowledge of reality that thought alone cannot."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his grounding of ethics in tawhid and his critique of godless Western materialism."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Reconstruction: immortality is not ours by right but can be won by a strengthened ego."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "No rebirth; after death the ego continues its career through barzakh, shaped by its action here."
+  },
+  "G08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reconstruction calls evil the crux of theism and answers with meliorism: suffering disciplines the ego."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Religion is indispensable to humanity's future; his attacks are on mullahs and decadent mysticism only."
+  },
+  "G10": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Reconstruction, lecture 1: mystic experience is immediate and its content cannot be communicated; but it seeks expression in thought, and he rejects quietist stillness."
+  },
+  "K01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Reconstruction praises the Qur'an's empirical attitude and names nature, history and inner experience as the sources of knowledge."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Religious experience gives conviction, though he says philosophical thinking has no finality."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Reconstruction applies a pragmatic test, judging religious experience by its fruits, alongside an intellectual test."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that Reality is one, though each generation must rethink its understanding afresh."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Reconstruction: the sciences give sectional views of Reality; religion seeks the whole."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Science yields real but partial knowledge; he welcomes modern physics as moving away from materialism."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Against Kant, he argues that levels of experience beyond the ordinary give access to Reality itself."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Love and intuition above calculating intellect is a constant theme of his poetry; Reconstruction makes them complementary."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his poems on how slavery and colonial schooling change a people's very perception and values."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his treating metaphysical questions as real and answerable through experience."
+  },
+  "K13": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Reconstruction and the poetry: faith deserves rational testing, yet love and intuition rightly go beyond what intellect can prove."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reconstruction rejects dualism, parallelism and interaction: the body is the soul's accumulated action or habit."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The ego is a real, directive unity; he rejects bundle views as well as static soul-substance."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Reconstruction: the ego is a free personal causality sharing in the freedom of the Ultimate Ego."
+  },
+  "M04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Reconstruction, lecture 4: responsibility belongs to a free, self-directing ego, whose acts are not fixed by a chain of prior causes."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from his claim that science is sectional and cannot capture the ego's inner life in pure duration."
+  },
+  "M07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Asrar-i Khudi: the self is built and strengthened by its own action; personality is achieved, not given."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His poetry ranks love (ishq) above calculating intellect (aql); passion and desire drive the self."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reconstruction rejects Freud's account of religion as repressed impulse; he stresses conscious purpose."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Reconstruction: reads Hallaj's cry as affirming the ego, not absorption; the finite self keeps its individuality before God."
+  },
+  "H01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Reconstruction denies original sin: the Fall is the rise of free selfhood, and man is God's chosen though faulty."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Self-affirmation is not selfishness; the ego completes itself in love and in the community."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Reconstruction and Asrar: man is God's vicegerent, bearer of the trust, the highest ego in creation."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Rumuz-i Bekhudi: the individual lives through the community like a wave in the river; yet self-made selfhood is his ideal."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Reconstruction: man is meant to master nature and build; he criticises Western materialism, not civilization."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Asrar-i Khudi makes obedience to law the first stage of the self's training."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Rumuz-i Bekhudi treats motherhood as woman's essential vocation; he criticised Western emancipation while favouring education."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Asrar's perfect man and his remark that democracy counts heads rather than weighing them."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Man is unfinished and still evolving; the ego can rise to new levels."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reconstruction: Islam joins eternal principles with a principle of movement in their application."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "He judges cultures by whether they strengthen human selfhood, and finds some badly wanting."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "His test is that what fortifies the ego is good and what weakens it bad, not aggregate outcomes."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "His ethics centres on building a strong personality through obedience, self-control and vicegerency."
+  },
+  "E06": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Reconstruction and Secrets of the Self: acts are good if they strengthen the self, under divine law; love is creative passion, not sympathy."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his graded scale of egos with the human at the top."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Asrar's fable of sheep preaching meekness to tigers echoes Nietzsche, but he holds Islamic morality builds the strong."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Self-negation is no virtue and self-affirmation is life's aim, yet he praises sacrifice for God and community."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The core is strengthening the self through love and action; he warns that dependence and asking weaken it."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "He defends jihad, opposed its abrogation, and held that vision without power cannot sustain a culture."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his tracing failure to weakness of self and will; knowledge without action is barren."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from tawhid as the single unifying principle of life and value."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "He scorns ease; life is tension and striving."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not rank pleasures."
+  },
+  "L03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Asrar-i Khudi: desire is the very life of the self; to stop desiring is death."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The aim is ever-greater selfhood and creative activity; restless striving is prized over contentment."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His ideal of faqr gives the believer an inner sovereignty independent of circumstance."
+  },
+  "L06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "He attacks resignation to fate throughout; the strong self helps make destiny."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Man is God's vicegerent and co-worker in an unfinished universe; the purpose is given, the work ours."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reconstruction: Islam's outlook is meliorism, neither optimism nor pessimism, with faith in eventual victory over evil."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "For a strong ego death is only a passage; his verse says the believer meets it smiling."
+  },
+  "L10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "He rejects the contemplative ideal; Reconstruction says the world is to be made and remade by action."
+  },
+  "L11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Struggle and danger form the self; the falcon and the hard life are his recurring images."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Praises faqr, austere independence from needs, but opposes renouncing the world or shrinking one's desires."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Selfhood means refusing imitation of the West or dead custom, though the self stays bound to its community."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "He condemns world-renouncing mysticism as the poison that weakened Muslims."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Love in his work is directed to God, the Prophet and the ideal; personal ties are little discussed."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Action is everything in his poetry: by deeds life becomes heaven or hell."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of Islam as a complete social and legal order."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sympathetic to socialism's egalitarianism; poems such as 'Lenin before God' denounce capitalists and landlords."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his concern for peasants and workers in the poems."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Wealth is a trust limited by Islamic law; he held that the land belongs to God."
+  },
+  "P06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Attacks capitalism and landlordism but rejects atheistic communism; Islam allows property within limits."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Poems mock Western democracy for counting heads; Reconstruction endorses republican assemblies and 'spiritual democracy'."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reconstruction's 'principle of movement': ijtihad against imitation, while respecting the foundations."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Poems such as 'God's Command to the Angels' call for uprooting unjust orders; in politics he was constitutional."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Rumuz-i Bekhudi denounces Machiavelli; politics severed from religion, he says, becomes tyranny."
+  },
+  "P11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Reconstruction: the state in Islam is an effort to realise the spiritual in a human organisation."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "He calls territorial nationalism an idol; loyalty is to a supranational community of faith aimed at human unity."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Consistently hostile to capitalism and usury."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "History is the unfolding of creative selfhood under God, though he sides with the oppressed."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Reconstruction: Islam has no priesthood or hereditary kingship and vests authority in the elected community, under divine law."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his poems on the unnoticed mental slavery of colonised and exploited peoples; gender excepted."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Meliorism: improvement is possible and human evolution continues, but not guaranteed; modern Europe is spiritually bankrupt."
+  },
+  "C02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Reconstruction: time moves creatively forward but toward no fixed, foreseen goal."
+  },
+  "C03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "His verse says the rule of machines kills the heart, yet he urges Muslims to master science and nature."
+  },
+  "C04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "His poetry and prefaces: poetry is vision serving life, conveying what analysis cannot."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prophets and the Perfect Man remake peoples; he awaits such a figure."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Modern man is enslaved to machines, capital and nationalism, and the East to empire."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He blames colonial schooling for killing selfhood and wants education that builds it."
+  },
+  "C08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Nature is the Divine Self's own activity and made of egos, yet the human calling is to subdue it."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Reconstruction closes on action: the world is to be made and remade, not merely known through concepts."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Philosophy and poetry should rouse and strengthen, not console."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reconstruction's preface: there is no finality in philosophical thinking; the universe itself is unfinished."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He wants independent criticism of tradition and of the West, but his poetry prizes firm faith over doubt."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; he prizes tension in the self but does not discuss irresolvable contradictions."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His poetry: reason dithers while love leaps into the fire; yet he was himself a philosopher."
+  }
+ }
+}

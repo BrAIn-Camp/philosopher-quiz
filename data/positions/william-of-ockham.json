@@ -1,0 +1,598 @@
+{
+ "id": "william-of-ockham",
+ "profile": {
+  "displayName": "William of Ockham",
+  "dates": "c. 1287–1347",
+  "blurb": "Only individual things exist; universals are just names and concepts in the mind, and nothing should be assumed without necessity. The world depends wholly on God's free will, so we learn about it from experience and about God from faith.",
+  "primaryWork": {
+   "title": "Philosophical Writings: A Selection (trans. Philotheus Boehner)",
+   "note": "Short extracts covering his logic, theory of knowledge, metaphysics and ethics."
+  },
+  "introBook": {
+   "title": "Ockham Explained: From Razor to Rebellion",
+   "author": "Rondo Keele"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ordinatio and Quodlibets: God, angels and the intellective soul are immaterial, held by faith."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ordinatio I d.2: only individuals are real; there are no universal natures, and divine ideas are just creatures as known by God."
+  },
+  "R03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: individual substances and qualities persist; motion is not a thing over and above them."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Summa Logicae I: everything that exists is a distinct individual; nothing is common or shared between things."
+  },
+  "R05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Summa Logicae I: no abstract entities; quantity is not a thing distinct from substances and qualities, and universals are mental signs."
+  },
+  "R06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Quodlibet IV q.1: that natural, non-intelligent agents act for an end cannot be demonstrated; it is held on faith."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Aristotelian physics: matter is a real thing in its own right."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Creation is radically contingent on God's free will, and the human will is free; he also defends future contingents."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The order of nature is contingent on God's free will; reason cannot demonstrate much of what theology had claimed."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Summa Logicae I: only absolute things, substances and qualities, exist; relations are not things apart from them."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism about individuals: things exist independently of any created mind, though only by God's will."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Throughout his theology; God is the omnipotent, free creator."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God is the free, transcendent creator, wholly distinct from creatures."
+  },
+  "G03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Quodlibet I q.1 and Ordinatio: reason can show a first conserving cause, but not that there is only one God."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Quodlibets: God's unity, the Trinity, and the soul's immortality are held by faith alone, not demonstrable."
+  },
+  "G05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Reportatio II: moral obligation rests on God's will, who could command otherwise; a divine-command reading, though some stress his 'right reason'."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Quodlibet I q.10: that the intellective soul is immortal is held firmly by faith, though not provable by reason or experience."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his Christian doctrine of one life and judgment."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "God is debtor to no one; whatever God does is just by the fact that he does it."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A Franciscan friar whose whole work serves Christian faith."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: knowledge consists of propositions in mental language; theology is conducted by logic and Scripture."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ordinatio Prologue: all natural evident knowledge begins from intuitive cognition of individuals; revelation is a further source."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his theory that all concepts are formed from intuitive cognitions of individuals; he posits no innate ideas."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ordinatio Prologue: intuitive cognition yields evident knowledge of contingent facts, though God could miraculously cause exceptions."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Summa Logicae: a proposition is true when subject and predicate stand for the same thing, not when useful."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from his account of truth as things being as the proposition signifies."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Scripture and revelation are sources of truth beyond natural reason."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: natural science, built on experience of individuals, gives real knowledge, though its propositions are about terms standing for things."
+  },
+  "K08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Intuitive cognition grasps the individual thing directly, without intermediary species or mental reshaping."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: evident knowledge comes from intuitive cognition and strict logic, never from feeling."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as such; he both trims theories by experience and accepts doctrines far from common sense."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He denies that papal power settles truth, but has no theory of knowledge as shaped by power."
+  },
+  "K12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Summa Logicae: realism about universals, relations and quantity comes from wrongly supposing a thing for every term."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "He allows nothing without reason, experience or Scripture's authority, but counts faith on authority as right."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Quodlibet I q.10: the intellective soul is an immaterial form, by faith; it is really distinct from the sensitive soul."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: a person is an individual substance with a persisting intellective soul."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Quodlibet I q.16: freedom of the will is known evidently by experience; the will can will or not will the same thing."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: only acts within the will's free power are imputable; a necessitated act earns no praise or blame."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: understanding belongs to an immaterial intellective soul."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; nothing in his works implies an answer."
+  },
+  "M07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: free acts of will make us virtuous or vicious, but our nature is given by God."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On the Connection of the Virtues: a virtuous act must conform to right reason and be willed because reason dictates it."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: identity is that of the individual substance and soul, not its memories."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Creatures are radically distinct from and dependent on God."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: human nature is created good, the will is free for good or evil, and fallen humanity lacks original justice."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The will can love God above all for his own sake, and can even refuse its own happiness."
+  },
+  "H03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The mind has no innate concepts and habits are acquired; but human nature is fixed and the will chooses freely."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred: humans alone among animals have an intellective soul and free will."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He blames the Fall, not civilisation, for the need for property and rulers."
+  },
+  "H07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Breviloquium and Work of Ninety Days: after the Fall, property and rulers are needed to restrain and punish wrongdoers."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Breviloquium and Dialogus: by nature all are free; rulership is established by human agreement."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: human nature is the same, though its condition differs before and after the Fall."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Moral precepts bind whatever humans believe, some being self-evident to right reason; but they depend on God's will."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from divine command and right reason binding all people."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Quodlibet III q.14: only an interior act of will is intrinsically virtuous; outward results add no moral worth."
+  },
+  "E04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: lying is forbidden under God's ordained law, though God could have commanded otherwise."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Obligation and conformity to right reason and God's command are central, though virtue lives in the will's interior act."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On the Connection of the Virtues: no act is virtuous unless it conforms to right reason."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the traditional order of charity, which he does not challenge."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: animals lack intellective souls."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: obligation binds all alike."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The highest act is loving God above all and for his own sake, not for one's own advantage."
+  },
+  "E11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: love of God and obedience to his will, rather than compassion, is the centre of morality."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Political works: rulers hold coercive power to punish wrongdoers, and he backed the emperor against the pope."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The will can act against the dictate of right reason, and can even will evil knowingly."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: God's will supplies a single standard of obligation."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The will can refuse pleasure and even happiness; goodness lies in loving God for himself."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: spiritual goods outrank bodily ones, though not framed as pleasures."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Christian teaching: suffering stems from sin; rightly ordered desire is good."
+  },
+  "L04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ordinatio I d.1: the will is able not to will happiness; acts are good when done for God's sake."
+  },
+  "L05": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from his ethics and defence of Franciscan poverty: virtue lies in the will, not circumstances, though perfect happiness awaits the next life."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No distinct position."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Human life is ordered by its creator toward loving and seeing God."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No distinct position."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Franciscan voluntarism and his own turn from the schools to political struggle."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Work of Ninety Days: he defends Franciscan poverty, use without ownership, as the life of Christ and the apostles."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Dialogus: one must hold to the truth and one's conscience even against pope and the majority of the church."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: renouncing ownership is the more perfect way, but the highest good is loving God."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Love of God, not of particular creatures, is the highest value."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Breviloquium: coercive secular power is needed after the Fall to punish wrongdoers, but it is limited by subjects' rights."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He stresses that the gospel is a law of liberty and power is limited, yet accepts punishing heresy."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Franciscan poverty is a counsel of perfection for him, not a claim about social justice."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Breviloquium: property rests on human law, though rulers and popes may not take subjects' goods without cause."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Work of Ninety Days: property is a legitimate remedy introduced after the Fall."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Dialogus: power derives from the people, and the whole body of believers judges an erring pope; yet he usually prefers monarchy."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He appeals to Scripture, the Fathers and earlier Church teaching against John XXII's innovations."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Dialogus: a heretical pope or a tyrant may be resisted and deposed in case of necessity."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his moral theology: rulers are bound by divine and natural law."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Breviloquium and Dialogus: the ruler's chief task is to punish wrongdoers and protect rights, not to make people virtuous."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Breviloquium: secular rule comes from the people's consent; papal office is from Christ, but bounded by others' rights and liberties."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position on the aims of punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Christian salvation history, which he accepts without stressing."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "His academic work aims at truth; his later polemics aim at reform, but he states no such principle."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Philosophy is logic and science in service of truth and theology, not a cure for the mind."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: a science is only a collection of many habits and propositions, not one unified thing (Ordinatio Prologue)."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "He criticises human authorities freely, but accepts Scripture and the Church's faith without demanding proof."
+  },
+  "S05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Logic is strict: even God cannot do what involves a contradiction; mysteries exceed reason without contradicting it."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from a career of exacting logical and political argument."
+  }
+ }
+}

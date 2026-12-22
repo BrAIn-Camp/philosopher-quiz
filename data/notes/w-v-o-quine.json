@@ -1,0 +1,38 @@
+{
+  "why": {
+    "R01": "Physical things are nearly all there is, he held, with one exception: science needs mathematics, so he let in abstract sets as well (Word and Object).",
+    "R02": "Tables, rabbits and electrons are as real as anything gets, and there is nothing grander standing behind them (Things and Their Place in Theories).",
+    "R06": "Eyes and wings look designed because natural selection kept what worked, so no aim in nature is needed to explain them (Natural Kinds).",
+    "R07": "Science has no use for a mental stuff separate from the physical, and what science has no use for he left out.",
+    "R10": "What a theory tells us about is a structure, and any objects that fill the places in it will do, so he saw no need for hidden essences (Ontological Relativity).",
+    "R11": "Science says there were rocks and stars long before us, and he saw no higher court that could overrule it.",
+    "G01": "In his autobiography and in interviews he said he was an atheist, and he found nothing in science that called for a God.",
+    "G03": "Pure reason proves nothing about what the world contains, so it cannot prove that God is in it (our reading of Two Dogmas of Empiricism).",
+    "G04": "Science and its evidence have the last word on what there is, which leaves faith without a subject of its own (our reading).",
+    "G05": "We care for each other because evolution and upbringing made us that way, and the story of a divine lawgiver cannot be proved (Quiddities).",
+    "G06": "People are physical through and through, so he had no place for a soul that could outlast the body (our reading).",
+    "G07": "With no soul to pass along from one body to the next, there is nothing that rebirth could mean for him (our reading).",
+    "G10": "If a theory is any good it can be stated clearly, and best of all in the notation of logic (our reading).",
+    "K01": "All the evidence we ever get reaches us through our senses, and even mathematics earns its keep by helping to make sense of it (Epistemology Naturalized).",
+    "K03": "Any belief might have to be given up one day if experience goes badly enough against it, and he included logic (Two Dogmas of Empiricism).",
+    "K06": "It is within science itself, and not in some earlier philosophy, that we find out what is real (Theories and Things).",
+    "K09": "A hunch can be a place to start, but it ranks well below evidence and a carefully tested guess (The Web of Belief).",
+    "K13": "Believe a thing as strongly as the evidence supports it, he told students, and no more strongly than that (The Web of Belief).",
+    "M01": "To have a thought or a pain is to be in a certain physical state, and there is no second kind of stuff involved (On Mental Entities).",
+    "M04": "You act freely when you do what you want, even if your wants have causes, and that is enough for praise and blame (Quiddities).",
+    "M11": "The self was for him a physical creature in a physical world, and nothing mystical lies underneath either one (our reading).",
+    "E01": "A scientific theory can be checked against what happens next, while a moral view can at best agree with itself (On the Nature of Moral Values).",
+    "E06": "Morality grows out of inborn drives, fellow feeling and how we were raised, and pure reason has little to do with it (On the Nature of Moral Values).",
+    "E10": "Some people care about others for the others' own sake, he pointed out, and that is most of what morality is about (Quiddities).",
+    "E11": "Caring how others fare is the core of morality, and he thought it should be encouraged in us from childhood (Quiddities).",
+    "C04": "What is true is for science to settle, and he kept questions of beauty in a separate box (our reading).",
+    "S02": "Philosophy belongs with the sciences, and he doubted that philosophers have any special talent for consoling people.",
+    "S03": "All our knowledge hangs together like a web, and the philosopher's job is to make that one big system clearer (Word and Object).",
+    "S04": "We are like sailors who must rebuild their ship at sea, he liked to say, replacing a plank at a time while the rest keeps us afloat (Word and Object).",
+    "S05": "When a paradox turns up, one of our concepts is faulty, and the thing to do is to mend it (The Ways of Paradox)."
+  },
+  "books": [
+    "Quine writing for beginners, on when to change your mind.",
+    "Topic by topic, with some logic."
+  ]
+}

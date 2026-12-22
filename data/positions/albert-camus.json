@@ -1,0 +1,598 @@
+{
+ "id": "albert-camus",
+ "profile": {
+  "displayName": "Albert Camus",
+  "dates": "1913–1960",
+  "blurb": "We long for meaning and clarity, and the world answers with silence; that clash is the absurd. The right response is neither despair nor false hope but lucid revolt, love of this life, and solidarity with others.",
+  "primaryWork": {
+   "title": "The Myth of Sisyphus",
+   "note": "A short essay stating his idea of the absurd and how to live with it."
+  },
+  "introBook": {
+   "title": "A Life Worth Living: Albert Camus and the Quest for Meaning",
+   "author": "Robert Zaretsky"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Nuptials and The Myth of Sisyphus: this world is all there is; he offers no metaphysics of matter."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nuptials and The Myth of Sisyphus: he refuses any world beyond this one; his kingdom is of this earth."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a metaphysical claim."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Myth of Sisyphus: the absurd is the divorce between man and world; the longing for unity goes unmet."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Myth of Sisyphus: the world is silent and indifferent to human demands; it aims at nothing."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his picture of a dense, alien, indifferent world confronting consciousness."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Rebel rejects historical inevitability; The Myth of Sisyphus affirms lived freedom of action."
+  },
+  "R09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Myth of Sisyphus: the world is unreasonable and never answers the mind's demand for clarity."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Myth of Sisyphus and The Stranger: the world's strangeness and indifference do not depend on us."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Not a believer throughout his work, though he disliked militant atheism (The Unbeliever and Christians)."
+  },
+  "G02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Nuptials: the sacred is found in sun, sea and earth; no salvation outside this world."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Myth of Sisyphus: reason cannot reach any transcendent ground."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Myth of Sisyphus: the leap of faith is 'philosophical suicide'."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Rebel and The Plague: values and decency without God; he rejects 'everything is permitted'."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Myth of Sisyphus and Nuptials: death is final; no hope of another life."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his denial of any afterlife."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Plague (the child's death) and The Rebel on Ivan Karamazov: innocent suffering indicts any God."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Unbeliever and Christians: respectful dialogue, yet he faults Christianity for accepting injustice in the name of hope."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Nuptials describes wordless bodily communion with sun and sea, yet he also demands lucid thought and expression."
+  },
+  "K01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Myth of Sisyphus: I know only what I can touch and feel; the rest is construction."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Myth of Sisyphus: reason's reach is limited, yet a few evidences are certain: my longing and the world's silence."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Myth of Sisyphus: lucidity forbids believing what consoles."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Rebel's attack on historicism, which makes truth depend on the era's needs."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Myth of Sisyphus: science ends in hypothesis and image and cannot give the understanding we seek."
+  },
+  "K07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Myth of Sisyphus: science describes and enumerates phenomena but never grasps the world."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in Kantian terms."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Myth of Sisyphus: the absurd is first a feeling; he trusts bodily sensibility, alongside lucidity."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Plague and The Rebel: he distrusts abstraction and ideology and trusts ordinary decency."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He attacked official lies but gave no general theory of knowledge and power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: his problems (suicide, murder, meaning) are existential, not linguistic."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Myth of Sisyphus: live only with what one knows, without appeal and without any leap."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Nuptials and The Myth of Sisyphus: the body and its life are central; no separate soul."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Myth of Sisyphus: the self cannot be defined; I remain a stranger to myself."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Myth of Sisyphus brackets metaphysical freedom but affirms the freedom of thought and action we experience."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Fall and The Rebel: people answer for their acts; he does not treat the causal question."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Rebel affirms a human nature, against Sartre; he also stresses how land, sun, and poverty formed him."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Rebel prizes measure and limits in the Greek sense, yet he celebrates passion and bodily life."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Myth of Sisyphus: man is a stranger in the world, despite moments of union in Nuptials."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Plague concludes there is more in people to admire than to despise; The Fall shows the darker side."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Rebel: revolt reveals solidarity, 'I rebel, therefore we exist'; The Plague shows selfless work."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Rebel's affirmation of a human nature."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Rebel: man is the only creature who refuses to be what he is; he asserts human dignity."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Rebel: I rebel, therefore we are."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Nuptials and Helen's Exile praise Mediterranean simplicity against modern Europe's excess; no state-of-nature thesis."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Plague's trust in ordinary decency and from his libertarian politics."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarian, anti-authoritarian politics."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Rebel: there is a human nature, as the Greeks believed, against historicism."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Rebel: revolt discloses a value common to all people and limits that hold, without transcendent backing."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Rebel and Letters to a German Friend argue against nihilism and the equivalence of all values."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Rebel and The Just Assassins: the end does not justify the means."
+  },
+  "E04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from The Rebel: he prized honesty and refusing to lie, but rejected absolute rules that ignore the human beings at stake."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Plague: what matters is common decency, doing one's job, not doctrines."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Rebel: revolt starts as a felt refusal and identification with the victim, then reasons its limits."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His 1957 Stockholm remark that he would defend his mother before justice."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Caligula and The Rebel criticise those who put themselves above limits; The Stranger targets social hypocrisy, not morality."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Plague: there is shame in being happy alone; solidarity is required."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Plague: sympathy and solidarity with the suffering are the path Tarrou and Rieux follow."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Rebel and Neither Victims nor Executioners: violence is at once unavoidable and unjustifiable; he fought in the Resistance."
+  },
+  "E13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Plague's narrator holds that most evil comes from ignorance, especially ignorance that thinks it knows."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Rebel: justice and freedom limit each other; 'thought at the meridian' is a tension, not a ranking."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Sensual happiness is precious in Nuptials, but justice and dignity are goods as well."
+  },
+  "L02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Myth of Sisyphus: the absurd admits no scale of values; quantity of experience counts."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Myth of Sisyphus and Nuptials affirm passion and the fullest quantity of living."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Happiness is a central aim in Nuptials and The Myth of Sisyphus, but The Plague subordinates it to solidarity."
+  },
+  "L05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Myth of Sisyphus and The Stranger: Sisyphus and the condemned Meursault are happy; his poor childhood in the sun."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Myth of Sisyphus: lucid revolt without resignation; he seeks intensity rather than peace of mind."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Myth of Sisyphus; Letters to a German Friend: the world has no ultimate meaning, but man does."
+  },
+  "L08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Wrong Side and the Right Side: no love of life without despair of life; he holds both together."
+  },
+  "L09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nuptials and The Myth of Sisyphus: death is the supreme outrage, to be faced without consolation."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Myth of Sisyphus values intensity of living: lover, actor, conqueror, creator, not the contemplative."
+  },
+  "L11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Myth of Sisyphus: the struggle toward the heights fills a heart; his early essays credit poverty with teaching him."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Wrong Side and the Right Side and Nuptials: poverty under the sun was a kind of wealth."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Stranger: Meursault is condemned for refusing to feign what he does not feel."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Nuptials: fidelity to the earth and the body; detachment from the world is a betrayal of life."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Plague: a world without love is a dead world; people should live and die for what they love."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Myth of Sisyphus and The Plague's ethic of doing one's job; soulless work stifles life."
+  },
+  "P01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Rebel and his journalism: anti-statist, with libertarian and syndicalist sympathies."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Rebel's defence of liberty within limits set by others' lives and freedom."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A man of the left: his Kabylie reporting and Combat editorials demand social justice."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his reporting on poverty and his insistence on siding with victims."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his socialist sympathies."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Sympathetic to syndicalism, but The Rebel rejects the Marxist single-cause explanation of evil."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "His essays on democracy as modesty; support for trade-union and popular self-government."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Rebel draws on the Greek tradition of limits yet is no conservative."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Rebel: revolution betrays rebellion and ends in terror; revolt must keep limits."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Rebel and Neither Victims nor Executioners: no reason of state or historical end excuses murder and lies."
+  },
+  "P11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Rebel's hostility to states that claim to remake man."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Neither Victims nor Executioners calls for international democracy; yet he stayed deeply attached to Algeria."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Critical of both bourgeois capitalism and Soviet planning; favoured syndicalism."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Rebel takes up master and slave, but refuses to reduce humanity to history."
+  },
+  "P15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his libertarian leanings in The Rebel."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reflections on the Guillotine: rejects retaliation as primitive vengeance; society may protect itself without it."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His Kabylie reporting exposed colonial misery, but he offered no structural theory of oppression."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Plague ends warning that the bacillus never dies; The Rebel rejects faith in progress."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Rebel is a sustained attack on Hegelian and Marxist beliefs in history's goal."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His 1945 Combat editorial on Hiroshima saw mechanical civilisation reaching its last degree of savagery."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Rebel, Rebellion and Art, and Create Dangerously: art gives form and unity that the world and reason lack."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Plague: the hero is the modest clerk Grand; history is borne by ordinary people."
+  },
+  "C06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Rebel: the twentieth century is the age of camps and state terror."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The First Man's tribute to his schoolteacher; not a developed doctrine."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Nuptials and Helen's Exile: nature and beauty have a worth that history-obsessed Europe ignores."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "An engaged journalist, yet The Rebel resists subordinating thought and art to political transformation."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Myth of Sisyphus: the point is not to be cured but to live with one's ailments."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "He denied being a philosopher because he did not trust reason enough to believe in a system."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Rebel likens absurd reasoning to methodical doubt; he then builds from the little that survives."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Myth of Sisyphus: the absurd must be maintained, not resolved; living means keeping it alive."
+  },
+  "S06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Myth of Sisyphus: beginning to think is beginning to be undermined; yet he insists on lucidity."
+  }
+ }
+}

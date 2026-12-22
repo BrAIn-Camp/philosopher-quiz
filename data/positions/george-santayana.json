@@ -1,0 +1,598 @@
+{
+ "id": "george-santayana",
+ "profile": {
+  "displayName": "George Santayana",
+  "dates": "1863–1952",
+  "blurb": "Everything that happens is the work of blind, shifting matter, and our beliefs about it rest on animal faith rather than proof. Religion, art, and ideals are the poetry of a natural creature, and the free spirit can still love them without illusion.",
+  "primaryWork": {
+   "title": "Scepticism and Animal Faith",
+   "note": "One elegant volume that takes doubt to its limit, then rebuilds belief naturally."
+  },
+  "introBook": {
+   "title": "George Santayana: A Biography",
+   "author": "John McCormick"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Realm of Matter: matter is the only substance and power; essences, truth and spirit are distinguished but have no independent material existence or force."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Scepticism and Animal Faith and Platonism and the Spiritual Life: essences are not a higher power behind nature; matter is the real ground."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Realm of Matter: existence is a contingent flux in which no form is guaranteed to last."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Realm of Matter: existing things stand in external relations; he treats mystical monism as an emotion, not a description of the world."
+  },
+  "R05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Realm of Essence: mathematical forms are eternal essences with being independent of thought, though he denies that they exist as facts."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Realm of Matter and Life of Reason: purposes arise only in living psyches; nature as a whole has no final causes."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Realm of Spirit: consciousness is a late, powerless product of material organisms; he repeatedly attacks idealism."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Life of Reason presents nature as mechanism; Realm of Matter adds that its laws and existence are ultimately contingent."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Realm of Matter: nature is groundless and contingent, and human ideas are symbols rather than a transcript of its inner order."
+  },
+  "R10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Realm of Essence: every essence has its own intrinsic character, whatever relations it falls into."
+  },
+  "R11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Scepticism and Animal Faith: substance exists and moves independently of being perceived; mind changes nothing in it."
+  },
+  "G01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Soliloquies in England, On My Friendly Critics: calls his position atheism; God is a symbol of human ideals."
+  },
+  "G02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Soliloquies in England: likens his atheism to Spinoza's, a piety toward the universe rather than toward gods made in man's image."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Interpretations of Poetry and Religion: religious doctrines are imaginative expressions, not matters of literal demonstration."
+  },
+  "G04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Reason in Religion: faith offers moral poetry, not literal truth; only animal faith in nature goes beyond reason."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Reason in Science: values are rooted in living creatures' natural preferences and need no divine source."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Reason in Religion: no personal survival; only an ideal immortality in grasping eternal things while alive."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from Reason in Religion and Realm of Spirit: spirit depends on a living body, so rebirth is only myth."
+  },
+  "G08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Reason in Religion: a nature indifferent to human good fits badly with a providential, omnipotent God."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Interpretations of Poetry and Religion and Reason in Religion: religion, understood as poetry, is a great civilizing expression of ideals."
+  },
+  "G10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Realm of Spirit values silent intuition of essence, but he holds that mystical feeling as such reveals no facts."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Scepticism and Animal Faith: knowledge of facts arises in bodily dealings with things, but intuition alone is not knowledge."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Scepticism and Animal Faith: we have inborn instincts to believe, but these are faith and habit, not knowledge."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Scepticism and Animal Faith: all belief about existence can be doubted and rests on animal faith, not certainty."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Winds of Doctrine and Realm of Truth: criticizes pragmatism for confusing truth with the usefulness of ideas."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Realm of Truth: truth is the complete, eternal description of whatever happens, independent of anyone's opinion of it."
+  },
+  "K06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Reason in Science: science is common sense refined and our best guide to nature, though its terms are symbolic."
+  },
+  "K07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Realm of Matter: science usefully tracks nature's workings, but only through human symbols that never give its inner character."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Scepticism and Animal Faith: we perceive given essences as symbols of things, though the things themselves are really there."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Winds of Doctrine attacks Bergson's intuitionism; intuition of essence yields no knowledge."
+  },
+  "K10": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Scepticism and Animal Faith, preface: common sense is judged sounder, in its rough way, than the special schools of philosophy."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His political writings discuss dominations but do not develop a thesis about power shaping what counts as knowledge."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Realms of Being: philosophical errors come mainly from mistaking essences for facts and from egotism, not from language."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Scepticism and Animal Faith: our most basic beliefs lack evidence and are nonetheless unavoidable and sane."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Realm of Spirit: spirit is immaterial in kind but is wholly generated by the bodily psyche, never a separate thing."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Realm of Spirit: consciousness is a series of intuitions with no substantial ego, though the bodily psyche gives relative continuity."
+  },
+  "M03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Realm of Spirit: will expresses the psyche's material tendencies; conscious choice has no power to alter events."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Reason in Society and Reason in Science: moral judgement expresses natural interests and does not need uncaused choice."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his tie between spirit and living psyche leaves the case of machines a guess."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Scepticism and Animal Faith: the immediate feel of experience belongs to literary psychology, not physical science."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Realm of Matter: each person's psyche is an inherited nature that sets the good to be discovered by self-knowledge."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Reason in Common Sense: reason harmonizes impulses but has no authority or force apart from them."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Realm of Matter: the psyche works in the dark, and consciousness only registers the results."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that a person is a bodily psyche whose continuity does not consist in remembered experience."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Egotism in German Philosophy: identifying the self with the absolute is the root error of idealism."
+  },
+  "H01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He rejects both Puritan depravity and romantic goodness; human nature is animal, varied and morally neutral."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Reason in Society: love, friendship and patriotism genuinely extend interest beyond the private self."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Realm of Matter: the psyche is an inherited organization with definite needs that circumstances can only develop or thwart."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Life of Reason: human reason is an outgrowth of animal life and has no supernatural rank."
+  },
+  "H05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Reason in Society: natural society forms us, but the highest companionship is with ideals and can be solitary."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Life of Reason: civilization and its arts are the flower of nature, though he dislikes modern industrial society."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Dominations and Powers: rival wills are blind and need order imposed by custom and government."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reason in Society: the sexes and family roles are treated as rooted in natural functions, with custom elaborating them."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reason in Society: defends a natural aristocracy of ability and criticizes democratic levelling."
+  },
+  "H10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Reason in Common Sense, chapter on flux and constancy in human nature: a common structure persists but varies and shifts."
+  },
+  "E01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Winds of Doctrine, on Russell and Moore: good is relative to the nature of living beings, never an absolute property."
+  },
+  "E02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Realm of Truth and Winds of Doctrine: moralities express different natures, and no neutral standard ranks them."
+  },
+  "E03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Reason in Science: rational ethics harmonizes interests by weighing consequences, but he rejects a single impersonal sum of good."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Reason in Society and his naturalistic ethics: no rule is absolute apart from the interests it serves."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Reason in Science: rational ethics on the Greek model, a harmonious character, not precepts."
+  },
+  "E06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Reason in Science: values arise from irrational preference and impulse; reason only orders them."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Reason in Society: moral attachment grows from natural and local ties, and vague universal benevolence is thin."
+  },
+  "E08": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from his relativism about goods: each animal's good is final for it, and from a neutral standpoint none outranks another."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Egotism in German Philosophy: rejects Nietzsche's glorification of the exceptional will as immature."
+  },
+  "E10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Life of Reason and Realm of Spirit: one's good is set by one's own nature, but charity and devotion to ideals are prized."
+  },
+  "E11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Reason in Religion: charity is an important corrective insight, but morality rests on self-knowledge and rational harmony."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Dominations and Powers and Soliloquies in England treat war as a permanent natural fact."
+  },
+  "E13": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred: Reason in Science admires Socratic self-knowledge, but he holds that conduct springs from the psyche's impulses rather than from knowledge."
+  },
+  "E14": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Realm of Truth, on moral truth, and Dominations and Powers: goods are plural, relative to different natures, with no absolute ranking."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reason in Common Sense: values rest on satisfaction, but the good is a harmony of interests, not pleasure alone."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Life of Reason ranks ideal goods such as art and contemplation highest, but only relative to a given nature."
+  },
+  "L03": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Realms of Being: will and worldly distraction make spirit suffer, and he admires Indian insight here, though impulse is also the source of good."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Reason in Common Sense: calls happiness the only sanction of life."
+  },
+  "L05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Realm of Spirit: spirit can be free amid misfortune, but Life of Reason insists that happiness needs natural conditions."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Realm of Spirit and Persons and Places: serenity comes from understanding and accepting nature's necessities."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Life of Reason: the world has no purpose in itself, but values come from our given nature, not sheer invention."
+  },
+  "L08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Soliloquies in England: life is a predicament and yet its interval is to be enjoyed."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Soliloquies in England and Reason in Religion: death is natural, and acceptance of it frees life for enjoyment."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Realm of Spirit: disinterested contemplation is spirit's fulfilment, though he grants that other natures have other goods."
+  },
+  "L11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Egotism in German Philosophy: distrusts the romantic cult of strenuous struggle."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Persons and Places and Soliloquies: praises few possessions and detachment, and lived that way."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Realm of Spirit and Life of Reason: sincerity to one's own nature is the basis of integrity."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Platonism and the Spiritual Life: detachment is spirit's liberation, but it is one vocation, not binding on everyone."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reason in Society: love is most valuable when it points beyond the particular person to an ideal."
+  },
+  "L16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Character and Opinion in the United States: distances himself from the American worship of work and activity."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Dominations and Powers: government is needed to impose order on conflicting wills and material circumstances."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Soliloquies in England, The Irony of Liberalism: liberal liberty is hollow without a positive ideal of the good."
+  },
+  "P03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Reason in Society: defends inequality as natural and fruitful when it supports excellence."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reason in Society: an aristocratic order is justified only if its benefits radiate down to those beneath."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Reason in Society: property and wealth can burden life but belong to civilization's natural basis."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reason in Society and Dominations and Powers: sceptical of popular rule and in favour of competent government."
+  },
+  "P08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Winds of Doctrine and Soliloquies: respects tradition as the soil of civilization, though he holds no tradition literally true."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Dominations and Powers: treats revolutionary militancy as a destructive passion that rarely achieves its ends."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Dominations and Powers: views politics as a realm of force judged by the order it secures."
+  },
+  "P11": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Dominations and Powers: rational government should manage material conditions and leave people free to pursue their own diverse goods."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Reason in Society: feet should be planted in one's country while the eyes survey the world."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Dominations and Powers: criticizes commercial liberalism and would let experts order the economic sphere."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Dominations and Powers: history is shaped by many material forces and passions, not mainly class oppression."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Dominations and Powers: authority is justified by fitness to circumstances and human needs rather than by consent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Reason in Society: he regards social inequality as largely natural and does not treat it as hidden oppression."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Life of Reason and Winds of Doctrine: progress is relative to an ideal, local and easily lost."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Egotism in German Philosophy and Realm of Matter: rejects Hegelian providence in history; nature has no overall goal."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Character and Opinion in the United States and Soliloquies: modern mechanical life is hurried and spiritually thin."
+  },
+  "C04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Interpretations of Poetry and Religion: art expresses ideals and enriches life but does not reveal literal fact."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled view."
+  },
+  "C06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Soliloquies in England, on the irony of liberalism, and Character and Opinion: modern liberty brings conformity."
+  },
+  "C07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Dominations and Powers and Character and Opinion: doubts that schooling can remake natures or society."
+  },
+  "C08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Life of Reason: value exists only for living creatures with interests, although nature deserves piety."
+  },
+  "S01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Realm of Spirit: philosophy seeks understanding and contemplation, and he distrusts reforming zeal."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Realm of Spirit: philosophy is a discipline that frees spirit from distraction and illusion."
+  },
+  "S03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Scepticism and Animal Faith, preface: offers a system but disowns any claim that it is the system of the universe."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Scepticism and Animal Faith: pushed to its end, doubt proves nothing; we must return to animal faith."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Dominations and Powers and Realm of Truth: conflicts among incompatible goods are permanent facts to accept."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Life of Reason and Realm of Spirit: reflection is the flower of life, although excess scepticism is idle."
+  }
+ }
+}

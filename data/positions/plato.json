@@ -1,0 +1,598 @@
+{
+ "id": "plato",
+ "profile": {
+  "displayName": "Plato",
+  "dates": "c. 428–348 BCE",
+  "blurb": "The world of the senses is a shifting shadow of eternal, perfect Forms that only disciplined reason can know. A good life and a just city come from letting that knowledge of the Good rule over appetite and opinion.",
+  "primaryWork": {
+   "title": "Republic",
+   "note": "His fullest picture of soul, city, knowledge and reality, in one lively conversation."
+  },
+  "introBook": {
+   "title": "Plato: A Very Short Introduction",
+   "author": "Julia Annas"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Phaedo, Republic, Sophist: Forms and soul are immaterial and more real than bodies; materialist 'giants' are refuted."
+  },
+  "R02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Republic's cave and divided line: sensible things are images of the Forms, which alone fully are."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cratylus, Theaetetus, Timaeus: the sensible world is in flux, but the basic reality is the unchanging Forms."
+  },
+  "R04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Sophist rejects Parmenidean monism; there are many distinct Forms, though the Good unifies them."
+  },
+  "R05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Republic VI-VII, Phaedo, Meno: mathematical objects are eternal intelligibles discovered, not made, by thought."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Timaeus: the Demiurge orders everything for the best; Phaedo demands explanation by the good. Necessity limits this."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Laws X and Timaeus: soul is prior to body and moves the cosmos; yet Forms are not thoughts (Parmenides)."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Myth of Er: the chooser is responsible, god blameless; Timaeus admits necessity but not universal determinism."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Republic and Timaeus: the cosmos is ordered by intelligence and the Good; dialectic can know it."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Phaedo, Republic: each Form is 'itself by itself', with a fixed essence independent of relations."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Theaetetus against Protagoras; Forms exist whether or not anyone knows them. Soul is nonetheless cosmically basic."
+  },
+  "G01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Laws X argues the gods exist and care; Timaeus's Demiurge; the Good as supreme principle in Republic."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Timaeus calls the cosmos a visible god, but the Demiurge and Forms stand beyond it."
+  },
+  "G03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Laws X: argument from self-moving soul as first cause of motion proves the gods exist."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Republic's divided line ranks belief (pistis) below reasoning and understanding; truth is reached by dialectic."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Euthyphro: the pious is loved by gods because it is pious; goodness rests on Forms, not divine will."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Phaedo, Republic X, Phaedrus: arguments for the immortality of the soul."
+  },
+  "G07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Reincarnation with moral consequences in Phaedo, Republic's Myth of Er, Phaedrus, Timaeus; told partly as myth."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Republic II: god is good and causes only good; Laws X: gods care for us. Evil comes from elsewhere."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Laws makes religion the city's foundation and punishes impiety; he criticises only the poets' false tales."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Seventh Letter and Symposium: final vision is sudden and not statable like other learning, but reached through long dialectic."
+  },
+  "K01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Phaedo, Republic, Theaetetus: perception yields only opinion; knowledge is of Forms grasped by intellect."
+  },
+  "K02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Meno and Phaedo: learning is recollection of what the soul knew before birth."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Republic V-VII: knowledge of Forms is infallible; only opinion about sensibles is uncertain (Timaeus's 'likely account')."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Theaetetus rejects Protagorean measure; Sophist: true statement says of what is that it is."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Theaetetus refutes Protagoras's relativism; Forms are the same for every knower."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Republic VII: dialectic, not observation, gives knowledge; empirical astronomy and harmonics are only preparatory."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Timaeus: accounts of the physical world can only be 'likely'; mathematics, though, leads toward real being."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Republic: senses mislead, but intellect can grasp the Forms as they are in themselves."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Republic: reasoning and dialectic lead to truth; feeling belongs to the lower soul. Phaedrus's divine madness tempers this."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Republic's cave: common opinion is shadows; the philosopher's truth seems absurd to the many."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Republic VI's 'great beast': sophists call the crowd's opinions wisdom; genuine knowledge is independent of power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cratylus: we must study the things themselves, not names; philosophical questions concern real beings."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Socratic demand for an account (logos); yet Meno and Republic accept well-instilled true opinion for most citizens."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Phaedo: the soul is distinct from the body and can exist without it."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Phaedo: the soul is simple, unchanging in kind, and immortal; it is the true self (Alcibiades I, Laws XII)."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Myth of Er: souls choose their lives and bear the blame; but 'no one does wrong willingly' complicates it."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Laws IX: wrongdoing is involuntary yet still punished as cure; Timaeus traces vice to body and upbringing."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Phaedo's rejection of soul as a harmony of bodily parts; thought belongs to immaterial soul."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Phaedo's critique of Anaxagoras: physical causes cannot explain mind and its reasons."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Republic: natures differ from birth and fit people for different roles; Myth of Er gives choice some weight."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Republic IV: justice in the soul is reason ruling spirit and appetite; Phaedrus's charioteer."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Republic IX: lawless desires hidden in everyone surface in dreams; recollection implies latent knowledge."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Myth of Er: souls drink from Lethe and forget, yet remain the same souls; recollection presupposes this."
+  },
+  "M11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Phaedo: the soul is akin to the Forms and the divine, but not identical with them."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Everyone desires the good (Meno, Gorgias), yet Republic IX finds lawless appetites in all and most souls ruled by appetite."
+  },
+  "H02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Everyone wants their own good (Meno, Symposium), but the Republic rejects Glaucon's claim that people are just only for selfish advantage."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Meno's recollection and Republic's innate differences of nature both deny a blank slate."
+  },
+  "H04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Reason is the divine part of human soul; Timaeus ranks animals as lower incarnations, though souls transmigrate."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Republic II: no one is self-sufficient; VI: even the philosophic nature needs the right city to flourish."
+  },
+  "H06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Republic II calls the simple city 'healthy' and the luxurious one 'feverish', yet only elaborate education perfects people."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Republic's account of appetite in the many; Laws: without laws humans would live like savage beasts."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Republic V: women share guardians' education and tasks; differences in role are custom, though women are 'weaker' overall."
+  },
+  "H09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Republic: natural differences fit a few to rule; the myth of the metals."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the tripartite soul as permanent structure; Republic VIII regimes change characters, not the underlying nature."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Republic: the Form of the Good and of Justice exist independently of opinion or convention."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Republic I, Gorgias, Theaetetus: justice is not convention; cities' laws can be better or worse."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Republic II: justice is good in itself and for its results; rulers aim at the whole city's good, not outcome-maximising."
+  },
+  "E04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Republic: rulers may use the 'noble lie' and medicinal falsehoods; lying to a mad friend is right."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Republic IV: justice is the inner order of the soul; virtue is a condition of character."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Republic, Protagoras: virtue rests on knowledge and reason's rule; pity and emotion belong to the lower soul."
+  },
+  "E07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Republic V: Greeks are natural kin and barbarians natural enemies; duties centre on one's city."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from rational soul's superiority; animals rank lower in Timaeus, though they share transmigrating souls."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Gorgias and Republic I refute Callicles and Thrasymachus, who hold exactly this."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Republic: justice benefits its possessor, yet philosophers must return to the cave and guardians serve the whole."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Republic: justice and wisdom are central; Book X faults tragedy for feeding pity."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Republic and Laws train citizens for war; Crito forbids injustice, not all force."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Protagoras, Meno, and still Timaeus and Laws: no one does wrong willingly; Republic IV adds conflict within the soul."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Republic: all goods are unified and ranked under the Form of the Good; virtues form a unity."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Gorgias, Republic VI, Philebus: pleasure is not the good."
+  },
+  "L02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Republic IX: the philosopher's pleasures are truest; Philebus ranks pure pleasures of knowledge above bodily ones."
+  },
+  "L03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Phaedo blames bodily desires for wars and misery, but Symposium makes desire (eros) the path to the Good."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Symposium, Euthydemus: everyone wishes to be happy; eudaimonia, rightly understood as virtue, is the end."
+  },
+  "L05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Apology: no harm can come to a good man; Republic: the just man is happier even when tortured."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Republic X: the decent person bears misfortune calmly and follows reason; not a central theme."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Timaeus, Republic: the cosmos and human life are ordered toward the Good, which we discover, not create."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Republic II: good things are far fewer for us than bad; Phaedo treats embodied life as confinement."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Apology and Phaedo: death is not an evil; philosophy is practice for dying."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Republic, Phaedo, Symposium: contemplation of the Forms is the best human life."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Republic: guardians are tested by toil and pain; the ascent from the cave is hard."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Republic: guardians own nothing and unnecessary appetites are curbed; simplicity serves philosophy rather than being the goal."
+  },
+  "L13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Apology's Socrates defies the city for truth, yet Republic and Laws demand conformity to role; truth, not authenticity, counts."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Phaedo: philosophy purifies the soul from the body; Theaetetus: flee this world by becoming like god."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Symposium: love of one person is the lowest rung, to be left for Beauty itself; guardians lack families."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Republic: justice is each doing the work suited to their nature; manual trades rank low."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Republic and Laws: cities need firm rule by the wise or by law to restrain appetite and faction."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Republic's censorship and Laws' regulation of private life aim at virtue, far beyond preventing harm."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Republic IV: wealth and poverty both corrupt and split the city; Laws caps wealth at four times the lot."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Republic IV: the aim is the happiness of the whole city, not of any one class."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Republic denies guardians private property; Laws limits holdings and subordinates property to the city."
+  },
+  "P06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Republic V: 'mine' and 'not mine' divide the city; Laws calls common ownership best. Applied mainly to guardians."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Republic VI and VIII: ship of state; democracy is rule by the ignorant; philosophers should rule."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Republic overturns Homeric tradition by reason, yet Laws forbids innovation and reveres ancient law."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Crito: persuade or obey; Seventh Letter (authenticity disputed) rejects violent revolution; Statesman lets true rulers purge."
+  },
+  "P10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Republic: rulers may lie for the city's good; Statesman lets the knowledgeable ruler exile or kill."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Republic and Laws: the purpose of the city and its laws is the virtue of citizens."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Republic and Laws are bounded by the polis; Republic V treats Greeks and barbarians differently."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Republic's planned city and Laws' strict limits on trade, money, and interest."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Republic VIII notes rich-poor conflict, but Thrasymachus's power view is rejected; regimes follow kinds of soul."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Statesman: true rule rests on knowledge, with or without consent; Republic wants agreement, but it does not confer authority."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Laws and Gorgias: punishment looks to the future, to cure the offender and deter, not to avenge the past."
+  },
+  "P17": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of natural hierarchy and acceptance of slavery as just order, not hidden oppression."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Republic VIII, Statesman myth, Laws III: regimes decay and history runs in cycles of decline and catastrophe."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Statesman and Timaeus-Critias: recurring cycles and catastrophes, no historical goal."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Phaedrus's myth of Theuth: writing weakens memory and gives only the appearance of wisdom."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Republic X: art imitates appearances, far from truth; beauty (Symposium) leads to what reason grasps."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Republic's claim that only philosopher-rulers can save cities, and Laws' reliance on lawgivers."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The claim is about modern society; his view of democratic freedom as licence does not settle it."
+  },
+  "C07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Republic: if education is sound, all else follows; Laws likewise makes education the chief office."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Timaeus: the cosmos is a living, beautiful, divine whole made as good as possible."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Republic: contemplation is the philosopher's goal; ruling is a duty accepted reluctantly."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Apology and Gorgias: philosophy cares for and heals the soul, but chiefly it seeks knowledge of reality."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Republic VII: the dialectician sees all things together, derived from the Good; yet he wrote dialogues, no treatise."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Apology: the unexamined life; but Republic VII keeps dialectic from the young and raises citizens on true opinion."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Republic IV states non-contradiction; contradiction signals error to be resolved by dialectic, despite aporetic endings."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Apology: the unexamined life is not worth living; Republic: philosophy is the best life."
+  }
+ }
+}

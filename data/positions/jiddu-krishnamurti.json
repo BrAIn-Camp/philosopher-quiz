@@ -1,0 +1,598 @@
+{
+ "id": "jiddu-krishnamurti",
+ "profile": {
+  "displayName": "Jiddu Krishnamurti",
+  "dates": "1895–1986",
+  "blurb": "Truth is a pathless land: no guru, religion, tradition, or method can lead you to it. Freedom comes only from watching your own mind without judgment, seeing how thought and conditioning create fear, division, and sorrow.",
+  "primaryWork": {
+   "title": "Freedom from the Known",
+   "note": "A short, direct statement of his teaching on fear, authority and self-knowledge."
+  },
+  "introBook": {
+   "title": "Krishnamurti: The Years of Awakening",
+   "author": "Mary Lutyens"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Calls thought a material process, yet speaks of an immeasurable, sacred dimension that thought cannot touch."
+  },
+  "R02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Rejects speculation about a reality behind things; asks only that we see \"what is\" without thought's distortion."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Life is constant movement; the mind's craving for psychological permanence is the source of illusion."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "\"The observer is the observed\" and \"you are the world\": division is manufactured by thought."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He spoke of order in nature but gave no doctrine of natural purposes; any score would be a guess."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "In The Ending of Time, with David Bohm, he speaks of a universal mind and a ground beyond matter."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Thought is mechanically conditioned by the past, but insight can break the chain completely."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Speaks of an order in the universe, but holds thought and reason cannot grasp it; only a silent mind."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "\"To be is to be related\": nothing lives in isolation; said of life rather than as metaphysics."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Truth and Actuality distinguishes nature, which thought did not make, from the reality thought constructs."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God as believed in is an invention of thought born of fear; though he affirms something sacred."
+  },
+  "G02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The sacred is neither a being beyond nor simply nature; it is what thought has not touched."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Thought and reasoning are limited and cannot reach the immeasurable."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Freedom from the Known and throughout: belief and faith block inquiry and perception."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Virtue flowers from self-understanding, not from any authority, sanction or reward."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The \"me\" is a bundle of memory; he refused belief in a surviving soul."
+  },
+  "G07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Treated reincarnation as a comforting belief that postpones change; what matters is now."
+  },
+  "G08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his remarks that the God people invoke is their own projection amid human misery."
+  },
+  "G09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Organised religions divide humanity and breed conflict, though a truly religious mind is essential."
+  },
+  "G10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "\"The word is not the thing\": truth comes only to a silent mind and cannot be described."
+  },
+  "K01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Direct observation is everything, but accumulated experience is conditioning that prevents seeing."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Speaks of inherited conditioning, not innate knowledge; no clear position."
+  },
+  "K03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Knowledge is always limited and the search for certainty is fear, yet direct perception of fact is not in doubt."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: truth has nothing to do with usefulness or results."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Truth is not personal, cultural or sectarian; it is not yours or mine."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Scientific knowledge is valid technically but cannot touch the psychological or the sacred."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Granted science real knowledge within its domain of measurable fact."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Thought and images distort all we see, yet seeing \"what is\" without the observer is possible."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Neither: he distrusted sentiment and \"intuition\" as much as thought; insight is something else."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He appealed to plain observation yet distrusted all accepted opinion; no clear stance on common sense as a guide."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of society, tradition and authority conditioning what minds accept."
+  },
+  "K12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Problems come from mistaking word for thing, but the deeper cause is thought itself."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rejects all belief; a mind that believes cannot inquire."
+  },
+  "M01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Bohm dialogues (The Future of Humanity): mind is distinct from the conditioned material brain, though thought itself is material."
+  },
+  "M02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The self is put together by thought and memory; there is no permanent entity behind it."
+  },
+  "M03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Choice is a sign of confusion; freedom is choiceless awareness, not the will choosing among options."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his insistence that each person is wholly responsible for the world's disorder, though conditioned."
+  },
+  "M05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Late talks: computers can do what mechanical thought does, but intelligence and insight are not thought."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: knowledge and measurement cannot capture direct awareness."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Choices themselves are conditioned; he rejects self-making and \"becoming\" altogether."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Control divides the mind into controller and controlled and breeds conflict."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Acknowledges deep hidden layers of conditioning, though he called the conscious–unconscious split artificial."
+  },
+  "M10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Talks: the 'me' is nothing but accumulated memory; when the known ends, the self ends."
+  },
+  "M11": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Dismissed Atman and Brahman as thought's inventions, despite saying \"you are the world\"."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Sees humanity as violent and conditioned, yet capable of goodness when the self ends."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The conditioned mind is self-centred in almost all it does, though that can end."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "We are the product of conditioning by culture and upbringing, plus the inherited past of the race."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: humans grew from the animal and are more destructive; no special elevation."
+  },
+  "H05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Life is relationship and \"you are the world\", yet one must stand completely alone inwardly."
+  },
+  "H06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Society corrupts the mind, but he had no nostalgia for a simpler past."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fear, discipline and punishment produce conformity, not goodness."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "H09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "No leaders, gurus or followers; following anyone is destructive."
+  },
+  "H10": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "His talks say people have barely changed inwardly over millennia, but reject the idea that they cannot: radical transformation is possible now."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Goodness is not opinion or convention, but it cannot be stated as fixed moral rules."
+  },
+  "E02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "All social moralities are equally conditioned, but real goodness lies beyond them, not in relativism."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Means and end are one; calculating results is the action of thought."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a rule."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Virtue is not rule-following, but neither is it cultivated; it flowers from awareness."
+  },
+  "E06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Talks on love: love is neither thought nor sentiment and emotion; goodness comes from neither reasoning nor feeling."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: love is not exclusive, and attachment to family is an extension of self."
+  },
+  "E08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Lifelong vegetarian who condemned killing animals; never stated strict equality."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Social morality is conformity, but his target is conditioning, not the fate of exceptional people."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Self-centred activity is the root of disorder, though he also saw self-sacrifice as disguised ego."
+  },
+  "E11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Compassion with intelligence is the ground of right action."
+  },
+  "E12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rejected all violence and refused to justify it, while dismissing \"non-violence\" as an ideal."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "To see truly is to act; disorder comes from lack of self-knowledge."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Freedom from the Known: the pursuit of pleasure breeds pain and fear."
+  },
+  "L02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: all pursuit of pleasure, refined or crude, is the same movement of thought."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Not desire itself but thought giving it continuity; suppression is no answer."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Seeking happiness is escape; joy comes uninvited."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: freedom and goodness are inward and do not depend on circumstance."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Not acceptance but seeing \"what is\" without resistance; his secret was not minding what happens."
+  },
+  "L07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Life has no purpose beyond living, but meanings invented by thought are illusion."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Dwells on sorrow and conflict as the human condition, while holding that sorrow can end."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fear of death is clinging to the known; one should die each day to everything."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Thought and knowledge are limited; an intellectual life is fragmentary."
+  },
+  "L11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Effort, ambition and becoming are the essence of conflict."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Praised inward simplicity, but dismissed outward austerity as display."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Be a light to yourself; be an outsider to society's conditioning."
+  },
+  "L14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Attachment breeds fear and corruption, but cultivated detachment and renouncing the world are escapes."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Love is not attachment to particular people; possessive love is not love."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Education and the Significance of Life: find what you love to do, not a mere career."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: outward authority cannot create order; order comes from inner understanding."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Offered no political programme."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Offered no political programme."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the root is possessiveness and the self, not an institution."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Tradition is the dead weight of the past and the essence of conditioning."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Violent revolution merely rearranges the pattern; only inward revolution changes society."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that wrong means can never produce a right end."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: goodness cannot be imposed or organised by any authority."
+  },
+  "P12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Nationalism is glorified tribalism and a cause of war; he refused any national identity."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a theory of history."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: rejects all psychological authority, while accepting functional authority such as law."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on unnoticed conditioning and division by class, race and nation."
+  },
+  "C01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Denied psychological evolution: humans remain as violent and frightened as millennia ago."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Psychological time and progress toward a goal are illusions of thought."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Late talks: technical progress without inner change is dangerous, and the mind is becoming mechanical."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Beauty is central, but it appears when the self is absent, not chiefly through art."
+  },
+  "C05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Rejected saviours and leaders; each person must change."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "People remain conditioned and frightened; choice among options is not freedom."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Education and the Significance of Life: right education is crucial; he founded schools."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Krishnamurti's Notebook and talks: a non-exploitative relationship with nature is essential."
+  },
+  "S01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Talks: speculation and theory are worthless; what matters is a radical transformation of the mind and so of society."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Aimed at ending psychological suffering, yet rejected method, therapy and \"philosophy\"."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejected every system and method; \"truth is a pathless land\"."
+  },
+  "S04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Doubt everything, including the speaker; find out for yourself without authority."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Contradiction is inner conflict and ends when understood."
+  },
+  "S06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Psychological thought is the root of fear and sorrow, though practical thought has its place."
+  }
+ }
+}

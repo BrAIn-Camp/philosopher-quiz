@@ -1,0 +1,598 @@
+{
+ "id": "ibn-tufayl",
+ "profile": {
+  "displayName": "Ibn Ṭufayl",
+  "dates": "c. 1105–1185",
+  "blurb": "A human mind growing up alone on an island can reason from nature to God and reach direct vision of the divine. Philosophy and revealed religion teach one truth, but only a few can bear it unveiled.",
+  "primaryWork": {
+   "title": "Ḥayy ibn Yaqẓān",
+   "note": "His only surviving philosophical work: a short, readable philosophical tale."
+  },
+  "introBook": {
+   "title": "Ibn Tufayl: Living the Life of Reason",
+   "author": "Taneli Kukkonen"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Hayy ibn Yaqzan: Hayy discovers that his own essence and the Necessary Being are non-bodily."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: the sensible world is like a shadow of the divine world, as reflections of the sun in mirrors."
+  },
+  "R03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Hayy ibn Yaqzan: generation and decay mark the sublunary world only; the Necessary Being and true essences do not change."
+  },
+  "R04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Hayy sees all bodies and living things as one, and multiplicity as belonging to bodies; but he corrects the thought of identity with God."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: Hayy infers a wise Maker from the purposeful design of animals' organs."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the tale: bodies exist only through forms flowing from a non-bodily Necessary Being, like shadows of its light."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Hayy's conclusion that all actions really belong to the one Agent, within an emanationist scheme."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The whole of Hayy ibn Yaqzan: unaided reason discovers the order of nature and its divine source."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Hayy ibn Yaqzan: each kind of body has a form that makes it what it is."
+  },
+  "R11": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from Hayy ibn Yaqzan: Hayy discovers a natural order he did not make; it depends on God, not on human perceivers."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Hayy ibn Yaqzan: Hayy reasons to a necessary, perfect, non-bodily cause of the world."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: the Necessary Being is beyond body and the heavens, though the world is like its shadow."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Hayy ibn Yaqzan: Hayy proves God's existence alone, whether the world is eternal or created."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: revealed religion holds nothing Hayy had not found; yet direct vision surpasses discursive reason."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Hayy deriving all his duties from imitating the Necessary Being and the heavenly bodies."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: the incorporeal essence that knows God survives the body, in bliss or in torment."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the tale's single afterlife of bliss or torment fixed by what the soul attained; no rebirth."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Hayy's finding only perfection, bounty and wisdom in creation."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan ends by affirming that religion is true in symbols and necessary for most people."
+  },
+  "G10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Introduction and vision passages of Hayy ibn Yaqzan: the highest state is tasted, not told."
+  },
+  "K01": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: observation and dissection start the climb, but reason and mystical vision reach God, whom the senses cannot."
+  },
+  "K02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Hayy begins knowing nothing and acquires all knowledge himself."
+  },
+  "K03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Hayy attains certainty through demonstration and then direct vision."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the tale: truth is what Hayy finds reality to be, not what proves useful."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: Hayy's solitary findings match Absal's revealed religion; truth is one."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Introduction to Hayy ibn Yaqzan: mystical vision ranks above the knowledge of the theorists."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Hayy's step-by-step natural inquiry reveals the true structure of the world."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Hayy comes to see things as they are, first by reason and then by vision."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Introduction to Hayy ibn Yaqzan: direct taste is clearer than reasoning, like sight given to a blind man."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Hayy ibn Yaqzan: ordinary people grasp only outward images and miss the truth."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he says language fails before the highest truths, but does not call philosophical problems verbal confusions."
+  },
+  "K13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Hayy accepts only what he verifies, yet concludes that ordinary people should hold to inherited faith."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: after dissecting the doe, Hayy concludes his true self is an incorporeal essence, not the body."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: the essence that knows God is permanent and incorruptible."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his claim that the knowing essence and its highest states are beyond description."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the tale: Hayy's excellent inborn disposition drives his ascent, though he chooses his discipline."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: Hayy limits bodily needs to the minimum so that his intellect can rule."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from identifying the self with a non-bodily essence, not with bodily faculties."
+  },
+  "M11": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: Hayy's thought that his essence is God's is called an error, yet the two are not simply distinct."
+  },
+  "H01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Hayy is good by nature, but the tale's ending describes most people as like unreasoning animals."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the tale: the masses chase wealth and pleasure, but Hayy and Absal do not."
+  },
+  "H03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Hayy starts without knowledge, yet reaches perfection with no upbringing at all, by native disposition."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: Hayy alone among animals resembles the heavenly bodies and can know the Necessary Being."
+  },
+  "H05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The whole tale: a solitary human reaches full perfection without society and returns to solitude."
+  },
+  "H06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Hayy's simple natural life is shown as superior to the acquisitive society of the neighbouring island."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan's ending: most people need the law's outward rules and would be worse without them."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the tale's sharp division between the few capable of truth and the many who must follow the law."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Hayy's failure to change the islanders, whose nature he judges fixed."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Hayy discovers his duties by reason alone, independent of any society's belief."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Hayy reaching, alone, the same true ethics that revelation teaches."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; Hayy's ethics is framed as imitation of higher beings, not as weighing outcomes."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; Hayy withholds deeper truths from the masses, but lying is not discussed."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Hayy's ethic of becoming like the divine and his puzzlement at the law's concern with rules about property."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Hayy reasoning his way to his duties from his likeness to the heavenly bodies."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Hayy tends plants and animals and eats the least harmful diet, but ranks humans higher and uses animals when needed."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the tale: conventional religion is too narrow for Hayy, but it exists to help the many."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Hayy's active beneficence to all creatures alongside his pursuit of his own perfection."
+  },
+  "E11": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Hayy ibn Yaqzan: caring for plants and animals is a real duty, but it ranks below contemplating the Necessary Being."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the ending: the islanders hear the truth and recoil; passion and weak capacity, not mere ignorance, hold them."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the tale's single ranking of ends with vision of God at the top."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: the goal is vision of the Necessary Being; bodily pleasure is a hindrance."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: the bliss of contemplation infinitely exceeds bodily pleasures."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the tale: bodily desires distract from vision and bring torment of deprivation after death."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hayy seeks lasting happiness, found in unbroken vision of the Necessary Being."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Hayy's bliss depending on vision alone, with almost no bodily goods."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: human purpose is given, namely to know the Necessary Being."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Hayy ibn Yaqzan: for one who has attained vision death continues bliss; for those who turned away it brings torment."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Hayy ibn Yaqzan: contemplation culminating in vision is the highest life."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Hayy's hard-won progress, spurred by weakness and need and by strenuous exercises."
+  },
+  "L12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: Hayy takes only the bare minimum and wonders that the law permits amassing wealth."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Absal and Hayy leave society for solitude, yet Hayy tells the many to conform."
+  },
+  "L14": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan: Hayy withdraws from sensible things to attain vision."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Hayy ibn Yaqzan: solitude with God is preferred to human ties."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in Hayy ibn Yaqzan."
+  },
+  "P01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the ending: the many need law and rule to restrain them."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Hayy's view that no one should keep more than he needs."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; Hayy finds property itself pointless but the tale gives no view on taxation."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Hayy's seeing property and gain as the islanders' chief distraction, though passion and ignorance are the root."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Hayy ibn Yaqzan's ending: most people are incapable of truth and must be guided by law."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The many should keep their ancestors' tradition, yet Hayy's solitary insight exceeds it."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Hayy ibn Yaqzan's ending: Hayy does not try to remake society; he apologises and withdraws."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the ending: religious law restrains the many, though it cannot perfect them."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in Hayy ibn Yaqzan."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "C07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan's ending: Hayy's attempt to teach the islanders fails and he gives up."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Hayy ibn Yaqzan: Hayy protects plants and animals as God's works, clearing what hinders them."
+  },
+  "S01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Hayy ibn Yaqzan's ending: Hayy abandons reform and returns to contemplation."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the tale: inquiry aims at truth and vision, not at relief of distress."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Hayy's building one ordered account from the elements up to the Necessary Being."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Hayy proves everything for himself with no teacher, though the many are told to keep their faith."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: truth is one, though the vision is said to lie beyond 'one' and 'many'."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Hayy ibn Yaqzan: the life of thought and vision is best, at least for those capable of it."
+  }
+ }
+}

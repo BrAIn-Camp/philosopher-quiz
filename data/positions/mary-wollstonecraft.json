@@ -1,0 +1,598 @@
+{
+ "id": "mary-wollstonecraft",
+ "profile": {
+  "displayName": "Mary Wollstonecraft",
+  "dates": "1759–1797",
+  "blurb": "Reason is God's gift to every human being, women as much as men, and virtue means using it independently. Most supposed differences of sex and rank are products of bad education and unjust institutions, which can be reformed.",
+  "primaryWork": {
+   "title": "A Vindication of the Rights of Woman",
+   "note": "Her central argument, direct and passionate, still readable without background."
+  },
+  "introBook": {
+   "title": "Wollstonecraft: Philosophy, Passion, and Politics",
+   "author": "Sylvana Tomaselli"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Vindication of the Rights of Woman: an immortal, rational soul and a Creator are assumed throughout."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She treats this life as preparation for a future state, but offers no metaphysics of appearance and reality."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; her writings do not take up the metaphysics of change."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her works implies a monist or anti-monist metaphysics."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the status of mathematical objects."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Rights of Woman, chapter one: a wise Creator designed all for good and made humans to perfect their reason."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed idealism versus materialism as a metaphysical thesis."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her stress on free moral agency and self-earned virtue, in the tradition of Richard Price."
+  },
+  "R09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Rights of Woman: reason is an emanation of divinity, the tie connecting creature with Creator."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart to this metaphysical claim in her work."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed questions of realism about the external world."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Rights of Woman and Rights of Men: a wise and good Supreme Being grounds her whole argument."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "She worships a personal Creator distinct from nature, though the Scandinavian Letters find the sublime in nature."
+  },
+  "G03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her rational religion: belief in God rests on reason and reflection on his attributes, not authority."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: religion must be founded on reason; she rejects blind faith and submission to authority."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Rights of Woman: the only solid foundation for morality is the character of the Supreme Being, known by reason, not arbitrary will."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Rights of Woman: women have immortal souls destined for perfection; this premise drives the argument for equal education."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her Christian belief in a single earthly life followed by a future state."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman, against Rousseau: God permitted evil as the means of our improvement; all will be right."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "She attacks priestcraft and established clergy but treats rational religion as the support of virtue."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her insistence that truth is reached by exercising reason and can be argued publicly."
+  },
+  "K01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Rights of Woman and Thoughts on the Education of Daughters: Lockean view that understanding grows from experience and association of ideas."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Rights of Woman: follows Locke in denying innate principles; reason is a capacity that must be exercised."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her confidence that reason can establish firm moral and religious principles."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her attacks on arguments from expediency; truth and right rest on immutable principles."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: truth must be common to all; one standard of reason and virtue for both sexes."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that moral reason and rational religion also yield knowledge."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from her Enlightenment confidence in the advance of knowledge, in An Historical and Moral View of the French Revolution."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no engagement with this Kantian question."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman attacks the cult of sensibility; feeling must be governed by reason, though late works prize imagination."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Rights of Men against Burke: inherited prejudices and received opinion must answer to reason."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: accepted ideas of woman's nature are prejudices kept up by those who hold power."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the question postdates her."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: beliefs taken on trust or authority are prejudices; one should rest only on reason."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: the soul is immortal and has no sex, distinct from the body."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Her doctrine of an immortal, improvable soul presupposes a lasting self."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: human beings are free moral agents who must earn virtue by their own exertions."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed compatibilism; she stresses both free agency and the shaping force of circumstances."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the question postdates her."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the question postdates her."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Rights of Woman: virtue must be one's own achievement through reason, though rational nature is God-given."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Rights of Woman: reason must govern the passions, which exist to be struggled with and so unfold reason."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed unconscious motivation as such."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity and memory."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her theism: reason links the soul to God, but creature and Creator remain distinct."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: humans are made capable of virtue and perfectible; vice comes largely from bad institutions, not Rousseau's natural innocence."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "She treats benevolence and love of humanity as real motives and condemns selfishness as a corruption."
+  },
+  "H03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: character is formed by education, circumstances, and the manners of society, though reason is native."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Rights of Woman, chapter one: man's pre-eminence over brute creation consists in reason."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "She prizes independence as life's grand blessing, yet holds virtue grows through domestic and civic duties."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Rights of Woman, chapter one: explicitly rejects Rousseau's preference for the state of nature over civilization."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: virtue comes from reason and freedom; obedience enforced by fear produces cunning, not goodness."
+  },
+  "H08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Rights of Woman: the central thesis is that women's supposed nature is the product of education and custom."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rights of Men and Rights of Woman attack hereditary rank and every natural claim to rule over others."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "She believes in perfectibility and a coming revolution in manners, while holding reason common to all."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: morality rests on eternal, immutable principles, the same for all rational beings."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: virtue has one eternal standard; she judges customs by reason, not by local usage."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her appeals to principle over expediency, though she often argues from social benefit."
+  },
+  "E04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Rights of Woman's condemnation of dissimulation and cunning; she never states an exceptionless rule."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: the aim is a virtuous character formed by one's own reason, not obedience to rules of propriety."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rights of Men and Rights of Woman: virtue must be founded on reason, not on sensibility or instinctive feeling."
+  },
+  "E07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "She praises universal benevolence yet holds that wider affection grows from, and includes, particular family duties."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Original Stories and Rights of Woman urge humanity to animals, but place rational humans above the brutes."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her view that false propriety cramps everyone's virtue; true morality binds all equally."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: life's purpose is virtue and fulfilling duties to others, with benevolence a central virtue."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: it is justice, not charity, that is wanting in the world; reason grounds morality."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "She defended the French Revolution in principle, while deploring the Terror's cruelty."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Rights of Woman ties virtue to knowledge and vice to ignorance, but also recognises unruly passions."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her insistence on a single standard of virtue grounded in reason and God's nature."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Rights of Woman: virtue and the unfolding of the faculties are the end; pleasure-seeking degrades."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman ranks pleasures of the understanding above sensual gratification and the pursuit of comfort."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Rights of Woman: the passions are necessary spurs whose struggle develops reason."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Rights of Woman: this life is an education for virtue and perfection; happiness follows from virtue."
+  },
+  "L05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "She affirms virtue's dignity but shows, as in Maria, how poverty and oppression crush mind and character."
+  },
+  "L06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Early writings counsel religious resignation, but her mature work demands reform rather than acceptance."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Rights of Woman: life is a God-appointed state of trial whose purpose is moral improvement."
+  },
+  "L08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from her letters and early works, which treat earthly life as full of sorrow relieved by hope of futurity."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her firm belief in immortality and a benevolent God."
+  },
+  "L10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Rights of Woman: unfolding reason is our end, but it must issue in active duty."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: virtue and understanding are acquired only by struggling with passions and adversity."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Rights of Woman condemns luxury and wealth as corrupting and praises the modest middle station."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman urges independence of mind against custom and reputation; her own life followed this."
+  },
+  "L14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her commitment to active duties and reform in this world, despite her hope of futurity."
+  },
+  "L15": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rights of Woman calls friendship the most sublime affection, yet subordinates love to reason and virtue."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: women need useful occupations and professions; idleness corrupts both sexes and all ranks."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Rights of Men and her French Revolution history distrust concentrated power and look to enlightened self-government."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Rights of Men: each is owed liberty compatible with the liberty of every other in the social compact."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Rights of Woman, chapter nine: unnatural distinctions of rank and wealth corrupt society; more equality must be established."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her concern for the poor in Rights of Men and call to divide large estates."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Rights of Men defends property earned by talent and industry but attacks inherited wealth and favours redistribution of estates."
+  },
+  "P06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Rights of Woman: most evils flow from the respect paid to property, meaning hereditary wealth, not earned property."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Republican sympathies and a call for women's representation, tempered by worry about an uneducated populace."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "A Vindication of the Rights of Men is a sustained attack on Burke's reverence for inherited tradition."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Her French Revolution history defends the Revolution's principles while preferring gradual reform and condemning the Terror."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "She holds politics to the same morality as private life and condemns the cunning of courts."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Rights of Woman: national co-education should form virtuous citizens; public virtue is a concern of the state."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her universalist appeals to humanity and her sympathy with Price's critique of narrow patriotism."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Letters Written in Sweden, Norway, and Denmark, which criticise commerce and speculation as debasing."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her picture of history as the tyranny of kings, nobles, and men, gradually checked by reason."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman rejects the divine right of husbands as of kings; authority must justify itself to reason."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Letters Written in Sweden, which criticise public executions as hardening rather than deterring."
+  },
+  "P17": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Rights of Woman shows subordination of women and the poor embedded in manners, education, and everyday custom."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman and her French Revolution history affirm human perfectibility and gradual improvement."
+  },
+  "C02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Rights of Woman: providence directs humanity toward perfection; all will be right."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed technology as such."
+  },
+  "C04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Reason is her authority, yet late writings on poetry and nature credit imagination with real insight."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that progress comes through the spread of knowledge, and her distrust of heroes and kings."
+  },
+  "C06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "She saw liberty advancing in her age while half of humanity remained in subjection."
+  },
+  "C07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Thoughts on the Education of Daughters and Rights of Woman: reformed education is the main remedy for social ills."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Letters Written in Sweden, where nature is revered as sublime and as God's creation."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman is written to bring about a revolution in female manners."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her use of philosophy for moral and political reform rather than consolation."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; she was not a system-builder and did not discuss the ideal."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Woman: a prejudice is a persuasion for which we can give no reason; think for yourself."
+  },
+  "S05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her confidence that reason and providence make truth and virtue cohere."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Rights of Woman: exercising the understanding is the condition of virtue and of living well."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "gottlob-frege",
+ "profile": {
+  "displayName": "Gottlob Frege",
+  "dates": "1848–1925",
+  "blurb": "Frege held that numbers, logical laws and the contents of thoughts are objective and timeless, belonging neither to matter nor to anyone's mind. He believed strict logical proof, stripped of the vagueness of everyday language, could show exactly what arithmetic rests on.",
+  "primaryWork": {
+   "title": "The Foundations of Arithmetic",
+   "note": "Short, witty and written in plain prose rather than logical symbols."
+  },
+  "introBook": {
+   "title": "Frege: An Introduction to the Founder of Modern Analytic Philosophy",
+   "author": "Anthony Kenny"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Thought: thoughts and numbers belong to a third realm, neither physical things nor mental ideas."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "'The Thought': the physical world is fully real; the realm of thoughts stands beside it, not behind it as an original."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Foundations of Arithmetic, introduction: if everything were in flux nothing could be known; thoughts and numbers are timeless."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his logic: objects are distinct, with sharp identity conditions, and objects differ absolutely from concepts."
+  },
+  "R05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Foundations of Arithmetic: numbers are self-subsistent objects, discovered and not created by the mathematician."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his logical writings implies an answer."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Thought and the Basic Laws preface argue at length against idealism and the reduction of everything to ideas."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his logical writings implies an answer."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Foundations of Arithmetic: numbers are intimately given to reason; laws of logic are laws of truth that thinking can grasp."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Foundations of Arithmetic: numbers are self-subsistent objects; the context principle governs word meaning, not what things are."
+  },
+  "R11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Thought: what is true is true independently of anyone recognising it, as a planet exists before it is seen."
+  },
+  "G01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position in his philosophical writings."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Foundations of Arithmetic: the ontological argument fails because existence is a property of concepts; other proofs are not discussed."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in his philosophical writings."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on ethics."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in his philosophical writings."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that truths are thoughts expressed by sentences, to be made precise in a logical notation."
+  },
+  "K01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Foundations of Arithmetic: arithmetic is a priori and analytic; Mill's empiricist account of number is ridiculed."
+  },
+  "K02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Foundations of Arithmetic: a priori concerns how a truth is justified, not how we came to know it; he sets origins aside."
+  },
+  "K03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Basic Laws of Arithmetic: gapless proof from logical laws was meant to put arithmetic beyond all doubt."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Basic Laws preface and The Thought: being true is wholly different from being taken as true or being useful."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Thought and his attack on psychologism: truth is timeless and independent of who judges."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his logicism: arithmetic and logic are known by reason alone, not by empirical science."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Thought: scientists discover true thoughts that were already true before anyone grasped them."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Thought: we grasp thoughts as they are in themselves; he rejects the idealist view that we know only our ideas."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Begriffsschrift and Foundations: proofs must be gapless so that nothing intuitive slips in unnoticed."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that ordinary language and habitual ways of thinking mislead and need correcting by logic."
+  },
+  "K11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his anti-psychologism: what is true or proved is independent of any human circumstances."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Begriffsschrift preface: philosophy must break the power of words over the mind; yet the problems themselves remain real."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Foundations of Arithmetic: whatever can be proved should be proved; conviction from many instances is not enough."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "'The Thought' separates ideas from physical things but gives no account of mind and brain."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Thought: I am the bearer of my ideas and am not myself an idea or a collection of them."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his writings on calculating and thinking do not settle the question."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the passions or conduct."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he excluded psychology from his concerns."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he set aside questions of psychological development."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in any developed way."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in his writings."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his 1924 diary: hostile to parliamentary democracy and hoping for a strong national leader."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "E01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He compares logic with ethics as normative but never says whether moral truths are objective."
+  },
+  "E02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on ethics."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on ethics."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on ethics."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on ethics."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on ethics."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on ethics."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on ethics."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on ethics."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on ethics."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on ethics."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a philosophical question."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on ethics."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on ethics."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the good life."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the good life."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the good life."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the good life."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the good life."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the good life."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the meaning of life."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the good life."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on death."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He lived such a life but never argued it was the highest."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the good life."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the good life."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the good life."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the good life."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the good life."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote nothing on the good life."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His diary favours strong national leadership but gives no argument about government's purpose."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no political philosophy."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no political philosophy."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no political philosophy."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no political philosophy."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his 1924 diary: he opposed parliamentary democracy and broad suffrage."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his diary's conservatism is not argued as a view of tradition."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no political philosophy."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no political philosophy."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no political philosophy."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his 1924 diary: a fervent German nationalist."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no political philosophy."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no philosophy of history."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no political philosophy."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no political philosophy."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the concept has no counterpart in his thought."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no philosophy of history."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no philosophy of history."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Says poetry concerns tone and feeling, not truth, but does not weigh art against science."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no philosophy of history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice: logic and mathematics aim at truth for its own sake, with no practical programme."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of logic as the science of the laws of truth, not a cure for mental troubles."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Basic Laws of Arithmetic: knowledge should be set out as one gapless system derived from few basic laws."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Foundations of Arithmetic: prove whatever can be proved; yet basic logical laws are accepted as needing no proof."
+  },
+  "S05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His reaction to Russell's paradox: a contradiction undermines the whole system and cannot be lived with."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  }
+ }
+}

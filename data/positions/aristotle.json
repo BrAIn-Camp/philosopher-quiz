@@ -1,0 +1,598 @@
+{
+ "id": "aristotle",
+ "profile": {
+  "displayName": "Aristotle",
+  "dates": "384–322 BCE",
+  "blurb": "Aristotle saw a world of real, knowable things, each with a nature and an end it strives to fulfil. Humans flourish by exercising reason and virtue within a political community, and the best life of all is devoted to understanding.",
+  "primaryWork": {
+   "title": "Nicomachean Ethics",
+   "note": "His account of happiness, character and friendship; the most approachable of his major works."
+  },
+  "introBook": {
+   "title": "Aristotle: A Very Short Introduction",
+   "author": "Jonathan Barnes"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Metaphysics Lambda: the unmoved mover is immaterial substance; form is not matter, and De Anima makes intellect unmixed with body."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Metaphysics A and M reject Plato's separate Forms; sensible substances are the primary realities."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Physics analyses change through a persisting substrate and form; Metaphysics Gamma rejects Heraclitean total flux."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Physics I refutes Parmenides and Melissus; Categories and Metaphysics hold that there are many individual substances."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Metaphysics M and N: mathematical objects are not separate substances but features of sensible things considered in abstraction."
+  },
+  "R06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Physics II and Parts of Animals: nature acts for an end; final causes are central to explaining natural things."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural substances are compounds of matter and form; divine intellect moves the world as its end, but is not its stuff."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Interpretatione 9 on future contingents and Metaphysics E on accidents deny that everything happens of necessity."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Metaphysics opens with all humans by nature desiring to know; Posterior Analytics makes the world's causes demonstrable."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Categories: substances exist in their own right and relatives depend on them; Metaphysics Z gives each thing an essence."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Categories and Metaphysics Gamma: the knowable and perceptible exist prior to and independently of knowledge and perception."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Metaphysics Lambda argues for an eternal unmoved mover, a divine intellect and the best of beings."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Metaphysics Lambda: god is a substance separate from sensible things, though nature and the heavens share in the divine."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Physics VIII and Metaphysics Lambda argue from eternal motion to a necessary first unmoved mover."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he grounds all knowledge in perception, intellect and demonstration, and treats myth as popular accretion in Metaphysics Lambda."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics grounds the good in human function and practical wisdom; his god issues no commands."
+  },
+  "G06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "De Anima: soul is the body's form and inseparable, yet active intellect is called immortal; whether anything personal survives is disputed."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "De Anima I rejects the Pythagorean stories that any soul can enter any body."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His god thinks only itself and neither creates nor governs the world, so the problem has no counterpart."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Politics includes priests and worship among the city's necessary functions; Metaphysics Lambda finds a true core in ancestral religion."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Knowledge is articulated in definitions and demonstrations; contemplation is active intellectual understanding, not wordless stillness."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Posterior Analytics II.19 and Metaphysics A: knowledge arises from perception, memory and experience, though intellect grasps first principles."
+  },
+  "K02": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Posterior Analytics II.19 rejects innate knowledge; De Anima compares the intellect before thinking to a blank writing tablet."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Posterior Analytics: scientific knowledge is of what cannot be otherwise, demonstrated from principles better known than the conclusion."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Metaphysics Gamma: to say of what is that it is, is true; truth is fit with reality, not success."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Metaphysics Gamma defends non-contradiction and argues at length against Protagoras' relativism."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Nicomachean Ethics: seek only the precision a subject allows; practical wisdom, experience and reputable opinions also give knowledge."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Metaphysics alpha: each inquirer adds a little and together a great deal is gathered; inquiry grasps real causes."
+  },
+  "K08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "De Anima: in perceiving and thinking the soul receives the forms of things themselves; knowledge is identical with its object."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Intellect does grasp first principles and the wise perceive particulars, but feeling must follow reason; Nicomachean Ethics VI."
+  },
+  "K10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics VII: a theory must save the appearances and reputable opinions; Socrates' denial of weak will fails that test."
+  },
+  "K11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that knowledge tracks real causes; he never treats it as a product of power."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He dissolves many puzzles by distinguishing senses of words, but holds that the puzzles concern real being and causes."
+  },
+  "K13": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Metaphysics Gamma and the Ethics: demanding proof of everything is uneducated, and the undemonstrated sayings of experienced people deserve attention."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "De Anima II: soul is the form of a living body and not separable from it, except perhaps intellect."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Categories: a substance remains one and the same while receiving contrary qualities; a person is such a substance."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics III: voluntary actions originate in us, and where acting is up to us so is not acting."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Nicomachean Ethics III.1-5: praise and blame attach to voluntary acts and to character we formed, without requiring uncaused choice."
+  },
+  "M05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from De Anima: thought belongs to a living soul with perception and imagination, though intellect itself has no bodily organ."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The modern question of subjective experience has no counterpart; he treats perception within natural science."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics II: character is formed by our own repeated actions, but nature fits us for virtue and fixes our end."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics I.13 and Politics I: the desiring part of the soul should obey reason, which rules by nature."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: his psychology explains action by perceived goods, desire and deliberation; no doctrine of hidden drives."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: identity belongs to the living substance and its form, not to memory, which is a faculty that can fail."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics X: intellect is the divine element in us and our truest self, yet distinct from god."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics II: virtues arise in us neither by nature nor against it; Politics: man is best when perfected, worst without law."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics VIII and IX: friends wish each other good for the other's own sake; the virtuous act for the noble."
+  },
+  "H03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Intellect starts blank and Nicomachean Ethics II says habituation makes all the difference; yet he posits inborn natural differences."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics I and Politics I: reason and speech belong to humans alone; biological works stress gradations."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Politics I: man is by nature a political animal; one who needs no city is a beast or a god."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Politics I: the city exists by nature for the sake of living well and completes human development."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics X.9: most people obey necessity and penalties rather than argument and the noble, so laws are needed."
+  },
+  "H08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Politics I: the male is by nature fitter to command; the female's deliberative faculty lacks authority."
+  },
+  "H09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Politics I: from birth some are marked out for ruling and others for being ruled; natural slavery."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Species and their essences are eternal and fixed; human function in Nicomachean Ethics I is the same for all."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics V: natural justice has the same force everywhere; the good is fixed by human nature, though inexact."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics V distinguishes natural from merely legal justice; Politics ranks constitutions and customs as better and worse."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics II: right action is what the virtuous person chooses for its own sake; some acts are always wrong."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Nicomachean Ethics IV: falsehood is in itself base and truthfulness a virtue, but he states no exceptionless rule."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics II and VI: virtue is a settled state of character, and the person of practical wisdom is the standard."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics VI: virtue requires practical wisdom; right feeling is trained to follow reason's judgement."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics VIII and IX: duties differ by relationship; wronging a brother or comrade is worse than wronging a stranger."
+  },
+  "E08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Politics I: animals exist for human use; Nicomachean Ethics VIII: no justice or friendship toward a horse or ox."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He builds ethics on reputable opinions and law; Politics III notes the supremely virtuous stand above law, a rare exception."
+  },
+  "E10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics IX.8: the good person rightly loves himself and aims at his own flourishing, yet will die for friends."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Justice and practical wisdom organise the virtues; Rhetoric treats pity as an emotion, not a virtue."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics III: courage is shown above all in battle; Politics VII accepts war for the sake of peace."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics VII: Socrates' denial of weakness of will contradicts the plain facts, though passion does cloud knowledge."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Nicomachean Ethics I: goods are irreducibly many, against Plato, but ordered under flourishing with contemplation ranked highest."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics I and X reject Eudoxus' hedonism; pleasure completes good activity but is not the good."
+  },
+  "L02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics X.5: pleasures differ in kind with their activities, and those of thought are superior."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Desire is natural and good when rightly trained; Nicomachean Ethics seeks well-ordered desire, not its extinction."
+  },
+  "L04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics I: happiness (eudaimonia) is the final end for whose sake everything else is chosen."
+  },
+  "L05": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics I and VII: calling a good man happy on the rack is nonsense; happiness needs external goods."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Nicomachean Ethics I and III: the virtuous bear misfortune nobly and deliberate only about what is up to us."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics I.7: humans have a function by nature, and the good life is performing it well."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics IX: life is by nature good and pleasant; Politics III speaks of a natural sweetness in living."
+  },
+  "L09": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics III: death is the most fearful thing, for it is an end; the brave fear it rightly."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics X.7-8: contemplation is the highest activity and the happiest, most godlike life."
+  },
+  "L11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: virtue takes practice and nobility shines in misfortune, but flourishing needs leisure and good fortune, not hardship."
+  },
+  "L12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics counts magnificence a virtue and requires external goods, though only in moderation; X.8."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: virtue is learned from one's community and reputable opinion, though the great-souled man prefers truth to reputation."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics I and X: flourishing includes friends, external goods and civic activity alongside contemplation."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics VIII: no one would choose to live without friends; yet contemplation is the highest good."
+  },
+  "L16": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Politics VII and VIII: leisure, not work, is the end; manual and paid labour are unfit for the best life."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics X.9 and Politics I: law's compulsion is needed, but the city exists for living well, not only security."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics X.9 and Politics VII-VIII: law should train citizens in virtue and regulate upbringing."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Politics IV: a large middle class makes the best practicable city and extremes breed faction; but justice is proportional to merit."
+  },
+  "P04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nicomachean Ethics V: distributive justice follows merit; Politics aims at citizens' virtue and excludes labourers and slaves."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Politics II and VII: property should be private but its use common, with public lands funding common meals and worship."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Politics II.5: the evils blamed on private property come from human wickedness; common ownership would be worse."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Politics III.11 grants the many collective judgement and a share in deliberation, yet counts democracy a deviant constitution."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Politics II: heed the experience of ages and change laws cautiously, though ancient customs were often crude."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Politics V studies faction in order to prevent it; the virtuous have the best claim to revolt but seldom do."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Politics V, which advises even tyrants to rule moderately and like kings; good rule requires virtue."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics X.9 and Politics III and VII: the lawgiver's task is to make citizens good."
+  },
+  "P12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Politics I and VII: the city is the natural, complete community; he contrasts Greeks with barbarians."
+  },
+  "P13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Politics I: money-making without limit, retail trade and usury are unnatural; the city directs economic life."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Politics IV and V analyse rich against poor as the main source of faction, but good constitutions serve the common good."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Politics I: rule over slaves, wives and children is natural, not consensual; kingship, though, rules willing subjects."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Nicomachean Ethics II calls punishment a kind of cure and Rhetoric separates it from revenge; corrective justice also restores balance."
+  },
+  "P17": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Politics I defends the subordination of slaves and women as natural and just, not as hidden oppression."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Metaphysics Lambda and Politics VII: arts and wisdom have been discovered and lost again many times; no steady moral advance."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The world is eternal and human affairs cyclical; Poetics ranks history, as mere particulars, below poetry."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; his remarks on crafts do not address technological change."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Poetics: poetry is more philosophical than history and conveys universals, but nothing philosophy cannot reach."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Politics I: whoever first founded the city was the greatest of benefactors; he credits lawgivers like Solon. No general theory."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Politics VII and VIII: education is the legislator's chief concern; Politics II prefers educating desires to equalising property."
+  },
+  "C08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Parts of Animals: every natural thing has something wonderful and its own end; yet Politics I says plants and animals exist for humans."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Metaphysics A: the highest knowledge is sought for its own sake; only ethics and politics aim at action."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Metaphysics A: philosophy begins in wonder and is pursued to escape ignorance, not to gain relief."
+  },
+  "S03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "He organised all inquiry into connected sciences resting on first philosophy, though each science keeps its own principles."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inquiry starts from reputable opinions and what is familiar to us; Nicomachean Ethics requires a good upbringing first."
+  },
+  "S05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Metaphysics Gamma: non-contradiction is the firmest of all principles; puzzles are set out in order to be resolved."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Nicomachean Ethics X: the life of intellect is the best and most pleasant for a human being."
+  }
+ }
+}

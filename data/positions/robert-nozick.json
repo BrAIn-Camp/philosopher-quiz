@@ -1,0 +1,598 @@
+{
+ "id": "robert-nozick",
+ "profile": {
+  "displayName": "Robert Nozick",
+  "dates": "1938–2002",
+  "blurb": "Nozick holds that individuals have rights so strong that only a minimal state, limited to protecting people from force and fraud, can be justified. He thinks a good life needs real contact with reality, not just pleasant experience.",
+  "primaryWork": {
+   "title": "Anarchy, State, and Utopia",
+   "note": "The witty, argumentative book that made the modern case for libertarianism."
+  },
+  "introBook": {
+   "title": "Robert Nozick: Property, Justice and the Minimal State",
+   "author": "Jonathan Wolff"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: The Examined Life treats value, meaning and many \"dimensions of reality\" as real; Invariances is naturalistic but not reductive."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Examined Life speaks of degrees of reality, but the experience machine prizes contact with the actual world."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Philosophical Explanations explores mystical unity with interest but neither affirms nor denies it."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Invariances doubts metaphysical necessity; no settled view on mathematical objects."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Philosophical Explanations: tries to show how free choices need not be causally determined."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Invariances: objective truths are those invariant under transformations, and evolution fitted our reason to find them."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The closest-continuer theory makes identity partly relational, but he states no general thesis."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Invariances: objectiveness is invariance across observers and perspectives, though he lets truth be relative in some respects."
+  },
+  "G01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Examined Life explores the idea of God sympathetically, but he was not a believer."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophical Explanations: philosophy should explain, not coerce with proofs; no proof of God is on offer."
+  },
+  "G04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Examined Life, \"The Nature of God, the Faith of God\": treats faith as a serious response to experience, without committing."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophical Explanations grounds value in organic unity; Anarchy, State, and Utopia grounds rights in persons, not God."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Examined Life, \"Dying\": speculates about survival, but treats death as likely final."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a belief of his own."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Examined Life, \"Theological Explanations\" and \"The Holocaust\": finds the standard theodicies inadequate."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Philosophical Explanations takes ineffable mystical experience seriously as possible evidence."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Invariances: even logic and necessity may rest on evolved, empirically shaped capacities."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Nature of Rationality: evolution instilled factual connections that seem self-evident to us."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Philosophical Explanations: knowledge is tracking truth; we cannot rule out sceptical scenarios, yet still know ordinary things."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Invariances: truth is whatever property explains success in action; this is close to pragmatism but not truth as usefulness."
+  },
+  "K05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Invariances, \"Truth and Relativism\": seriously explores relative truth while defending objectivity as a matter of degree."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: gives philosophy, ethics and even mystical experience some evidential standing."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Invariances: science uncovers ever deeper invariances, which is what objectivity consists in."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Nature of Rationality: reverses Kant, saying reality shaped our reason through evolution."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Values both rational decision and emotional response; never ranks them this way."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Invariances: evolved intuitions hold only locally, and physics has rightly overturned them."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophical Explanations: treats the classic problems as real questions needing explanation."
+  },
+  "K13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Nature of Rationality: what to believe depends on practical and symbolic stakes as well as evidence."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Philosophical Explanations: the self is a reflexive self-synthesis, not a separate substance."
+  },
+  "M02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Philosophical Explanations: no fixed soul, yet the self really exists by synthesizing itself."
+  },
+  "M03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Philosophical Explanations: defends undetermined choice in which we bestow weights on reasons, admitting the account is incomplete."
+  },
+  "M04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Philosophical Explanations: offers \"tracking bestness\" as a second-best freedom if determinism is true."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "M06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Invariances proposes a functional, evolutionary account of consciousness while admitting the hard problem remains."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Philosophical Explanations: the self partly chooses and synthesizes itself; yet he accepts natural endowments."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Examined Life: emotions are fitting responses to value, to be integrated with reason, not ruled by it."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from the closest-continuer theory: with bodily continuity and no rival, the later person is me."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Philosophical Explanations discusses the Vedantic claim with interest but does not endorse it."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general claim."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophical Explanations: we respond to value in others; he rejects egoism in \"On the Randian Argument\"."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Anarchy, State, and Utopia takes natural talents as given; Invariances treats ethics as evolved."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Anarchy, State, and Utopia: persons have special standing, though he questions how little we grant animals."
+  },
+  "H05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Anarchy, State, and Utopia: there are only separate individuals with their own lives."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Anarchy, State, and Utopia: a Lockean state of nature, where most respect rights but disputes need enforcement."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Anarchy, State, and Utopia asserts rights firmly; Philosophical Explanations seeks objective value without claiming proof."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Invariances allows some variation in ethics but keeps a common core and levels of progress."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Anarchy, State, and Utopia: rights are side constraints on action, not goals to maximize."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: side constraints forbid force and fraud; he allows exceptions to avoid catastrophe."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "E06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Philosophical Explanations: ethics is responsiveness to objective value, more than feeling."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Anarchy, State, and Utopia: no enforceable duty to aid; The Examined Life: closeness matters."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Anarchy, State, and Utopia, \"Constraints and Animals\": animals count far more than we admit, short of equality."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred; he defends individual rights, not a Nietzschean critique of morality."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "\"On the Randian Argument\" rejects Rand's egoism; he defends rights, not selfishness."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: respect for persons' separateness and rights is basic in Anarchy, State, and Utopia."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Anarchy, State, and Utopia: self-defence and enforcement of rights are legitimate uses of force."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Examined Life, \"The Zigzag of Politics\": many values compete and cannot all be realized or ranked by formula."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Anarchy, State, and Utopia: the experience machine shows we want more than pleasant experience."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the experience machine and The Examined Life: what matters depends on what it connects us to."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Examined Life affirms desire, sexuality and emotion as contact with reality."
+  },
+  "L04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Examined Life, \"Happiness\"; the experience machine: happiness is only part of what matters."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Philosophical Explanations: meaning comes from connecting with value beyond oneself, which we partly choose."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Examined Life, \"Dying\": how bad death is depends on how fully one has lived."
+  },
+  "L10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Examined Life prizes reflection, but ranks love, creating and emotion alongside it."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any score would be a guess."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Anarchy, State, and Utopia, \"A Framework for Utopia\": each person should live by their own vision."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The experience machine and The Examined Life: we want to be connected to reality and to others."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Examined Life, \"Love's Bond\": romantic love forms a \"we\"; one major value among several."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Anarchy, State, and Utopia discusses meaningful work; The Examined Life, \"Creating\"."
+  },
+  "P01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Anarchy, State, and Utopia: a state is justified for protection, but only a minimal one."
+  },
+  "P02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Anarchy, State, and Utopia: coercion is justified only against force, theft, fraud and breach of contract."
+  },
+  "P03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Anarchy, State, and Utopia: the Wilt Chamberlain argument against patterned distribution."
+  },
+  "P04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Anarchy, State, and Utopia: sustained critique of Rawls's difference principle."
+  },
+  "P05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Anarchy, State, and Utopia: taxation of earnings is on a par with forced labour."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Anarchy, State, and Utopia: the entitlement theory defends justly acquired property."
+  },
+  "P07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Anarchy, State, and Utopia: rights bind majorities; the \"demoktesis\" tale satirizes rule by all over each."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; his utopia favours experiments in living."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Anarchy, State, and Utopia: the state has no rights beyond those individuals have."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Anarchy, State, and Utopia: the state may not use coercion for citizens' own good."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his unit is the individual."
+  },
+  "P13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Anarchy, State, and Utopia: voluntary exchange is defended mainly on rights, with markets also serving welfare."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Anarchy, State, and Utopia: rejects the Marxian theory of exploitation."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Anarchy, State, and Utopia: voluntary consent legitimates, though the minimal state can arise without everyone's express agreement."
+  },
+  "P16": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Philosophical Explanations, \"Retributive Punishment\": deserved punishment connects the wrongdoer with correct values."
+  },
+  "P17": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he treats voluntary exchanges as just and gives no structural account of oppression."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Invariances: ethics develops through widening circles of cooperation."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his historical, non-end-state view of justice and invisible-hand explanations."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Values creative work in The Examined Life, but never claims art reveals truths beyond reason."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Philosophical Explanations: intrinsic value is degree of organic unity, which natural wholes possess independently of us."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophical Explanations: philosophy aims at explanation and understanding."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Philosophical Explanations: philosophy seeks explanations of how things are possible, not cures."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Philosophical Explanations introduction: rejects the tower built on foundations; favours plural, tentative explanations."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophical Explanations: rejects the demand for proof in favour of explanation."
+  },
+  "S05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "\"The Zigzag of Politics\" and his philosophical pluralism accept lasting tensions among values and views."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Examined Life: reflection enriches living, in the Socratic spirit of its title."
+  }
+ }
+}

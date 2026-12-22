@@ -1,0 +1,598 @@
+{
+ "id": "watsuji-tetsuro",
+ "profile": {
+  "displayName": "Watsuji Tetsurō",
+  "dates": "1889–1960",
+  "blurb": "A human being is never an isolated individual but exists in the 'betweenness' of relationships: family, friends, community, nation. Ethics is the pattern of trust and truthfulness within those relationships, which are shaped by each people's climate and history.",
+  "primaryWork": {
+   "title": "Climate and Culture (Fūdo)",
+   "note": "A vivid, readable case that landscape and weather shape how peoples understand themselves."
+  },
+  "introBook": {
+   "title": "The Kyoto School: An Introduction",
+   "author": "Robert E. Carter"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Climate and Culture and Ethics: lived human existence cannot be reduced to the objects of natural science."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his hermeneutic method in Ethics, which starts from concrete everyday facts as the place where reality shows itself."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: human existence is a ceaseless movement of negation between individual and community, always historical."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics: the ground is absolute emptiness, the non-duality of self and other; the isolated individual is an abstraction, yet a real moment."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: he rejects starting from consciousness; betweenness is practical, bodily and spatial."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed a cosmic rational order; his subject is human existence."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics: persons are what they are through betweenness, grounded in emptiness; things gain meaning within human relations."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Climate and Culture: cold is not an independent object; we find ourselves already out in the cold."
+  },
+  "G01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: the absolute is emptiness, not a supreme being; he was no theist."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms; any answer would be a guess."
+  },
+  "G03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: as a non-theist grounding everything in human betweenness and emptiness, he would deny such proofs."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics grounds right and wrong entirely in the structure of human betweenness, with no appeal to God."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal survival; he treats death as a communal event, not a metaphysical question."
+  },
+  "G07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "His study of early Buddhism treats rebirth as inessential to the Buddha's philosophy; his own ethics never uses it."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Rinrigaku treats religious community as an expression of the absolute; he wrote admiringly of Buddhist culture and Dogen."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: truth is enacted in practical human relations, and his Dogen study stresses expressing truth in words."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the empiricism question directly; his interpretive method does not settle it."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his notion of truthfulness in relationships is not a pragmatic theory of truth."
+  },
+  "K05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Climate and Culture: human self-understanding differs by climate and history, though the basic structure of human existence is universal."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics and Climate and Culture use hermeneutic interpretation; natural science abstracts from lived human existence."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Climate and Culture: the scientific 'natural environment' is an abstraction from climate as lived."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Climate and Culture: we are already outside among things; he rejects the inner-subject, outer-object picture."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; his method is interpretation, neither intuition nor formal reasoning."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics starts from everyday facts and ordinary words like 'ningen' as carrying a truer understanding than individualist theory."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he mines language for insight but does not dissolve problems this way."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics criticizes mind-body dualism: the body is a lived subject bound up in relations with others."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ethics: there is no independent individual self; but the self is a node of relationships, not a bundle of mental states."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: the individual's negation of the community is a real, free moment of human existence."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any answer would be a guess."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ethics and Climate and Culture: we are formed by relationships, climate and history; individual choice is only one moment."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any answer would be a guess."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics: the authentic self is the absolute wholeness or emptiness to which the individual returns through self-negation."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Trust grounds human relations for him, but he states no doctrine of innate goodness."
+  },
+  "H02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ethics rejects the self-interested individual of modern Western thought and economics as a fiction."
+  },
+  "H03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Climate and Culture and Ethics: we are formed by relationships, climate and history, though not from blankness."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his ethics concerns human existence only."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ethics: the human being (ningen) is betweenness; the isolated individual is an abstraction."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Rinrigaku and Fudo: culture and community are the realisation of human existence, not its corruption."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: society rests on trust and truthfulness, not fear; he rejects the Hobbesian picture."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His account of family roles is traditional, but he does not argue nature against custom."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about natural types."
+  },
+  "H10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Climate and Culture: peoples' characters differ with monsoon, desert and meadow climates and with history."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics: the basic law of human existence is universal, though its concrete forms vary by place and time."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Climate and Culture finds distinct ways of life with their own strengths, yet Ethics holds a universal principle and judges."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics rejects utilitarianism as resting on the isolated individual and his satisfactions."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ethics: truthfulness means answering the trust in a relationship, not literal accuracy, so protective falsehood need not betray."
+  },
+  "E05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: ethics is living one's relationships and roles well, closer to Confucian virtue than to rules or calculation."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: morality comes from the structure of betweenness, which precedes both feeling and reason."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics: duties arise within particular communities, family, locality and nation, each with its own form."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his ethics concerns human relations only."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mature Ethics: the individual's revolt is only a moment; goodness is returning to the whole. His early Nietzsche study differs."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rinrigaku: self-negation of the individual toward the whole is the basic movement of ethics."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics centres on trust and truthfulness, with compassion as the working of the emptiness underlying community."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Rinrigaku treats the state as highest ethical totality with rightful force; he supported national defence."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: communities are ordered from family up to the state, which harmonizes lower loyalties."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics rejects hedonist and utilitarian accounts as individualistic."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a ranking of pleasures."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He expounded this teaching in his study of early Buddhism but did not adopt it as his own."
+  },
+  "L04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: the point is realizing authentic relationship, not individual happiness."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Describes monsoon peoples' receptive resignation in Climate and Culture but does not prescribe it."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics: meaning is given in relationships, climate and history; he opposes the existentialist self-creating individual."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Criticizes Heidegger's solitary being-toward-death, but states no view on fearing death."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: human existence is practical action in relationships; the contemplative solitary ego is an abstraction."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics: authenticity is returning to the community, against Heidegger's individual authenticity; breaking away is only a moment."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics: emptiness is realized in concrete human relationships; withdrawal from them is a deficient mode of existence."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics: family, friendship and couple are the primary sites of human existence, though wider communities rank above them."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: economic life is an ethical community in which work is mutual service."
+  },
+  "P01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: the state is the highest ethical community, grounded in trust, not a device against mutual harm."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics rejects the liberal individualism that makes individual liberty the starting point."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clearly implies an answer."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: ownership arises within community; the self-owning individual is a fiction."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "P07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He centred the nation on the emperor, but after 1945 argued the emperor symbolizes the people's sovereign will."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Climate and Culture and his studies of Japanese culture treat inherited ways of life as carrying a people's self-understanding."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: revolt is only the negative moment; he opposed Marxist revolution."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics: the state is the 'ethical organization of ethical organizations' that secures and completes moral life."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics: the nation-state is the highest concrete ethical whole; abstract cosmopolitanism lacks real community."
+  },
+  "P13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Ethics' criticism of economic man and profit-seeking society."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics opposes Marxist class-struggle accounts; history is the unfolding of communal existence in climate."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics rejects social contract theory: communities come before the individuals who could consent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never clearly addressed; his stress on plural climatic cultures does not settle it."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clearly implies an answer."
+  },
+  "C04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Pilgrimages to the Ancient Temples and Climate and Culture: art discloses a people's self-understanding."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Confucius study: the great teachers became great through generations of disciples and cultural reception."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: modern individualist freedom is an abstraction cut off from real community."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a social remedy."
+  },
+  "C08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Climate and Culture rejects the framing: nature and human existence are inseparable, neither a resource nor a separate realm."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: ethics studies practical existence, but by interpreting it; he opposed Marxism."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy is the interpretive study of human existence, not a cure for the individual mind."
+  },
+  "S03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Rinrigaku is a deliberately systematic three-volume ethics, from family to state to history and climate."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics rejects Descartes' doubting ego as a starting point; begin from everyday shared existence."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: the tension between individual and community is never finished but is an unceasing double negation."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  }
+ }
+}

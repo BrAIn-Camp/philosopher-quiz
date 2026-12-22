@@ -1,0 +1,598 @@
+{
+ "id": "w-e-b-du-bois",
+ "profile": {
+  "displayName": "W. E. B. Du Bois",
+  "dates": "1868–1963",
+  "blurb": "The colour line divides the modern world, and those behind the veil must see themselves through the eyes of people who despise them. Knowledge, art and organized struggle can break that order and let every people give its gifts.",
+  "primaryWork": {
+   "title": "The Souls of Black Folk",
+   "note": "Essays joining history, memoir and music; where double consciousness is introduced."
+  },
+  "introBook": {
+   "title": "Lines of Descent: W. E. B. Du Bois and the Emergence of Identity",
+   "author": "Kwame Anthony Appiah"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Sociology Hesitant and Souls: physical law leaves room for will, spirit and ideals, though his late Marxism leaned towards materialism."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: an empirical social scientist; the Veil hides social reality, not a higher world."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his historical, Hegel- and Marx-influenced view of societies and races as developing."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as metaphysics."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed for nature; The Conservation of Races gives races historical missions, which is a different claim."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his scientific outlook and later materialism."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sociology Hesitant: human action shows law alongside an incalculable element of chance or free will."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sociology Hesitant and Dusk of Dawn: science can find regularities in the world, but chance limits complete order."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed generally; he does treat race as made by history rather than fixed biology."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his scientific realism; not something he argued."
+  },
+  "G01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Darkwater's Credo affirms God, but his mature letters and Autobiography deny a personal ruling God, granting only a vague Force."
+  },
+  "G02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his late statement that he could accept 'God' only as an impersonal force in life and change."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Late correspondence and Autobiography: he saw no proof of a personal God."
+  },
+  "G04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Autobiography: he became a freethinker and held to scientific evidence against creed."
+  },
+  "G05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred: he held firm moral convictions while rejecting belief in a personal God."
+  },
+  "G06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Late writings: he said he did not know of personal immortality and expected to live on only in human progress."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his agnosticism about any afterlife."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Litany at Atlanta cries out at God's silence before lynching; later he found no sign of a benevolent ruler."
+  },
+  "G09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Souls praises the Black church as a social centre; elsewhere he attacks white Christianity's hypocrisy and praised secular Soviet schooling."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: truth for him is spoken, sung, studied and published, as in the Sorrow Songs and his research."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Philadelphia Negro and the Atlanta studies: knowledge of society must rest on careful empirical investigation."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his environmentalism about minds and abilities."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a philosophical question."
+  },
+  "K04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Trained by William James and drawn to pragmatism, but Black Reconstruction insists on factual truth over useful propaganda."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Black Reconstruction, The Propaganda of History: demands truth in history, though he knows perspective shapes accounts."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Souls and Criteria of Negro Art: science matters greatly, but art, song and lived experience also reveal truth."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His career assumed that scientific inquiry uncovers social reality; Dusk of Dawn qualifies but does not abandon this."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in the Kantian sense; the Veil is a social distortion."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Combines feeling with research, but relies on systematic study; Souls appeals to emotion as a supplement."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Dusk of Dawn and Philadelphia Negro: ordinary assumptions about race are prejudices to be overturned by study."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Black Reconstruction, The Propaganda of History: white supremacy shaped what passed for historical and scientific knowledge."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the problems he cared about were material and social, not verbal."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his scientific ethos and freethinking; not stated as a rule."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his late materialism and agnosticism; his 'souls' language is cultural, not metaphysical."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Souls: double consciousness splits the self, but the aim is to merge it into a better, truer self."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sociology Hesitant: there is real undetermined choice in human conduct alongside law."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Philadelphia Negro explains crime by social conditions while still holding individuals and communities to moral account."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Souls and The Conservation of Races urge self-conscious striving over biological destiny, though Dusk of Dawn stresses how social conditions shape us."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on discipline, training and self-mastery, alongside his respect for passion and art."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dusk of Dawn: race prejudice rests on unconscious habit and irrational urges, a view shaped by Freud."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Darkwater's Credo and his last message express faith in human capacity, though history shows great cruelty."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Autobiography and Souls praise sacrifice and service, but his Marxist analysis exposes economic self-interest."
+  },
+  "H03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Philadelphia Negro and later work: group differences come from history and environment, not inborn racial nature."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Conservation of Races: history is made by groups, and individuals develop through their people."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Souls defends culture, higher learning and civilization as what Black Americans are owed."
+  },
+  "H07": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from The Philadelphia Negro: crime stems largely from poverty, exclusion and social upheaval, not from a general human need for harsh control."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Darkwater, The Damnation of Women: women need economic independence, the vote and work of their own."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Talented Tenth: an educated minority must lead; he later made this more democratic but kept the idea."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his historical account in Dusk of Dawn and faith in social reform changing people and institutions."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He treats slavery, lynching and colonial exploitation as wrongs whatever the societies practising them believed."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He prized each people's distinct gifts but judged racism and exploitation by one standard."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a theory."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Talented Tenth memorial address and Souls: leadership and education should form character and sacrifice."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Credo, pan-Africanism and peace work extend concern to all peoples, while he gives special duty to his race."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Talented Tenth: exceptional people owe service and moral leadership, not release from morality."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Darkwater's Credo and The Talented Tenth: life is service and sacrifice for one's people."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Souls and Credo appeal to sympathy across the Veil, but justice, not pity, is central."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "He defended armed self-protection after the Atlanta riot and admired John Brown, though he hated war."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Dusk of Dawn: he once thought ignorance caused racism, but later found interest and unconscious habit deeper causes."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Conservation of Races: each people has distinct ideals to contribute."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his ethic of work, culture and service."
+  },
+  "L02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Souls defends liberal learning and the company of great books against education only for trades and money."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Souls: he puts broader ends such as culture, freedom and work above mere happiness."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Souls, against Booker T. Washington: injustice is to be protested and changed, not accepted."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his agnostic humanism: meaning lies in work and the human future, not a divine plan."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a general claim."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His last message, read at his funeral, faces death calmly as rest after work."
+  },
+  "L10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Dusk of Dawn: he prized scholarship but could not stay a detached scientist while lynching went on."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Souls sees striving and dogged strength produce greatness, but he denies that oppression is needed."
+  },
+  "L12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He attacks Mammonism in Souls and Autobiography, but wants culture, beauty and decent comfort for all."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Souls: refuse to measure yourself by a contemptuous world's tape; he rejected accommodation."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from a life of engagement, agitation and organization."
+  },
+  "L15": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he wrote movingly of his son, but work and cause were what he named as life's worth."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Autobiography and last message: find work you love that the world needs; without it there is no life."
+  },
+  "P01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his support for the Freedmen's Bureau, federal protection and later a planning state."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his support for compulsory schooling, planning and collective discipline."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Black Reconstruction, Dusk of Dawn and Autobiography: socialism should end poverty and extreme private wealth."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Black Reconstruction and his socialism: abolish poverty and put common labour's welfare first."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his socialism: income is a social product to be distributed by need and service."
+  },
+  "P06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The African Roots of War and Black Reconstruction: private profit drives racism, empire and war."
+  },
+  "P07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Darkwater, Of the Ruling of Men, argues for the widest democracy; The Talented Tenth pulls toward educated leadership."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "A reformer who distrusted inherited social arrangements, yet he treasured the folk tradition of the Sorrow Songs."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His John Brown and Black Reconstruction honour forcible overthrow of slavery; for his own day he mostly urged other means."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a principle; his late apologies for Soviet rule are not a clear doctrine."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Black Reconstruction and Souls: public education and the state should develop people, not only guard them."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Pan-Africanism, peace work and his Credo's human brotherhood, held together with strong loyalty to his race."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Dusk of Dawn onward: he advocated socialism, consumer cooperatives and a planned economy."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Black Reconstruction reads American history as a struggle of labour, Black and white, against property and privilege."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Darkwater, Of the Ruling of Men: government and industry need the consent and voice of all the governed."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Spawn of Slavery and Souls attack convict leasing, and he favours reform and causes over retribution."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Souls and Darkwater: the Veil and the colour line structure daily life, mostly unseen by white Americans."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "He kept faith in human progress to the end, despite essays showing how fragile and uneven it is."
+  },
+  "C02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Conservation of Races gives races historic missions; later he held socialism to be history's coming stage."
+  },
+  "C03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He attacks materialism and exploitation, but welcomes technology that could serve all under planning."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Criteria of Negro Art ties Beauty to Truth and Right; Souls hears a message in the Sorrow Songs."
+  },
+  "C05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Talented Tenth credits exceptional men; Black Reconstruction credits the mass action of the enslaved."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Souls of White Folk and his colonial writings: modern society rests on colour caste and wage bondage."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "From Souls to The Freedom to Learn he made education central; Dusk of Dawn admits it is not enough alone."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Dusk of Dawn: he turned from detached science to using knowledge as a weapon for emancipation."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: thought is for social truth and change, not private calm."
+  },
+  "S03": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Sociology Hesitant: he criticises grand abstract systems of society and favours careful study of actual human deeds."
+  },
+  "S04": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from Black Reconstruction and Dusk of Dawn: received racial history must be tested against evidence, though he valued inherited culture and scholarship."
+  },
+  "S05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Souls: the two warring ideals are to be merged into a truer self, not simply endured."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from a life given to study and writing."
+  }
+ }
+}

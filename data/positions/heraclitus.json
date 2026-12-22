@@ -1,0 +1,598 @@
+{
+ "id": "heraclitus",
+ "profile": {
+  "displayName": "Heraclitus",
+  "dates": "c. 535–c. 475 BCE",
+  "blurb": "The world is an ever-living fire, always changing yet held together by a single hidden law, the logos, in which opposites depend on each other. Most people live like sleepers, never noticing the order that strife and tension create.",
+  "primaryWork": {
+   "title": "Fragments",
+   "note": "About 130 short, riddling sayings are all that survive; readable in an afternoon."
+  },
+  "introBook": {
+   "title": "The Art and Thought of Heraclitus",
+   "author": "Charles H. Kahn"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The cosmos is ever-living fire and soul a fiery exhalation; yet the logos and 'the wise' resist plain materialism."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "There is one common cosmos; its structure is hidden ('nature loves to hide'), but it is this world, not a copy."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "River fragments and fire exchanging with all things; flux within measure is the standard reading, though its extent is disputed."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fragment: listening to the logos, it is wise to agree that all things are one; yet the opposites' tension is real."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he mocked Pythagoras's learning but says nothing on the status of numbers."
+  },
+  "R06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "A thought 'steers all things' and the thunderbolt governs, yet lifetime is 'a child playing'; no purposes for individual things."
+  },
+  "R07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The cosmos is fire, though this fire is intelligent and identified with the wise; not mind as opposed to matter."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Fragments: all things happen according to the logos, and by strife and necessity; doxography ascribes fate to him."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The logos orders everything and is common to all, though most fail to understand it; opening fragments of his book."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Sea water is pure for fish, deadly for men; opposites define each other, as sickness makes health pleasant."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Fragment: this cosmos no god or man made; it always was, is and will be ever-living fire."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fragments on 'the wise, one alone', unwilling and willing to be called Zeus, and on god as day-night, winter-summer."
+  },
+  "G02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God is identified with the unity of the world's opposites and the governing fire, though the wise is 'set apart'."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No proof of god is attempted in the fragments."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The fragments on trust and expecting the unexpected are too obscure to yield a view on faith versus reason."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Fragment: all human laws are nourished by the one divine law; but to god all things are fair and just."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Fragments say things await people at death they do not expect, and mortals and immortals exchange; meaning disputed."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Souls pass into water and earth in cosmic cycles, but no doctrine of personal rebirth is clear."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Fragments: to god all things are fair and just; strife is justice and opposites need each other."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He scorns popular rites (praying to statues, blood purification, mysteries) while holding a serious theology of his own."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He searched himself and speaks in signs like the oracle, yet the truth is a logos, an account to be heard."
+  },
+  "K01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "He prefers what can be seen and heard, but eyes and ears are bad witnesses for those with uncomprehending souls."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Thinking is common to all, but no doctrine of innate knowledge is stated."
+  },
+  "K03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Human nature lacks insight that the divine has, yet he claims firm knowledge of the logos."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The logos is common and the waking share one world, though things show opposite faces to different creatures."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic; he scorned much learning and inquiry such as Pythagoras's, but this is not a stance on science."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to cumulative science in his thought."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Most live as if in private worlds like sleepers, but the awake can grasp the common order as it is."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He values insight over accumulated learning, but insight follows the logos, and passion harms the soul."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The many are repeatedly called sleepers, deaf and uncomprehending; donkeys prefer rubbish to gold."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He plays on words to reveal hidden connections but offers no such diagnosis."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Fragments: do not conjecture at random about the greatest matters; eyes are better witnesses than ears; scorn for trusting poets."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Soul is a fiery exhalation, part of the cosmic process, though its logos is too deep to fathom."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from soul as a constantly transformed exhalation and the river imagery; one river fragment is of doubtful authenticity."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Character is a man's daimon, but the fragments do not address freedom to do otherwise."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: he blames the uncomprehending many harshly while holding that everything happens according to the logos."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says the soul's limits cannot be found, but the modern question is not his."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Fragment B119, character is a man's fate, does not say whether character is chosen or given."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fragments: sound thinking is the greatest virtue; passion buys what it wants at the soul's expense; dry soul is best."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Most people are unaware of what they do awake, just as they forget what they do asleep."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Soul is fire, the same stuff and logos that governs the cosmos; 'I searched myself'."
+  },
+  "H01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He quotes with approval the saying that most men are bad and few good."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He contrasts the best, who choose glory, with the many who glut themselves; no general thesis about motive."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The finest ape is ugly beside a human, as the wisest human is an ape beside god; most people resemble beasts."
+  },
+  "H05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He prizes what is common and the city's law, yet stood apart from and despised his fellow Ephesians."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in the fragments; withdrawal to the mountains is later anecdote."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Fragments: the people must fight for the law as for the city wall; insolence must be quenched more than fire."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Fragments: one man is worth ten thousand if he is best; it is law to obey the counsel of one."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; flux and the constant folly of the many pull in different directions."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "One divine law nourishes all human laws and prevails as far as it wishes."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Human laws depend on a single divine law, and the logos is common to all."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says justice will catch fabricators of lies, but nothing addresses lying to protect someone."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Fragments: character is a man's destiny; sound thinking is the greatest virtue."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from right action as understanding and following the logos and divine law."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He rages at Ephesus for exiling Hermodorus so that no one should be best; yet he reveres law."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the best choose everlasting fame, which is not a doctrine of self-interest."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from an ethic of insight, measure and strife, with open contempt for the many."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Fragments: war is father and king of all; strife is justice; gods and men honour those slain in war."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The many go wrong through failing to understand the logos, though he also says passion is hard to fight."
+  },
+  "E14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Opposites truly conflict, but one logos unites them and wisdom is ranked above all."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Fragments: if happiness lay in bodily delights, oxen finding vetch would be happy; pleasure moistens and kills the soul."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The best choose one thing above all, everlasting glory, while the many sate themselves like cattle."
+  },
+  "L03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Fragment: it is not better for people to get all they want; but strife and want are needed, not to be escaped."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the aim is wisdom, understanding the thought that steers all things, not contentment."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from accepting strife as justice and seeing that sickness makes health sweet; he does not preach tranquillity."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The logos orders all things; wisdom is acting in accordance with nature while heeding it."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The weeping philosopher is later legend; the fragments balance opposites rather than weigh suffering against joy."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Mortals and immortals exchange lives and deaths; greater deaths win greater portions; meaning disputed."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fragments: sound thinking is the greatest excellence; wisdom is one thing, to know the thought steering all."
+  },
+  "L11": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Strife is justice and war father of all; hunger makes plenty sweet, weariness rest."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Not getting all one wants is better; he curses the Ephesians' wealth. No ascetic programme."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "He searched himself, rejected poets and crowd, and says we should not act as mere children of our parents."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; a dry soul is wisest, but detachment from the world is not his ideal."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in the fragments."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The people must fight for the law as for the city wall; insolence must be quenched."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The crowd takes bards and the mob as teachers; one best man outweighs ten thousand; obey the counsel of one."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He attacks Homer, Hesiod and customary rites, and warns against acting as children of our parents."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He reveres law yet calls strife justice; his curse on Ephesus is invective, not a doctrine of revolution."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from human laws being fed by divine law and from law's role in quenching insolence."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The logos is common to all, but he also defends the city's law; no clear view."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "War is father and king of all, making some slaves and others free; strife is universal, not specifically class struggle."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Fragment: it is law also to obey the counsel of one."
+  },
+  "P16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from cosmic retribution: Justice and the Furies punish any overstepping of measure, and catch liars."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: the cosmos kindles and goes out in fixed measures, and the many remain forever uncomprehending."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The cosmos is ever-living fire in measured cycles; lifetime is a child playing a board game."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He says Homer deserves to be flogged and scorns the poets as teachers, though his own style is poetic."
+  },
+  "C05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from 'one man is ten thousand if he is best' and his praise of Hermodorus and Bias."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Much learning does not teach understanding; the teachers of the many, like Hesiod, are themselves ignorant."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: the cosmos is a divine, self-ordering fire, not made by or for humans."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Wisdom is knowing the thought that steers all things, though it includes acting according to nature."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he aims to wake sleepers to the logos, not to soothe; strife is to be understood, not cured."
+  },
+  "S03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "One logos accounts for all things, though he writes in aphorisms rather than a system."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "He claims to have searched for himself, rejects received authorities, and trusts eyes over hearsay."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Opposites are permanent and their tension is the harmony, like bow and lyre; wisdom grasps this unity."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Fragments: sound thinking is the greatest virtue and thinking is common to all; only mere much-learning is faulted."
+  }
+ }
+}

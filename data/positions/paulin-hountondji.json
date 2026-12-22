@@ -1,0 +1,598 @@
+{
+ "id": "paulin-hountondji",
+ "profile": {
+  "displayName": "Paulin Hountondji",
+  "dates": "1942–2024",
+  "blurb": "Philosophy is argued, written debate among individuals who disagree, and no people carries one ready-made in its customs and proverbs. Africa needs that open debate, and scientific research of its own, more than any celebrated collective wisdom.",
+  "primaryWork": {
+   "title": "African Philosophy: Myth and Reality",
+   "note": "The essays that set out his attack on ethnophilosophy, still his clearest statement."
+  },
+  "introBook": {
+   "title": "Paulin Hountondji: African Philosophy as Critical Universalism",
+   "author": "Franziska Dübgen and Stefan Skupien"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No metaphysics of his own; he criticised Nkrumah's Consciencism for tying politics to a materialist ontology."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Criticizes Tempels for attributing a vital-force ontology to the Bantu, but takes no position on monism itself."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His Husserl studies concern ideal objects but he states no position of his own."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence in science and reason as universal human capacities."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in his own voice."
+  },
+  "G01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never took a philosophical position on God's existence."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rationalism: knowledge claims must be explicit, argued and open to criticism."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "African Philosophy: Myth and Reality: philosophy and science exist only as explicit, written, criticizable discourse, not as mute wisdom."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Bachelardian and Althusserian view of science as theoretical work, and his complaint that Africa only supplies raw data."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "African Philosophy: Myth and Reality: truth is not a set of final propositions but the unending process of seeking it."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Husserlian view of truth as universal and ideal, not as usefulness."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "African Philosophy: Myth and Reality: philosophy and science are universal in aim; there is no separate African truth or logic."
+  },
+  "K06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "African Philosophy: Myth and Reality ties philosophy to science; later work wants endogenous knowledge tested, not dismissed."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "African Philosophy: Myth and Reality treats science as cumulative progress and calls for Africa's full part in it."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "African Philosophy: Myth and Reality rejects Senghor's and ethnophilosophy's picture of an intuitive, emotional African mode of knowing."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "African Philosophy: Myth and Reality: a people's spontaneous worldview is not philosophy; theory begins by breaking with it."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His essays on scientific dependence: colonial and global power decide where theory is made and for whom African knowledge is written."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his demand that all beliefs, including inherited local knowledge, be critically tested."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Stresses individual intellectual responsibility but never addresses the metaphysics of free will."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of a fixed African identity or mentality that would define individuals in advance."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rationalism and his rejection of the cult of emotion in negritude."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Rejects the idea of an unconscious collective philosophy, but does not discuss individual psychology."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Rejects racial and cultural essences but offers no theory of human development."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defense of the individual thinker against unanimism, though he sees thought as collective debate."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "African Philosophy: Myth and Reality rejects nostalgia for an idealized precolonial past."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He stresses that cultures are historical and changing but states no thesis on human nature."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "His essay The Master's Voice: the demand for human dignity is universal, not a Western invention."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "African Philosophy: Myth and Reality and The Master's Voice: cultural particularism is a trap and excuses local tyranny."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in a way that settles it."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on pluralism of opinions and beliefs within every society."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Against unanimism: the thinker has the right and duty to dissent from the supposed collective worldview."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Opposed authoritarian rule in Benin but gave no general theory of the state."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Defends free expression strongly but states no harm principle."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Marxist-influenced sympathies and criticism of dependency."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his democratic commitments and role in Benin's 1990 National Conference; he also prizes scientific expertise."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "African Philosophy: Myth and Reality rejects the cult of tradition; later work asks for critical reappropriation of local knowledge."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in general terms."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of official state ideology and enforced unanimity."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his universalism, tempered by concern for Africa's intellectual autonomy."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "His dependency analysis, drawing on Samir Amin, sees the world market subordinating peripheral economies and science."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Insists, with Marxist influence, that African societies contain class conflict which the myth of unanimity hides."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his democratic commitments."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his analysis of ideology masking internal conflicts and dependence; he says little on race or gender."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "African Philosophy: Myth and Reality and later essays: Africa needs science and technology of its own."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Insists philosophy is made by individuals, not peoples, but offers no theory of history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his emphasis on literacy, research institutions and building scientific capacity."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "African Philosophy: Myth and Reality: theory must be freed from immediate political service, though it finally benefits society."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "African Philosophy: Myth and Reality defines philosophy as rigorous theoretical discourse linked to science."
+  },
+  "S03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "African Philosophy: Myth and Reality: philosophy is not a system but a history, an open-ended debate."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his demand for critical verification, though he sees inquiry as collective discussion."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his defense of theory and rigorous thought."
+  }
+ }
+}

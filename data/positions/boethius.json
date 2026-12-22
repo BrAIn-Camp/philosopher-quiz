@@ -1,0 +1,598 @@
+{
+ "id": "boethius",
+ "profile": {
+  "displayName": "Boethius",
+  "dates": "c. 480–524",
+  "blurb": "Fortune's gifts of wealth, power and fame are unstable and cannot make us happy. True happiness is the one perfect good, which is God, and a providential order governs everything while leaving the will free.",
+  "primaryWork": {
+   "title": "The Consolation of Philosophy",
+   "note": "Short, moving prison dialogue in prose and verse; his whole outlook in one book."
+  },
+  "introBook": {
+   "title": "Boethius",
+   "author": "John Marenbon"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Consolation of Philosophy; theological tractates: God, forms and the immortal mind are incorporeal."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Consolation III: earthly goods are images and shadows of the true, perfect good."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Consolation III m.9 and IV pr.6: Fortune's realm turns, but God remains stable and moves all else."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Consolation III: God is the One and the Good in which all participate, yet creatures are real and distinct."
+  },
+  "R05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "De institutione arithmetica: number was the exemplar in the Creator's mind; Pythagorean-Platonic view of mathematics."
+  },
+  "R06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Consolation III pr.11–12: all things by nature seek the good as their end."
+  },
+  "R07": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Consolation III and Against Eutyches: a divine mind orders the world, but bodies are real substances, not made of mind."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Consolation IV pr.6 and V: fate links causes, yet rational wills are free and foreknowledge imposes no necessity."
+  },
+  "R09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Consolation I pr.6 and III m.9: the world is ruled by divine reason, not chance."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Contra Eutychen defines natures and substances as having their own specific difference."
+  },
+  "R11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from realism about natures; they depend on God's mind, not on human perceivers."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Consolation III pr.10; theological tractates."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Consolation III pr.10 and V pr.6: God is the simple, eternal good transcending the world."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Consolation III pr.10 argues from imperfect goods to a perfect good, using reason without revelation."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Tractates: join faith to reason where you can; Consolation V places divine intelligence above human reason."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from De hebdomadibus: things are good only through derivation from the first Good."
+  },
+  "G06": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Consolation II pr.4: human minds are in no way mortal; IV pr.4 mentions punishments after death."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Consolation echoes Platonic recollection, but beast-transformation in IV pr.3 is moral metaphor; he wrote as a Christian."
+  },
+  "G08": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Consolation I m.5 raises this complaint; Books IV–V answer it through providence."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from the tractates and Consolation V pr.6 on hope and prayer."
+  },
+  "G10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Consolation V pr.4–5: divine intelligentia grasps all in one simple insight above discursive reason."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Consolation V rejects the Stoic picture of mind as a passive tablet; the mind judges by its own inner forms."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Consolation III m.11: learning is recollection of truth the soul already holds."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Philosophy's demonstrative method and his logical works."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelian logic: truth is saying of what is that it is."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Truth is one, though Consolation V says each knower grasps it according to its own capacity."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "De Trinitate II: physics, mathematics and theology are distinct sciences, theology highest."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Consolation V pr.4: things are known according to the knower's power, yet reason and intelligence grasp truly."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Consolation I: Philosophy drives off the poetic Muses; passions cloud the mind."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Consolation IV: Philosophy's conclusions, that the wicked are powerless and unhappy, openly defy common opinion."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Contra Eutychen settles disputes by defining \"nature\" and \"person\", but the questions remain real."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Consolation: the mind is immortal and the body its earthly prison."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Contra Eutychen: a person is an individual substance of a rational nature."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Consolation V pr.2: every rational nature has freedom of the will."
+  },
+  "M04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Consolation V pr.3: if all happened by necessity, rewards and punishments would be unjust."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: thinking belongs to an incorporeal rational nature."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Consolation IV pr.3: nature is given, though the wicked forfeit humanity and the good become godlike."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Consolation I m.7: cast out joy, fear, hope and grief so that reason can see clearly."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The prisoner has forgotten his true nature, but this is not a theory of unconscious drives."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: the prisoner has forgotten who he is yet remains himself; a person is a substance."
+  },
+  "M11": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Consolation III pr.10: the blessed become gods by participation, not by identity with God."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Consolation III pr.2: desire for the true good is naturally implanted; error leads people astray."
+  },
+  "H02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Consolation III: all seek their own happiness, but that happiness is the common good, God."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Consolation V m.4 rejects the Stoic picture of the mind as a blank page."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Consolation II pr.5: man is godlike in rational mind, lower than beasts only when self-ignorant."
+  },
+  "H05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Consolation: friends are the most precious external good, but happiness is self-sufficiency in God."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Consolation II m.5 praises the simple former age before greed and luxury."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Treats the wicked as sick, not the many as needing rule; no general claim."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Consolation I pr.4, endorsing Plato's rule by the wise."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from a fixed rational human nature and Fortune's unchanging ways."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Consolation III–IV: the good is objective, identical with God."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Consolation II pr.7 notes customs differ, but the good itself is one."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: virtue is its own reward regardless of outcomes (Consolation IV pr.3)."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Consolation IV pr.3: goodness itself is the reward of the good; wickedness deforms the person."
+  },
+  "E06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Consolation: virtue follows reason; passions obscure the truth."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from ranking rational nature far above beasts."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Consolation IV pr.2: the wicked, however mighty, are weak; only the good have real power."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: real good is virtue, and he risked himself defending the Senate (Consolation I pr.4)."
+  },
+  "E11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Consolation IV pr.4: the wicked deserve pity, not hatred; yet the good, not compassion, grounds morality."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Consolation IV pr.2: the wicked miss the good through ignorance or through intemperance despite knowing."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Consolation III pr.9–10: sufficiency, power, respect, fame and joy are one single good."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Consolation III pr.7: bodily pleasure brings anxiety and regret; it is not the good."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Consolation III: goods of mind are higher; bodily pleasures we share with beasts."
+  },
+  "L03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Consolation I m.7 and II: craving Fortune's goods and the passions cause our misery."
+  },
+  "L04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Consolation III: beatitudo is what all seek and is the highest good, God."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Consolation's central lesson, written in prison awaiting execution."
+  },
+  "L06": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Consolation II: Fortune's wheel must be accepted; only what is our own cannot be taken."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Consolation III: everything is ordered toward the good, which is God."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Consolation II pr.4 finds earthly happiness mixed with bitterness, but IV pr.7 calls all fortune good."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Consolation II pr.7: the immortal mind, freed from its earthly prison, despises earthly affairs."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Consolation I: theoretical philosophy is highest, though Plato requires the wise to serve in government."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Consolation IV pr.7: adversity trains and tests virtue; bad fortune benefits more than good."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Consolation II pr.5: nature is content with little; riches bring only need."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Consolation I pr.3: philosophers must displease the wicked crowd; fidelity is to reason and true nature."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Consolation III m.12 (Orpheus): the mind seeking the light must not look back to earthly things."
+  },
+  "L15": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Consolation II pr.3–4: wife, sons and friends are gifts of Fortune; God is the deepest good."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Consolation II m.5 blames greed for possession; the root is misvaluing Fortune's goods, not property."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Consolation I pr.3–4: scorns the opinions of the crowd; commonwealths prosper when philosophers rule."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his reverence for Plato, Aristotle and the ancient Roman Senate."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he denies the charge of plotting for Roman liberty."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Consolation I pr.4, where he defends his just conduct in office."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Consolation I pr.4: the wise take office so government is not left to the wicked."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Consolation I speaks of a true homeland beyond Rome, but that is spiritual, not cosmopolitan."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Consolation IV pr.4: punishment is medicine for the wicked, who should be treated like the sick; yet also just."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Consolation II m.5 laments decline from a simpler golden age."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: providence directs all things toward the good, though he gives no account of history's goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Consolation uses verse as medicine in Philosophy's service, but dismisses the poetic Muses."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; Consolation II pr.7 belittles fame."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a social question."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "De hebdomadibus: everything that exists is good insofar as it exists."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Consolation I pr.1: Philosophy's robe rises from practical to theoretical; contemplation is the summit."
+  },
+  "S02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Consolation: Philosophy appears as physician, diagnosing the prisoner's sickness and applying gentler then stronger remedies."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Second commentary on De interpretatione: he planned to show Plato and Aristotle in harmony."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his deference to ancient authorities and the faith."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Consolation V resolves the apparent conflict of foreknowledge and freedom by argument."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Consolation: only reasoning restores the prisoner to health and happiness."
+  }
+ }
+}

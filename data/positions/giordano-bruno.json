@@ -1,0 +1,598 @@
+{
+ "id": "giordano-bruno",
+ "profile": {
+  "displayName": "Giordano Bruno",
+  "dates": "1548–1600",
+  "blurb": "The universe is infinite, filled with countless worlds, and alive throughout with a single divine substance that is both matter and soul. The philosopher's task is to rise by intellect and heroic love toward that infinite unity.",
+  "primaryWork": {
+   "title": "Cause, Principle and Unity",
+   "note": "Lively dialogues setting out his one infinite substance and living universe."
+  },
+  "introBook": {
+   "title": "Giordano Bruno: Philosopher/Heretic",
+   "author": "Ingrid D. Rowland"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Cause, Principle and Unity: matter is divine but always joined with a world-soul and universal intellect; not bare physical stuff."
+  },
+  "R02": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "On the Shadows of Ideas and Cause: sensible things are shadows and passing accidents of the One, yet nature is God's living presence."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Vicissitude governs all particular things (Expulsion of the Triumphant Beast), but the one substance beneath them never changes."
+  },
+  "R04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Cause, Principle and Unity, fifth dialogue: being is one, infinite and immobile; individuals are merely its passing modes and accidents."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Pythagorean number metaphysics of De monade, tempered by his criticism of merely abstract mathematics."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cause, dialogue two: the universal intellect works within nature as inner artificer, aiming at the perfection of the universe."
+  },
+  "R07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Cause: soul and matter are two aspects of one substance; he refuses to rank mind over matter and exalts matter as divine."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On the Infinite Universe and De immenso: in God freedom and necessity coincide, so the universe follows necessarily from divine power."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A universal intellect orders nature and human intellect can grasp the infinite, though the One itself exceeds comprehension (Heroic Frenzies)."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his infinite, centreless universe where place and motion are relative and everything is in everything; substance itself is not relational."
+  },
+  "R11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Cause: the universe is independent of human perception yet inseparable from universal intellect, so a mindless world is impossible."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "God as infinite first principle and cause is the centre of all the Italian dialogues."
+  },
+  "G02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Expulsion: nature is God in things; divinity is immanent in the infinite universe, though he keeps a transcendent aspect too."
+  },
+  "G03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reason reaches God through the infinite effect, as he argues in Cause, but cannot know the absolute divine essence."
+  },
+  "G04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Treats faith as suited to governing the unphilosophical many; philosophical intellect is the higher road to truth (Ash Wednesday Supper, Expulsion)."
+  },
+  "G05": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from the Expulsion: justice and law descend from divine truth and providence, though deeds are also judged by their civic benefit."
+  },
+  "G06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Cause and trial testimony: soul substance cannot perish; death only dissolves composition, though personal immortality is doubtful."
+  },
+  "G07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Expulsion and Cabala of Pegasus: souls pass into new bodies according to how they have lived."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The infinite universe is the perfect expression of infinite goodness; evils are relative parts of the whole and contraries coincide."
+  },
+  "G09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Expulsion attacks Christian and Reformed religion fiercely but holds religion necessary for civil life and praises Egyptian and Roman cults."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Heroic Frenzies: union with the divine exceeds discursive reason and speech, but comes through active frenzy and intellectual love, not stillness."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On the Infinite Universe opens by denying that sense can judge infinity; intellect must correct the senses."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Neoplatonic memory works, where the mind holds shadows of the ideas."
+  },
+  "K03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Cabala of Pegasus mocks Pyrrhonist sceptics; he presents the Nolan philosophy as certain truth."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his sharp separation of what is useful for the populace to believe from what is true."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Expulsion: Truth is one, eternal, and first among the virtues, however variously the vulgar are taught."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Relies on metaphysical intellect, memory art, and natural magic, and faults Copernicus as too much the mathematician (Ash Wednesday Supper)."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ash Wednesday Supper: Copernicus was the dawn and the Nolan philosophy now reveals the true infinite cosmos."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that senses give only shadows while intellect can penetrate to how things really are."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Heroic Frenzies: love and will drive the intellect beyond discursive reasoning, but intellect directs this frenzy, unlike passive inspiration."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ash Wednesday Supper: scorns the opinions of the multitude and the apparent evidence that the earth stands still."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his attacks on pedants and university Aristotelians and on the force of habit in belief (Ash Wednesday Supper)."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Mocks grammarian pedants who reduce philosophy to words; the great questions concern nature, infinity and unity."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of authority in philosophy, limited by his acceptance of faith for the many."
+  },
+  "M01": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Cause: the soul is a lasting spiritual principle that outlives each body and forms another, yet it is never wholly apart from matter."
+  },
+  "M02": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Cause and Expulsion: bodies and their compositions constantly change, but the soul is an indivisible, immortal substance."
+  },
+  "M03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Expulsion and Heroic Frenzies urge free moral effort, but the universe follows necessity and fate, with which true liberty coincides."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his holding both divine necessity and just reward of souls through transmigration."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought; any score would be a guess."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the question presupposes a later idea of science."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Cabala and Expulsion: human hands and industry fashion other natures and make man god of the earth, although fate governs."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Expulsion has Jove expel the vices by judgment; Heroic Frenzies celebrates passion redirected toward the divine, not suppressed."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from De vinculis, where people are bound and moved by loves and attractions they do not recognise."
+  },
+  "M10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from transmigration: the same soul persists through new bodies without remembering former lives."
+  },
+  "M11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Heroic Frenzies: Actaeon the hunter becomes the prey, finding the divinity he sought within himself; souls are modes of the one substance."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Expulsion: virtue is won through toil against vice; most of the multitude are ignorant and governed by passions."
+  },
+  "H02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from De vinculis, which roots ordinary bonds in self-love, set against the heroic lover who transcends self."
+  },
+  "H03": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the Cabala: bodily constitution, especially the hand, sets what a soul can do, though work and learning also shape people."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Cabala of Pegasus: human and animal souls are the same in substance; human superiority comes from bodily organs, especially hands."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Expulsion, where virtue is measured by service to human society and civil conversation."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Expulsion: the Golden Age's idleness left people stupid as beasts; need, labour and industry bring them nearer divinity."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Expulsion: law and religion backed by fear are needed to govern the rude populace."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Passages on women are satirical and inconsistent; no clear position."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Heroic Frenzies: only a few heroic spirits suit contemplation; the multitude should be ruled and not all be made leaders."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Vicissitude makes everything cycle, but he never addresses human nature across eras."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Expulsion: Truth, Prudence and Law hold the highest heavenly seats, grounding morals in divine and natural order."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Expulsion ranks religions and laws by how well they serve civil life, placing Egyptian and Roman above Christian."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Expulsion: the gods value deeds by their benefit to the commonwealth and weigh sins by the harm done to it."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Expulsion allows Dissimulation as an occasional handmaid of Prudence."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Expulsion is a moral reform replacing vices with virtues; yet it stresses useful works above mere inward disposition."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Expulsion, where Truth, Prudence, and Wisdom head the virtues."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Professed a general philanthropy, but never weighed strangers against kin."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "One soul runs through all animals, but he draws no ethical conclusion about their suffering."
+  },
+  "E09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that common religion and humility suit the vulgar while philosophers and heroic spirits stand above them."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Expulsion praises magnanimity and service to the commonwealth as the measure of merit."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Expulsion, where justice, law, and civic usefulness, not compassion, anchor the virtues."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Expulsion honours Fortitude and Herculean force used against monsters and tyrants."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his constant pairing of vice with ignorance and asininity, and reform beginning with Truth and Wisdom."
+  },
+  "E14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from the coincidence of contraries: oppositions are finally united in the One."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Heroic Frenzies: the good is the infinite divine truth and beauty, not pleasure."
+  },
+  "L02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Heroic Frenzies ranks intellectual love of divine beauty far above bodily and vulgar loves."
+  },
+  "L03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Heroic Frenzies: desire torments but the heroic desire for the infinite is noble and must not be extinguished."
+  },
+  "L04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Heroic Frenzies: the seeker prefers a noble, painful pursuit of the divine to contentment, though that pursuit aims at the highest good."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Heroic Frenzies: a mind fixed on the divine does not feel bodily torments; his own prison and execution fit this."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "On the Infinite, dedicatory epistle: knowing that nothing perishes and all changes frees us from fear; yet the ideal is heroic striving."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The universe is the living expression of God, and the soul's aim, union with the infinite, is given."
+  },
+  "L08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from vicissitude: pain and pleasure alternate and require each other."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Cause and On the Infinite: no substance dies; death is only change, and fearing it is ignorance."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Heroic Frenzies: the contemplative pursuit of divine truth is the heroic and highest life."
+  },
+  "L11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Heroic Frenzies and Expulsion: greatness arises only through toil, difficulty and risk."
+  },
+  "L12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Expulsion: Poverty and Wealth are both criticised; he scorns avarice and luxury but values industry over primitive simplicity."
+  },
+  "L13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Ash Wednesday Supper: the philosopher must go against the multitude; he refused to recant."
+  },
+  "L14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his immanent divinity: the frenzied lover leaves vulgar attachments but finds God in nature, not by fleeing the world."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Heroic Frenzies, argument: love of a particular woman is unworthy beside heroic love of the divine."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Expulsion: Labour and Solicitude are honoured and Idleness condemned, with toil elevating humanity toward the divine."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Expulsion: Law and Judgment must restrain the powerful and the populace; he praises strong monarchs."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Expulsion: law should chiefly punish harm to the commonwealth, yet must also uphold religion and virtue."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Expulsion discusses Wealth and Poverty without a clear doctrine of distribution."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Expulsion's rejection of the Golden Age without mine and thine as mere idleness."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Contempt for the multitude's judgment runs through the Italian dialogues."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Appeals to ancient Egyptian and Pythagorean wisdom, yet in the Ash Wednesday Supper says we are older and wiser than the ancients."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Expulsion's condemnation of Reformers as disturbers of civil peace, though Fortitude may strike down tyrants."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Expulsion's allowance of dissimulation and its Machiavellian view of religion as an instrument of rule."
+  },
+  "P11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Expulsion: laws and religion exist to make people virtuous and useful to the human community."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Held that to the true philosopher every land is a homeland."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his hierarchical politics: the wise and the law rightly govern the many."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Expulsion: laws and penalties should serve human fellowship; the gods care only about conduct beneficial to society."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "History moves in cycles of light and darkness by vicissitude; his own age is a darkness beginning to lift."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Vicissitude is cyclical; there is no final goal (Expulsion, Heroic Frenzies)."
+  },
+  "C03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Expulsion's praise of arts and inventions as what makes humans godlike."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Links philosophers, poets and painters in his memory works; Heroic Frenzies conveys philosophy through poetry and emblem."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Presents Copernicus and himself as liberators of humankind; heroic minds bring truth back after darkness."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic; nothing implies an answer."
+  },
+  "C07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that the many cannot be made philosophers and need law and religion instead."
+  },
+  "C08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Nature is living and divine in every part (Cause, Expulsion)."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Expulsion seeks moral and religious reform and unites contemplation with action, but knowledge of the One is valued itself."
+  },
+  "S02": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "On the Infinite: true philosophy frees us from fear of death and fortune, though it does so through knowledge of nature and the divine."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Cause: understanding means reducing multiplicity to unity, and his cosmology, metaphysics and ethics belong together."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De triplici minimo: whoever wishes to philosophise must begin by doubting everything; rejects Aristotle's authority."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Cause: contraries coincide in the infinite One, so wisdom finds their unity rather than resting in contradiction."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Heroic Frenzies makes intense intellectual pursuit the highest life; idleness of mind is asininity."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "john-locke",
+ "profile": {
+  "displayName": "John Locke",
+  "dates": "1632–1704",
+  "blurb": "The mind starts empty and builds all its ideas from experience, so we should hold beliefs only as firmly as the evidence allows. People are naturally free and equal, and governments exist by consent to protect life, liberty and property.",
+  "primaryWork": {
+   "title": "Second Treatise of Government",
+   "note": "Short and readable; the classic case for natural rights and government by consent."
+  },
+  "introBook": {
+   "title": "Locke: A Very Short Introduction",
+   "author": "John Dunn"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Essay IV.x: an eternal immaterial thinking being, God, exists; finite spirits too. He allows only that matter might be made to think."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Essay II.viii: ideas of primary qualities resemble real bodies; the hidden real essences are corpuscular, not a higher realm."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a metaphysical thesis."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essay: the world consists of distinct particular substances, finite spirits, bodies and God."
+  },
+  "R05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Essay: mathematical ideas are modes framed by the mind; their truths are certain relations among ideas, real or not."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his design argument and Two Treatises: creatures are God's workmanship made for his ends, though natural science is mechanical."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essay: bodies with solidity and extension are real substances alongside spirits."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Essay II.xxi: uneasiness determines the will, yet we can suspend desire and deliberate."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Essay: God's ordered world, but our understanding is narrow; real essences are unknowable, though the candle within suffices for our purposes."
+  },
+  "R10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Essay III.vi: substances have real essences, an internal constitution from which their properties flow, though many qualities are relational powers."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essay II.viii: primary qualities are in bodies whether perceived or not; only colours, sounds and tastes as experienced depend on perceivers."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Essay IV.x: we have a more certain knowledge of God's existence than of anything outside us."
+  },
+  "G02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Essay IV.x: God is an eternal, immaterial, thinking being distinct from the material world he made."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Essay IV.x gives a demonstration of God's existence which he calls equal to mathematical certainty."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Essay IV.xviii: revelation delivers truths above reason, such as resurrection; reason must still judge whether something is revelation."
+  },
+  "G05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Essay: the true ground of morality is the will and law of God; Letter Concerning Toleration says atheism dissolves all bonds."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essay and Reasonableness of Christianity: immortality and resurrection are assured by revelation, whether or not the soul is immaterial."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essay II.xxvii uses transmigration only as a thought experiment; his Christian view is one life, resurrection and judgment."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his untroubled natural theology in the Essay and Reasonableness; he never treats evil as weighing against God."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Reasonableness of Christianity defends the faith's moral benefit; his criticisms target enthusiasm and persecution, not religion."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essay IV.xix, 'Of Enthusiasm': claims of immediate inner illumination must be tested by reason."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Essay II.i: all the materials of reason and knowledge come from experience, by sensation and reflection."
+  },
+  "K02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Essay Book I argues at length that there are no innate principles or ideas."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Essay IV: intuition and demonstration give certainty of our own existence, God and mathematics; most else is only probable."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essay IV.v: truth is the joining or separating of signs as the things signified agree or disagree."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essay: truth consists in agreement with how things are; variation in opinion shows error, not many truths."
+  },
+  "K06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Essay: observation is the way to know bodies, but demonstration and revelation also yield knowledge of God and morality."
+  },
+  "K07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Essay IV.xii: experiment improves useful knowledge, yet natural philosophy cannot become a science, since real essences stay hidden."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Essay: we perceive ideas, and secondary qualities do not resemble bodies; but primary ones do, and the mind receives simple ideas passively."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essay IV.xix: strength of inner persuasion is no evidence; reason must be our last judge and guide in everything."
+  },
+  "K10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Essay's plain method and distrust of scholastic theory, set against his rejection of received maxims and common views of qualities."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Essay I.iv: the doctrine of innate principles served those who wished to govern others' beliefs by authority."
+  },
+  "K12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essay III: abuse of words causes much dispute; most controversies are more about words than things."
+  },
+  "K13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Essay IV.xix and IV.xvii: assent must be proportioned to evidence; believing beyond it violates our duty as rational creatures."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Essay IV.iii.6: the soul is probably immaterial, but God could superadd thought to matter; we cannot know."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Essay II.xxvii: the self is not a substance but is constituted by continuous consciousness, which makes one accountable person."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Essay II.xxi: asking whether the will is free is improper; liberty is power to act as we will, plus suspending desire."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essay II.xxi: to be determined by our own judgment of good is no restraint on liberty but its perfection."
+  },
+  "M05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Essay IV.x: arrangement and motion of matter cannot produce thought by themselves; only God could superadd it."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essay IV.iii: we cannot conceive how motions in bodies produce ideas of colour or pain; it rests on God's pleasure."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Some Thoughts Concerning Education: nine parts in ten of what people are comes from education, not nature."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Some Thoughts Concerning Education: the foundation of all virtue is denying one's desires and following what reason directs."
+  },
+  "M09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essay II.i: the mind cannot think without being conscious of it; though association of ideas works by unnoticed habit."
+  },
+  "M10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Essay II.xxvii: personal identity reaches only as far as consciousness; without memory, the same man but another person."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Essay: finite spirits are creatures wholly distinct from the eternal God who made them."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Essay and Education: no innate moral principles or inherited guilt; children are shaped either way, with mixed native tendencies."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Essay II.xx and II.xxi: pleasure and pain move the will, and all pursue happiness; yet natural law binds us to others."
+  },
+  "H03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Essay II.i: the mind as white paper; Education: the child as wax to be moulded, native temper allowed."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essay II.xi: abstraction puts a perfect distinction between man and brutes; Two Treatises: lower creatures are made for our use."
+  },
+  "H05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Second Treatise: individuals are free, equal and rights-bearing before any society, though God made them inclined to company."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Second Treatise chapter 5: an American king is fed, lodged and clad worse than an English day-labourer."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Essay: law without sanction is vain; Second Treatise: degenerate men's viciousness makes government necessary, though most can follow reason."
+  },
+  "H08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Two Treatises deny Adam's rule over Eve as political yet find a natural basis for husbands' authority; Education treats daughters similarly."
+  },
+  "H09": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Second Treatise chapter 2: all are naturally equal, with no subordination or subjection among them."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Essay's catalogue of differing morals and Education's stress on custom; only basic faculties and desire for happiness are constant."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Essay and Second Treatise: a law of nature binds everyone, and morality is capable of demonstration like mathematics."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Essay I.iii records moral diversity to refute innateness, but holds that one true law of nature judges all."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Second Treatise: natural law and rights constrain action; yet the Essay defines good by pleasure and law by public good."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Education condemns lying in children, but he never considers whether exceptions exist."
+  },
+  "E05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Essay II.xxviii defines moral good as conformity to law; Education makes virtue and habit, not rules, the aim."
+  },
+  "E06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Essay IV.iii: moral truths can be demonstrated by reason from the ideas of God and of ourselves."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Second Treatise: we must preserve all mankind when our own preservation is not at stake, but parents owe children special duties."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Education forbids cruelty to animals chiefly because it hardens children toward people; lower creatures exist for human use."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Second Treatise: the law of nature binds all equally; no one is exempt by superior gifts."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "First Treatise: charity gives the needy a right to others' surplus; natural law commands preserving others, not self alone."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his law-based ethics: God's law known by reason is the core; charity is one duty within it."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Second Treatise: one may kill an aggressor or thief in self-defence and resist tyrants by force."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Essay II.xxi, revised: the greater good in view does not move the will; present uneasiness does, as with the drunkard."
+  },
+  "E14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Essay II.xxi: people rightly find happiness in different things, as tastes differ; yet one moral law and heaven outrank all."
+  },
+  "L01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essay II.xx: things are good or evil only in reference to pleasure or pain."
+  },
+  "L02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Essay II.xxi: asking the highest good is like disputing whether apples, plums or nuts taste best."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Essay II.xxi: desire is uneasiness, but uneasiness is the necessary spur to all industry and action."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essay II.xxi: the highest perfection of intellectual nature is the careful, constant pursuit of true and solid happiness."
+  },
+  "L05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reasonableness of Christianity: virtue alone is poorly rewarded here; pain is a real evil, outweighed only by the afterlife."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Essay's introduction: be content with the reach of our faculties and at ease about what exceeds them."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Second Treatise: we are God's workmanship, sent into the world by his order and about his business."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Essay's stress on judgment after death, whose rewards and punishments should weigh on everyone."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Essay introduction: our business here is not to know all things but those which concern our conduct."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Some Thoughts Concerning Education: harden children with cold, plain fare and self-denial to form strong character."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Second Treatise chapter 5 praises labour, improvement and the conveniences of life; only waste and spoilage are condemned."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Letter Concerning Toleration: each must follow his own conscience in religion; yet Education prizes reputation and civility."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his approval of industry, property and worldly improvement, though heaven is the weightiest good."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed philosophically."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Second Treatise: God commanded labour, the source of nearly all value; Education has gentlemen learn a manual trade."
+  },
+  "P01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Second Treatise: government is needed as an impartial judge, but must be limited; absolute power is worse than the state of nature."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letter Concerning Toleration: the magistrate's business is only civil interests; but atheists are excluded and natural law limits self-regarding acts."
+  },
+  "P03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Second Treatise chapter 5: by consenting to money, people agreed to disproportionate and unequal possession of the earth."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Second Treatise chapter 5: property benefits even the poorest, and the needy have subsistence rights, but there is no maximising duty."
+  },
+  "P05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Second Treatise: property is a natural right, yet taxes by majority consent are legitimate; First Treatise gives the needy a claim."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Second Treatise: preserving property is the chief end of people uniting into commonwealths."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Second Treatise: the people keep supreme power, judge whether rulers breach their trust, and act by majority."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essay and First Treatise attack reliance on authority, custom and inherited opinion against reason."
+  },
+  "P09": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Second Treatise chapter 19: after a long train of abuses the people may resist and replace their government by force."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Second Treatise: prerogative serves the public good, but rulers remain bound by natural law, promises and oaths."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letter Concerning Toleration: the care of souls is not the magistrate's; government secures civil interests only."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Second Treatise: natural law makes all mankind one community before and beyond particular commonwealths."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His economic writings oppose a legal cap on interest because prices follow the market, but keep mercantilist concerns about trade."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Second Treatise: governments rightly begin in consent; conquest and tyranny are abuses, not the essence of history."
+  },
+  "P15": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Second Treatise: no one can be subjected to political power without consent; Letter: a church is a voluntary society."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Second Treatise chapter 2: punishment may go only so far as serves reparation and restraint."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general claim."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No philosophy of history beyond ordinary Christian providence."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Essay IV.xii praises the inventors of iron, printing and the compass as great benefactors of mankind."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essay III.x: figurative speech and eloquence insinuate wrong ideas and are perfect cheats; Education discourages poetry."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Some Thoughts Concerning Education: nine in ten are made good or evil by education; nations' welfare depends on it."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Second Treatise chapter 5: unimproved land is waste; labour gives things almost all their value."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Essay's insistence that knowledge is for conduct and use, and from his politically engaged writings."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Essay's Epistle: philosophy as an under-labourer clearing rubbish that blocks knowledge, not healing the mind."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Essay: a 'historical, plain method' and the under-labourer's modesty; he distrusts hypotheses and grand systems."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Essay and Conduct of the Understanding: examine your principles and take nothing on trust; but probable evidence suffices."
+  },
+  "S05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Essay IV.xviii: some truths are above reason, but nothing contrary to reason can be accepted."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Conduct of the Understanding, which urges cultivating thought, though the Essay warns against inquiries beyond our capacity."
+  }
+ }
+}

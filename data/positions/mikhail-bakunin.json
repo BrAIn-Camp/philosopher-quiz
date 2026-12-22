@@ -1,0 +1,598 @@
+{
+ "id": "mikhail-bakunin",
+ "profile": {
+  "displayName": "Mikhail Bakunin",
+  "dates": "1814–1876",
+  "blurb": "Humans are natural, social animals who become free only together, by revolting against every master. God and the State are the two great enemies of that freedom, and both must be abolished from below.",
+  "primaryWork": {
+   "title": "God and the State",
+   "note": "Short, fiery, and the clearest statement of his case against authority."
+  },
+  "introBook": {
+   "title": "Bakunin: The Creative Passion",
+   "author": "Mark Leier"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "God and the State opens by declaring for materialism against idealism."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God and the State: any higher world behind this one is a theological fiction that devalues real life."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Federalism, Socialism, Anti-Theologism: nature is ceaseless movement and transformation through universal causality."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: nature is one interacting whole in 'universal solidarity', but individual beings are real, not illusory."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his materialism: abstractions are products of human brains reflecting on nature."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Federalism, Socialism, Anti-Theologism: natural laws involve no plan, design, or lawgiver."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God and the State: idealism inverts reality; mind is a late product of matter."
+  },
+  "R08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "God and the State and Federalism, Socialism, Anti-Theologism: universal causality governs everything, human action included."
+  },
+  "R09": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "God and the State: science progressively discovers nature's inherent laws, but no reason or plan lies behind them and living reality always exceeds abstraction."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: each thing is a product of the action and reaction of all other things."
+  },
+  "R11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Inferred from his materialism: the material world preceded and produced life and thought."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God and the State: 'if God really existed, it would be necessary to abolish him.'"
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "God and the State rejects every form of divinity, pantheist and deist versions included."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God and the State treats the proofs as absurdities and explains belief historically instead."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God and the State: faith is the abdication of reason and the root of servitude."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God and the State: divine morality degrades humanity; real morality is human and social."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God and the State: the immortal soul is a theological fiction."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his materialism and rejection of every afterlife doctrine."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God and the State: a God would make humans slaves and be responsible for evil; his main argument is from liberty."
+  },
+  "G09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "God and the State: religion enslaves reason and sanctifies oppression, though it was a historically necessary stage."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from God and the State's attack on mysticism and contemplative religion."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "God and the State: knowledge rests on experience and positive science, not revelation or metaphysics."
+  },
+  "K02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God and the State denies innate ideas; all ideas come from nature and society."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "God and the State: science is always incomplete, but its established results are real knowledge."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of truth along these lines; any score would be a guess."
+  },
+  "K05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from God and the State: science is universal and should become the common property of all."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God and the State: positive science is the only knowledge, though it cannot grasp living individuals and must never govern."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God and the State: science progressively reproduces the laws of the real world in thought."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his materialist realism and hostility to German idealism."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Statism and Anarchy: the people's instinct is a sounder social guide than the theories of doctrinaires."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "God and the State: universal belief proves nothing; nothing is as general as error and absurdity."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God and the State: Church, State, and a privileged class of savants shape and monopolize doctrine."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "God and the State demands reason and evidence against faith and authority."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God and the State: thought is a function of the brain; the soul is a fiction."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: no soul exists; the individual is a changing product of nature and social milieu."
+  },
+  "M03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God and the State: free will is a theological fiction; real freedom is social, not metaphysical."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He holds society responsible for the crimes its conditions produce and rejects juridical guilt."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work settles it."
+  },
+  "M06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his materialism, though he says science grasps only generalities, never the living individual."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God and the State: each person is wholly the product of nature and social environment."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He champions reason and science against faith, yet celebrates passion and the instinct of revolt."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from God and the State: social habits and prejudices shape individuals without their knowing it."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his rejection of every Absolute, theological or idealist."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Humans are by nature neither good nor bad but become what their social environment makes them."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He holds that solidarity and sociability are natural to humans alongside egoism."
+  },
+  "H03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God and the State: individuals are formed almost entirely by milieu and education, natural differences being minor."
+  },
+  "H04": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "God and the State: humans are animals by origin, yet thought and revolt lift them above animality, which human history progressively negates."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "God and the State: man becomes human and free only in society; the isolated individual of Rousseau is a fiction."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "God and the State: history is humanity's ascent out of animality; he rejects Rousseau's state of nature."
+  },
+  "H07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Authority and punishment corrupt; free association brings out natural solidarity."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "His programs, including the Revolutionary Catechism, demand full equality of women and men in rights and education."
+  },
+  "H09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "God and the State: he defers to the bootmaker's expertise voluntarily, but accepts no fixed or imposed authority."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Humanity is progressively humanized through history and changes with its social conditions."
+  },
+  "E01": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from his writings against state morality: one human morality, respect for everyone's dignity, binds universally, though it arises from nature and society."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He ranks a coming 'human' morality above theological and bourgeois morality; history is moral advance."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled view on outcomes versus principles; his statements on revolutionary means pull both ways."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his defense of secret societies and conspiratorial methods."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No explicit position on character versus rules; any score would be a guess."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: morality grows from natural solidarity and social life, not from abstract reason or divine command."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his internationalism, attack on patriotism, and proposal to abolish the legal family."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Conventional morality serves the privileged against the masses; he is a thorough egalitarian."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God and the State: my freedom requires the freedom of all; solidarity, not egoism, is the law."
+  },
+  "E11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: solidarity and respect for others' liberty and dignity are central, more than pity."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "He was a lifelong insurrectionist; Statism and Anarchy calls for violent social revolution."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: wrongdoing comes from social conditions and the corrupting effect of power, even on the knowledgeable."
+  },
+  "E14": {
+   "score": -2,
+   "confidence": 1,
+   "basis": "Inferred from Federalism, Socialism, Anti-Theologism: liberty and equality require each other; without socialism liberty is privilege, without liberty socialism is slavery."
+  },
+  "L01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: liberty and human dignity, not pleasure, are his supreme goods."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God and the State attacks asceticism; suffering comes from oppression and exploitation."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he seeks well-being and full development for all, but ranks liberty first."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his materialism: freedom and well-being require real material and social conditions."
+  },
+  "L06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God and the State: revolt is a defining human faculty; only nature's laws are simply to be accepted."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: there is no divine plan; humanity humanizes itself by its own collective effort."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general verdict on life as such; he blames present misery on social arrangements."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "God and the State: life is above science; savants who live for thought alone become a caste."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: freedom and humanity are won through revolt and struggle; individual greatness is not his concern."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he wants material abundance and culture for all, not voluntary simplicity."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God and the State: one must also rebel against society's tyranny of custom and opinion, hard as that is."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God and the State: contempt for the world is the theological vice he attacks."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; he speaks of universal solidarity rather than personal love."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Labor is the basis of human dignity; he calls for integral education uniting manual and mental work."
+  },
+  "P01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Statism and Anarchy: every State, however democratic, is domination and must be abolished."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Revolutionary Catechism: each adult's liberty is absolute, bounded only by the equal liberty of others."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Economic and social equality is a core demand in all his programs."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: emancipating the poorest masses is the goal, sought through equality rather than a maximin rule."
+  },
+  "P05": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from his collectivism: workers deserve the fruits of their labour and state taxes plunder them, but owners' wealth should be expropriated and inheritance abolished."
+  },
+  "P06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Private ownership of land and capital, together with the State and Church, is the source of exploitation."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Statism and Anarchy and God and the State: no government by savants or a revolutionary elite."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God and the State: inherited tradition is chiefly the weight of past servitude and superstition."
+  },
+  "P09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Social revolution by popular insurrection was his life's program."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Federalism, Socialism, Anti-Theologism: states do require crime for 'reason of state', which is why they must go."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God and the State: tutelage by authority degrades both the governed and the governors."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His mature anarchism is internationalist and attacks patriotism, despite earlier pan-Slav sympathies."
+  },
+  "P13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He rejects capitalist markets and state planning alike in favor of free federations of producers."
+  },
+  "P14": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "History is the revolt of the exploited masses against privileged classes and the State."
+  },
+  "P15": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Free association and federation from below are the only legitimate order in all his programs."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Crime is a product of social conditions; he rejects retribution, allowing only society's self-protection."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "God and the State: society's domination through customs and prejudices pervades daily life unnoticed."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God and the State: humanity gradually emerges from animality toward liberty and humanity."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "History moves from animal slavery toward human freedom, but by no providential or necessary plan."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: science and industry are liberating once they are freed from class monopoly."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "God and the State: art restores to abstractions the individuality and life that science cannot reach."
+  },
+  "C05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Revolutions are made by the spontaneous action of the masses, not by leaders or geniuses."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Bourgeois political liberty is a fiction for the working masses who remain economically enslaved."
+  },
+  "C07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "His writings on integral education value it highly but insist economic emancipation must come first."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "He subordinated theory to revolutionary practice throughout his mature life."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy is a weapon of social emancipation, not private consolation."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He distrusted finished systems and attacked doctrinaires who would fit life to theory."
+  },
+  "S04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "God and the State: accept no authority, even of specialists, unless your own reason consents."
+  },
+  "S05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Hegelian background: contradictions are overcome through negation and struggle."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "God and the State: life comes before thought; abstraction must not rule living action."
+  }
+ }
+}

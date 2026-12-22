@@ -1,0 +1,598 @@
+{
+ "id": "simone-weil",
+ "profile": {
+  "displayName": "Simone Weil",
+  "dates": "1909–1943",
+  "blurb": "The world runs by blind necessity and force, yet a good beyond the world reaches us when we give pure attention to truth, beauty, and those who suffer. We must consent to necessity and empty ourselves of self.",
+  "primaryWork": {
+   "title": "Waiting for God",
+   "note": "Letters and essays that give her central ideas in her own voice."
+  },
+  "introBook": {
+   "title": "The Subversive Simone Weil: A Life in Five Ideas",
+   "author": "Robert Zaretsky"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Draft for a Statement of Human Obligations: there is a reality outside the world, beyond space and time."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Platonist: Gravity and Grace and her Plato commentaries treat this world as the cave, though its beauty is real."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Platonism: beneath change lies an eternal, mathematical order of necessity."
+  },
+  "R04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Creation is God's withdrawal and distance in Waiting for God; drawn to the Upanishads but not a monist."
+  },
+  "R05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Intimations of Christianity among the Ancient Greeks: Pythagorean view of mathematics as eternal and a bridge to the divine."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Gravity and Grace: nature is blind mechanical necessity; only beauty shows a purposiveness without purpose."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: matter is real, obedient necessity; ultimate reality is the Good beyond the world, not cosmic mind."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Gravity and Grace: everything natural, including the soul's movements, obeys necessity; grace alone is the exception."
+  },
+  "R09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Need for Roots and Forms of the Implicit Love of God: the order of the world is intelligible necessity, to be loved."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Her notebooks link necessity with relation, but she states no doctrine that things lack natures of their own."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from her view of necessity as what resists and is indifferent to our wishes and perspective."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Waiting for God, Spiritual Autobiography: her mystical encounter with Christ; God is central to all her mature thought."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Gravity and Grace: God is absent from the world and wholly beyond it; the world's beauty is only a sign."
+  },
+  "G03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Gravity and Grace: God is reached by attention and love, not argument, though she speaks of an experimental ontological proof."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Waiting for God and Letter to a Priest: supernatural love grasps mysteries that intelligence cannot affirm or deny."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Draft for a Statement of Human Obligations: all good and obligation derive from a reality outside the world."
+  },
+  "G06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Gravity and Grace warns against belief in immortality as consolation, while holding that the soul has an eternal, uncreated part."
+  },
+  "G07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: sympathetic to Hindu texts but treats beliefs about future lives as imaginary compensation."
+  },
+  "G08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Love of God and Affliction: affliction marks God's distance and is a way to God, not a refutation."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fierce critic of the Church as social power in Letter to a Priest, yet holds true religion is humanity's deepest need."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Waiting for God: truth comes through silent, waiting attention; her mystical experience was beyond words."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Platonist formed by Descartes and Alain; mathematics and the supernatural Good are not known by observation."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Platonism and from Human Personality: every soul carries an orientation toward the good."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Waiting for God: she speaks of certainty about the Good and about the fruit of sincere attention."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Need for Roots: truth must be loved for itself; she condemns pragmatism and utility as criteria."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Letter to a Priest: one eternal truth is expressed in many traditions; truth is universal and impersonal."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Need for Roots criticises modern science's claim to authority and its separation from the good."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Her essays on science: modern algebraic and quantum science has lost contact with truth, unlike Greek science."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Gravity and Grace: perspective and imagination distort reality, but purified attention reaches what is real."
+  },
+  "K09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "She distrusts feeling and imagination; attention and supernatural love go beyond reasoning without being sentiment."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her distrust of collective opinion, Plato's Great Beast, despite respect for workers' practical wisdom."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Gravity and Grace on the Great Beast and The Iliad, or the Poem of Force: prestige and force shape opinion."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Power of Words blames empty abstractions for political conflict, but she treats philosophical problems as real."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Spiritual Autobiography: intellectual probity kept her outside the Church; yet faith goes beyond evidence."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Platonic and Cartesian formation: the soul has a part beyond nature, though thought is weighed down by body and necessity."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Human Personality and Gravity and Grace: the 'I' is not what is sacred; affliction can destroy it, and it should be decreated."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Gravity and Grace: our only real freedom is consent and the direction of attention; all else is necessity."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Need for Roots: punishment is a need of the soul, though wrongdoers follow moral gravity."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her critique of science in The Need for Roots and her view of the soul's supernatural part."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Need for Roots and Gravity and Grace: we are formed by roots and necessity; self-creation is illusion."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Platonism; yet she holds that only grace, not reason or will, overcomes the lower self."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Gravity and Grace: the soul obeys laws like gravity, and imagination hides our real motives by filling the void."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; what is sacred in a person is impersonal for her, which does not settle the question."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Gravity and Grace: the uncreated part of the soul belongs to God; decreation returns us to him, across infinite distance."
+  },
+  "H01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Human Personality: every heart expects good, and that is sacred; Gravity and Grace: our natural movement is baseness."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "She repeatedly cites Thucydides: by natural necessity everyone commands wherever they have power; only grace excepts."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Need for Roots: milieu shapes the soul profoundly, yet the longing for good is inborn."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: only humans have a supernatural vocation, though she takes no pride in the human."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Need for Roots: rootedness in a community is the most important need of the soul, though collectives endanger thought."
+  },
+  "H06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Need for Roots: modern civilisation uproots; she idealises peasant and artisan life but not a state of nature."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Need for Roots: obedience and punishment are needs of the soul; force governs human affairs."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She hardly addressed gender."
+  },
+  "H09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Need for Roots lists both equality and hierarchy as needs of the soul; hierarchy is symbolic, not natural fitness."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Need for Roots: the soul's needs are eternal; the Iliad still describes us."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Draft for a Statement of Human Obligations: obligations are eternal and unconditional, grounded beyond the world."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Eternal obligation toward every human being; she judges Rome and modern Europe by one standard."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Need for Roots: obligations are unconditional; good cannot be manufactured by calculating results or by force."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed directly; her devotion to truth suggests strictness but no stated rule."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Gravity and Grace: goodness flows from attention and grace rather than will or rules, though she speaks of obligations."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects the framing: morality comes from attention and supernatural love, neither sentiment nor reasoning."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Draft for a Statement of Human Obligations: obligation is owed to every human being as such."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed, despite her Franciscan love of creation."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Need for Roots attacks the cult of greatness and those who think themselves above morality."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Gravity and Grace: the self must be renounced and decreated; self-assertion is the root of evil."
+  },
+  "E11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Waiting for God: attention to the afflicted, asking what they are going through, is the substance of love of neighbour."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "She fought in Spain, later renounced her pacifism, and worked for the Free French."
+  },
+  "E13": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Gravity and Grace: a mind truly attentive to the good is gradually drawn to it, so wrongdoing is largely inattention, though moral gravity also pulls."
+  },
+  "E14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Need for Roots pairs conflicting needs of the soul to be balanced, yet the Good itself is one."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Gravity and Grace: pleasure belongs to the order of necessity; the Good lies beyond the world."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: beauty and understanding are contacts with the divine, though she does not think in terms of pleasure."
+  },
+  "L03": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Gravity and Grace urges detachment, but affliction comes from blind necessity and social force, and desire for the absolute good saves."
+  },
+  "L04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Gravity and Grace and Waiting for God: the end of life is consent to God, not happiness."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Love of God and Affliction: affliction crushes the soul; even Christ felt forsaken."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Gravity and Grace: amor fati; consent to necessity is obedience to God."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Meaning comes from the transcendent Good, which we receive and do not create."
+  },
+  "L08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from her writings on affliction and the misery of the human condition."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Gravity and Grace: death is to be fully accepted, even as the most precious thing given to us."
+  },
+  "L10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Attention and contemplation are highest, but The Need for Roots puts physical labour at society's spiritual centre."
+  },
+  "L11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Affliction can open the soul to God, but she refuses to romanticise it and distrusts 'greatness'."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "She lived in voluntary poverty and praised the spirit of poverty of Saint Francis."
+  },
+  "L13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "She refused every collective to keep her intellectual honesty, but fidelity is owed to truth, not to the self."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Gravity and Grace: attachment manufactures illusion; detachment and decreation are central, though the world is to be loved."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Waiting for God: friendship is a form of implicit love of God; attachment as such is suspect."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Need for Roots: physical labour should be the spiritual core of a well-ordered society; she worked in factories."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear view in these terms; she treats order as a need but state power as force."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Need for Roots puts obligations before rights and backs banning parties and penalising published falsehood."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Need for Roots: equality is a need of the soul; money must not be the measure of everything."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her focus on the afflicted and on workers' conditions."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Need for Roots grounds politics in obligations to others' needs, not rights over one's earnings."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Need for Roots counts private and collective property both as needs; Oppression and Liberty faults Marx's diagnosis."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "On the Abolition of All Political Parties wants a genuine general will but distrusts collective passion."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Need for Roots: the past is a vital treasure; uprooting from tradition is the gravest social disease."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Oppression and Liberty calls revolution the opium of the people; yet she fought in Spain."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Need for Roots condemns reason of state, Richelieu, and the Roman worship of power."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Need for Roots: public life must meet the needs of the soul and orient people toward the good."
+  },
+  "P12": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Need for Roots: obligation is universal, yet one's country is a vital milieu to love with compassion."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Oppression and Liberty and The Need for Roots criticise the rule of money and capitalist production."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Iliad, or the Poem of Force and Oppression and Liberty: force and the struggle for power drive history."
+  },
+  "P15": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Need for Roots: legitimate obedience rests on consent; obedience without consent is servitude."
+  },
+  "P16": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Need for Roots: punishment is a need of the soul that restores the offender to the good, not mere deterrence."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Her factory writings show how oppression enters daily habits and the afflicted become invisible; class and colonialism, not gender."
+  },
+  "C01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Need for Roots rejects the modern idea of progress as a superstition."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Oppression and Liberty and The Need for Roots reject Marxist and providential views of history's direction."
+  },
+  "C03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Her factory writings and The Need for Roots: machines and mass production enslave and uproot, though they could be redesigned."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Forms of the Implicit Love of God: beauty is God's presence in matter and a path to truth."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Need for Roots attacks the worship of conquerors and false greatness, from Rome to Napoleon."
+  },
+  "C06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Oppression and Liberty: never has the individual been so subject to a blind collectivity."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Need for Roots gives education a large role; Right Use of School Studies makes study a training in attention."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Forms of the Implicit Love of God: the world's beauty is to be loved for itself, as God's order."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "She held that philosophy is a matter of action and practice, though attention comes before all action."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Philosophy turns the soul toward the good; she refuses consolation."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Gravity and Grace and her notebooks: thought proceeds by contradiction, not system."
+  },
+  "S04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Cartesian training and insistence on thinking alone, yet she accepts mysteries and the treasure of tradition."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Gravity and Grace: contradiction contemplated without resolution is the lever of transcendence."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Attention and intellectual rigour are spiritual duties for her."
+  }
+ }
+}

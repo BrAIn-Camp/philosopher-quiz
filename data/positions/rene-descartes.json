@@ -1,0 +1,598 @@
+{
+ "id": "rene-descartes",
+ "profile": {
+  "displayName": "René Descartes",
+  "dates": "1596–1650",
+  "blurb": "By doubting everything that can be doubted, the mind finds certainty in its own thinking, in God, and in clear and distinct ideas. Reality has two kinds of substance: thinking minds and extended matter that works like a machine.",
+  "primaryWork": {
+   "title": "Meditations on First Philosophy",
+   "note": "Six short meditations that rebuild knowledge from radical doubt; his central work."
+  },
+  "introBook": {
+   "title": "Descartes: A Very Short Introduction",
+   "author": "Tom Sorell"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Meditations: mind is a thinking, unextended substance really distinct from body, and God is immaterial."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Meditations VI: the material world really exists as extension; the senses mislead about its qualities, but it is no copy."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Principles II: matter constantly moves, but God conserves the same quantity of motion and substances persist."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Meditations and Principles: God, each mind, and body are really distinct substances."
+  },
+  "R05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Meditations V: a triangle has a true and immutable nature not invented by me; yet such truths depend on God's will."
+  },
+  "R06": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Meditations IV and Principles: final causes are banished from physics because God's purposes are beyond us."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dualism: extended matter is a genuine created substance alongside mind (Meditations VI, Principles)."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Principles I: matter follows mechanical laws and God preordains all, yet human freedom is certain and not necessitated."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourse and Principles: nature follows mathematical laws that reason, guaranteed by God, can know clearly and distinctly."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Principles I: each substance has one principal attribute constituting its essence, thought or extension."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Meditations VI: bodies exist independently of our minds, with their geometrical properties, though dependent on God."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Meditations III and V prove God's existence; God guarantees all knowledge."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God is an infinite, perfect creator wholly distinct from the created world he sustains (Meditations III)."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Meditations III and V: causal and ontological proofs from the idea of God alone."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principles I and Rules: revealed mysteries such as the Trinity exceed reason and are believed by faith."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sixth Replies: nothing is good or true prior to God's free decree establishing it."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Meditations, synopsis and VI: the soul is distinct from body and so does not perish with it."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Holds Christian immortality of one created soul; no place for rebirth."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Meditations IV: apparent imperfection may serve the perfection of the whole, and error comes from our misuse of will."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "A professed loyal Catholic who dedicated the Meditations to the Sorbonne's theologians."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Truth is what is clearly and distinctly perceived by the intellect and can be set out in order (Rules, Meditations)."
+  },
+  "K01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Meditations: the senses deceive; the wax passage shows bodies are known by the intellect alone."
+  },
+  "K02": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Meditations III and Comments on a Certain Broadsheet: ideas of God, mind, and mathematics are innate."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The cogito and what is clearly and distinctly perceived are absolutely certain (Meditations II–III)."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth is what is clearly and distinctly perceived; practical success is the standard only for conduct, not knowledge."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Discourse: good sense is the same in all, and there is one truth on each matter."
+  },
+  "K06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Principles, preface: physics itself rests on metaphysics, which is known by pure intellect."
+  },
+  "K07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Principles and The World: his mechanical physics shows what bodies really are, extension in motion."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Sensations misrepresent bodies, but the intellect grasps their real geometrical nature (Meditations VI)."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Meditations VI: feelings and sensations exist to preserve the body, not to reveal truth."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles I: the chief cause of error is the prejudices of childhood and trust in the senses."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He feared censorship after Galileo, but offers no view that power shapes what counts as knowledge."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles I lists attachment to words as only one minor cause of error; the problems are real."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Meditations IV: assenting to what is not clearly perceived misuses free will; he exempts faith and practical life."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Meditations VI: the real distinction of mind and body."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Meditations II: I am a thinking thing, one enduring indivisible substance."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Meditations IV and Principles I: freedom of the will is self-evident and without limit."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Principles I: we are accountable although God preordained all, but he grounds praise and blame in free will."
+  },
+  "M05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Discourse, Part V: no machine could use language flexibly or act from reason."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Thought cannot be explained by matter in motion; the mind-body union is known only obscurely through sensation (letters to Elisabeth)."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Meditations: our nature as thinking things is given by God, though the Passions says only our free will is truly ours."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Passions of the Soul: the passions are good by nature, but reason and firm judgment must master them."
+  },
+  "M09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Replies: there is nothing in the mind of which it is not aware."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Meditations: I am a thinking substance; identity rests on the soul, not on memories."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Meditations III: I am a finite, dependent creature; God is infinite and wholly other."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Meditations IV: our God-given faculties are sound and the will naturally seeks the good; error comes from misuse."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letter to Elisabeth, 1645: one should prefer the interests of the whole to one's own; generosity in the Passions."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Innate ideas are a central doctrine (Meditations III)."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourse, Part V: animals are machines without reason or a rational soul; humans alone think."
+  },
+  "H05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the solitary meditator's method, though he tells Elisabeth each person is part of a larger whole."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourse, Part VI: the sciences should make us masters and possessors of nature and improve life."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Discourse: reason is whole and equal in every person, and the mind is distinct from the body."
+  },
+  "H09": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the Discourse: good sense is naturally equal in all, though he thinks some people do better to follow others' opinions."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his fixed essences: the mind's nature and its innate ideas are the same in all people at all times."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Letters to Elisabeth and Sixth Replies: moral truths are fixed, though established by God's will."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Discourse: customs vary and foreigners are not barbarians; he follows local custom only provisionally, expecting a rational morality."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Letters to Elisabeth: virtue is the firm resolve to do what reason judges best; outcomes are outside our power."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed human lying directly."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Passions of the Soul: generosity, a settled disposition of the will, is the key to all the virtues."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Virtue is acting on reason's best judgment; passions need its guidance (Passions; letters to Elisabeth)."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letter to Elisabeth, September 1645: prefer the interests of the wholes we belong to, state and family, with proportion."
+  },
+  "E08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Discourse, Part V and letters: animals are automata without thought, which clears us of guilt in using them."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Discourse III: his provisional morality obeys the laws and customs of his country."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letter to Elisabeth, 1645: one must put the whole before oneself, even to risking one's life for others."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Passions of the Soul: generosity is central; the generous feel pity, but as a lesser passion."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He served as a gentleman soldier; the 1646 letter on Machiavelli allows princes force against enemies."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourse, Part III: it suffices to judge well in order to do well; clear perception of the good moves the will."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his expectation of a single perfect moral science as the crown of the tree of knowledge."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letters to Elisabeth: the supreme good is virtue, though contentment of mind is what draws us to it."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letters to Elisabeth, 1645: pleasures of the mind are more lasting and valuable than those of the body."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Passions II: desire is naturally good; only desire for what does not depend on us brings trouble."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letters to Elisabeth: all seek beatitude, a perfectly contented mind, but virtue is the target and happiness its reward."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourse, third maxim, and letters to Elisabeth: contentment depends only on ourselves and survives ill fortune."
+  },
+  "L06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourse, Part III: conquer oneself instead of fortune; only our thoughts are entirely in our power."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "We are created by God with a given nature and ends."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letters to Elisabeth, 1645 to 1646: there are more goods than evils in this life."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The soul is immortal; he told Chanut that his philosophy taught him not to fear death."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourse, Part III: he judged cultivating his reason the best of all occupations."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Limits desires to what is in our power and lived quietly, yet wants science to multiply conveniences and health."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Discourse, first maxim: obey the laws and customs of one's country; keep independence for one's own thinking."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Detach from what is beyond our power, but health and the goods of life matter (Discourse, Part VI; Passions)."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Passions II values love and friendship highly, but he places the supreme good in virtue."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a general claim."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Discourse, Part II: established states are better borne than overturned; defers to sovereigns."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote no political philosophy on this."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Discourse II: a state is better designed by one lawgiver, and truths are not found by majority vote."
+  },
+  "P08": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Discourse, Part II: work by a single designer beats what many hands accumulate over time, though he leaves political customs in place."
+  },
+  "P09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Discourse II: rejects private plans to overturn a state from its foundations in order to rebuild it."
+  },
+  "P10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "1646 letter to Elisabeth on Machiavelli: rejects his tyrannical maxims but permits deceiving enemies."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the letter to Elisabeth, 15 September 1645: we belong to the universe, but more particularly to our state and family."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his deference to established sovereigns and the Church in the Discourse."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Discourse, Part VI: advancing science, especially medicine, could make people wiser and more capable."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No philosophy of history."
+  },
+  "C03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Discourse, Part VI: knowledge should yield inventions and medicine to ease human life."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Discourse I admires poetry, but certainty and truth belong to reason and method."
+  },
+  "C05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Discourse, Part II: the best works, cities, and laws come from a single mind."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic; nothing implies an answer."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Discourse I and Principles preface: school learning disappoints, but proper cultivation of reason greatly benefits society."
+  },
+  "C08": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred: Discourse VI seeks mastery of a mechanical nature, though Principles III denies that everything was made for our use."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Discourse, Part VI: wants a practical philosophy in place of the speculative, yet prizes knowledge for itself."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Philosophy is first the search for certain truth; his letters to Elisabeth do use it to calm the passions."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Principles, preface: philosophy is one tree, with metaphysics as roots, physics as trunk, the other sciences as branches."
+  },
+  "S04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Meditations I and Discourse: once in life, overturn all former opinions and rebuild from foundations."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Seeks clear and distinct truth without contradiction, though he admits freedom and preordination exceed our grasp."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Letter to Elisabeth, 1643: metaphysical meditation should take only a few hours a year; still, his best life cultivates reason."
+  }
+ }
+}

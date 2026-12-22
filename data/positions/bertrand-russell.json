@@ -1,0 +1,598 @@
+{
+ "id": "bertrand-russell",
+ "profile": {
+  "displayName": "Bertrand Russell",
+  "dates": "1872–1970",
+  "blurb": "The world is a vast collection of separate facts with no purpose behind it, and patient, scientific thinking is our best way to know it. A good life is inspired by love, guided by knowledge, and freed from fear and dogma.",
+  "primaryWork": {
+   "title": "The Problems of Philosophy",
+   "note": "Short, clear, and still among the best first books in philosophy."
+  },
+  "introBook": {
+   "title": "Russell: A Very Short Introduction",
+   "author": "A. C. Grayling"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Analysis of Mind and Analysis of Matter: neutral monism makes both mind and matter constructions from events, while mental life depends on the brain."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Our Knowledge of the External World and Mysticism and Logic: rejects the mystic's contrast between mere appearance and higher reality."
+  },
+  "R03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Analysis of Matter: replaces enduring substances with events, though he criticizes Bergson's philosophy of flux."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophy of Logical Atomism and Mysticism and Logic: defends pluralism and external relations against monism."
+  },
+  "R05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "My Philosophical Development: describes his reluctant retreat from early Platonism to seeing mathematics as linguistic, tautological truth."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "A Free Man's Worship and Religion and Science: nature shows no purpose or prevision of human ends."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Problems of Philosophy and Analysis of Matter: rejects idealism; mind is a small, late feature of the cosmos."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Religion and Science: determinism is a sound working hypothesis for science but cannot be proved to hold universally."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Scientific Outlook: doubts that the universe has unity or rational order, though science finds some usable regularities."
+  },
+  "R10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophy of Logical Atomism: relations are external and do not constitute the nature of their terms."
+  },
+  "R11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Problems of Philosophy and My Philosophical Development: facts are independent of minds, whose cosmic place is trivial."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Why I Am Not a Christian and Am I an Atheist or an Agnostic?: agnostic strictly speaking, atheist for practical purposes."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "A Free Man's Worship: nature is blind, omnipotent matter, unworthy of worship; our ideals are our own."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Why I Am Not a Christian: refutes the first cause, design and moral arguments; his Leibniz book rejects the ontological argument."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Human Society in Ethics and Politics: defines faith as firm belief without evidence and considers it harmful."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Why I Am Not a Christian: the moral argument fails, since right and wrong cannot rest on God's fiat."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "What I Believe: says that when he dies he will rot and nothing of his ego will survive."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Do We Survive Death?: memory and personality depend on the brain, so there is no rebirth."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Why I Am Not a Christian: finds it astonishing to credit this defective world to omnipotence and goodness."
+  },
+  "G09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Has Religion Made Useful Contributions to Civilization?: calls religion a disease born of fear and a source of misery."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mysticism and Logic: the mystic's emotion may be valuable, but it gives no knowledge of reality."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Human Knowledge: empiricism is the best available theory but inadequate, since inference needs principles that experience cannot establish."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Problems of Philosophy: a priori knowledge is elicited by experience, so there are no innate ideas in the old sense."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Human Knowledge and Philosophical Essays: all human knowledge is uncertain, inexact and partial."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophical Essays, on James's conception of truth: usefulness is not what truth means."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "My Philosophical Development: truth depends on a relation to fact, not on opinions, consensus or usefulness."
+  },
+  "K06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Religion and Science: whatever knowledge is attainable must be attained by scientific methods."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Analysis of Matter and Human Knowledge: science progressively approximates truth, although it reveals only structure of the physical world."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Problems of Philosophy and Analysis of Matter: we perceive only effects in ourselves and infer the external world's structure."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Mysticism and Logic: instinct and intuition are fallible and need the test of reason."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "An Outline of Philosophy and Inquiry into Meaning and Truth: science shows that naive common sense is false."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Power and Free Thought and Official Propaganda: those with power manufacture opinion, though real knowledge answers to evidence."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "My Philosophical Development: logic clears up some puzzles, but he scorns the later cult of ordinary language."
+  },
+  "K13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Sceptical Essays: it is undesirable to believe a proposition when there is no ground for supposing it true."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Analysis of Mind and Why I Am Not a Christian essays: mental life is bound up with brain and no soul substance exists."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Analysis of Mind drops the subject; a person is a series of events linked by memory and causation."
+  },
+  "M03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Religion and Science and What I Believe: belief in free will is unsupported and tied to moralistic punishment."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Elements of Ethics: determinism leaves praise, blame and responsibility intact."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled statement about machine consciousness; his neutral monism allows more than one answer."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Human Knowledge: physics gives only structure, so the quality of experience is known by having it, not by physics."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "On Education: character is formed by heredity and above all early training, not by self-choice."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Human Society in Ethics and Politics: reason chooses means and passions choose ends, yet life needs intelligent guidance."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Analysis of Mind: we often misjudge our own desires, though he strips Freud's unconscious of mystery."
+  },
+  "M10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Analysis of Mind and Do We Survive Death?: memory and habit are what make someone the same person."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Mysticism and Logic and What I Believe: humans are a tiny part of nature and unity with the All is illusion."
+  },
+  "H01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "What I Believe and On Education: children are neither good nor bad by nature, and cruelty and fear are common."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He often remarks that people rarely act from self-interest; hatred, fear and vanity override it."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On Education: character is largely formed by early training acting on plastic instincts, though native abilities differ."
+  },
+  "H04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Unpopular Essays: mocks human conceit and stresses continuity with animals, while valuing human knowledge."
+  },
+  "H05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Authority and the Individual: humans need social cohesion, but the individual's creative life must not be absorbed."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Authority and the Individual and The Conquest of Happiness: no golden savage past; science can lessen misery."
+  },
+  "H07": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from On Education: kindly upbringing forms good conduct better than fear, though Roads to Freedom keeps some law against predatory impulses."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Marriage and Morals: women's supposed differences and subjection come mostly from custom, economics and repressive education."
+  },
+  "H09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Power, on leaders and followers: impulses to command and obey are real but shaped by circumstance, and are dangerous."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He repeatedly denies that human nature cannot be changed; education and institutions alter it."
+  },
+  "E01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Religion and Science: values express desires, so ethical statements are not true or false; he remained uneasy about this."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Human Society in Ethics and Politics: ethics is subjective in source, yet he condemns cruelty in any culture."
+  },
+  "E03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Human Society in Ethics and Politics: right acts are those likely to produce the best effects for general satisfaction."
+  },
+  "E04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his consequentialism in Elements of Ethics: rules such as truth-telling have exceptions when results are bad."
+  },
+  "E05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "What I Believe: values loving dispositions, but judges conduct by consequences."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Religion and Science and Human Society in Ethics and Politics: ethics springs from desire and feeling, not reason alone."
+  },
+  "E07": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Human Society in Ethics and Politics favours impartial concern for all mankind, though he regards special family affection as natural and good."
+  },
+  "E08": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "If Animals Could Talk: no impersonal reason makes human interests more important than those of animals, though he seldom pursued the point."
+  },
+  "E09": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Marriage and Morals: conventional morality is superstitious and cruel, but it harms ordinary people too; he rejected Nietzsche's ethic of the few."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Conquest of Happiness: criticizes self-denial as a cult, but urges affection and wide interest beyond self."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "What I Believe and Autobiography: love and pity for suffering are central, but must be joined to knowledge."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "The Ethics of War: rejects absolute pacifism; he later supported the war against Hitler."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Human Society in Ethics and Politics: harmful conduct comes from passions as well as from ignorance."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Religion and Science: ultimate differences about values cannot be settled by proof, though compatible desires are preferable."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Human Society in Ethics and Politics: the good is satisfaction of desire, which he does not equate with pleasure alone."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Human Society in Ethics and Politics and Principles of Social Reconstruction: prizes love, knowledge and art, without dismissing simple enjoyments."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Conquest of Happiness: zest and varied desires are sources of happiness; misery comes from fear, envy and self-absorption."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Conquest of Happiness: happiness is attainable and very important, but knowledge and creative work count too."
+  },
+  "L05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Conquest of Happiness: most people need health, food and affection; virtue alone does not secure happiness."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Conquest of Happiness, chapter on effort and resignation: accept the unavoidable, but do not give up achievable change."
+  },
+  "L07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "A Free Man's Worship: in an indifferent universe, humans must build their own ideals."
+  },
+  "L08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Conquest of Happiness and the Autobiography prologue balance vivid awareness of suffering with joy in life."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "What I Believe and How to Grow Old: refuses terror at annihilation and advises widening one's interests."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Problems of Philosophy: contemplation enlarges the self, but he also gives love and social action the highest place."
+  },
+  "L11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from On Education and In Praise of Idleness: security and leisure nourish greatness more than hardship, though effort matters."
+  },
+  "L12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Conquest of Happiness and In Praise of Idleness: dislikes acquisitiveness, but favours comfort and many interests."
+  },
+  "L13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "He urged independence from public opinion and went to prison for his convictions."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Conquest of Happiness: recommends zest and outward interests, not renunciation of the world."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography prologue and Marriage and Morals: love is among life's greatest goods, alongside knowledge and pity."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Conquest of Happiness: constructive work is a major source of happiness, but In Praise of Idleness attacks the cult of work."
+  },
+  "P01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Authority and the Individual and New Hopes: government, finally world government, is needed to stop anarchy and war."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Authority and the Individual: strongly defends personal liberty, but the state may also secure justice and conservation."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Roads to Freedom and In Praise of Idleness: democratic socialism and opposition to unearned wealth."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Authority and the Individual: security and justice for all are primary aims, though he never ranks the worst-off first."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "In Praise of Idleness, The Case for Socialism: supports redistribution and public ownership."
+  },
+  "P06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Roads to Freedom: private ownership of land and capital causes serious evils, but love of power is deeper."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Power: democracy is a necessary safeguard against tyranny, though he worries about mass unreason."
+  },
+  "P08": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Sceptical Essays and Unpopular Essays: old beliefs are often superstition and deserve critical scrutiny."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Practice and Theory of Bolshevism: violent revolution breeds tyranny; reform by persuasion is better."
+  },
+  "P10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Power: warns against naked power and Machiavellian rule, although his consequentialism allows rare exceptions."
+  },
+  "P11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He distrusts state moulding of citizens as propaganda; education should foster independent minds."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "New Hopes for a Changing World and Has Man a Future?: loyalty to mankind and world government over nationalism."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Freedom and Organization and Roads to Freedom: laissez-faire produces exploitation; favours socialist organization."
+  },
+  "P14": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Power: love of power is the chief driver of social affairs, though Freedom and Organization gives history many causes."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Power and Principles of Social Reconstruction: wants consent and democratic control in state and industry."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "What I Believe: vindictive punishment should go, and offenders should be treated as needing prevention and cure."
+  },
+  "P17": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Marriage and Morals and Power: subjection of women and economic power are hidden by custom and creed."
+  },
+  "C01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Human Society in Ethics and Politics and Icarus: cruelty has declined at times, but wisdom lags dangerously behind technique."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "History of Western Philosophy and Freedom and Organization: rejects Hegel's and Marx's belief in cosmic historical progress."
+  },
+  "C03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Conquest of Happiness and Authority and the Individual: machines may bring monotony but also freedom from poverty and toil."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Religion and Science: art and feeling have value but yield no knowledge that science lacks."
+  },
+  "C05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Authority and the Individual, on the role of individuality: a few exceptional people have driven most advances."
+  },
+  "C06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Authority and the Individual and Power: modern organization and state power bring new restrictions, despite some gains."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Education: a generation educated in courage and intelligence could transform the world, though politics also matters."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Religion and Science: value depends on desire, but he opposes a purely exploitative attitude to nature."
+  },
+  "S01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Problems of Philosophy prizes understanding for its own sake; his political life and writing seek change."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "My Philosophical Development: philosophy aims to understand the world and he scorns linguistic therapy, although it enlarges the mind."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Our Knowledge of the External World and Mysticism and Logic: progress is piecemeal, and grand systems are suspect."
+  },
+  "S04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Sceptical Essays and Problems of Philosophy: question received beliefs, though total scepticism is impractical."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "As a logician he held contradictions signal error, as his work on the paradoxes shows."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Principles of Social Reconstruction and The Conquest of Happiness: fear of thought is a vice, and reason aids happiness."
+  }
+ }
+}

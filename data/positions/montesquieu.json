@@ -1,0 +1,598 @@
+{
+ "id": "montesquieu",
+ "profile": {
+  "displayName": "Montesquieu",
+  "dates": "1689–1755",
+  "blurb": "Laws and customs are not arbitrary: they grow out of a people's climate, history, religion and form of government. Liberty survives only where power is divided so that power checks power.",
+  "primaryWork": {
+   "title": "The Spirit of the Laws",
+   "note": "Short chapters on how laws fit peoples, and how liberty is secured."
+  },
+  "introBook": {
+   "title": "Montesquieu",
+   "author": "Judith N. Shklar"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Spirit of the Laws, Book I: God is creator and preserver; intelligent beings are not mere matter."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No metaphysics of appearance and reality."
+  },
+  "R03": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Spirit of the Laws, Book 1: the world runs by invariable laws, and constancy underlies every change."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Defence of the Spirit of the Laws rejects the charge of Spinozism."
+  },
+  "R05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Book I: relations of equity precede law as a circle's radii are equal before it is drawn."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Speaks of laws, not purposes, in nature; no clear teleology."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Book I rejects blind fatality: matter obeys invariable laws, but intelligent beings act freely and err."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Book I: laws are necessary relations arising from the nature of things; there is a primitive reason."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His relational view concerns laws and societies, not the nature of things generally."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his creationist realism about a law-governed physical world."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Spirit of the Laws, Book I, affirms God as creator and preserver; broadly deist."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Denied Spinozism; God stands to the universe as its creator and lawgiver."
+  },
+  "G03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Book I argues briefly that blind fate could not produce intelligent beings."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Outwardly respects revelation but treats religions by their social effects; Persian Letters satirizes dogma."
+  },
+  "G05": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Persian Letters: even if there were no God we should love justice, which is eternal."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Spirit of the Laws values the doctrine of immortality; his notebooks express personal hope."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Spirit of the Laws discusses metempsychosis only as a foreign doctrine with social effects."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Spirit of the Laws, Books 24-25: against Bayle, religion, especially Christianity, is socially beneficial."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his empirical, comparative method."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Works from comparative observation of societies, though he also holds a priori relations of justice."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Justice is universal, but Persian Letters shows how custom and viewpoint colour what people take as true."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Persian Letters praises philosophers who uncovered the simple laws governing nature."
+  },
+  "K08": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Persian Letters: we judge things by secret reference to ourselves; Essay on Taste ties beauty to our makeup. Yet he seeks things' real nature."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his reasoned method, despite respect for sentiment and mores."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his moderation and distrust of extremes, even of reason."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: education and opinion follow the regime; despotism rests on ignorance and fear."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Affirms a soul yet explains temperament by climate and bodily fibres; no settled doctrine."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Book I: intelligent beings act by themselves and can break the laws they are given."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: physical and moral causes shape peoples, yet legislators and citizens remain accountable."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Climate, laws, religion, mores and history form the general spirit that shapes people."
+  },
+  "M08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Regimes run on passions (virtue, honour, fear); he seeks moderation and balance, not reason's rule."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: climate and general causes mould character without our noticing."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of Spinozism."
+  },
+  "H01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Against Hobbes: natural man is timid and peaceful; conflict begins with society."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Troglodyte fable shows pure self-interest is ruinous and civic virtue possible."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Climate, laws and education mould peoples, though natural laws and instincts remain."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Book 1: beasts lack our knowledge but follow their natural laws better; humans have intelligence and err."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Persian Letters mocks searching for society's origin: people are born into society."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Commerce softens manners and the arts are useful, though republican simplicity has merits."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Book 11: anyone with power tends to abuse it; yet he prefers mild penalties and mores to severity."
+  },
+  "H08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Persian Letters calls male rule a tyranny due to education; Spirit of the Laws stresses climate and nature."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "All are born equal, yet the people are fit to choose leaders, not to conduct affairs."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Preface: man is a flexible being who adapts to others' thoughts; peoples differ greatly."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Book I: relations of justice exist before any positive law."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Explains variety but condemns despotism, slavery, torture and the Inquisition everywhere."
+  },
+  "E03": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Persian Letters 83 makes justice eternal and independent of interest, though he often judges laws by their effects."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: mores and civic virtue matter more than statutes."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Justice is a rational relation, but political virtue is called a feeling, not a result of knowledge."
+  },
+  "E07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "His notebooks rank duty to mankind above country, and country above family."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his esteem for mores and moderation."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Republican virtue is self-renunciation and love of country and laws."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Humanity drives his attacks on slavery and cruel punishment, but justice is the foundation."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Spirit of the Laws grants states a right of war for self-preservation."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Persian Letters: people see justice yet prefer their own interest."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Different regimes embody different goods, as Berlin stresses; yet justice remains one."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of virtue, honour and liberty as distinct goods."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His notebooks treat happiness as life's natural aim, modestly pursued."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Spirit of the Laws praises the Stoics as the sect most worthy of man."
+  },
+  "L07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from natural laws given by a creator in Book I."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "His notebooks record a cheerful temperament and contentment with life."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Spirit of the Laws faults contemplative religion: humans are made to act in society."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "L12": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Frugality suits democratic republics; luxury suits monarchies and commerce is beneficial."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Criticizes monasticism and religions that favour withdrawal."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "A man is poor not because he has nothing but because he does not work."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Rejects Hobbes; fears despotism and wants moderate government where power checks power."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Spirit of the Laws, Book 12: penal law should reach outward acts, not thoughts or beliefs."
+  },
+  "P03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Democracy needs rough equality and frugality; monarchy properly rests on ranks."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The state owes every citizen subsistence, food, clothing and a healthy way of life."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Taxes are the portion each gives of his goods to enjoy the rest securely."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Civil law is the palladium of property."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The people should choose representatives but are unfit to deliberate; nobles need a separate chamber."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Laws should be altered only with a trembling hand; mores cannot be changed by decree."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He hates despotism but counsels moderation and gradual correction, not revolution."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Says Europe has begun to be cured of Machiavellianism; arbitrary strokes of authority are imprudent."
+  },
+  "P11": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Republics must educate for virtue; his preferred moderate government aims at liberty and security."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Notebooks: what serves my country but harms mankind I would count a crime."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Commerce brings peace and gentle manners; but freedom of commerce is not merchants' licence."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Considerations: general physical and moral causes govern history."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: legitimacy lies in moderation and law, not contract."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Penalties should be mild, proportionate and preventive; an influence on Beccaria. Yet they should fit the crime's nature."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his exposure of slavery and the seraglio as normalized domination."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Commerce and Christianity have softened manners and the law of nations in modern Europe."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Considerations traces rise and decline through general causes, without a goal."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Persian Letters: Usbek defends the arts and inventions against Rhedi's fears."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Considerations: general causes rule; had Caesar not overthrown the republic, another would have."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Preface to The Spirit of the Laws: it matters that the people be enlightened; Book 4 on education."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Preface: he seeks understanding and to cure prejudices, not to censure what is established."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Preface: he laid down principles and saw particular cases follow from them."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from respect for established mores alongside Enlightenment criticism."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  }
+ }
+}

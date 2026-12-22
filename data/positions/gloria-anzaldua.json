@@ -1,0 +1,598 @@
+{
+ "id": "gloria-anzaldua",
+ "profile": {
+  "displayName": "Gloria Anzaldúa",
+  "dates": "1942–2004",
+  "blurb": "People who live between cultures, languages and genders see what those at the center miss. Living through those contradictions, painful as it is, opens a wider consciousness that joins body, spirit and politics.",
+  "primaryWork": {
+   "title": "Borderlands/La Frontera: The New Mestiza",
+   "note": "Her defining book, mixing memoir, history, poetry and theory in two languages."
+  },
+  "introBook": {
+   "title": "The Anzaldúan Theory Handbook",
+   "author": "AnaLouise Keating"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Borderlands/La Frontera: the spirit world is real, and Western rationality is wrong to deny it."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Light in the Dark affirms other realities beside the ordinary one, but body and earth are sacred, not faint copies."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Borderlands and \"now let us shift\": identity and reality are in constant flux; nepantla, the in-between, is the normal condition."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "\"now let us shift\" (in This Bridge We Call Home): conocimiento reveals the interconnection of all beings beneath apparent divisions."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Speaks of a soul's calling, but gives no view on purpose throughout nature."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Light in the Dark: spirit pervades everything, yet she refuses the split between spirit and matter instead of ranking them."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her stress on agency: we can shift perception and remake ourselves and our cultures."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Borderlands: Western rationality is one narrow mode; reality is reached through la facultad, image and body."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Her later essays and interviews: identity is relational and always in process, never a fixed essence."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Light in the Dark: reality is partly composed by perception and imagination; shifting awareness shifts the world we live in."
+  },
+  "G01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Borderlands: affirms the divine as Coatlicue, Guadalupe and indwelling spirit, while rejecting the patriarchal God of the Church."
+  },
+  "G02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Borderlands and Light in the Dark: divinity is immanent in earth, body, animals and all things."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Borderlands: the sacred is known through experience, image and body; she distrusts rationalist proof altogether."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Borderlands: la facultad and spiritual knowing reach what rational analysis cannot; \"faith\" here means her non-institutional spirituality."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her ethics of interconnection and justice, which never appeals to divine command."
+  },
+  "G06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Interviews/Entrevistas and Borderlands: she speaks of the soul, spirits of the dead and out-of-body experience as real."
+  },
+  "G07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Interviews/Entrevistas mentions past lives and Borderlands refers to her reincarnations; not a developed doctrine."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The problem of evil for an all-powerful God is not her question."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Borderlands: Catholic and Protestant religion teach fear of the body and split it from spirit; folk and indigenous spirituality heal."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Borderlands: knowledge comes in trance, image and stillness before words; yet writing it into words is her vocation."
+  },
+  "K01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Her \"theory in the flesh\" roots knowledge in lived bodily experience, but includes dream, vision and spirit, not observation alone."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Borderlands: la facultad is a latent capacity in everyone, and she draws on ancestral, collective memory."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her embrace of ambiguity and her distrust of fixed, closed positions."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of truth; her concern with healing stories does not settle it."
+  },
+  "K05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Borderlands: the new mestiza juggles several cultures' truths and breaks down single, unitary paradigms."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Borderlands: dream, myth, body and intuition are ways of knowing that Western science suppresses."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her view of science as one partial perspective among several."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Borderlands: culture forms our beliefs and we perceive the version of reality it communicates, though deeper seeing is possible."
+  },
+  "K09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Borderlands: la facultad, a quick perception arrived at without conscious reasoning, sees the deeper structure beneath surfaces."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Borderlands: what passes for obvious is the dominant culture's version of reality and must be questioned."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Borderlands: culture is made by those in power, and dominant paradigms are presented as unquestionable."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Writes about language and identity, not about philosophical problems as linguistic confusions."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her acceptance of spiritual and intuitive knowledge without demand for proof."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Borderlands attacks the Western split of mind from body, yet she also speaks of a soul that can leave the body."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Borderlands: identity is plural and shifting, though she also speaks of a deeper soul or inner self."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her insistence that we can choose to change consciousness and so change our world."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that consciousness and spirit exceed scientific rationality."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Borderlands: culture and history mark us deeply, but she builds a new self and culture from chosen materials."
+  },
+  "M08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Borderlands: the rule of reason over body, feeling and spirit is the Western wound she writes against."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Borderlands: the Shadow-Beast and the Coatlicue state name unconscious forces that drive us."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Borderlands, which speaks of the divine within her, and from her later claims of interconnection."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; everyone carries both shadow and spirit."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her picture of selves as interrelated and capable of empathy across difference."
+  },
+  "H03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Borderlands says culture forms our beliefs, but she also affirms soul, ancestral memory and inborn difference."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Borderlands and Light in the Dark: animals, plants and stones have spirit; humans are kin within nature, not above it."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Her nos/otras and El Mundo Zurdo: selves are made in relation, though she had to leave home to find herself."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her turn to indigenous worldviews against Western splitting, though she also criticizes Aztec and Chicano patriarchy."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her account of rules and punishments as tools by which cultures control women and queers."
+  },
+  "H08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Borderlands: culture is made by men in power; gender roles are imposed by custom, church and family."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Her whole work opposes hierarchy by race, sex and class as natural order."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Borderlands: mestiza consciousness is a new stage in human consciousness; people and cultures transform."
+  },
+  "E01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from her perspectivism; she holds firm moral convictions without claiming belief-independent moral facts."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Borderlands condemns her own culture's sexism and homophobia, so cultures can be judged, though not from one dominant standard."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her reliance on empathy, bodily feeling and compassion as moral guides."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her planetary vision of kinship with all people beyond tribe and nation."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Light in the Dark: all beings have spirit and are kin; she gives no explicit comparison."
+  },
+  "E09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Agrees that cultural rules crush those who deviate, but her concern is the marginalized, not exceptional individuals."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Borderlands criticizes the self-sacrifice demanded of women, yet her spiritual activism is work for others."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "\"now let us shift\": compassion and empathy for others, including opponents, are central to conocimiento and spiritual activism."
+  },
+  "E12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Rejects the oppositional counterstance as a way of life and later condemns war, but honors resistance; never states an absolute."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Light in the Dark: oppression rests on desconocimiento, a willed not-knowing; awareness is the first step to change."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Borderlands: the mestiza holds conflicting values and loyalties together without forcing them into one order."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her valuing of growth, healing and awareness reached through pain."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Borderlands, which affirms erotic and bodily desire against religious repression."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her focus on transformation, healing and awareness instead of happiness."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Borderlands asks for surrender during the Coatlicue state, but her aim is transformation of self and world, not acceptance."
+  },
+  "L07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Borderlands speaks of making face and soul through writing, yet she also believes in a soul's calling and spirit guidance."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Writes constantly of wounds, but as openings to knowledge; never weighs suffering against joy."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her view of death as part of Coatlicue's cycle of life and death, and from her own near-death experiences."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "She rejects detached intellect for embodied, creative and activist living."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Borderlands and \"now let us shift\": wounds, crisis and the Coatlicue state are the passages through which awareness grows."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Borderlands: she leaves home and defies her culture's rules for women to live as a queer Chicana writer."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Light in the Dark: spirituality is embodied and joined to activism in this world."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; she prized solitude, writing and wider community."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Borderlands and \"Speaking in Tongues\": writing is her calling and the work that makes her life meaningful."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her view of the state and border enforcement as sources of violence against her people."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "This Bridge Called My Back and Borderlands treat class exploitation as injustice."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her politics centered on the most marginalized."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her account of wealth built on stolen land and exploited labor."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Describes Anglo seizure of Mexican land, but gives no general theory of property."
+  },
+  "P07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from her grassroots, coalition-based politics."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Borderlands recovers ancient indigenous wisdom against modern Western ideas, yet rebels against tradition's oppression of women and queers."
+  },
+  "P09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Borderlands supports resistance but locates the real struggle within and warns against a permanent oppositional stance."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Borderlands: as a mestiza she has no country, yet all countries are hers; borders are unnatural wounds."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Borderlands on agribusiness and maquiladoras exploiting border workers."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Borderlands tells history as conquest and resistance, yet she wants to move beyond the oppressor-oppressed duel."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her rejection of imposed cultural, religious and state authority."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Borderlands and This Bridge Called My Back: racism, sexism, homophobia and class rule are woven into language and daily habit."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Borderlands' hope that mestiza consciousness marks an evolutionary advance."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Borderlands borrows Vasconcelos's cosmic race and speaks of a coming new consciousness."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled view on technology."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Borderlands, 'The Path of the Red and Black Ink': image, story and art are ways of knowing and transforming."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her collective, coalition-based view of change."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Borderlands shows modern society as still colonising, policing borders, bodies and tongues."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Borderlands: awareness must come first, before inner and then social change."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Borderlands and Light in the Dark: the earth and its beings are sacred and alive."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Borderlands and \"now let us shift\": writing and thinking aim to transform self and world; spiritual activism."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Light in the Dark: writing and thought are a healing of wounds, personal and collective."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Borderlands deliberately mixes genres and languages and resists closure and unitary system."
+  },
+  "S04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Urges questioning everything one's culture teaches, but accepts intuition and spirit without proof."
+  },
+  "S05": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Borderlands: the new mestiza develops a tolerance for contradictions and for ambiguity."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her criticism of over-rationality cut off from body and feeling, though she is a committed thinker."
+  }
+ }
+}

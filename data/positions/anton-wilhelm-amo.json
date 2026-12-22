@@ -1,0 +1,598 @@
+{
+ "id": "anton-wilhelm-amo",
+ "profile": {
+  "displayName": "Anton Wilhelm Amo",
+  "dates": "c. 1703–c. 1759",
+  "blurb": "The human mind is an immaterial, purely active spirit that understands and acts for its own ends. Feeling belongs to the living body, which is passive and mechanical, so the mind itself can never be acted upon or suffer.",
+  "primaryWork": {
+   "title": "On the Impassivity of the Human Mind",
+   "note": "A short dissertation arguing, against Descartes, that the mind does not feel."
+  },
+  "introBook": {
+   "title": "Anton Wilhelm Amo's Philosophical Dissertations on Mind and Body",
+   "author": "Stephen Menn and Justin E. H. Smith"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On the Impassivity of the Human Mind: the mind is a spirit, an immaterial and purely active substance."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his dualism: living bodies are real substances studied by physiology, not copies of something truer."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Impassivity: spirit and body are distinct kinds of substance, as are God, minds and bodies."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": 2,
+   "confidence": 1,
+   "basis": "Tractatus: everything except God is the effect of an intention carried through to its end; natural things serve God's purposes, not aims of their own."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Impassivity: matter is a real, passive substance alongside spirit."
+  },
+  "R08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Impassivity: a spirit operates spontaneously, from itself, and is not moved from outside."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tractatus on philosophizing soberly and accurately: things can be known determinately and with certainty by a disciplined mind."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Impassivity: spirit and matter have opposite essential properties, activity and passivity."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Tractatus, where truth is agreement of our knowledge with the things themselves."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Impassivity and the Tractatus treat God as the supreme spirit and first cause of all other beings."
+  },
+  "G02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his texts: God is a spirit distinct from the bodies and minds he causes."
+  },
+  "G03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Wolffian school philosophy he taught, which includes demonstrative natural theology."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Tractatus: theology concerns truth revealed by God himself, by contrast with what philosophy finds through causes."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in surviving work."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Impassivity: the mind is immaterial, indivisible and cannot be acted on by bodies."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Lutheran setting; nothing in his texts suggests rebirth."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his respectful use of Scripture and theology; he never criticizes religion."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Tractatus: knowledge is reached by defined terms and ordered reasoning."
+  },
+  "K01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Impassivity: the human mind's ideas arise from sensations in the body's organs, which it attends to and works upon."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Impassivity: our ideas depend on bodily sensation; a spirit without a body would have none."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tractatus: philosophy aims at determinate and certain knowledge of things."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Tractatus defines truth by agreement with things, though philosophy also serves human perfection."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Tractatus: divine truth is eternal and immutable, and method corrects prejudice."
+  },
+  "K06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: his 'philosophy' covers all rational disciplines, and he leaves room for revealed theology."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Tractatus's confidence that methodical inquiry knows things themselves."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: though the mind only represents what the body senses, he holds that we know things themselves."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Tractatus: sober, accurate, rule-governed reasoning is the route to knowledge; feeling belongs to the body."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in surviving work."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed, though his method leans heavily on exact definitions."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Tractatus's warnings against prejudice and hasty judgment."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Central thesis of Impassivity and the Distinct Idea: mind and living body are different substances."
+  },
+  "M02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Impassivity: the mind is a simple, enduring spiritual substance."
+  },
+  "M03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Impassivity: spirit operates spontaneously and intentionally, toward ends it is conscious of."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Impassivity: matter is passive, and only spirit understands and acts from intention."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Unclear: he assigns sensation to the organic body, but says nothing on whether physiology exhausts it."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M08": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Tractatus: indulging natural instinct and sensual appetite leads to morally bad acts; intellect and will must be perfected."
+  },
+  "M09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Impassivity: a spirit always understands by itself and is conscious of the end it acts for."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Tractatus: God is distinct from created spirits, including the human mind."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his denial of ideas not derived from sensation; he says nothing about upbringing."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Impassivity: humans have a spirit that understands; living and sensing alone belong to organic bodies."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E01": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Tractatus: divine rectitude is immutable, and natural law and ethics are parts of philosophy."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Tractatus' appeal to natural law and one moral perfection for all mankind."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Tractatus calls philosophy a habit of intellect and will and moral ends habitual perfection, but good action must also conform to God's intention."
+  },
+  "E06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Impassivity and Tractatus: feeling is bodily, and morality depends on deliberating intellect and will."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Tractatus: pleasant sensation is only a natural end, below moral perfection."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that intellect belongs to spirit and sensation only to the body."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Tractatus makes the preservation and perfection of humankind, natural and moral, the goal of human effort; pleasant sensation is only one natural end."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed, though his thesis that the mind cannot suffer might suggest it."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Tractatus: human ends are set by God's intention and by nature."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Tractatus: philosophy, a habit of intellect and will, perfects the human being."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in surviving work."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he criticizes prejudice but argued from old Roman law."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; his protest against slavery took the form of a legal argument."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in surviving work; his dissertation on the rights of Moors is lost."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Tractatus: truth is reached by intellect following rules."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Tractatus: all learning aims to preserve and perfect mankind."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Tractatus: philosophy seeks certain knowledge of things, and applies it to perfect the human being."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Tractatus: philosophy is knowledge and self-perfection, not relief from distress."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Tractatus orders all branches of learning under one account of divine and human intention."
+  },
+  "S04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the Tractatus: he attacks prejudice and dogmatism, but teaches careful method and accepts revelation instead of recommending universal doubt."
+  },
+  "S05": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Impassivity and Tractatus rely on the principle of contradiction; he convicts Descartes of contradicting himself."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Tractatus: careful philosophizing perfects human life."
+  }
+ }
+}

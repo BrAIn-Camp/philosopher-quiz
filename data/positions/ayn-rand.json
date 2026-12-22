@@ -1,0 +1,598 @@
+{
+ "id": "ayn-rand",
+ "profile": {
+  "displayName": "Ayn Rand",
+  "dates": "1905–1982",
+  "blurb": "Reality is what it is, and reason is our only means of knowing it. Each person should live for their own rational happiness, dealing with others by free trade and never by sacrifice or force.",
+  "primaryWork": {
+   "title": "The Virtue of Selfishness",
+   "note": "Short, direct essays setting out her ethics of rational self-interest and individual rights."
+  },
+  "introBook": {
+   "title": "On Ayn Rand",
+   "author": "Allan Gotthelf"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Galt's speech attacks \"mystics of muscle\"; consciousness is an irreducible axiom, though nothing supernatural exists."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "For the New Intellectual: rejects Plato's higher realm as mysticism; this world is the only reality."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Atlas Shrugged: the law of identity is basic; change is the action of entities with definite natures."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Galt's speech: A is A; to exist is to be a distinct something. Monist mysticism is evasion."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Introduction to Objectivist Epistemology: mathematical concepts are formed by measuring real units; rejects Platonic realism."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Objectivist Ethics: goal-directed action belongs only to living organisms, not inanimate matter."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Primacy of existence: consciousness perceives existence and does not create or constitute it (The Metaphysical versus the Man-Made)."
+  },
+  "R08": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Causality governs nature, but man is a being of volitional consciousness, whose choice to think is not necessitated."
+  },
+  "R09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Reality is lawful, non-contradictory and fully knowable by reason, though order is identity rather than a cosmic design."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Atlas Shrugged: existence is identity; each thing has a specific nature that determines its actions."
+  },
+  "R11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Metaphysical versus the Man-Made: existence is independent of any consciousness, the primacy of existence."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Atheist; Galt's speech calls God a being beyond human conception and an assault on reason."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Rejects all mysticism including nature-worship; in The Fountainhead's introduction she reserves reverence for man's highest potential."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Holds every argument for God fails; reason gives no ground for the supernatural."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Faith and Force: faith is a short-circuit destroying the mind, never a source of knowledge."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Objectivist Ethics grounds morality in the requirements of human life, needing no God."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Galt's speech: there is no soul apart from the body and no life after death."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from her rejection of any afterlife or supernatural realm; this life is the only one."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her atheism; she rests it on the incoherence of the supernatural rather than on suffering."
+  },
+  "G09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Faith and Force and Playboy interview: religion offered early philosophy, but faith and altruism are deeply destructive."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mysticism, any claim to non-sensory, non-conceptual knowledge, is her chief epistemological enemy."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Introduction to Objectivist Epistemology: all knowledge starts from the senses, though reason must integrate it conceptually."
+  },
+  "K02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Objectivist Ethics: man is born tabula rasa, with no innate ideas."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Galt's speech and Introduction to Objectivist Epistemology: certainty is contextual but attainable; scepticism is self-refuting."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "For the New Intellectual: attacks pragmatism; truth is recognition of reality, not what works."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Truth is objective recognition of facts; she condemns relativism and polylogism throughout her essays."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reason is the only means of knowledge, but philosophy grounds the special sciences (Philosophy: Who Needs It)."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Science is reason applied to a knowable reality; she praises its achievements, for example in Apollo 11."
+  },
+  "K08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "For the New Intellectual: Kant's claim that the mind bars us from things in themselves is her main target."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Objectivist Ethics: emotions are not tools of cognition; reason is the only source of knowledge."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Philosophy: Who Needs It treats common sense as a childish but healthy rationality, insufficient without explicit philosophy."
+  },
+  "K11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from her view that knowledge is objective and that philosophical ideas, not power, shape societies."
+  },
+  "K12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "For the New Intellectual and later essays mock linguistic analysis; philosophical problems concern reality and life."
+  },
+  "K13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Galt's speech: rationality as basic virtue means accepting nothing without evidence and reasoned proof."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Atlas Shrugged: man is an indivisible union of mind and body; the soul-body split is vicious."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Fountainhead and Galt's speech assume a real, enduring ego, the self as one's mind."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Objectivist Ethics: the choice to think or not is a genuine, unnecessitated act of volition."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Metaphysical versus the Man-Made: determinism would make moral judgement meaningless."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Objectivist Ethics: value and consciousness belong to living beings; an indestructible robot could have no values."
+  },
+  "M06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from treating consciousness as an axiomatic, irreducible primary, though science may study its workings."
+  },
+  "M07": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Galt's speech: man is a being of self-made soul, whose character results from his chosen thinking."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Reason is the only guide to action; emotions follow from premises that reason should set."
+  },
+  "M09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Subconscious premises matter, but are programmed by conscious thinking and open to introspection (Philosophy and Sense of Life)."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She never discusses amnesia and personal identity, and her account of selfhood does not settle it."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from her individualism and rejection of all mystical union with a higher reality."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Galt's speech rejects original sin; people are born morally neutral and become good or evil by choice."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Virtue of Selfishness: genuine self-interest is an achievement; many people act self-destructively or altruistically."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Objectivist Ethics affirms tabula rasa, but she denies environment makes us; we make ourselves."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Objectivist Ethics: man alone has a conceptual, volitional consciousness and must choose his values."
+  },
+  "H05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Fountainhead and Galt's speech: individuals think and create alone; the collective is no primary being."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The New Left essays: industrial civilization is a triumph; primitivism is hatred of man's mind."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her benevolent view of rational people, though law must restrain those who initiate force."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "About a Woman President claims femininity is hero-worship by nature, though she thought women equally able in careers."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ability differs widely, but The Fountainhead rejects both ruling and following in favour of independence."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Man's nature as a rational animal is fixed by identity, although individual character is self-made."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Objectivist Ethics: values are objective, grounded in the facts of what human life requires."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Objectivist Ethics condemns cultural relativism; Global Balkanization ranks cultures by reason and freedom."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Rejects utilitarian greatest good; principles of rational self-interest and rights cannot be traded for aggregate results."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Honesty is a virtue, but lying to a criminal or persecutor is legitimate, as her heroes do."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Objectivist Ethics centres on virtues such as rationality and pride, but these are principles of action."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Objectivist Ethics: morality is a rational code; ethics based on feeling is whim-worship."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Ethics of Emergencies: concern should follow one's own hierarchy of values; strangers have no claim."
+  },
+  "E08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rights belong only to rational beings; she opposed animal rights and environmentalist claims."
+  },
+  "E09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Atlas Shrugged: the altruist code sacrifices the able to the unable, punishing people for their virtues."
+  },
+  "E10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Virtue of Selfishness: one's own life and happiness are one's highest purpose; self-sacrifice is immoral."
+  },
+  "E11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Playboy interview and Virtue of Selfishness: rationality is the core; kindness is marginal, and pity no foundation."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Nature of Government: force in retaliation and self-defence is a moral imperative; only initiating it is evil."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Galt's speech: evil comes from evasion, wilful refusal to think, not innocent errors of knowledge."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The \"Conflicts\" of Men's Interests: rational values do not conflict, and reason orders them in a hierarchy."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "The Objectivist Ethics rejects hedonism: pleasure cannot be the standard of value; life is."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Art and Moral Treason and The Psychology of Pleasure, ranking rational, creative pleasures above mindless ones."
+  },
+  "L03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Galt's speech: desire drives life and achievement; renouncing it is a morality of death."
+  },
+  "L04": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "The Objectivist Ethics: achieving one's own happiness is man's highest moral purpose."
+  },
+  "L05": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from The Virtue of Selfishness: happiness comes from achieving one's values, which force and prison block, though virtue preserves self-esteem."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Metaphysical versus the Man-Made praises the serenity prayer: accept nature's facts, change the man-made."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "There is no cosmic purpose and individuals choose their own, but values must objectively fit human life."
+  },
+  "L08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Her \"benevolent universe premise\": suffering is accidental and success and joy are the normal human state."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from late interviews saying her own death would not trouble her, though life is the ultimate value."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "For the New Intellectual: productive work is central; thought cut off from action is a failure."
+  },
+  "L11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Fountainhead: Roark endures hardship, but greatness comes from the creative mind, not suffering."
+  },
+  "L12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Atlas Shrugged celebrates wealth, ambition and material production, and scorns asceticism."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Fountainhead: Roark's integrity against social pressure is the model; the second-hander is the failure."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Galt's speech damns renunciation of this earth as the morality of death."
+  },
+  "L15": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Playboy interview: those placing friendship and family above productive work are emotional parasites; love matters second."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Objectivist Ethics: productive work is the central purpose of a rational person's life."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Nature of Government: men need a state with a monopoly on retaliatory force, but strictly limited."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Only initiated force justifies restriction; she frames this as rights, not Mill's harm principle."
+  },
+  "P03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Age of Envy: equality of results is unjust; wealth gaps reflect differences in production."
+  },
+  "P04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "An Untitled Letter denounces Rawls's Theory of Justice for sacrificing the able to the least advantaged."
+  },
+  "P05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Man's Rights and Atlas Shrugged: redistribution is legalised looting; taxation should ideally be voluntary."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Man's Rights: without property rights no other rights are possible."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rights are not subject to vote; unlimited majority rule is a form of collectivism."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Conservatism: An Obituary rejects tradition as a justification for anything; only reason counts."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Collectivized \"Rights\": dictatorships have no right to exist and may be overthrown; in freer societies persuasion comes first."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from her insistence that principles are absolute and no state good overrides individual rights."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Nature of Government: its only proper role is protecting rights, not moral improvement."
+  },
+  "P12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her admiration of America as the moral country and her opposition to world government."
+  },
+  "P13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Capitalism: The Unknown Ideal defends full laissez-faire and blames planning for economic evils."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "For the New Intellectual: history turns on ideas and on producers against Attila and the Witch Doctor."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "All human relations should be voluntary, though a proper government's authority over criminals needs no personal consent."
+  },
+  "P16": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her view of justice as giving people what they deserve and rejecting unearned mercy."
+  },
+  "P17": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Racism and later essays condemn racism as crude collectivism but reject group-based theories of systemic oppression."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from essays portraying the twentieth century as a moral and philosophical decline from the nineteenth."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophy: Who Needs It: ideas freely chosen steer history; no inevitable direction exists."
+  },
+  "C03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Anti-Industrial Revolution and Apollo 11: technology expresses reason and vastly improves human life."
+  },
+  "C04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Romantic Manifesto: art makes abstractions perceptible, but is no rival to reason as a source of truth."
+  },
+  "C05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Fountainhead and Atlas Shrugged: solitary creators and innovators carry mankind forward."
+  },
+  "C06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from her view that nineteenth-century America was freest and the modern mixed economy erodes freedom."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Comprachicos and essays urging a philosophical revolution through ideas and better teaching."
+  },
+  "C08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Anti-Industrial Revolution: nature has value only to a valuer; intrinsic value is rejected."
+  },
+  "S01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Philosophy: Who Needs It: philosophy exists to guide life and reshape culture, not as idle contemplation."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Philosophy: Who Needs It: philosophy is guidance for living on earth, wider than curing troubled minds."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Presents Objectivism as an integrated, non-contradictory system; philosophy demands integration of all knowledge."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Demands first-hand judgement of every idea, but rejects Cartesian doubt as a starting method."
+  },
+  "S05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Galt's speech: contradictions do not exist; finding one means checking your premises."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Thinking is man's basic virtue and means of survival; refusal to think is the root of evil."
+  }
+ }
+}

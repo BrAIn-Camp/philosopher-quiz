@@ -1,0 +1,598 @@
+{
+ "id": "vivekananda",
+ "profile": {
+  "displayName": "Swami Vivekananda",
+  "dates": "1863–1902",
+  "blurb": "Every soul is divine, one with the infinite reality behind the world, and the goal of life is to realise this directly. Religion is experience, not belief, and it shows itself in strength, fearlessness and service to others.",
+  "primaryWork": {
+   "title": "Jnana Yoga",
+   "note": "Clear, forceful lectures setting out his Vedanta for a general audience."
+  },
+  "introBook": {
+   "title": "The Life of Vivekananda and the Universal Gospel",
+   "author": "Romain Rolland"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Jnana Yoga: the Atman, beyond matter and mind, is the one reality; materialism explicitly rejected."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Jnana Yoga lectures on maya: the world is the Absolute seen through time, space and causation."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Jnana Yoga: everything in nature changes ceaselessly, but the Self behind it is changeless."
+  },
+  "R04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Advaita as he preached it: one existence appearing as many; separateness is maya."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the status of mathematical objects."
+  },
+  "R06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Raja Yoga: nature exists for the soul's experience and liberation; all beings struggle toward freedom."
+  },
+  "R07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The universe is one infinite Existence-Knowledge-Bliss; mind and matter are both its lower manifestations."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Karma Yoga and Jnana Yoga: everything within nature obeys causation, including the will; only the Self is free."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Insists religion be tested by reason and praises law-governed nature, yet the Absolute lies beyond reason."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: phenomena are relative name and form, but their substance, the Atman, is absolute and independent."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Jnana Yoga: time, space and causation belong to mind; the world as we know it exists relative to mind."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Affirms God throughout, as impersonal Absolute and as personal God, its highest human reading."
+  },
+  "G02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects an extra-cosmic God and finds God in every being, yet the Absolute transcends nature, which is maya."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Raja Yoga: religion is realisation; God is verified by direct experience, not established by argument."
+  },
+  "G04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Superconscious experience goes beyond reason without contradicting it, but he attacks faith as mere belief."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Practical Vedanta lectures: ethics rests on the oneness of all selves, not on a lawgiver's command."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The soul is birthless and deathless; Jnana Yoga, 'Immortality'."
+  },
+  "G07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Defends reincarnation and karma explicitly, including in his Chicago 'Paper on Hinduism'."
+  },
+  "G08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Jnana Yoga concedes evil troubles the dualist's God, but Advaita, maya and karma dissolve the difficulty."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Admits religion's record of fanaticism and bloodshed, yet holds it the greatest force for human good."
+  },
+  "G10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Raja Yoga: truth is realised in superconscious samadhi, beyond mind and speech."
+  },
+  "K01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Raja Yoga introduction: all knowledge rests on experience, and religion likewise on direct (superconscious) experience."
+  },
+  "K02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Karma Yoga: all knowledge is inherent in the soul and only uncovered; instincts carry over from past lives."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Realisation gives direct certainty that ends doubt."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Uses strength as a practical test of teachings, but holds truth absolute and owing nothing to convenience."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Truth is one though sages name it variously; religions are differing views of the same truth."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sense-bound science cannot reach the superconscious; yoga is offered as a further experimental method."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Praises science as approaching the unity Vedanta teaches, while it remains within the phenomenal."
+  },
+  "K08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Jnana Yoga: we see the Absolute through the mind's forms of time, space, causation; samadhi can go beyond."
+  },
+  "K09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Teaches following the heart over the intellect when they conflict; inspiration surpasses reason without contradicting it."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The doctrine of maya holds that the ordinary common-sense view of the world is mistaken."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his attacks on priestcraft and privileged castes monopolising knowledge."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Raja Yoga: accept nothing on authority; verify religious claims by your own experience."
+  },
+  "M01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Raja Yoga: mind is fine matter, not a product of the brain; the Self is beyond both."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Jnana Yoga, 'The Real Nature of Man': behind changing body and mind is the unchanging Atman."
+  },
+  "M03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Karma Yoga: the will lies within causation and is not free, yet we make our own destiny; the Self is freedom."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Karma Yoga: we alone are responsible for what we are, under the law of karma."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his view of consciousness as Atman does not clearly settle it."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Jnana Yoga: the knower can never be made an object of sense-based knowledge."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Karma Yoga: character is the sum of our own past thoughts and deeds; the true Self, though, is given."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Raja Yoga demands mastery of mind and senses, but by will and concentration, and he prizes the heart."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Raja Yoga: subconscious impressions (samskaras) form character and drive most action."
+  },
+  "M10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Jnana Yoga, 'The Real Nature of Man': individuality cannot lie in memory or body, only in the Atman."
+  },
+  "M11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "'Thou art That': the soul is Brahman; the centre of his teaching."
+  },
+  "H01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Chicago addresses and Raja Yoga: each soul is potentially divine; calling humans sinners is a libel."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Karma Yoga: unselfishness is real, attainable, and the very test of morality."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "'Paper on Hinduism': inborn tendencies from past lives; rejects the blank-slate account."
+  },
+  "H04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Same Self in all, differing only in degree of manifestation; yet human birth is the highest."
+  },
+  "H05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on self-reliance and inner strength, balanced by service and oneness."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He criticised Western materialism but wanted science, industry and material uplift for India's poor."
+  },
+  "H07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Holds liberty the first condition of growth; rejects fear and compulsion as means of improvement."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Self has no sex and women need education and freedom; yet he idealises distinct womanly ideals."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: accepts natural differences of temperament behind caste, while attacking hereditary privilege."
+  },
+  "H10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from: essential divinity never changes, but its manifestation in humanity grows and evolves."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Karma Yoga: unselfishness is the universal standard of morality, though particular duties vary."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Karma Yoga: duties differ by culture and none should be judged by another's code, yet unselfishness is universal."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Karma Yoga: work without attachment to results; the motive, not the outcome, matters."
+  },
+  "E04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his insistence that truth must never be sacrificed; the protective-lie case is unaddressed."
+  },
+  "E05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Character-building and 'man-making' are his aim; scorns religion reduced to rules of food and touch."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Demands heartfelt feeling for the suffering, yet grounds ethics rationally in the oneness of the Self."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "All beings are one's own Self, yet Karma Yoga sets out the householder's particular duties."
+  },
+  "E08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Same Self in animals, but he put human need first and criticised fussy vegetarian scruples."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: attacks stifling social customs, but morality itself is unselfishness, not a brake on the great."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Karma Yoga: unselfishness and self-sacrifice are the essence of all ethics."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Love, feeling for the poor and service of beings as God are central; he prefers 'service' to pity."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Karma Yoga: non-resistance is the highest ideal, but resisting evil is the householder's duty."
+  },
+  "E13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Vedanta recognises no sin, only error born of ignorance of our divine nature."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Karma Yoga: ideals vary by person and station, but harmonise in one goal, freedom."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Karma Yoga opens: the goal of mankind is knowledge, not pleasure."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Jnana Yoga: intellectual enjoyment is higher than sensory, and spiritual higher still."
+  },
+  "L03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Karma Yoga: desire and attachment are the source of misery; ignorance underlies them."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Karma Yoga: happiness is not the goal; knowledge and freedom are."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Self is bliss itself, independent of all external conditions."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Karma Yoga: the world cannot be straightened, so work without attachment; yet he preaches struggle and strength."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Life's goal is given: to manifest the divinity within and attain freedom."
+  },
+  "L08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Jnana Yoga on maya: good and evil, happiness and misery always come mixed and balance out."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Fearlessness is his core message; the Self cannot die."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Knowledge is the goal, but he ranks work, love, meditation and knowledge as equal paths and decries dry intellectualism."
+  },
+  "L11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Karma Yoga: misery, poverty and blows have taught great characters more than happiness and praise."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Renunciation is the ideal, yet he wanted material prosperity and vigour for the masses first."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Holds that society must bow to truth, not truth to society; defied caste taboos himself."
+  },
+  "L14": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Freedom through non-attachment and renunciation is the goal, pursued through work in the world."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Karma Yoga: love should be universal and unattached; particular attachment binds."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Karma Yoga: selfless work is a full path to freedom; work as worship."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his distrust of compulsion and belief that improvement comes from within."
+  },
+  "P02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Defines liberty as the right to use body, mind and wealth as one wills without harming others."
+  },
+  "P03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Called himself a socialist, attacked privilege and demanded uplift of the masses."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Lectures from Colombo to Almora: uplifting the neglected masses is the nation's first duty."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from: the educated and rich owe their position to the poor and must repay it."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: the root of social evil is selfishness and privilege, not property as such."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "'Modern India' foresees and welcomes the rise of the labouring masses; wants them educated first."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Reveres the Upanishadic heritage and growth along national lines, yet savages custom and superstition."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Lectures from Colombo to Almora: believes in growth from within through education, not destructive reform."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his insistence that truth and purity can never be sacrificed for advantage."
+  },
+  "P11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Held that people cannot be made virtuous by legislation; goodness grows from within."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Universal brotherhood at Chicago, yet urged Indians to make the motherland their first devotion."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed markets versus planning."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "'Modern India': history as successive rule by priest, warrior, merchant and labourer classes, each exploiting."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of political legitimacy; his attacks on privilege do not settle this."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address the aims of legal punishment."
+  },
+  "P17": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his denunciations of everyday caste oppression and the subjection of women and the poor."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Jnana Yoga on maya: the sum of good and evil stays constant; no millennium is coming."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The cosmos moves in endless cycles; only each soul has a goal, though he sketches historical stages."
+  },
+  "C03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Wanted Western science and industry for India, yet held machines multiply wants without bringing happiness."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his love of music and view of art as expressing the divine; not a developed doctrine."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Held that world history is made by a few with faith in themselves, and revered prophets and incarnations."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: admired Western social liberty but saw moderns as slaves of desire; true freedom is spiritual."
+  },
+  "C07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letters and Indian lectures: education of the masses is the one remedy for India's ills."
+  },
+  "C08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Raja Yoga: nature exists for the soul and is to be transcended."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Practical Vedanta must be lived and serve the poor, yet the world is a means to self-realisation."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: Vedanta cures weakness and misery, but as knowledge of reality."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Presents dualism, qualified monism and Advaita as stages of one truth; knowledge seeks unity."
+  },
+  "S04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Raja Yoga: believe nothing until you have tested it yourself; he still honours the guru."
+  },
+  "S05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Jnana Yoga: maya is irresolvable contradiction within thought, but wisdom transcends it rather than living with it."
+  },
+  "S06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Scorned mere talk and intellectual gymnastics, urging realisation and action, while valuing rigorous thought."
+  }
+ }
+}

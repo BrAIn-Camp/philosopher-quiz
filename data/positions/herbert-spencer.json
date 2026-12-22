@@ -1,0 +1,598 @@
+{
+ "id": "herbert-spencer",
+ "profile": {
+  "displayName": "Herbert Spencer",
+  "dates": "1820–1903",
+  "blurb": "One law of evolution runs through stars, living things, minds, and societies, carrying each from simple to complex. People flourish when left free to adapt, so the state should do little beyond protecting equal liberty.",
+  "primaryWork": {
+   "title": "The Man Versus the State",
+   "note": "Four short, punchy essays that show his individualism at full strength."
+  },
+  "introBook": {
+   "title": "Herbert Spencer and the Invention of Modern Life",
+   "author": "Mark Francis"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "First Principles: matter, motion, and force are symbols of an Unknowable; he denies his view is materialist."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "First Principles: phenomena are manifestations of an inscrutable Power behind them; his transfigured realism."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "First Principles: evolution and dissolution; the ceaseless redistribution of matter and motion, under the persistence of force."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from First Principles: all phenomena manifest one Unknowable Power, though distinct things are not called illusions."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles of Psychology: mathematical axioms are organized experience of the race, a priori only for the individual."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Evolution has a direction but works mechanically; he rejects design and final causes in Principles of Biology."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles of Psychology argues at length against Berkeley's and Hume's idealism in favor of realism."
+  },
+  "R08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Universal causation under the persistence of force; Principles of Psychology calls free will an illusion."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Phenomena obey laws science can unify, but First Principles holds ultimate reality to be unknowable."
+  },
+  "R10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Disputed fit: he holds we know only relations, while what things are in themselves is unknowable."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Transfigured realism: a reality exists independent of consciousness, though not as it appears to us."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "First Principles: agnostic; affirms an inscrutable Power behind phenomena but denies it can be called a personal being."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "First Principles finds pantheism as unthinkable as theism and atheism; the Unknowable lies behind nature."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "First Principles: every hypothesis about the ultimate cause, theistic or not, proves literally unthinkable."
+  },
+  "G04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "First Principles: religion's one truth is that there is a mystery; faith delivers no further knowledge."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Data of Ethics: written to give right conduct a scientific basis as supernatural sanctions fade."
+  },
+  "G06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Agnostic about any afterlife; his late Facts and Comments expects no personal survival."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Nothing in his naturalism allows rebirth; primitive beliefs in ghosts are explained away in Principles of Sociology."
+  },
+  "G08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his use of parasites and pain against special creation by a benevolent designer."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "First Principles and Principles of Sociology: religion carries a core truth and has helped hold societies together."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from First Principles: the Unknowable is beyond words, but equally beyond any direct experience."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principles of Psychology: all knowledge derives from experience, counting the inherited experience of ancestors."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principles of Psychology: forms of thought are inborn in the individual, acquired by the race."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Holds some truths certain, tested by the inconceivability of their negation, despite the relativity of knowledge."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his test of truth, inconceivability of the negation, and truth as inner-outer correspondence, not usefulness."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that scientific truths hold for all, though knowledge is relative to human faculties."
+  },
+  "K06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Education: the knowledge of most worth is science; First Principles: philosophy is completely unified science."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "First Principles: science orders phenomena ever better, but its ultimate ideas represent realities that cannot be comprehended."
+  },
+  "K08": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "First Principles: the relativity of all knowledge; we know only appearances conditioned by our own constitution."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that feelings govern conduct while truth is settled by science and rigorous reasoning."
+  },
+  "K10": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "The Study of Sociology shows how everyday judgments about society mislead, though Principles of Psychology defends our natural belief in an external world."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Study of Sociology: class, political, patriotic, and theological biases distort what people take as social knowledge."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from First Principles: ultimate problems are insoluble through limits of thought, not muddles of language."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his scientific temper and treatment of unverifiable dogma in First Principles."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Principles of Psychology: mental and nervous change are two faces of one process; substance of mind unknowable."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Principles of Psychology: the ego is the aggregate of feelings and ideas present; mind's substance is unknown."
+  },
+  "M03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Principles of Psychology: the sense of free will is an illusion; volition follows from prior states."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethics of natural consequences: people must bear the results of their conduct."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principles of Psychology: no conceivable link shows how a nervous shock becomes a feeling."
+  },
+  "M07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Character is inherited and slowly molded by adaptation over generations, not chosen."
+  },
+  "M08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Feelings, not intellect, govern conduct; higher feelings should guide lower ones (The Data of Ethics)."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of instinct, habit, and inherited dispositions working automatically."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Religion: A Retrospect and Prospect: the Power in consciousness is the same Power manifested in the universe."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Social Statics: people are still imperfectly adapted to social life, but adaptation is making them good."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Data of Ethics: egoism comes first, but altruism is equally original and essential."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Principles of Psychology rejects Locke's blank slate; inherited ancestral experience shapes mind and character."
+  },
+  "H04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Principles of Psychology: mind develops continuously from animals to humans; the difference is one of degree."
+  },
+  "H05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Society is an organism, but it exists for its members; he is a firm individualist."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Social Statics: progress is a necessity; civilized industrial life is higher than savage life."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Social Statics: government is a necessary evil while people remain imperfectly adapted, and will dwindle."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Study of Sociology and Principles of Ethics hold mental differences between the sexes to be natural."
+  },
+  "H09": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from Principles of Sociology: chiefs first arise through superior strength or sagacity, though advanced societies replace command with voluntary cooperation."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Social Statics: human nature is indefinitely modifiable and adapts to its conditions."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Principles of Ethics: an absolute ethics with the law of equal freedom, though conduct is judged relative to evolutionary stage."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Moral codes vary with social type, but the ethics of peaceful industrial society is higher."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Calls himself a rational utilitarian: happiness is the end, reached through deduced principles rather than direct calculation."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his relative ethics for imperfect conditions, which is not a code of exceptionless rules."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Data of Ethics: in the fully adapted person right conduct is spontaneous and the sense of duty fades."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Social Statics and The Data of Ethics: moral sentiments evolved from sympathy, though ethics can be deduced scientifically."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles of Ethics separates family ethics from wider ethics; beneficence beyond one's circle is limited."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Data of Ethics: animal pain counts as an evil, but more evolved life weighs more."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his objecting to laws that burden the capable for the incapable, not to morality itself."
+  },
+  "E10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Data of Ethics: egoism rightly comes first, pure altruism defeats itself, but the two must be reconciled."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Principles of Ethics: justice as equal freedom is primary; beneficence is secondary and voluntary."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Opposed militarism and aggressive war but accepted defensive war and resistance to aggression."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Study of Sociology: conduct follows feeling and character; knowledge alone does not make people moral."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Data of Ethics: the clash of egoism and altruism is temporary and will be reconciled by evolution."
+  },
+  "L01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Data of Ethics: pleasure somewhere, to some being, is the inescapable element in any idea of good."
+  },
+  "L02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Disputed: higher feelings carry more authority, but Education ranks the arts last as life's leisure part."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Data of Ethics attacks asceticism: satisfying desires is life; suffering is maladaptation."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Social Statics and The Data of Ethics: happiness is the ultimate end of conduct."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Data of Ethics: pain is evil, and happiness needs faculties in harmony with conditions."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies a clear answer."
+  },
+  "L07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that evolution tends toward fuller life and happiness, fixing the good without our choosing."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Data of Ethics answers pessimism: life is worth living because it brings a surplus of pleasure."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled statement."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Education and The Data of Ethics: the aim is complete living, a balance of all activities."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The discipline of natural consequences and the struggle for existence form capable character."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his attack on asceticism and ideal of complete living."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Manners and Fashion criticizes conformity; Social Statics defends the right to ignore the state."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Data of Ethics rejects ascetic and world-denying ideals."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Valued the affections but made no claim about life's deepest value."
+  },
+  "L16": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "His 1882 New York speech: work is for life, not life for work; urged a gospel of relaxation."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Man Versus the State: government exists to prevent aggression but should be minimal; attacks Hobbes's sovereign."
+  },
+  "P02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Social Statics: the law of equal freedom lets each do as he wills if he infringes no one's equal freedom."
+  },
+  "P03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Justice means each receives the results of his own nature and conduct; unequal results follow."
+  },
+  "P04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Social Statics and The Man Versus the State oppose poor laws and aiding the inferior at others' cost."
+  },
+  "P05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Man Versus the State: taxation beyond defense and justice is aggression on citizens."
+  },
+  "P06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Mature view: property rights follow from equal freedom; he dropped his early land nationalization proposal."
+  },
+  "P07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Great Political Superstition: majorities have no unlimited right; he grew wary of popular rule."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Study of Sociology: institutions grow and cannot be remade at will, though custom deserves no worship."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Study of Sociology: social change must be gradual; institutions cannot outrun the character of citizens."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his principle that the state is bound by the same justice as individuals."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Social Statics and The Man Versus the State: the state must not educate, moralize, or improve citizens."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Facts and Comments, Patriotism: condemns national partiality and imperialism."
+  },
+  "P13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Man Versus the State: voluntary cooperation and free exchange outdo state regulation, which is the coming slavery."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his reading of history as evolution from militant to industrial society, not a contest of classes."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Social Statics, the right to ignore the state; his ideal is society based on contract and voluntary cooperation."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prison Ethics: punishment is justified only as restitution and the restraint needed to protect society."
+  },
+  "P17": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his locating coercion in state action and class legislation, not in everyday free relations."
+  },
+  "C01": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Social Statics: progress is not an accident but a necessity; his late writings feared a relapse."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "First Principles: evolution moves toward heterogeneity and equilibrium, the industrial type; direction without design."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Industrial and scientific advance is the engine of human improvement."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Education: science underlies all art and is itself poetic; art yields no rival truths."
+  },
+  "C05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Study of Sociology: before a great man can remake his society, his society must make him."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Industrial society is freer than militant society, but The Coming Slavery warns the gain is being lost."
+  },
+  "C07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Study of Sociology calls faith in schooling as a moral cure a superstition; opposed state education."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Study of Sociology: understanding social laws mostly teaches restraint, since well-meant intervention backfires."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "First Principles: philosophy is completely unified knowledge, not a cure."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "His ten-volume System of Synthetic Philosophy; First Principles defines philosophy as completely unified knowledge."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Autobiography: a nonconformist who distrusted authorities and read few of them."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "First Principles: ultimate ideas of space, time, matter, and self end in contradictions we must accept as unknowable."
+  },
+  "S06": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Education warns that over-study ruins health; his 1882 American address said learning and work exist for life, not life for them."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "wang-chong",
+ "profile": {
+  "displayName": "Wang Chong",
+  "dates": "27–c. 97 CE",
+  "blurb": "Everything arises spontaneously from qi, with no purposeful Heaven, no ghosts, and no omens answering human deeds. Fortune is fate and chance rather than reward, and every received belief, even Confucius's, must be tested against evidence.",
+  "primaryWork": {
+   "title": "Lunheng (Balanced Discourses)",
+   "note": "Essays that test popular beliefs about Heaven, ghosts, and fate against evidence."
+  },
+  "introBook": {
+   "title": "The Philosophical Thought of Wang Chong",
+   "author": "Alexus McLeod"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Lunheng: all things, including Heaven, life and spirit, are forms of qi; nothing immaterial acts apart from it."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his naturalism: the world of qi investigated by observation is the real one."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He describes things arising and perishing from qi but makes no claim about change as basic."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: all is qi, but individual things and their differing endowments are real."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Spontaneity (Ziran) and The Nature of Things (Wu shi): Heaven produces nothing on purpose; things arise of themselves."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Consciousness depends on bodily qi; Heaven itself has no awareness."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Chapters on destiny: lifespan, wealth and rank are fixed by the qi received at birth, alongside chance encounters."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: natural regularities can be known by evidence and reasoning, though the order is spontaneous, not designed."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Heaven and nature run their course without responding to human deeds or awareness."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Spontaneity: Heaven is a body of qi without mouth, eyes, desire or intent, and does not reward or reprimand."
+  },
+  "G02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: Heaven is simply nature acting spontaneously, though he does not call it divine."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his arguments that Heaven lacks will and consciousness."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Lunheng's stated aim is hatred of falsehood: beliefs must be verified, not taken on trust."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he keeps Confucian virtues while denying that Heaven wills, commands or rewards."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On Death (Lun si): the dead have no consciousness and do not become ghosts, like a fire gone out."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from On Death and the fate chapters: nothing survives, and fortune is fixed at birth, not earned by conduct."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Chapters on fortune and misfortune: the good often suffer and the wicked prosper, so Heaven does not reward or punish."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He attacks ghost-fear, taboos and lavish burials as harmful, yet accepts sacrifice as an expression of gratitude."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Truth is established by argument, evidence and plain written discourse."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Real Knowledge (Shi zhi): even sages know only through seeing, hearing and inference from them."
+  },
+  "K02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Real Knowledge and Knowing the Truth: sages are not born knowing and have no foreknowledge; all must learn."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He holds that falsehoods can be exposed and facts settled by verification."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: truth is what is actual (shi) as against empty (xu), shown by evidence rather than usefulness."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "What is actual is so regardless of what the classics, the sages or popular opinion say."
+  },
+  "K06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: only observation with reasoning is reliable; there is no counterpart to science as an institution."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; never addressed."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence that careful observation and reasoning reach how things actually are."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Simplicity of Funerals (Bo zang): the senses must be checked by the reasoning mind; no appeal to intuition."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Lunheng is largely a refutation of common beliefs, which he calls vulgar and false."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He blames credulity toward the classics and sages, not power; no clear view."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "K13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "His method throughout: a claim without verification and effect should not be believed."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On Death: spirit depends on the body's blood and qi; no awareness exists without a body."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says awareness ends with the body but gives no account of the self as a bundle."
+  },
+  "M03": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from the Lunheng: fortune is fated, but conduct is distinct from fate, and most people's character can be changed by effort and teaching."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he praises and blames conduct while holding that natures stem from endowed qi."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Endowment of qi at birth fixes one's nature, constitution and destiny."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Confucian commitments and his rationalism; not a theme he develops."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: humans are small creatures within Heaven and Earth, like lice on a body."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Original Nature (Ben xing): some are born good, some bad, most in between."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing implies an answer."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Original Nature: natures differ at birth, though The Forming of Characters (Shuai xing) says teaching can reshape them."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Humans are creatures among creatures, the most intelligent of them but the same in kind."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Equality of the Ages (Qi shi): antiquity was no better than the present."
+  },
+  "H07": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Lunheng: good behaviour depends mainly on having enough grain; he also criticizes Han Fei for relying on punishment while neglecting virtue."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: talents differ by endowment, though who actually holds office depends on fate and chance."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Equality of the Ages: people of old and of today receive the same qi and have the same nature."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he takes the Confucian virtues as given standards without making them depend on belief."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of fixed Confucian virtues and of truth independent of opinion."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He hates falsehood in writings but does not discuss the ethics of lying."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Virtuous conduct is a person's own worth, independent of the fortune fate brings."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says worthy people go unrecognised through fate and chance, not through morality."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Confucian commitments; not argued directly."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his ranking of learning and authorship far above wealth and rank."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: worth is independent of fate-given fortune, and he presents his own poverty without shame."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Chapters on destiny: since fortune is fated, the wise do not scheme for it and remain at ease."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Nature of Things: Heaven and Earth did not produce humans on purpose; he says nothing about creating meaning."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from On Death: the dead are unconscious and cannot be harmed or harm."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Chao qi chapter: scholars who think independently and write original works rank highest among men."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He urges frugal burials but states no general ideal of simplicity."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Lunheng, 'Zi ji': he wrote against the crowd and refused to court popular approval."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as such; nothing implies an answer."
+  },
+  "P01": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Lunheng, 'Periods of Government': order and disorder follow fate, the times and harvests, more than the ruler's ability."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his low opinion of common people's credulity."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Criticisms on Confucius (Wen Kong) and Equality of the Ages: do not revere the old over the new or accept sages uncritically."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Forming of Characters: teaching and laws can turn middling natures toward good."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Equality of the Ages: people are the same in every era, though he ranks the Han above earlier dynasties."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Periods of Government: order and disorder alternate by fate and season, without purpose."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; never addressed."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Chapters on exaggeration: literary embellishment distorts fact; plain, verified statement is what conveys truth."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Periods of Government: a state's order or disorder depends on time and fate, not on worthy rulers."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to the modern world; nothing implies an answer."
+  },
+  "C07": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Lunheng: teaching can transform individual character, but 'Periods of Government' makes social order depend on fate and harvests, not instruction."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "His stated aim is to weigh claims and separate truth from falsehood, correcting error rather than reforming society."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He aims to cure the delusions of his age but does not frame inquiry as therapy."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Lunheng is a collection of separate critical essays; he states no ideal of system."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Criticisms on Confucius: even the sages' words must be questioned and tested, not accepted on authority."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice of treating contradictions in texts as proof that one claim is false."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He ranks reflective, original thinkers highest and blames error on too little examination."
+  }
+ }
+}

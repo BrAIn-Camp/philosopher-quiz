@@ -1,0 +1,598 @@
+{
+ "id": "al-ghazali",
+ "profile": {
+  "displayName": "Al-Ghazālī",
+  "dates": "c. 1058–1111",
+  "blurb": "God directly creates every event, and reason, though sound within its bounds, cannot reach the certainty that comes from direct religious experience. Life's purpose is to purify the heart and draw near to God.",
+  "primaryWork": {
+   "title": "Deliverance from Error",
+   "note": "A short, vivid intellectual autobiography of doubt, crisis and the recovery of certainty."
+  },
+  "introBook": {
+   "title": "Ghazali: The Revival of Islam",
+   "author": "Eric Ormsby"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Revival of the Religious Sciences: God, angels and the human spirit belong to an unseen, non-bodily world."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Niche of Lights: the visible world is a likeness and shadow of the unseen world of dominion."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Created things perish and are recreated moment by moment, but the basic fact is God's unchanging permanence."
+  },
+  "R04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Niche of Lights says nothing truly exists but God, yet he rejects union and indwelling; creatures have borrowed being."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He trusts mathematics as certain but never addresses the independent existence of numbers."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revival of the Religious Sciences: every creature shows God's wise purpose, though purposes lie in God's design, not in natures."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The spiritual world outranks the bodily, but bodies are real created things, not mental."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Revival on trust in God: everything follows God's eternal decree; but the Incoherence denies that prior events necessitate later ones."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Creation displays wise order, but the Deliverance holds there is a stage beyond intellect that reason cannot reach."
+  },
+  "R10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Incoherence denies things have natures with necessary effects, but makes them depend on God's will, not on mutual relations."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism about creation: it does not depend on human minds, though wholly on God's knowledge and will."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Central to every work, e.g. Revival of the Religious Sciences and Moderation in Belief."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God is the transcendent creator, utterly unlike creation (Moderation in Belief; Revival, Foundations of the Creed)."
+  },
+  "G03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Moderation in Belief and the Jerusalem Epistle prove a creator from the world's origination; yet full certainty came by divine light."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Deliverance from Error: beyond intellect lies the stage of prophecy and mystical taste, which sees what reason cannot."
+  },
+  "G05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ash'arite position in Moderation in Belief: good and bad are fixed by God's command; reason alone imposes no obligation."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Revival, Remembrance of Death and the Afterlife; the Incoherence condemns denial of resurrection as unbelief."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects transmigration in the Incoherence; affirms one earthly life followed by judgment."
+  },
+  "G08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Revival on trust in God: there is nothing in possibility more wonderful than what is; every affliction has divine wisdom."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "His life's project was the Revival of the Religious Sciences; religion is the path to salvation."
+  },
+  "G10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Deliverance from Error: the Sufis' states are known by taste, not words; he declines to describe what he experienced."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Deliverance from Error: beyond the senses stand rational necessities, and beyond reason prophecy and unveiling."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Revival (Book of Knowledge): intellect is an inborn instinct yielding necessary truths; every child is born with a sound disposition toward God."
+  },
+  "K03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Deliverance from Error: he sought certainty that no doubt could touch, and says God's light restored it."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Truth is how things are; though the Deliverance does verify prophecy partly by its tested effects on the heart."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "One truth exists; sects err in departing from it (Deliverance from Error; Decisive Criterion)."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Deliverance from Error: prophecy and mystical taste reach what science and reason cannot."
+  },
+  "K07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Deliverance accepts mathematics, logic and astronomy as demonstrative; the Incoherence denies that science grasps real causes, since God alone acts."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Deliverance likens ordinary cognition to dreaming, but holds that unveiling shows things as they truly are."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Deliverance from Error: direct taste (dhawq) and unveiling surpass discursive reasoning in reaching certainty."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his doubting the senses in the Deliverance and denying the commonsense belief that fire itself burns."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He often calls particular disputes merely verbal, but treats the great questions of God, soul and afterlife as real."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "He attacks blind imitation among scholars, yet defends the valid faith of ordinary believers without proofs (Restraining the Commoners)."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revival, Marvels of the Heart: the heart or spirit is a subtle, non-bodily reality that rules the body."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The spirit is an enduring substance that survives death and faces judgment."
+  },
+  "M03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Revival on trust in God: humans are 'compelled to choose'; God creates acts, which humans merely acquire."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ash'arite acquisition: acts are decreed and created by God, yet people are justly rewarded and punished."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "As an occasionalist he holds God could create life and knowledge in any body; no clear answer follows."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his teaching that the spirit's reality is a divine secret not to be disclosed (Revival, Marvels of the Heart)."
+  },
+  "M07": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Revival, 'Disciplining the Soul': argues against those who call character fixed that effort and habit reshape it, though temperaments differ and God decrees all."
+  },
+  "M08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Revival, Marvels of the Heart: intellect must rule appetite and anger as a king rules unruly servants."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revival on ostentation and self-delusion: hidden motives corrupt deeds without the agent noticing."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from identifying the self with the spiritual heart, not with bodily faculties such as memory."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Niche of Lights and Deliverance: claims of identity with God are errors of intoxication; nearness, not union."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Revival: every child is born on a sound original disposition, but the lower soul inclines to evil and needs discipline."
+  },
+  "H02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Moderation in Belief and the Revival: humans always act for some purpose of their own, even in apparent altruism."
+  },
+  "H03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Revival, Disciplining the Soul: the child's heart is a pure gem, receptive to whatever is engraved on it."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Revival: humans alone can know God; this capacity raises them above animals."
+  },
+  "H05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Revival has books on both companionship and seclusion, weighing each; he himself withdrew for years yet stressed teachers."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Praises renunciation and the simplicity of the first Muslims; worldliness corrupts, though not civilisation as such."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Moderation in Belief: without a ruler disorder would prevail; fear of punishment restrains souls."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Revival, Book of Marriage: treats women's subordinate role as natural and divinely ordained."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revival, Book of Knowledge: intellects differ by native endowment; the distinction between elite and commoners is pervasive."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of a universal human constitution: heart, intellect, appetite and anger in everyone."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "God's law binds whatever people think, but he denies that acts are good or bad in themselves apart from that command."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The revealed law is the one true standard for all peoples."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Right is fixed by revelation; public welfare (maslaha) counts in the Mustasfa only within the law's own aims."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Revival, on the evils of the tongue: lying is permitted, even required, to protect an innocent person or reconcile people."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Revival puts the heart's virtues above outward conformity, but insists the law's rules remain binding."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He explains natural moral reactions by sympathy and habit, but real obligation comes from revelation."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Revival on duties of kinship, neighbours and brotherhood ranks obligations by closeness."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Kindness to animals is required, but humans rank far above them and may use them lawfully."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The law binds everyone; he condemns antinomian Sufis who think themselves above it."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Each seeks his own salvation, but preferring others over oneself (ithar) is a high virtue in the Revival."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: the heart of his ethics is sincere obedience and love of God; mercy is one virtue among many."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His legal works uphold holy war and prescribed punishments; he ruled that certain heretics may be killed."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Deliverance: he knew what was right yet could not act; knowledge without practice and discipline does not suffice."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "All values are ordered under one end, nearness to God."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The good is nearness to God; pleasure, even the highest, follows from knowing Him."
+  },
+  "L02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Revival, Book of Love: the pleasure of knowing God surpasses every bodily pleasure."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Revival: love of this world is the head of every sin and appetites must be broken; desire for God is good."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Alchemy of Happiness and Criterion of Action: felicity, understood as bliss in the hereafter, is the goal everyone seeks."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revival on poverty, patience and contentment: the saints are joyful in affliction."
+  },
+  "L06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Revival, books on trust in God and contentment with the divine decree."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Humans were created to know and worship God."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "This world is a place of trial, but the Revival's Book of Gratitude insists God's blessings are beyond counting."
+  },
+  "L09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Revival: fear of God and of a bad end is a virtue; remembering death should sober us."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Knowledge of God is the highest thing, but it is tasted and must be joined to practice, not merely thought."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revival, Disciplining the Soul: spiritual struggle and hardship are needed to reform the self."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Revival on renunciation and poverty; he gave up wealth and position himself."
+  },
+  "L13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He defied expectations by abandoning his post and prizes sincerity over reputation, but says the self is to be opposed."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Deliverance: the way begins by severing the heart's attachment to the world, to reach nearness to God."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Revival, Book of Love: God alone deserves love; others are to be loved for His sake."
+  },
+  "L16": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Revival's book on earning a living approves honest work, but only as a means; worship is central."
+  },
+  "P01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Moderation in Belief: religion and rule are twins; even harsh rule is better than disorder."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Revival, book on commanding right and forbidding wrong: sin itself is to be stopped."
+  },
+  "P03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Alms are obligatory, but he accepts differences of wealth as decreed and praises poverty."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Alms tax is a divine obligation on wealth, though he condemns rulers' unlawful levies."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Revival condemns love of wealth, not lawful ownership, which the law protects."
+  },
+  "P07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Authority belongs to the caliph and sultan, guided by scholars of the law."
+  },
+  "P08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "He reveres the Prophet's way and the early generations, yet attacks blind imitation and sought to revive, not merely repeat."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Moderation in Belief and the Revival: obey even an unjust ruler, since rebellion brings worse harm."
+  },
+  "P10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Counsel for Kings stresses justice and truthfulness in rulers, though he permits deception in war."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The ruler exists to uphold religion; public enforcement of right conduct is a duty."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The contrast of free markets with government planning has no counterpart in his thought."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his providential view of history as prophecy, decline and renewal, not class conflict."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He accepts rule founded on designation or on effective power; individual consent is not required."
+  },
+  "P16": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Islamic legal theory he shares: fixed penalties are deterrents; yet afterlife punishment is God's just requital."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Revival presupposes decline since the Prophet's generation."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "History runs from creation through prophecy to the Last Day."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Modern technology is outside his horizon; nothing implies a view."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Revival (Book of Listening and Ecstasy; Book of Love): music and beauty stir love of God and unveil states."
+  },
+  "C05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that prophets and periodic renewers of religion redirect the community."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Modern society is outside his horizon; nothing implies a view."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Revival begins with the Book of Knowledge and blames corrupt scholars for society's ills; but knowledge needs practice."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his treating every creature as a sign of God's wisdom, valuable beyond human use, though derivatively."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Letter to a Disciple and Revival: knowledge without action is worthless; the change sought is of the soul."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Revival presents the science of the hereafter as medicine for diseases of the heart; philosophy proper he distrusts."
+  },
+  "S03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Incoherence, which attacks the philosophers' claim to a complete demonstrative system."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Deliverance recounts doubting all inherited belief; the Criterion of Action praises doubt as the way to truth; not advised for the masses."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reason and revelation never truly conflict, though some mysteries, such as predestination, exceed understanding."
+  },
+  "S06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He warns against speculative theology for most people and found theory insufficient, yet praises reflection highly."
+  }
+ }
+}

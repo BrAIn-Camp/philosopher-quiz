@@ -1,0 +1,595 @@
+{
+ "id": "r-m-hare",
+ "profile": {
+  "displayName": "R. M. Hare",
+  "dates": "1919–2002",
+  "blurb": "Hare holds that moral judgments are not descriptions of facts but universal prescriptions, commands we must be willing to apply to everyone, ourselves included. Thinking that through clearly, he argues, leads to a utilitarianism that weighs everyone's preferences equally.",
+  "primaryWork": {
+   "title": "Moral Thinking",
+   "note": "His mature theory, with the two levels of moral thought, plainly argued."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He distrusted ontological questions and took no clear position on physicalism."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his analytic outlook and his critical short book Plato, which does not accept the Forms."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never took a position on mathematical objects."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work clearly implies an answer."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He discussed prediction and moral appraisal without committing himself on determinism."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work clearly implies an answer."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; his dislike of ontology leaves this open."
+  },
+  "G01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A practising Anglican, though The Simple Believer and his blik reply make belief more attitude than doctrine."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Theology and Falsification: religious belief is a blik, not a hypothesis open to proof."
+  },
+  "G04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Theology and Falsification: bliks are basic attitudes to the world, not truths known by a special faculty."
+  },
+  "G05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Language of Morals and The Simple Believer: moral principles cannot be derived from God's will or any fact."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His religious essays leave the afterlife unclear; any score would be a guess."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed at any length; nothing clearly implies an answer."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his lifelong Anglican practice and Essays on Religion and Education."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His whole method insists that what matters can be stated clearly and argued about."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his empiricist view of factual knowledge, with logic and moral reasoning as separate matters."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed general scepticism."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of truth of this kind."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Moral Thinking: facts are the same for all, and moral reasoning binds every rational thinker."
+  },
+  "K06": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from his prescriptivism: facts about the world are an empirical matter, while ethics and logic do different work from describing it."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed scientific realism."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work clearly implies an answer."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Moral Thinking rejects appeals to intuition as a test of moral truth; critical reasoning decides."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Moral Thinking: received opinions are useful in practice but have no authority against sound critical thinking."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work clearly implies an answer."
+  },
+  "K12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Language of Morals and Sorting Out Ethics: moral philosophy proceeds by getting the logic of moral words right."
+  },
+  "K13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Theology and Falsification: factual claims need evidence, but everyone must hold some bliks without it."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clearly implies an answer."
+  },
+  "M03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Freedom and Reason concerns freedom to form moral opinions; he avoided the metaphysical question of alternative possibilities."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His paper Prediction and Moral Appraisal argues that predictability does not undermine moral appraisal."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Language of Morals: each of us must make our own decisions of principle about how to live."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Moral Thinking: rational critical thinking selects and corrects our dispositions and feelings."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clearly implies an answer."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in general terms; nothing clearly implies an answer."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Freedom and Reason and Moral Thinking: people can and do accept universal prescriptions against their own interest."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He stressed moral upbringing but took no position on innate nature."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Moral Thinking and his essay on vegetarianism: animal preferences count equally, though human lives usually contain more."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work clearly implies an answer."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Moral Thinking: people need firm intuitive principles, ingrained by upbringing, because they are biased and weak-willed."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His archangel and prole are levels of thinking, not kinds of people; no position."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work clearly implies an answer."
+  },
+  "E01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Rejects moral facts and descriptivism, yet holds that moral questions have rationally binding answers."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Freedom and Reason and Sorting Out Ethics argue that his theory, unlike descriptivism, defeats relativism."
+  },
+  "E03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Moral Thinking: critical moral thinking yields preference utilitarianism."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Moral Thinking: rules like truth-telling are intuitive principles that critical thinking may override."
+  },
+  "E05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Moral Thinking values good dispositions, but only because critical, outcome-based thinking endorses them."
+  },
+  "E06": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "The Language of Morals and Freedom and Reason oppose emotivism and defend the rationality of morals."
+  },
+  "E07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Moral Thinking: equal weight to all at the critical level, which itself justifies special loyalties in practice."
+  },
+  "E08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Moral Thinking and Why I Am Only a Demi-Vegetarian: like interests count alike, whatever the species."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Universalizability rules out special moral exemptions for anyone."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Freedom and Reason: moral judgments must be universalizable, which excludes egoism as a morality."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Moral Thinking equates his method with loving one's neighbour as oneself, though it rests on logic, not feeling."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A war veteran whose applied essays on peace and war judge the use of force by its consequences."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Language of Morals and Freedom and Reason: sincere assent to an ought entails acting on it unless one is unable."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Moral Thinking: conflicts arise only between intuitive principles and critical thinking resolves them."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Moral Thinking: what counts is the satisfaction of preferences, not pleasure."
+  },
+  "L02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Moral Thinking, where preferences are weighed by strength, not by supposed quality."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his utilitarianism: what finally matters is that people's preferences are satisfied."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His essay Nothing Matters: mattering is always someone's concern, and values are what we prescribe."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; he valued philosophy mainly for its practical use."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Freedom and Reason: we are free, and obliged, to reach our own moral views, not just inherit them."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clearly implies an answer."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He justified law by utility but did not argue for strong government as such."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his utilitarian liberalism, close to Mill's but resting on utility."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His essay Justice and Equality gives utilitarian reasons for moderate equality, such as diminishing marginal utility."
+  },
+  "P04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "His critical study Rawls' Theory of Justice rejects maximin reasoning in favour of utilitarian weighing."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essays on Political Morality rejects rights claims that rest on intuition alone; redistribution is justified by utility."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his utilitarian reformism, which keeps property but qualifies it."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clearly implies an answer."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Moral Thinking: received intuitive principles embody long experience, though critical thinking may revise them."
+  },
+  "P09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "His essay Rebellion in Essays on Political Morality weighs it case by case on utilitarian grounds."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his act-utilitarian critical level, which permits breaking good rules in rare extreme cases."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wrote on moral education but not on the state's role in making citizens good."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Moral Thinking: impartial across nations at the critical level, with national loyalties justified in practice."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His essay Political Obligation grounds the duty to obey in utility, not consent."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His essay Punishment and Retributive Justice: retributive rules are justified by their good consequences."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from What Is Wrong with Slavery and his hope that clearer thinking improves morals."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work clearly implies an answer."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Essays on Religion and Education, which stresses moral education."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His essay Moral Reasoning about the Environment counts only the interests of sentient beings."
+  },
+  "S01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "His autobiography and Moral Thinking: the point of moral philosophy is to help people decide practical moral questions."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He saw philosophy as constructive logical work on concepts, not Wittgensteinian therapy."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his single unified theory of ethics; he did not seek a system of the whole world."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Language of Morals and Moral Thinking: received principles must be tested by one's own critical thought."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Moral Thinking: apparent moral conflicts are resolvable, and logic does not tolerate standing contradictions."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Moral Thinking warns against constant critical calculation in daily life, yet treats clear thinking as essential."
+  }
+ }
+}

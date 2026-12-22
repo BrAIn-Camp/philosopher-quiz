@@ -1,0 +1,598 @@
+{
+ "id": "frederick-douglass",
+ "profile": {
+  "displayName": "Frederick Douglass",
+  "dates": "1818–1895",
+  "blurb": "Every human being has a God-given right to liberty that no law or custom can cancel. Freedom is never handed over; it is won through struggle, agitation, and hard work on oneself.",
+  "primaryWork": {
+   "title": "Narrative of the Life of Frederick Douglass, an American Slave",
+   "note": "Short, gripping, and it shows his whole case against slavery in action."
+  },
+  "introBook": {
+   "title": "Frederick Douglass: Prophet of Freedom",
+   "author": "David W. Blight"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Christian theist throughout; speeches and autobiographies assume God, soul, and a moral order beyond matter."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no metaphysics of appearance and reality in his writings."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Speaks of progress and reform, but offers no doctrine of change as the basic fact of reality."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; human brotherhood for him is moral, not metaphysical monism."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Trusts Providence in history, but says nothing clear on purposes throughout nature."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Self-Made Men and his insistence on human agency and responsibility for slavery."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "It Moves, or the Philosophy of Reform: the universe is governed by laws that people can discover and act on."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Narrative appendix and speeches affirm God while attacking slaveholding religion; later faith more liberal but still theist."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian theism: God is Father and moral governor, not nature itself."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed proofs of God."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear statement; later he stressed human effort and reason over reliance on faith."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his grounding of natural rights in God's law, though he also appeals to human nature and conscience."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian background; the autobiographies speak of heaven, though his late views were reticent."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian framework; no notion of rebirth anywhere in his work."
+  },
+  "G08": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "My Bondage and My Freedom: slavery made him question God's justice as a child, but he concluded that people, not God, were to blame."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Narrative appendix: hates slaveholding religion but loves the pure and impartial Christianity of Christ."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his own mode is public speech and argument."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Draws on lived experience but also on self-evident moral truths; no stated epistemology."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Fourth of July oration: every man already knows that slavery is wrong for him."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fourth of July oration: refuses to argue the wrongness of slavery because it is plain and certain."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Claims of the Negro Ethnologically Considered and North Star motto: truth and right are one for all races."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his admiration for science alongside reliance on conscience, scripture, and natural right."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "It Moves, or the Philosophy of Reform: science steadily replaces superstition with knowledge of natural law."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Uses both moral feeling and argument; no stated ranking."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Claims of the Negro: the manhood of the Negro is plain to common sense against ethnologists' theories."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Claims of the Negro: oppressors' science always finds in the oppressed a justification for oppression."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian belief in the soul; never argued philosophically."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Self-Made Men and the autobiographies assume people can choose and remake themselves against circumstances."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He ties responsibility to freedom from coercion and never addresses universal causation."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Self-Made Men: character and standing are made by one's own effort, not birth."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his temperance advocacy and stress on self-discipline and self-improvement."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Narrative: people are naturally kind and slavery's irresponsible power corrupts them."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his appeals to conscience and praise of sacrifice for others' freedom."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Narrative and Claims of the Negro: conditions make slaveholder and slave what they are, yet love of liberty is inborn."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Claims of the Negro: sets out the marks that divide man from the brutes to prove the slave's manhood."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Self-Made Men: strictly no one is self-made and all owe others, yet individual effort is what counts."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Champions education, industry, and civilization as the path of human elevation throughout his speeches."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wanted law to restrain oppressors, but states no general view of people needing punishment."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Seneca Falls and later suffrage speeches: women's exclusion rests on custom and injustice, not natural incapacity."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His whole case against slavery denies that any class of people is made by nature to be ruled."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Claims of the Negro: one human nature, with the same love of liberty, in every race and age."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Fourth of July oration: slavery is wrong whatever laws, churches, or majorities say."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Judges American slavery by universal standards of justice and humanity; denies custom can make it right."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his arguing from rights and justice, not from calculations of overall benefit."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Narrative and later autobiographies: deceiving slaveholders in order to escape is justified."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Self-Made Men's stress on character, honesty, and industry."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his treating moral truth as self-evident to reason and conscience, with feeling needed to rouse action."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the North Star motto that all are brethren; never ranked duties to family against strangers."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his urging kindness to animals while sharply setting humans above brutes."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that morality protects the weak against the strong; nothing favors exemptions for the exceptional."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of John Brown and others who gave their lives for the slave."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "What the Black Man Wants: asks not for benevolence, pity, or sympathy, but simply justice."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Fought Covey, broke with Garrisonian non-resistance, recruited Black soldiers with Men of Color, To Arms."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fourth of July oration: the nation knows slavery is wrong; it needs fire, not light."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his making liberty, dignity, and justice the goods of life, never pleasure."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Narrative: prized literacy and knowledge above bodily comfort."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Narrative: discontent and the desire for freedom are what make a slave a man."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Narrative: liberty and manhood matter more than contentment; the contented slave is degraded."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Narrative: under Covey he was broken in body, soul and spirit; bondage destroys well-being."
+  },
+  "L06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Urged agitation and resistance, not acceptance; said his prayers were answered only when he ran."
+  },
+  "L07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his providential and moral view of the world."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Resolved to risk death for liberty, but no stated view on fearing death."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from a life given to agitation and reform, with learning as a tool of freedom."
+  },
+  "L11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "West India Emancipation speech: without struggle there is no progress; Self-Made Men praises hardship as a school."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from speeches urging freedpeople to gain property, trades, and wealth."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his breaks with Garrison and his rule of uniting with anyone to do right."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his aims being worldly freedom, citizenship, and improvement."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about life's deepest value."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Self-Made Men: work is the secret of success; Narrative: joy at first wages as a free man."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Reconstruction speeches demand vigorous federal power to protect the rights and lives of freedpeople."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his liberalism and plea to be let alone; his temperance politics cut the other way."
+  },
+  "P03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Wanted fair play and land for freedpeople and attacked exploitation, but accepted unequal wealth from effort."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "What the Black Man Wants asks for fair play, not special help; later he sought aid. No settled view."
+  },
+  "P05": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred: he called slavery robbery of a worker's earnings, but supported public schooling and federal aid to freed people, which taxes paid for."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Urged property ownership as a means of elevation and opposed communist schemes of the 1840s."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Lifelong advocate of universal suffrage for Black men and for women."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fourth of July oration: the past matters only as it serves the present and future."
+  },
+  "P09": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Defended the slave's right to revolt and the Civil War as abolition war; preferred political means when available."
+  },
+  "P10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his demand that politics answer to moral law."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He saw government as protecting rights; no clear view on making citizens good."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Composite Nation: human rights outrank national and racial claims; yet he remained a committed American patriot."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his let-alone, free-labor economics, tempered by demands for federal protection."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "West India Emancipation speech: power concedes nothing without a demand; tyrants go as far as the oppressed allow."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rests on the Declaration's consent of the governed; argued that suffrage is what makes government legitimate."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his opposition to capital punishment and belief that criminals should be reformed."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Color Line: prejudice shapes every part of daily life, North and South, and passes for nature."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Believed in the moral advance of the age; abolition was for him its proof."
+  },
+  "C02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Fourth of July oration: the doom of slavery is certain; history under Providence moves toward liberty."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fourth of July oration and Pictures and Progress praise steam, telegraph, and photography as forces of freedom."
+  },
+  "C04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Narrative: slave songs convey slavery's horror better than volumes of philosophy; Pictures and Progress on images."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Honored Lincoln, Brown, and Toussaint, yet credited mass agitation and struggle with real change."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his belief in the age's progress, qualified by his insistence that emancipation was incomplete."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Narrative: literacy is the pathway from slavery to freedom; Blessings of Liberty and Education says likewise."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Orator, editor, and agitator: every argument he made was aimed at ending slavery and caste."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his self-education and rejection of the religion and racial doctrine he was taught."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Narrative: thinking tormented him as a slave, yet knowledge was the road to freedom."
+  }
+ }
+}

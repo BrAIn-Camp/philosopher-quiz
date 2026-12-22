@@ -1,0 +1,598 @@
+{
+ "id": "aristippus",
+ "profile": {
+  "displayName": "Aristippus",
+  "dates": "c. 435–356 BCE",
+  "blurb": "Aristippus held that pleasure felt here and now is the one thing good in itself, and that we can be sure only of our own experiences. The wise person enjoys whatever is at hand while staying master of it, never its slave.",
+  "primaryWork": {
+   "title": "Lives of the Eminent Philosophers, Book 2 (Diogenes Laertius)",
+   "note": "None of his writings survive; this collects his sayings and the school's doctrines."
+  },
+  "introBook": {
+   "title": "The Birth of Hedonism: The Cyrenaic Philosophers and Pleasure as a Way of Life",
+   "author": "Kurt Lampe"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Cyrenaics set physics aside as unknowable; no claim about ultimate constituents is reported."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Cyrenaic rejection of physics and metaphysics: only present experiences are known and matter, not a hidden higher reality."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Aristotle's Metaphysics reports he scorned mathematics for ignoring good and bad, but nothing on whether its objects exist."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view beyond animals naturally seeking pleasure."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Cyrenaic epistemology (Sextus, Diogenes Laertius): the nature of things is inapprehensible, so physics is dropped as useless."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view on the natures of things, which they held unknowable."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "External things were held unknowable; no reported position."
+  },
+  "G01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reliable report of his view; atheism belongs to the later Cyrenaic Theodorus."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view; nothing clearly implies an answer."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: good is pleasure, found by feeling, and justice exists only by convention; no divine grounding."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view; his ethics attends only to the present."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Diogenes Laertius says Cyrenaic ethics frees one from superstition, but no verdict on religion overall is reported."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Cyrenaic doctrine in Sextus Empiricus: knowledge is confined to our own experienced affections; attribution to the elder Aristippus is disputed."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "K03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Cyrenaics held our own affections are grasped infallibly, though external things are not (Sextus Empiricus)."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of truth of this kind is reported."
+  },
+  "K05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Sextus on the Cyrenaics: each grasps only his own affection; there is no common criterion, only common names."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Cyrenaics abandoned natural inquiry as unknowable and useless for living well (Diogenes Laertius)."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Cyrenaic doctrine: the nature of external things cannot be apprehended, so inquiry into it uncovers nothing."
+  },
+  "K08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Cyrenaic epistemology: we know how we are affected, 'I am whitened', never what the object itself is like."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Cyrenaics made the affections, pleasure and pain, the criterion of truth and action; reasoning serves them."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Cyrenaics said shared names mask private experiences, but drew no such conclusion about philosophy."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view on soul and body beyond distinguishing bodily and mental pleasures."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Some scholars read the focus on present experience this way, but it is disputed and unattested for him."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reliable report for Aristippus himself."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view; any score would be a guess."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius: 'I possess Lais, I am not possessed'; practical wisdom masters pleasures, though it serves pleasure."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "H02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Cyrenaic doctrine in Diogenes Laertius: each pursues his own pleasure; friends are valued for their usefulness."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anecdotes prize education highly, but no view on innate endowment is reported."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "H05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Xenophon's Memorabilia: he will be neither ruler nor ruled, belongs to no city, and lives everywhere as a stranger."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: he enjoyed courts, fine food and luxury, and mocked the Cynic's austerity."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius: if all laws were repealed philosophers would live the same; Cyrenaics say penalties and reputation deter wrongdoing."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view, though he taught his daughter Arete philosophy."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "In Xenophon he declines both ruling and being ruled; no general view reported."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "E01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Cyrenaic doctrine in Diogenes Laertius: nothing is just, noble or base by nature, only by convention and custom."
+  },
+  "E02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Cyrenaics held just and base exist only by custom and convention; no comparison of cultures is reported."
+  },
+  "E03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Acts are judged by the pleasure they yield, but the agent's own pleasure, not overall results for everyone."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his hedonism and conventionalism about the honourable; anecdotes show him flattering Dionysius without scruple."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: Cyrenaics value prudence and the virtues only as means to pleasure, not as what goodness consists in."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Good is known by feeling pleasure, but sympathy as a source of morality has no counterpart."
+  },
+  "E07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from egoistic hedonism: Cyrenaics held friendship is for utility and one's own pleasure is the end."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Later Cyrenaics said the sage obeys convention from fear of penalty; no claim about its purpose."
+  },
+  "E10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius and Xenophon: one's own pleasure is the end; he refuses toil and hardship on others' behalf."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from egoistic hedonism; no role for compassion appears in the reports."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reliable report for Aristippus himself."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; pleasure is his single standard."
+  },
+  "L01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: bodily pleasure is the end, chosen for itself; everything else is good as a means to it."
+  },
+  "L02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: Cyrenaics held pleasure does not differ from pleasure, and bodily pleasures are better than mental ones."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Cyrenaics pursue satisfied desire as pleasure; he advised enjoying what is present, not extinguishing desire."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius: the end is the particular present pleasure; happiness, the sum of pleasures, is chosen for their sake."
+  },
+  "L05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Cyrenaics counted pain an evil the sage cannot wholly escape; yet anecdotes and Horace show him at ease in any fortune."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Anecdotes: he enjoyed what was present without toiling after what was absent; but the goal is pleasure, not calm."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view; nature makes pleasure our end, which does not settle this."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Hegesias later argued this; nothing of the kind is reported for Aristippus."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reliable report; later Cyrenaics allowed that fear is natural even for the sage."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: the end is bodily pleasure; Aristotle reports his contempt for mathematics as useless for living."
+  },
+  "L11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Xenophon's Memorabilia: he rejects toil and hardship and chooses the easiest, most pleasant life."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: he lived luxuriously and defended it, though he could do without as easily."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Anecdotes in Diogenes Laertius: he ignored propriety without shame, yet adapted himself to every company and court."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He used the world's pleasures freely; his ideal is mastery within enjoyment, not withdrawal from it."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Cyrenaics held friendship is for utility; anecdotes in Diogenes Laertius show him indifferent to his son."
+  },
+  "L16": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Xenophon's Memorabilia, where he seeks the easiest life and avoids toil and public duty."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He prized his own freedom but stated no principle about law."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Custom has no natural authority for Cyrenaics, but no view on tradition's wisdom is reported."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he avoided political involvement."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view; he wanted no part in ruling."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Xenophon's Memorabilia: he shuts himself in no city and is a stranger everywhere; detachment rather than world citizenship."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He refused to be ruled, but no principle of legitimacy is reported."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anecdotes praise education for the individual; nothing on society's problems."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "S01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Philosophy is for living pleasantly oneself; changing the world is not in view."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy is an art of living that removes superstition and fear, though its aim is pleasure, not healing."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Cyrenaics discarded physics and logic and kept only ethics tied to feeling; no system is attempted."
+  },
+  "S04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his dismissal of mathematics and physics as useless for living well; he still valued philosophy itself."
+  }
+ }
+}

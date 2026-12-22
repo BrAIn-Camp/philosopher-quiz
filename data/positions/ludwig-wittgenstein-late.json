@@ -1,0 +1,598 @@
+{
+ "id": "ludwig-wittgenstein-late",
+ "profile": {
+  "displayName": "Ludwig Wittgenstein (late)",
+  "dates": "1889–1951",
+  "blurb": "Words get their meaning from the many ways we use them in shared human life, not from hidden essences. Philosophy should stop theorizing, look closely at what we actually do, and untangle the confusions that hold us captive.",
+  "primaryWork": {
+   "title": "Philosophical Investigations",
+   "note": "His late masterpiece, written in short, vivid remarks without technical jargon."
+  },
+  "introBook": {
+   "title": "How to Read Wittgenstein",
+   "author": "Ray Monk"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Philosophical Investigations and Blue Book: rejects materialism as a metaphysical thesis along with its rivals, and opposes scientistic reduction."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophical Investigations: nothing important is hidden; everything lies open to view in our practices."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a thesis he addresses."
+  },
+  "R04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Philosophical Investigations: resists craving for generality; he wanted to teach differences, not hidden sameness."
+  },
+  "R05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Remarks on the Foundations of Mathematics: the mathematician is an inventor, not a discoverer of independent objects."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R07": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Philosophical Investigations: idealism and its rivals alike mistake disputes about forms of expression for disputes about facts, so he rejects the question."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Lectures on Freedom of the Will: questions whether natural laws compel anything, and treats determinism as a picture."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Philosophical Investigations renounces the Tractatus's demand for a crystalline logical order underlying world and language."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His anti-essentialism concerns the use of words, not a relational metaphysics of things."
+  },
+  "R11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from On Certainty: the earth's existence long before us stands fast, though he rejects realism as a theory."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Lectures on Religious Belief and Culture and Value: respects belief as a way of living and rejects treating God as a hypothesis."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Culture and Value: proofs do not produce belief in God; life and upbringing do."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Culture and Value: faith is a passion, something other than wisdom or evidence, though it is not a set of rival facts."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No late statement; the remark to Waismann favouring divine command is from 1930."
+  },
+  "G06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Lectures on Religious Belief: talk of an afterlife is a picture guiding life, neither a hypothesis to affirm nor deny."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He used reincarnation only as a passing example and took no position on it."
+  },
+  "G08": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Culture and Value: sufferings of various kinds can educate a person to belief in God, which does not rest on weighing evidence."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Remarks on Frazer's Golden Bough and Culture and Value: treats religious practice as deep and not as error."
+  },
+  "G10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Culture and Value: the inexpressible may be the background of what he can say, though he no longer builds a doctrine."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "On Certainty: experience does not teach us in isolation; judging rests on inherited practices and certainties."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "On Certainty and Philosophical Investigations: we inherit our world-picture by training, building on instinctive reactions that are not knowledge."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On Certainty: doubt itself presupposes certainty, and some things stand fast for us."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "On Certainty and Philosophical Investigations: notes a likeness to pragmatism but denies that truth is simply usefulness."
+  },
+  "K05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "On Certainty: grounds of judgement belong to a world-picture, though truth is not decided by agreement in opinion."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Culture and Value and Blue Book: opposes the scientific age's assumption that its method fits every question."
+  },
+  "K07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Culture and Value: doubts that science is the road to ultimate truth, without denying its practical results."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Philosophical Investigations: concepts shape what we notice, but a veiled thing in itself is a confusion."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On Certainty: everyday certainties stand fast, though Blue Book says philosophy cannot be answered by common sense views."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "On Certainty mentions persuasion between world-pictures but offers no theory of social power."
+  },
+  "K12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Philosophical Investigations: philosophical problems arise when language goes on holiday and bewitches our intelligence."
+  },
+  "K13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "On Certainty: at the foundation of well-founded belief lies ungrounded belief, and this is no fault."
+  },
+  "M01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophical Investigations: the human body is the best picture of the soul; inner private objects are a confusion."
+  },
+  "M02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Blue Book: I is not the name of an ego, but nor is a self a bundle of private items."
+  },
+  "M03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Lectures on Freedom of the Will: causal regularities need not cancel our ordinary talk of choosing."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Lectures on Freedom of the Will: discovering causes does not force us to stop holding people responsible."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophical Investigations: we say only of a human being and what is like one that it thinks."
+  },
+  "M06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Philosophical Investigations: the gulf between consciousness and brain is a puzzle of language, not a limit to be solved."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He describes shared natural history and training but does not address self-making by choice."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He praises passion in faith and discipline in work, but gives no general view on reason ruling desire."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Lectures on Aesthetics and conversations on Freud: psychoanalysis offers attractive mythology, not discovery of hidden causes."
+  },
+  "M10": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Blue Book: our idea of the same person rests on several criteria, and strange memory cases have no answer fixed in advance."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in the late work."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He made scattered remarks on human weakness but no general claim about natural goodness."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Philosophical Investigations: training is essential, but it works on natural reactions belonging to human natural history."
+  },
+  "H04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Philosophical Investigations: language marks our form of life, yet speaking is as natural as walking or eating."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophical Investigations: language, thought and rule-following depend on shared practices and forms of life."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Culture and Value: finds modern civilization alien and in decline, though he does not idealize a primitive past."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss whether punishment keeps most people in line."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His later philosophy does not address the source of gender roles."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not state a view on natural leaders and followers."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "E01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Conversations with Rhees: calling an ethical judgement true is to affirm it, and no theory grounds it from outside."
+  },
+  "E02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Conversations with Rhees: ethical systems differ, but saying all are equally right makes no sense either."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Conversations with Rhees: ethical problems are not settled by a single formula or calculation."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Personally severe about honesty, but no stated view on the case."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Culture and Value: working on oneself and living decently matter more than ethical theory."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address the extent of duties to strangers."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He discusses animal pain as a concept but does not compare its moral weight."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not take up this claim about conventional morality."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Culture and Value: he condemns vanity and pride, and aims at a decent rather than self-serving life."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view; he volunteered for military service."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss whether wrongdoing is always ignorance."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Conversations with Rhees: moral dilemmas are answered differently within different ethics, with no neutral measure."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Culture and Value: seriousness, honesty and faith matter far more to him than pleasure."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He valued music deeply but gave no general ranking of pleasures."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no theory that desire causes suffering."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Reported by friends as saying that we are surely not here just to have a good time."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The relevant remarks belong to the early Notebooks."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The relevant remarks belong to the early Notebooks."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No late statement; any score would be a guess."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He was often despairing personally but made no general claim about the balance of life."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The relevant remarks belong to the Tractatus."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Culture and Value ranks passion above wisdom, and he urged pupils to leave academic philosophy for useful work."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Culture and Value: courage and work against one's own resistance are the price of real achievement."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Memoirs by Malcolm and others: he lived with bare rooms and few possessions and admired simple lives."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Culture and Value: refusing self-deception and writing truthfully about oneself are basic demands."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in the late work."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Diaries show how much love mattered to him, but he stated no general view of its rank."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Memoirs and letters: he praised honest manual and skilled work and urged students toward it."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy; his remarks do not imply an answer."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy; his remarks do not imply an answer."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated theory of economic justice, despite sympathy with working people."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of social justice."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed taxation or property rights."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gave up his own wealth but offered no social theory of property."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on democratic rule."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from On Certainty and Culture and Value: inherited practices are the background of judgement and cannot be made at will."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His casual remarks about revolution and Russia do not amount to a clear view."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed political necessity in his philosophy."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on the state's moral role."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear view on world citizenship."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on markets and planning."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of history as struggle."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of legitimacy."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He used punishment as an example of varied purposes but did not say what it should aim at."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss structural oppression."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Culture and Value: is sceptical of the idea of progress, which he sees as the mere form of modern civilization."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Culture and Value: history follows no predictable line, and we misimagine the future as a straight course."
+  },
+  "C03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Culture and Value: suspects that the age of science and technology is the beginning of the end for humanity."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Culture and Value: people think scientists instruct and artists merely please, but poets and musicians also teach."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He discusses genius and talent but not whether great individuals move history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He doubted modern schooling at times but gave no view on education as a social cure."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He expressed wonder at nature but did not discuss its intrinsic value."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Philosophical Investigations: philosophy leaves everything as it is, though he wanted it to improve everyday thinking."
+  },
+  "S02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Philosophical Investigations: compares philosophy's methods to therapies and its treatment of questions to treating an illness."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophical Investigations: abandons theory and system for an album of remarks and many different methods."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On Certainty: a child learns by believing adults, and doubt comes only after belief."
+  },
+  "S05": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Philosophical Investigations: complete clarity makes philosophical problems disappear, though he thought contradictions in mathematics need not be feared."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Philosophical Investigations: urges us not to think but look, and seeks clarity that lets one stop philosophizing."
+  }
+ }
+}

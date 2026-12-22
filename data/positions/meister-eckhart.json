@@ -1,0 +1,598 @@
+{
+ "id": "meister-eckhart",
+ "profile": {
+  "displayName": "Meister Eckhart",
+  "dates": "c. 1260–c. 1328",
+  "blurb": "God is the one true being, and the innermost ground of the soul is one with God's own ground. We find that unity by letting go of everything, including our own will and our images of God.",
+  "primaryWork": {
+   "title": "Selected Writings (Penguin Classics)",
+   "note": "The German sermons and short treatises show his thought at its most direct."
+  },
+  "introBook": {
+   "title": "The Mystical Thought of Meister Eckhart: The Man from Whom God Hid Nothing",
+   "author": "Bernard McGinn"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "German sermons and Latin works: God, the Godhead and the soul's ground are wholly immaterial; creatures are nothing in themselves."
+  },
+  "R02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Sermons: creatures are pure nothing in themselves and have truer being as ideas in God than in their own existence."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sermons: true reality is God's eternal now, unchanging and beyond time; change belongs only to creatures."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sermons on the One: in the ground all is one in God; distinction and multiplicity belong to creatures, which are nothing apart from him."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian Platonism: eternal reasons exist in the divine intellect, independent of human minds but not of God."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Latin commentaries: every creature seeks being and likeness to God and returns toward its source; standard scholastic teleology, which he keeps."
+  },
+  "R07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Parisian Questions: God is intellect and understanding before he is being; intellect is the foundation of being."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Dominican scholastic background: providence orders all, yet human consent and release of self-will are free."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Commentary on John: he sets out to explain Scripture by the natural reasons of philosophers; the intellect is capable of God."
+  },
+  "R10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: creatures have no being of their own, but depend on God, not on mutual relations; their essences are fixed ideas in God."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Parisian Questions and sermons: things exist only through God's knowing and giving being, so not apart from mind."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Throughout: God is being itself (Esse est Deus, Opus Tripartitum), though the Godhead lies beyond every name."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God is in all things yet wholly beyond them; creatures in themselves are nothing. He denied the pantheism he was accused of."
+  },
+  "G03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Opus Tripartitum prologue: 'being is God' makes God's existence evident; he expounds faith's truths through natural reasons."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Commentary on John: Scripture and philosophy teach the same truth in different modes; yet he accepts revelation and an unknowing beyond reason."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Book of Divine Consolation: the just person is just only through Justice itself, which is God; goodness flows from God alone."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Christian doctrine he preaches throughout; the ground of the soul is beyond time and death."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his orthodox Christian eschatology: one life, with eternity present now; no rebirth anywhere in his works."
+  },
+  "G08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Book of Divine Consolation: suffering borne in God's will becomes God's own burden; it does not count against God."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A Dominican preacher; he criticises mercenary piety (loving God like a cow for its milk) but never religion itself."
+  },
+  "G10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "German sermons: God is born in the soul in silence and stillness; the Godhead is a nameless desert beyond words."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sermons: ordinary knowledge comes through senses and images, but the highest knowing is imageless, in the ground of the soul."
+  },
+  "K02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "On the Noble Man: God's seed and image lie in the soul from the start; yet he keeps Aristotle's blank-tablet account of ordinary knowing."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: he preaches with full assurance and holds that the intellect truly reaches God; no sceptical strand."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: truth is God himself, to be sought without a why, not for its results."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Sermons: truth is one and is God; he says he would hold to truth even over God, were they separable."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred: the highest knowledge is of God in the soul's ground, wholly outside natural philosophy."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Modern science as a progressive enterprise has no counterpart in his thought."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: ordinary knowing works through images, but in the ground the soul knows God without any medium."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He places an intellectual intuition beyond discursive reasoning, but ranks intellect above feeling and will, against the Franciscans."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His deliberately paradoxical sermons overturn ordinary understanding; he says the unlearned will not grasp them."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies a view."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: metaphysical questions are real for him, though he insists every name fails when applied to God."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: as a Christian theologian he holds faith in revealed truth to be right and necessary."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sermons and Parisian Questions: intellect is immaterial and uses no bodily organ, though the soul is the body's form."
+  },
+  "M02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He calls for dying to the created self, but the ground of the soul is eternal and abiding."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Talks of Instruction and sermons: God does not force the will; the soul must freely let go and consent."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Dominican view that God as first cause moves the will without removing its responsibility."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: the intellect and the soul's ground are immaterial and nameless, beyond natural philosophy's reach."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Talks of Instruction: what we are matters more than what we do; our true being is given in God, not made by us."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sermons: intellect is the soul's highest power and should rule the lower powers; detachment stills the passions."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sermons: the ground is hidden from the soul's own powers, and self-will hides even within pious works."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: the ground of the soul lies beyond memory, understanding and will, so identity does not rest on memory."
+  },
+  "M11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "German sermons: 'God's ground is my ground and my ground is God's ground'; propositions of this kind were condemned in 1329."
+  },
+  "H01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "On the Noble Man: the inner person bears God's image and seed, which can be covered over but never destroyed."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Sermons: most people serve God for gain, like merchants, but the just person acts 'without why'."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he keeps the Aristotelian blank tablet for ordinary knowing, but the soul carries the divine image by nature."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sermons: only the rational soul bears God's image, though every creature is equally 'full of God'."
+  },
+  "H05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: fulfilment is found inwardly in the ground, though he praises Martha's active service among people."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He urges inner poverty, not a return to simpler society; no view on civilisation as such."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he criticises serving from fear but offers no social view."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed, though he preached extensively to women religious."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his teaching that Christ assumed universal human nature, the same in all people."
+  },
+  "E01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Book of Divine Consolation: Justice and Goodness are eternal realities in God, independent of human opinion."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred: goodness and justice are one in God, so morality cannot vary by culture."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Talks of Instruction: works do not sanctify us; the inner ground and intention give works their worth."
+  },
+  "E04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Augustinian and Dominican teaching that every lie is sinful; he does not dwell on it."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Talks of Instruction: people should think less about what they ought to do and more about what they ought to be."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: virtue flows from the just person's being in God and from intellect, not from feeling."
+  },
+  "E07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sermons: love all people equally as yourself; favouring one person over another shows love is not yet right."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; his remarks on all creatures' equality in God do not settle it."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the just person is beyond self-interest, not beyond virtue; no elitist critique of morals."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Talks of Instruction and sermons: abandoning self and self-will is the whole path."
+  },
+  "E11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "On Detachment ranks detachment above love and mercy, though he says to leave rapture to feed a sick person."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E13": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the Talks of Instruction, where sin lies in the will's consent and self-will is the root of trouble, not mere ignorance."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: all goodness is one in God; real plurality of values belongs to the creaturely standpoint."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Sermons: seeking God for comfort or delight is mercenary; pleasure is not the good."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: spiritual goods outrank bodily ones, though he would not frame the matter as kinds of pleasure."
+  },
+  "L03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Book of Divine Consolation: all sorrow comes from loving what loss can take away; self-will is the root."
+  },
+  "L04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Beatitude in God is the end, yet he insists one must live 'without why', not seeking even blessedness."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Book of Divine Consolation: the just person remains unmoved and joyful in loss, pain and disgrace."
+  },
+  "L06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Gelassenheit, letting-be: Talks of Instruction and the Book of Divine Consolation teach peace through giving up one's own will."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Life's source and end is God; living 'without why' means resting in that, not inventing meaning."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general assessment of life's balance of suffering and joy."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sermons: the detached person has already died to self and lives in God's eternal now."
+  },
+  "L10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Intellect is the highest power, yet his Mary and Martha sermon ranks Martha's seasoned activity above Mary's contemplation."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Detachment: suffering is the swiftest steed to carry one to perfection."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sermon on poverty of spirit: wanting nothing, knowing nothing, having nothing; he stresses inner more than outer poverty."
+  },
+  "L13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Talks of Instruction: each should keep to the way God gives them rather than copy others; not self-expression."
+  },
+  "L14": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On Detachment: detachment (abegescheidenheit) is the highest virtue, above love and humility."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sermons: love must be equal for all and rooted in God; partial attachment is imperfect."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Mary and Martha sermon: mature activity flowing from the ground is praised; work as such is not central."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed politics."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed politics."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He treats inner possessiveness as a spiritual fault but says nothing about property as a social institution."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view; he draws on tradition yet preached boldly novel formulations."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he submitted to Church authority at his trial."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he accepts Christian salvation history but stresses the eternal now over history's course."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sermons: every creature is full of God and a book about God; yet in itself a creature is nothing."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the aim is the soul's transformation and union with God, not remaking the world."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Book of Divine Consolation offers teaching as consolation for sorrow; but truth, not cure, is the main aim."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He planned the Opus Tripartitum as an ordered system of propositions, questions and expositions."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He works within Scripture and tradition and declared readiness to retract error; no methodical doubt."
+  },
+  "S05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He preaches in deliberate paradoxes, though he thinks they are reconciled in God's unity."
+  },
+  "S06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Sermons: images and discursive thoughts must fall silent for the birth of God in the soul; yet he prizes intellect."
+  }
+ }
+}

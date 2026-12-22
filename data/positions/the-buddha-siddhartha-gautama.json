@@ -1,0 +1,598 @@
+{
+ "id": "the-buddha-siddhartha-gautama",
+ "profile": {
+  "displayName": "The Buddha (Siddhartha Gautama)",
+  "dates": "c. 480–400 BCE (traditionally c. 563–483 BCE)",
+  "blurb": "Everything we cling to is impermanent, and there is no fixed self behind our experience, so craving leads to suffering. By ethical living, meditation, and insight we can let go and be free.",
+  "primaryWork": {
+   "title": "The Dhammapada",
+   "note": "Short, memorable verses that give the heart of his teaching without technical detail."
+  },
+  "introBook": {
+   "title": "What the Buddha Taught",
+   "author": "Walpola Rahula"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Samaññaphala and Brahmajala Suttas reject the materialist view that a person is only the four elements, ending at death."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Conditioned things are impermanent and unsatisfying, and nibbana is unconditioned; but the world is not a copy of it."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Impermanence (anicca) is the first mark of all conditioned things; his last words in the Mahaparinibbana Sutta."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Samyutta Nikaya 12.48 lists 'all is a unity' as an extreme view; he teaches dependent arising, not monism."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the discourses implies an answer."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from dependent origination, which explains by conditions rather than purposes; saṃsāra has no discernible beginning or goal."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Mind is forerunner of experience (Dhammapada 1), but mind and body arise in mutual dependence; not idealism."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Rejects Makkhali Gosala's fatalism and the view that all experience is fixed by past action (Anguttara 3.61)."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Dependent arising is a fixed lawfulness that can be known, yet the Dhamma is 'beyond mere reasoning'."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dependent arising and non-self: whatever exists arises from conditions and has no independent core."
+  },
+  "R11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "'The world' is defined through the six senses (Samyutta 35); he sets aside questions about the world in itself."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Brahmajala and Kevaddha Suttas: gods exist, but Brahma is a deluded, mortal being wrongly believed to be creator."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he calls love and compassion 'divine abidings' and treats nature as impermanent, not sacred."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Tevijja Sutta: brahmins who teach union with a Brahma none has seen are like a file of blind men."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Canki Sutta: faith may be right or wrong; confidence in the teacher is provisional until one sees directly."
+  },
+  "G05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Wholesome and unwholesome action and their results hold without a creator; Anguttara 3.61 says creator-determinism undermines morality."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Rebirth continues after death and annihilation is denied, but nothing permanent passes over; consciousness is itself conditioned."
+  },
+  "G07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Rebirth according to kamma, e.g. Culakammavibhanga Sutta; knowledge of past lives is part of his awakening."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from his denial of a creator and Anguttara 3.61: if a lord created all, beings' evil would be his doing."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Criticizes sacrifice, ritual purity, and brahmin privilege, yet founded a community of teaching and practice."
+  },
+  "G10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Dhamma is deep, peaceful, and 'to be personally realised by the wise'; yet he taught it in words for decades."
+  },
+  "K01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Kalama Sutta: know for yourselves; knowledge rests on direct seeing, though this includes meditative perception."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Beings bring dispositions from past lives, not knowledge; no doctrine of innate ideas."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Awakening brings 'knowledge and vision' that his liberation is unshakable."
+  },
+  "K04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Abhaya Sutta separates truth from benefit and he speaks only what is both; teachings are a raft, judged by where they lead."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sutta Nipata: 'truth is one, there is no second'; the Dhamma is timeless and holds whether or not Buddhas arise."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from the liberating knowledges, gained through meditative concentration rather than external empirical inquiry."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart in his thought."
+  },
+  "K08": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Craving and conceptual proliferation distort ordinary perception (Madhupiṇḍika Sutta), but the path leads to seeing things as they really are."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Kalama Sutta distrusts reasoning alone, but also preference and feeling; insight is neither."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Dhamma 'goes against the stream'; ordinary people wrongly see permanence, pleasure, and self."
+  },
+  "K11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Assalayana and Aggañña Suttas, which treat brahmin claims to superior birth as self-serving convention."
+  },
+  "K12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Potthapada and Aggivacchagotta Suttas: some questions are wrongly put and rest on mere designations; others are simply unprofitable."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Canki Sutta on 'safeguarding truth': do not conclude 'only this is true' from faith, tradition, or reasoning."
+  },
+  "M01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "He declines to say whether the life-principle is the same as or different from the body; mind and body are interdependent."
+  },
+  "M02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Anattalakkhana Sutta: the five aggregates are impermanent and not self."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Affirms initiative and effort against fatalism (Anguttara 6.38), but choices are conditioned and there is no self as chooser."
+  },
+  "M04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Beings are 'heirs to their actions' although every action arises from conditions."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Vasettha Sutta: one is what one is by action, not by birth; beings are owners of their actions."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The mind must be tamed and guarded by wisdom, but the aim is to uproot craving, not merely rule it."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Latent tendencies (anusaya) and ignorance drive beings without their knowing; they lie dormant even in an infant (Majjhima 64)."
+  },
+  "M10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He rejects the question's premise: there is no 'me' beyond a conditioned stream, with or without memory."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Alagaddupama Sutta calls the view 'this is the self, this the world; I shall be eternal' a wholly foolish teaching."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Mind is called luminous but defiled by visitors (Aṅguttara Nikāya); wholesome and unwholesome roots are both present."
+  },
+  "H02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Ordinary beings are driven by craving and hold themselves dearest, but selfless goodwill can be cultivated."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Beings arrive with kamma and latent tendencies from past lives."
+  },
+  "H04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Human birth is rare and best for awakening, but humans and animals belong to one cycle of rebirth."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Good friendship is 'the whole of the holy life', yet one must be one's own refuge and may wander alone."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Aggañña Sutta tells of decline from a purer state through greed and property; but the cure is discipline, not primitive life."
+  },
+  "H07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Most people are ruled by defilements, but the Kutadanta and Cakkavatti Suttas say punishment alone will not end wrongdoing."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Affirmed that women can attain awakening but offered no account of the origin of gender roles."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Rejects superiority by birth (Assalāyana, Vāseṭṭha Suttas), though he recognises differing capacities and the Great Man destined to rule."
+  },
+  "H10": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the Cakkavatti Sutta, where human morals and lifespan change across ages; craving persists but can be ended."
+  },
+  "E01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Wholesome and unwholesome are fixed by their roots and results, as natural law, not by opinion."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Killing, stealing, and lying are unwholesome for anyone; he criticizes the brahmins' sacrificial morality."
+  },
+  "E03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Advice to Rahula tests acts by harm to self and others, but intention is what makes an act good; scholars dispute."
+  },
+  "E04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Advice to Rahula at Ambalatthika: one unashamed of deliberate lying can do any evil; no exception is offered."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The teaching is to avoid evil, do good, and purify the mind; clinging to rules and rites is a fetter."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Ethics joins compassion with right view and understanding of kamma; Kālāma Sutta appeals to knowing, not sentiment alone."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Metta Sutta asks boundless goodwill for all beings as for an only child; Sigalovada Sutta keeps special family duties."
+  },
+  "E08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The first precept protects all sentient beings, but the monastic code treats killing a human as graver."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Shared precepts are the foundation for the highest attainment; discipline frees rather than hinders the exceptional person."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Giving and renunciation are virtues; one's true welfare is found with others' welfare, not in worldly self-interest."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He taught 'out of compassion for the world'; compassion and non-harm are central, alongside wisdom."
+  },
+  "E12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Simile of the Saw (Majjhima 21): even while being sawn apart by bandits, one must not give rise to hatred."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ignorance is the root of unwholesome action; one who fully sees is incapable of deliberate wrongdoing."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his teaching one path and one goal: the ending of suffering."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "First sermon rejects sensual indulgence as low and ignoble; pleasant feeling is itself impermanent and unsatisfactory."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Bahuvedaniya Sutta ranks the joys of meditation and release above sensual pleasure; says nothing of art."
+  },
+  "L03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Second Noble Truth: craving (tanha) is the origin of suffering."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "'I teach suffering and the end of suffering'; nibbana is called the highest happiness."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Sallatha Sutta: the awakened feel bodily pain without mental anguish; liberation does not depend on conditions."
+  },
+  "L06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Seeing what is impermanent and not self as 'not mine' brings release; reflection on unavoidable ageing, illness, and death."
+  },
+  "L07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the noble quest (Ariyapariyesanā Sutta): liberation is the discovered goal, not an invented one."
+  },
+  "L08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "First Noble Truth; Samyutta 15.3: the tears shed in the round of rebirth exceed the oceans."
+  },
+  "L09": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "The virtuous and the liberated need not fear death (Anguttara 4.184), but death is suffering, and the heedless have reason for fear."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The homeless life of meditation and insight is highest, but he warns against speculative thinking."
+  },
+  "L11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He abandoned severe austerities as painful and useless, yet teaches that awakening requires strenuous right effort."
+  },
+  "L12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Praises fewness of wishes and contentment; the monastic life with robes and bowl is the ideal."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He left home against family wishes and urged being \"an island to yourselves\", but no authentic self is to be expressed."
+  },
+  "L14": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Third Noble Truth: the ending of craving and clinging is nibbana, the highest goal."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Piyajatika Sutta and Dhammapada 212: grief and fear arise from those who are dear."
+  },
+  "L16": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Right livelihood is a path factor and lay diligence is praised, but work is not what gives life its value."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Aggañña Sutta: people chose a king to punish theft and violence; the good ruler relies on Dhamma rather than force."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Cakkavatti-Sihanada and Kutadanta Suttas: when rulers fail to provide for the poor, theft and violence spread."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the same discourses, which make relief of poverty a ruler's first duty."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: praises wealth rightly earned, but treats the king's share and provision for the needy as legitimate."
+  },
+  "P06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Aggañña and Mahanidana Suttas link hoarding and possession to theft and violence; but the root is craving."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Praised the Vajjian republic's regular assemblies; the Sangha decides by consensus; the first king was chosen by the people."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Kalama Sutta: do not go by tradition or lineage; yet he praised the Vajjians for keeping old customs."
+  },
+  "P09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his rejection of killing and hatred in every circumstance."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Cakkavatti-Sihanada Sutta: the ideal king rules by Dhamma, without rod or sword."
+  },
+  "P11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Cakkavatti-Sihanada Sutta: the wheel-turning king instructs his subjects in the precepts."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from boundless goodwill and an order in which origins vanish like rivers in the ocean."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his account of social decline centres on craving, not on power."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Aggañña Sutta: kingship began as an agreement, the 'Great Elect'; joining the Sangha is voluntary."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Kūṭadanta Sutta says executions and fines will not end crime, relieving poverty will; Aṅgulimāla is reformed, not punished."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He denied that caste is natural, but offered no analysis of hidden structural oppression."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cakkavatti-Sihanada Sutta describes long moral decline; he predicted the decay of his own teaching."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The round of rebirth has no discoverable beginning; ages rise and fall in cycles."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Monastics abstain from music and shows; truth is seen by insight. Inspired verse is nonetheless valued."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A Buddha's arising is called the appearance of one person for the welfare of many (Anguttara 1)."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Ignorance is the root problem and teaching the remedy, but the cure is insight and practice, not schooling."
+  },
+  "C08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from non-harm toward all living beings and monastic rules against damaging plants; value centres on sentient beings."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Parable of the poisoned arrow: inquiry is for ending suffering, not speculation; the change is chiefly in oneself."
+  },
+  "S02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "He compares himself to a physician removing an arrow; 'I teach only suffering and its cessation'."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Simsapa leaves: he taught only a handful of what he knew; he left speculative questions undeclared."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Kalama Sutta: do not rely on tradition or teachers but know for yourself; yet doubt is also a hindrance."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He set some questions aside as unprofitable, but this is not a doctrine of living with contradictions."
+  },
+  "S06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sabbasava and Dvedhavitakka Suttas: speculation is a thicket of views, and even wholesome thinking in excess tires the mind."
+  }
+ }
+}

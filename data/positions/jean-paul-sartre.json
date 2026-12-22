@@ -1,0 +1,598 @@
+{
+ "id": "jean-paul-sartre",
+ "profile": {
+  "displayName": "Jean-Paul Sartre",
+  "dates": "1905–1980",
+  "blurb": "There is no God and no fixed human nature, so each of us is radically free and wholly responsible for what we make of ourselves. To hide from that freedom behind excuses, roles or fate is bad faith.",
+  "primaryWork": {
+   "title": "Existentialism Is a Humanism",
+   "note": "A short public lecture that states his core ideas in plain terms."
+  },
+  "introBook": {
+   "title": "Sartre Explained: From Bad Faith to Authenticity",
+   "author": "David Detmer"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Being and Nothingness: consciousness (being-for-itself) is not a thing; 'Materialism and Revolution' rejects materialism as a doctrine."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Being and Nothingness, introduction: the appearance does not hide the essence; no reality lies behind phenomena."
+  },
+  "R03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Being and Nothingness: being-in-itself simply is what it is, while consciousness is perpetual flight; neither side is the whole story."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Being and Nothingness: an unbridgeable split between in-itself and for-itself, and between separate consciousnesses."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his ontology clearly implies an answer."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Nausea and Existentialism Is a Humanism: no designer, so no purposes; being is contingent and superfluous."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Being and Nothingness rejects idealism: being-in-itself is transphenomenal and does not depend on consciousness."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Being and Nothingness and Existentialism Is a Humanism: there is no determinism; man is freedom."
+  },
+  "R09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nausea and Being and Nothingness: being is without reason, contingent, absurd."
+  },
+  "R10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Being-in-itself is self-identical, but the meanings and uses of things depend on human projects."
+  },
+  "R11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Being and Nothingness: being-in-itself needs no mind, but distinction, negation, time and 'world' arise only through consciousness."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Existentialism Is a Humanism: atheistic existentialism; Being and Nothingness argues the idea of God is contradictory."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nausea: nature is brute, contingent, superfluous; nothing in it merits the name divine."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Being and Nothingness: God as in-itself-for-itself is a self-contradictory idea."
+  },
+  "G04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Being and Nothingness: belief that settles for inadequate evidence is the structure of bad faith."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Existentialism Is a Humanism takes Dostoevsky's 'everything is permitted' as starting point: no given values, only those we create."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Being and Nothingness: death ends my possibilities and turns my life into a past for others."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Clear implication of his atheism and his account of death as final."
+  },
+  "G08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his atheism and plays such as The Devil and the Good Lord; not one of his own main arguments."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: religion offers ready-made values and excuses, a form of bad faith, though he respected Christian existentialists."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is Literature?: to name is to reveal; his essay on Bataille dismisses mysticism."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: knowledge is intuitive presence to things, but he rejects empiricist psychology and positivism for phenomenology."
+  },
+  "K02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Transcendence of the Ego and Being and Nothingness: consciousness is empty, with no contents or nature."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Existentialism Is a Humanism: the cogito is an absolute truth of consciousness grasping itself."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Truth and Existence: truth is unveiled through action, but it is not defined by usefulness."
+  },
+  "K05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The cogito and human condition are universal, yet truths are always disclosed from a situation; later, within history."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Being and Nothingness uses phenomenological ontology; Critique of Dialectical Reason attacks positivist analytic reason."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled view on scientific realism."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Being and Nothingness: rejects Kant's noumenon; phenomena are being itself as it appears."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Sketch for a Theory of the Emotions: emotion is a magical transformation of the world, often an evasion."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Being and Nothingness: everyday 'serious' attitudes treat values as given facts, which is bad faith."
+  },
+  "K11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "'A Plea for Intellectuals' and Critique of Dialectical Reason: knowledge and humanism serve the ruling class as ideology."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His philosophy treats problems of being, freedom and others as real, not verbal."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Being and Nothingness: bad faith lowers its standards of evidence at will; yet values must be chosen without proof."
+  },
+  "M01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Being and Nothingness: consciousness is not a thing like the brain, yet it exists only as embodied; no soul substance."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Transcendence of the Ego: the ego is an object constituted by consciousness, not a permanent inner subject."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Being and Nothingness: we are condemned to be free."
+  },
+  "M04": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Being and Nothingness: responsibility rests on a freedom no prior cause determines; Existentialism Is a Humanism treats determinism as an excuse."
+  },
+  "M05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: consciousness is a nothingness, never a mechanism or thing-in-itself."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Being and Nothingness: consciousness is not an object and escapes causal, scientific explanation."
+  },
+  "M07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Existentialism Is a Humanism: existence precedes essence; man is what he makes of himself."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Being and Nothingness: reason and passion both express a prior free choice; emotion is no excuse and reason no master."
+  },
+  "M09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Being and Nothingness: rejects the Freudian unconscious; consciousness is translucent, and self-deception is bad faith."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; his view of the self as project gives no clear answer."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Being and Nothingness: consciousness is a lack of being; union with being is impossible."
+  },
+  "H01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Existentialism Is a Humanism: there is no human nature, good or bad."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "No fixed motive belongs to human nature; Existentialism Is a Humanism: in choosing, one chooses for all."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "No innate nature, but environment does not make us: we make ourselves out of what has been made of us."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Existentialism Is a Humanism: man alone exists before having an essence, and so has dignity no thing has."
+  },
+  "H05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Being and Nothingness centres on the self-making individual, though others are needed and the Critique turns to groups."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: there is no natural human state to return to."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Clear implication of denying human nature; he backed Beauvoir's The Second Sex."
+  },
+  "H09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "No one has a nature; the story 'The Childhood of a Leader' satirises the idea."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Existentialism Is a Humanism: no human nature, only a shared human condition."
+  },
+  "E01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Existentialism Is a Humanism: no a priori values; values exist only through choice."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Values are created, yet Existentialism Is a Humanism says we can judge bad faith and must choose for all."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: no formula decides; yet Dirty Hands accepts that political ends can require ugly means."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The play Dirty Hands: Hoederer defends lying when the cause requires it."
+  },
+  "E05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he rejects rules and calculation, but also 'character' as a fixed thing; only acts count."
+  },
+  "E06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Existentialism Is a Humanism, the student's dilemma: feelings are formed by acts and cannot guide; nor can reason."
+  },
+  "E07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Existentialism Is a Humanism: the student torn between his mother and the Free French; no ethics can rank them."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: bourgeois morality is bad faith, but it thwarts everyone's freedom, not an elite's."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Existentialism Is a Humanism: I must will others' freedom along with my own; commitment over self-interest."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: freedom, not compassion, is the foundation of all values."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Preface to Fanon's The Wretched of the Earth defends the violence of the colonised; Dirty Hands."
+  },
+  "E13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Being and Nothingness: bad faith is a free lie to oneself, not ignorance."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Existentialism Is a Humanism: the student's dilemma shows values conflict with no rule to rank them; one must invent."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Existentialism Is a Humanism: freedom is the foundation of all values, not pleasure."
+  },
+  "L02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: no ranking of values is given in advance of choice."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Being and Nothingness: human reality is lack and the impossible desire to be God, 'a useless passion'."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Freedom and commitment, not happiness, are what matter; Existentialism Is a Humanism stresses anguish and responsibility."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says we are free even in chains, but says nothing about happiness there."
+  },
+  "L06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Existentialism Is a Humanism: act only on what depends on us, without hope; but quietism and tranquillity are rejected."
+  },
+  "L07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Existentialism Is a Humanism: life has no meaning a priori; it is up to us to give it one."
+  },
+  "L08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Stresses anguish, abandonment and 'useless passion', yet insists existentialism is an optimistic doctrine of action."
+  },
+  "L09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Being and Nothingness: death is an absurd external fact, not my possibility, against Heidegger's dwelling on it."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Existentialism Is a Humanism: there is no reality except in action; What Is Literature? demands commitment."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No doctrine on this; his own indifference to possessions was never made a principle."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Authenticity against bad faith and social roles; but Being and Nothingness denies a given self to be 'true' to."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "What Is Literature? and Existentialism Is a Humanism: we are in the world and must commit ourselves in it."
+  },
+  "L15": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Being and Nothingness: love is a project doomed to conflict; No Exit: 'Hell is other people'."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: man is his projects and acts; later Marxism treats labour as praxis."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Late interviews describe his position as libertarian socialist or anarchist; hostile to state authority."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; he pursued liberation, not liberal limits on the state."
+  },
+  "P03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Committed socialist and Marxist from the late 1940s; Critique of Dialectical Reason."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "'A Plea for Intellectuals': judge society from the viewpoint of its most disadvantaged members."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Clear implication of his Marxism and rejection of bourgeois property rights."
+  },
+  "P06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Marxist, though Critique of Dialectical Reason roots conflict more deeply in scarcity."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Post-1968 writings such as 'Elections: A Trap for Fools' favour direct popular democracy over representatives and elites."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Being and Nothingness: inherited values taken as given are the 'spirit of seriousness', a form of bad faith."
+  },
+  "P09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Preface to The Wretched of the Earth; Critique of Dialectical Reason on the revolutionary group."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Dirty Hands presents Hoederer's 'dirty hands' sympathetically, for the revolution rather than the state."
+  },
+  "P11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: no given standard of goodness exists for a state to impose; freedom is the value."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Anti-colonial internationalism: writings on Algeria and Vietnam and the Russell Tribunal."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Marxist critique of capitalism throughout his later work."
+  },
+  "P14": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Critique of Dialectical Reason: history is class struggle under conditions of scarcity."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from freedom as supreme value and his late slogan that it is right to rebel."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; total responsibility does not settle the aim of punishment."
+  },
+  "P17": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Anti-Semite and Jew, 'Black Orpheus', and the Critique's account of colonialism as a system lived in everyday practice."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Existentialism Is a Humanism: we do not believe in progress; man is the same before a changing situation."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Critique of Dialectical Reason: history can be made intelligible as totalisation, but nothing guarantees its goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a theme of his; the Critique's 'practico-inert' implies no clear verdict."
+  },
+  "C04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "What Is Literature?: prose discloses the world and appeals to freedom; but the imaginary is unreal."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Search for a Method: history is made by groups and praxis, yet individuals are not reducible to their class."
+  },
+  "C06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: freedom is constant in every situation, and capitalist society alienates it."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Being and Nothingness and Nausea: value enters the world only through human freedom; nature is mere being."
+  },
+  "S01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "What Is Literature? and Les Temps modernes: thought and writing must be committed to changing society."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: his philosophy heightens anguish and responsibility; it does not soothe."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: Being and Nothingness is a systematic ontology and the Critique aims at totalisation, without Hegelian closure."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Starts from Descartes' cogito and refuses inherited values, though values can never be proven."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Being and Nothingness: human reality is what it is not; the desire to be God cannot be fulfilled."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: lucidity is the cure for bad faith, though thought must issue in action."
+  }
+ }
+}

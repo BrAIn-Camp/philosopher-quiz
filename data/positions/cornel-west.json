@@ -1,0 +1,598 @@
+{
+ "id": "cornel-west",
+ "profile": {
+  "displayName": "Cornel West",
+  "dates": "b. 1953",
+  "blurb": "Philosophy should give voice to suffering and serve the struggle for justice and democracy. He joins American pragmatism, Black prophetic Christianity and socialist critique, and meets a tragic world with love, questioning and hard-won hope.",
+  "primaryWork": {
+   "title": "Race Matters",
+   "note": "Short, direct essays on race, nihilism and democracy in America."
+  },
+  "introBook": {
+   "title": "Cornel West: The Politics of Redemption",
+   "author": "Rosemary Cowan"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Prophetic Christian who attacks scientism and reductive naturalism; The American Evasion of Philosophy keeps room for religious faith."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The American Evasion of Philosophy: pragmatism turns away from Platonic two-world metaphysics toward historical human practices."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his historicism: human practices, identities and institutions are contingent and revisable, though he does not make flux a metaphysical doctrine."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not take up the idealism versus materialism question about what the universe is made of."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prophetic pragmatism stresses human agency and open possibility against fatalism and deterministic Marxism (The American Evasion of Philosophy)."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his self-described Chekhovian Christianity: the world is shot through with absurdity and tragedy, and reason has no secure foundations."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his anti-essentialism about race and identity and his pragmatist rejection of fixed essences."
+  },
+  "R11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The American Evasion of Philosophy: pragmatism sidesteps the realism debate rather than taking a side in it."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A professed Christian throughout his work, though he treats faith as existential commitment, not metaphysical claim."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his biblical, prophetic Christianity, which worships a God who judges history rather than nature itself."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Keeping Faith and the Reader: faith is a Kierkegaardian leap and a way of life, not the conclusion of a rational proof."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Follows Pascal and Kierkegaard: religious faith addresses death, despair and dread where philosophical reason runs out."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He works with secular allies and grounds moral judgment in traditions and struggle, not divine command."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian hope in resurrection, though his writing stresses this-worldly struggle and learning how to die."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian framework, which has no place for rebirth."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prophesy Deliverance! treats the problem of evil as the central challenge for Black Christianity; faith wrestles with unjustified suffering."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Democracy Matters contrasts imperial 'Constantinian' Christianity with prophetic Christianity, which he sees as a vital force for justice."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he finds deep truth in music beyond argument, but in voiced, communal expression and witness rather than silent stillness."
+  },
+  "K01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: as a pragmatist he prizes experience, but in a broad sense that includes tradition, narrative and faith, not observation alone."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his historicism: knowledge comes from socially inherited practices and traditions, not inborn ideas."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The American Evasion of Philosophy endorses pragmatist fallibilism: every claim is revisable and no foundation is beyond question."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The American Evasion of Philosophy accepts the pragmatist link between truth and consequences, but he warns against crude what-works pragmatism."
+  },
+  "K05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Prophesy Deliverance! and The Ethical Dimensions of Marxist Thought defend historicism about knowledge, while rejecting anything-goes relativism."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Criticises positivism and scientism; treats religion, art and tradition as sources of insight alongside science."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his sympathy with Kuhn and Rorty: science is a valuable human practice, not a mirror of reality."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The American Evasion of Philosophy: pragmatism evades the Kantian appearance and reality problem instead of answering it."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: Democracy Matters pairs Socratic questioning with prophetic passion and blues feeling; neither is ranked over the other."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Democracy Matters: Socratic questioning must unsettle received opinion; following Gramsci, common sense often carries the ideas of the powerful."
+  },
+  "K11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Prophesy Deliverance! gives a Foucault-influenced genealogy of how modern science and aesthetics built white supremacy into knowledge."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "For him philosophy is cultural criticism facing real crises of suffering and power, not the clearing up of verbal muddles."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Follows William James and Kierkegaard: commitment and faith legitimately go beyond the evidence."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a philosophical thesis."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He treats social identities as constructed but also speaks of the soul; no clear view on a permanent self."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Prophetic pragmatism centres on human agency: people can act otherwise and remake their circumstances."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Race Matters: people are shaped by structures yet remain responsible; he rejects both pure structural and pure behavioural accounts."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his anti-scientism does not settle a view on consciousness."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his existentialist streak: we make ourselves through commitment, though always in circumstances we did not choose."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of passion, love and righteous indignation as partners of critical intelligence, not its subjects."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Race Matters and Prophesy Deliverance!: racist assumptions and market values shape people below the level of awareness."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Prophesy Deliverance!: the Christian view pairs human dignity with human depravity; he faults Emerson and Dewey for underrating evil."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His love ethic in Race Matters assumes people are capable of real solidarity and sacrifice."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his historicism: people are largely formed by history and culture, though Christian anthropology adds constants."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He stresses our frail creatureliness and also human dignity; no clear ranking."
+  },
+  "H05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Prophesy Deliverance!: the Christian norm is individuality within community, against rugged individualism."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he attacks market civilisation's nihilism but never idealises a simpler natural state."
+  },
+  "H07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Race Matters answers nihilism with a politics of conversion and love, and he opposes the punitive carceral state."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Treats patriarchy as a social structure to dismantle, alongside white supremacy and class rule (Race Matters, Democracy Matters)."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A radical democrat who trusts ordinary people; leaders must be accountable servants, not a natural ruling type."
+  },
+  "H10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: a historicist about human practices, though he holds that death, dread and despair are permanent facts."
+  },
+  "E01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Keeping Faith: no ahistorical foundations for morals, yet he condemns white supremacy without qualification."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His historicism is explicitly not relativism: traditions can be judged by how they treat the suffering."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: pragmatism weighs consequences, but his love ethic rests on the dignity of each person, not on totals."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: truth-telling is a core prophetic duty for him, but he states no exceptionless rule."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He speaks constantly of courage, integrity, humility and love; Race Matters calls for moral character and 'soulcraft'."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his love ethic: morality starts from compassion for the suffering, though sharpened by critical thought."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian universalism and internationalism: every person has equal worth, though he also honours family and community."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not developed a view on the moral weight of animal suffering."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He reads Nietzsche with respect but sides with the weak and 'the least of these' against aristocratic moralities."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Race Matters and Democracy Matters: service, sacrifice and love of others are the measure of a life."
+  },
+  "E11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "His constant theme: justice is what love looks like in public; compassion for the suffering grounds ethics."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He admires King's nonviolence but honours Malcolm X and says he is no pacifist."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Christian sense of sin and Race Matters on greed and nihilism: wrongdoing has roots in will and despair, not just ignorance."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his tragic sensibility: real goods and loyalties collide, and no theory removes the tension."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Race Matters blames hedonistic market culture for nihilism; joy and love, not pleasure, are what matter."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he prizes Coltrane and Chekhov over consumer comforts, yet he also dignifies popular music."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he locates suffering mainly in oppression, death and despair, not in desire as such."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He says life is about love, service and integrity in the face of death; happiness is not the aim."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his blues sensibility: joy and dignity can survive catastrophe, though he never calls suffering acceptable."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he preaches resistance and 'tragicomic hope' rather than acceptance, though he admits limits no struggle removes."
+  },
+  "L07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he takes absurdity seriously, yet as a Christian he finds meaning given in love and the Cross."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his tragic view: he calls life catastrophic and the blues its honest expression, while insisting on joy."
+  },
+  "L09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He repeats that philosophy is learning how to die; death and dread must be faced with courage, not dismissed."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The American Evasion of Philosophy: the intellectual's vocation is engaged, organic and practical, not detached contemplation."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "He holds that maturity and greatness come through wrestling with suffering; the blues and Black prophetic tradition are his models."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his attacks on materialism and market values in Race Matters; he does not preach asceticism."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Emersonian nonconformity and prophetic witness: integrity means refusing to sell out, whatever it costs."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His faith is this-worldly and engaged: love means committed involvement in struggle, not withdrawal."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Love is his highest value, and his memoir Brother West roots it in family, but it must widen to all."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his repeated contrast between a calling and a career: a vocation of service gives life weight."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he wants public provision, but sees the state mainly as a site of police and corporate power, not protection."
+  },
+  "P02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from his democratic socialism: he defends civil liberties, but economic justice and solidarity also justify limits on market freedom."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "A democratic socialist; Race Matters and Democracy Matters treat wealth inequality as a central injustice."
+  },
+  "P04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "His standard is the biblical 'least of these': a society is judged by how its most vulnerable fare."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His democratic socialism calls for redistribution and public goods and rejects market individualism."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Ethical Dimensions of Marxist Thought values Marx's critique of capital, but he sets white supremacy and patriarchy beside it."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Democracy Matters and The American Evasion of Philosophy: radical democracy means everyday people shape the decisions governing their lives."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "He draws strength from the Black prophetic tradition, yet insists every tradition face Socratic criticism."
+  },
+  "P09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: he calls for fundamental transformation and honours revolutionaries, though his own practice is nonviolent protest."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prophetic witness means speaking truth to power; he condemns official lying and cruelty."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Race Matters: public life must attend to 'soulcraft', though mostly through civic institutions rather than state command."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Democracy Matters attacks American imperialism and nationalism; his Christian loyalty is to humanity before the flag."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Democracy Matters names free-market fundamentalism as one of three dogmas threatening democracy."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He reads American history as a struggle against white supremacy, plutocracy and empire by those they crush."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Radical democracy: all power, corporate and governmental, must answer to those it affects."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his opposition to mass incarceration and his ethic of redemption over vengeance."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Race Matters and Prophesy Deliverance!: white supremacy, patriarchy and class rule are woven into ordinary institutions and habits."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "He calls himself a prisoner of hope, not an optimist: gains are real but fragile, and catastrophe continues."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "He rejects Hegelian and Marxist guarantees: history is open and contingent, with no assured outcome."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his attacks on a market-driven culture of distraction and spectacle; his target is commerce more than technology."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "He calls himself a bluesman in the life of the mind: music and literature voice truths about suffering that argument cannot."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he celebrates exemplary figures like King, but credits change to movements of ordinary people."
+  },
+  "C06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he grants hard-won freedoms but sees market nihilism, incarceration and plutocracy as new unfreedom."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "He champions paideia, deep education that forms critical citizens, while insisting structural change is also needed."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his naming ecological catastrophe among the great moral crises; he has no worked-out environmental ethic."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The American Evasion of Philosophy: prophetic pragmatism is cultural criticism in the service of social transformation."
+  },
+  "S02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "The American Evasion of Philosophy treats philosophy as cultural criticism serving democracy; facing death and despair matters too, but is not its main task."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Antifoundationalist and improvisational, modelled on jazz; he distrusts closed systems."
+  },
+  "S04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Democracy Matters demands Socratic questioning of everything inherited, but pragmatism rejects Cartesian wholesale doubt and solitary proof."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His 'tragicomic' outlook holds faith and absurdity, Christianity and Marxism, in unresolved tension."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He constantly cites Socrates: the unexamined life is not worth living."
+  }
+ }
+}

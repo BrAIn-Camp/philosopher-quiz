@@ -1,0 +1,598 @@
+{
+ "id": "gottfried-leibniz",
+ "profile": {
+  "displayName": "Gottfried Wilhelm Leibniz",
+  "dates": "1646–1716",
+  "blurb": "Reality is made of countless simple, mind-like substances that God has set in perfect harmony with one another. Nothing happens without a reason, and this is the best of all possible worlds.",
+  "primaryWork": {
+   "title": "Monadology",
+   "note": "Ninety short paragraphs that lay out his whole system."
+  },
+  "introBook": {
+   "title": "Leibniz: A Very Short Introduction",
+   "author": "Maria Rosa Antognazza"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Monadology: ultimate reality is immaterial simple substances (monads); matter is only a well-founded phenomenon."
+  },
+  "R02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Bodies are well-founded phenomena resting on monads, a deeper reality; yet phenomena are orderly expressions, not faint copies."
+  },
+  "R03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Monadology: every created monad changes continually, but the substances themselves endure and eternal truths never change."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Infinitely many distinct individual substances; he explicitly rejected Spinoza's monism and the doctrine of one universal spirit."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Eternal truths hold independently of any will, human or divine, but their reality is grounded in God's understanding (Monadology)."
+  },
+  "R06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourse on Metaphysics defends final causes; God chooses everything for the best, so all nature is purposive."
+  },
+  "R07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Monads are soul-like, defined by perception and appetition; matter is derivative. Not all monads are conscious."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principle of sufficient reason: the present is big with the future. Events are certain though not absolutely necessary (Theodicy)."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Sufficient reason and pre-established harmony; rational minds mirror God and can know the eternal truths."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Each substance has a complete individual concept and intrinsic nature; relations are ideal and founded on intrinsic properties."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reality consists of perceiving monads, and bodies are phenomena; space and time are ideal orders."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "God as the necessary being and chooser of the best world is the keystone of his system."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God is a supramundane intelligence distinct from the world; he opposed Spinoza's identification of God and nature."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Offers ontological, cosmological, eternal-truths and harmony proofs (Monadology, Theodicy)."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Theodicy, Preliminary Discourse: the mysteries of faith are above reason, though never contrary to it."
+  },
+  "G05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Rejects voluntarism: justice is not made by God's will, like arithmetic. Yet eternal truths reside in God's understanding."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Monads are naturally indestructible; rational souls keep their moral personality after death (Monadology, Discourse)."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Monadology: there is metamorphosis but never metempsychosis; souls do not transmigrate between bodies."
+  },
+  "G08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Theodicy exists to refute this: evil is permitted as part of the best possible world."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Devout Christian who worked for church reunion; true piety and love of God ground happiness and justice."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his rationalism and criticism of quietism; truth is reached by distinct ideas and demonstration."
+  },
+  "K01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "New Essays: necessary truths cannot come from the senses, which give only particular instances."
+  },
+  "K02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "New Essays: ideas and principles are innate as dispositions, like veins in marble."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Truths of reason rest on the principle of contradiction and are demonstrably certain."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth is the containment of the predicate in the subject's concept, not usefulness."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Each monad has its own point of view, but all express one universe and truths are eternal in God."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Physics needs metaphysical foundations; reason, metaphysics and revelation also give knowledge."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Champion of scientific progress and academies, but physics treats phenomena; metaphysics reaches the underlying substances."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Sense perception is confused and perspectival, but the intellect grasps real substances and truths as they are."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Sought a universal calculus to settle disputes by reckoning; feeling is merely confused perception."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he respected received opinion but his monads and harmony openly override everyday appearances."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the sociology of knowledge; his views on truth do not settle it."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Held many disputes are verbal and a universal characteristic would end them, but took metaphysical problems as real."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the principle of sufficient reason; yet faith rests on motives of credibility, not demonstration."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The soul is an immaterial monad that does not interact with body, though it is never without one."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Each person is a simple, enduring substance with a complete concept; the self is no bundle."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Theodicy affirms freedom as spontaneity, intelligence and contingency; but choices always follow the strongest reasons."
+  },
+  "M04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Theodicy: reasons incline without necessitating, so determined acts remain free and deserving of praise or punishment."
+  },
+  "M05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Monadology's mill argument: perception cannot be explained by any machine's parts and motions."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mill argument: perception is inexplicable on mechanical principles; it belongs to simple substance."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourse on Metaphysics: each individual's complete concept contains everything that will ever happen to it."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Freedom grows as we act from distinct knowledge rather than confused passions (New Essays)."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "New Essays: insensible petites perceptions, below awareness, determine us on countless occasions."
+  },
+  "M10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The same substance persists and keeps traces, but moral identity needs memory (Discourse; New Essays against Locke)."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejected a single universal spirit; each created mind is a distinct substance, never identical with God."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: minds are images of God, yet creatures carry original limitation and he accepted original sin."
+  },
+  "H02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "We always seek our own good, but love means finding pleasure in another's happiness, so disinterested love is real."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "New Essays is a sustained attack on Locke's tabula rasa."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rational souls are spirits, images of God and citizens of his city; animals have souls but not reason."
+  },
+  "H05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: metaphysically each monad is self-sufficient, yet ethically minds belong to the City of God and justice is social."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his lifelong promotion of academies, sciences, technology and civil improvement."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the wise act from love, but most need hope and fear; divine reward and punishment complete obligation."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position, though he corresponded seriously with learned women."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from political writings preferring rule by the wisest and most virtuous."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from eternal essences, though he also expected continual progress in perfection."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Justice has eternal rules like those of proportion, binding even on God (Meditation on the Common Concept of Justice)."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Justice is the same for God and all peoples; it cannot vary by custom."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: God chooses the best whole and the good person seeks the general good, but justice is defined as wise charity."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear statement on absolute truthfulness."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Defines justice as a virtue: the charity of the wise, a habit of loving everyone."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Justice is a demonstrable science; love must be guided by wisdom."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: benevolence is universal, but wisdom distributes it in proportion and by degrees."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Animals have souls and feel, against the Cartesians, but rational spirits matter incomparably more to God."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from universal justice binding all rational beings alike."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Our own happiness is rightly sought, but it is found in the perfection and happiness of others."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Justice is the charity of the wise, and charity is universal benevolence."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Accepted just war and wrote in defence of the Empire against Louis XIV."
+  },
+  "E13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The will follows the greatest apparent good; sin comes from confused perception, though blind thoughts can outweigh knowledge."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from optimism: God ranks all goods by a single measure, perfection, to pick the best world."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Pleasure is the feeling of perfection; perfection, not pleasure itself, is the good."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pleasures of the mind, knowledge of order and harmony, are purer and more lasting than those of sense."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "New Essays: unease is essential to creatures' happiness, which is continual progress to new pleasures."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Wisdom is the science of happiness; the felicity of minds is God's chief aim."
+  },
+  "L05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: true contentment comes from knowing all is ordered for the best, beyond mere Stoic patience."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourse on Metaphysics: be content with whatever God's will brings about, while acting on his presumptive will."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The world is chosen by God for the best; minds have a place in his city."
+  },
+  "L08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Theodicy, against Bayle: there is incomparably more good than evil in the world."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Monadology: death is only transformation and enfolding; no soul perishes."
+  },
+  "L10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Knowledge of eternal truths and love of God perfect us; but his motto joined theory with practice."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Theodicy: evils and dissonances contribute to greater goods and perfections."
+  },
+  "L12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his courtly life and zeal for improving arts, commerce and comfort."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a theme in his writings."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Opposed quietism; we love God by actively promoting the good in this best of worlds."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: love of God is the highest good; love of others flows from it."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his tireless projects and view that we should labour for the general good."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Granted Hobbes that security is the state's purpose, but rejected absolute sovereignty."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the state should promote welfare, piety and virtue, not merely prevent harm."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Proposed relief of poverty and insurance schemes but stated no view on inequality as such."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No comparable principle in his political writings."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: property is subordinate to the common good, which justice as wise charity serves."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Thought common ownership might suit the wise but defended property for stability."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Favoured rule by the wise and enlightened princes advised by learned academies."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Eclectic conciliator who found truth in scholastics and ancients, yet a tireless innovator."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Generally counselled obedience; resistance allowed only in extreme cases."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: rulers are bound by the same eternal justice; he rejected Hobbes's power-based right."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The end of politics is the common good, including the virtue and enlightenment of subjects."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Declared he sought the good of the whole human race rather than one nation, though also a German patriot."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from cameralist proposals for state-led economic improvement."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: history is providential progress toward perfection, not power struggle."
+  },
+  "P15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Authority rests on wisdom and the common good; he criticised contract theories of Hobbes and Locke."
+  },
+  "P16": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Theodicy defends a vindictive justice founded on fitness, apart from correction or example."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On the Ultimate Origination of Things: the universe progresses perpetually toward greater perfection and cultivation."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Providence leads the City of God toward ever greater perfection."
+  },
+  "C03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inventor of calculating machines and promoter of technology for human welfare."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Beauty is confusedly perceived harmony, music a hidden arithmetic; reason could in principle make it distinct."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote history but offered no theory of what moves it."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address this."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Founded academies and urged spreading knowledge as the route to public happiness."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Every substance has its own perfection and mirrors the universe; Theodicy denies creation exists for humans alone."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His motto was theory with practice: knowledge should serve human welfare, though understanding also has intrinsic worth."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Philosophy is demonstrative knowledge of reality; consolation is a by-product."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Called his philosophy a system (New System of Nature) and deduced it from a few principles."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Criticised Descartes's universal doubt as excessive; asked instead for degrees of proof."
+  },
+  "S05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The principle of contradiction is absolute; apparent conflicts dissolve in universal harmony."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Reasoning well is the way to happiness; wisdom is the science of felicity."
+  }
+ }
+}

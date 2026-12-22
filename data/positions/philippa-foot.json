@@ -1,0 +1,598 @@
+{
+ "id": "philippa-foot",
+ "profile": {
+  "displayName": "Philippa Foot",
+  "dates": "1920–2010",
+  "blurb": "Foot holds that moral goodness is a kind of natural goodness: a person lacking justice or courage is defective in the way a wolf that will not hunt with the pack is defective. Virtues are what human beings need in order to live well together.",
+  "primaryWork": {
+   "title": "Natural Goodness",
+   "note": "Short and clear; her final account of where moral goodness comes from."
+  },
+  "introBook": {
+   "title": "Philippa Foot's Moral Thought",
+   "author": "John Hacker-Wright"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "An atheist and ethical naturalist, but she never took a position on physicalism as a metaphysical thesis."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her naturalism: goodness is found in the lives of actual plants, animals and people."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Natural Goodness: living things have natural functions tied to their life-form, though she claims no cosmic purpose."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her naturalism about living things and her atheism."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Her early paper on free will leaves determinism itself open."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work clearly implies an answer."
+  },
+  "R10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Natural Goodness: each species has a characteristic life-form that sets what is good or defective in its members."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "She described herself in interviews as a card-carrying atheist."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her atheism."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her atheism and her insistence on giving reasons."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Natural Goodness grounds moral evaluation in facts about human life, with no appeal to God."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her atheism and naturalism."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her atheism and naturalism."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in her writing; nothing clearly implies an answer."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work clearly implies an answer."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work clearly implies an answer."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Her essay Moral Relativism and Natural Goodness argue that moral judgments have objective grounds."
+  },
+  "K06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Natural Goodness: moral judgements state facts known through reflection on human life, not through experimental science."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work clearly implies an answer."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she tests theory against judgments about cases, but through patient argument, not feeling."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her defence of ordinary moral distinctions, like doing and allowing, against utilitarian theory."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Natural Goodness begins from Wittgenstein and treats non-cognitivism as a mistake about the grammar of good."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work clearly implies an answer."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Her early paper Free Will as Involving Determinism resists arguments that freedom requires determinism."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Her free will paper criticises one compatibilist argument without settling the question."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural Goodness: what is good for us is fixed by the human form of life, not chosen."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Virtues and Vices and Natural Goodness: virtue is goodness of the rational will, correcting passions and temptations."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Virtues and Vices calls the virtues corrective of standing human temptations; Natural Goodness makes virtue our natural form."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Her accounts of charity and justice assume people can act for others' good."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Natural Goodness, which appeals to a given human life-form."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Natural Goodness: evaluation is continuous from plants and animals to humans, but rational will changes it deeply."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Natural Goodness: humans need virtues as bees need stings, because human life depends on cooperation."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clearly implies an answer."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Natural Goodness: the human life-form grounds the same virtues across times and places."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Natural Goodness and Moral Beliefs: moral judgments are objectively grounded in facts about human life."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Her essay Moral Relativism grants a little local variation but denies that all moralities are equally good."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Utilitarianism and the Virtues argues that consequentialism rests on a confused idea of the best state of affairs."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: she takes truthfulness and promises seriously, as in Natural Goodness, without endorsing exceptionless rules."
+  },
+  "E05": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Virtues and Vices and Natural Goodness place the virtues at the centre of ethics."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Her early papers and Natural Goodness attack Hume, emotivism and prescriptivism; morality is a matter of reasons."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Her work on doing and allowing and on the limits of charity rejects impartial maximising."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; her species-relative evaluation does not settle the comparison."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "The Immoralism chapter of Natural Goodness examines Nietzsche's claim seriously and rejects it."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Justice and charity are virtues for her, though Natural Goodness also counts proper regard for oneself as virtuous."
+  },
+  "E11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Charity is one cardinal virtue for her, but justice, courage and temperance are equally essential."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Her paper on abortion and double effect assumes killing can be justified, including in self-defence."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Virtues and Vices and Natural Goodness treat weakness of will and shamelessness as real defects distinct from ignorance."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Moral Realism and Moral Dilemma allows that some values may be incommensurable, within an objective ethics."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Natural Goodness: human good consists in the goods of a human life lived with virtue, not pleasure."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Natural Goodness on happiness: deep happiness differs from mere contentment or trivial enjoyment."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Natural Goodness, 'Happiness and Human Good': virtue can require giving up happiness."
+  },
+  "L05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Natural Goodness on the letter-writers who resisted the Nazis: they knowingly gave up happiness to act well."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural Goodness: human good is given by our life-form, not invented by choice."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work clearly implies an answer."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never endorsed; she discusses Nietzsche on this only critically, and no position of her own follows."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work clearly implies an answer."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Natural Goodness, where worldly goods like family, friendship and work make up human good."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Natural Goodness names affection for children and friends among the sources of deep happiness."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Natural Goodness lists the desire to work among the basic things in which deep happiness is found."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work clearly implies an answer."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Personally on the left and active in Oxfam, but she wrote nothing on distributive justice."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work clearly implies an answer."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that justice limits what may be done for good ends."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Her natural goodness is goodness of a kind, not intrinsic value in the environmental sense; no position."
+  },
+  "S01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work clearly implies an answer."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Influenced by Wittgenstein, but she never described philosophy as therapy."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her careful, piecemeal method and distrust of grand moral theories."
+  },
+  "S04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work clearly implies an answer."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She allowed for hard moral dilemmas but drew no general lesson about contradiction."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  }
+ }
+}

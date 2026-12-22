@@ -1,0 +1,595 @@
+{
+ "id": "rudolf-carnap",
+ "profile": {
+  "displayName": "Rudolf Carnap",
+  "dates": "1891–1970",
+  "blurb": "Carnap held that genuine knowledge comes from science and logic, and that traditional metaphysics asks questions without real content. Philosophy's job is to clarify and build better languages, while values are practical commitments we choose.",
+  "primaryWork": {
+   "title": "An Introduction to the Philosophy of Science",
+   "note": "Drawn from his lectures, it explains laws, measurement, and determinism in clear, friendly prose."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Defended physicalism ('Psychology in Physical Language') as a thesis about the language of science, refusing it as a metaphysical claim about ultimate stuff."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Elimination of Metaphysics': claims about a truer reality behind experience are pseudo-statements without cognitive content."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of claims about the basic nature of reality; science studies change through invariant laws."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Elimination of Metaphysics' treats monism of this sort as a pseudo-statement; nothing could verify it."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Empiricism, Semantics, and Ontology': numbers are accepted within a linguistic framework; Platonic independent existence is a pseudo-question."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejected entelechies and vitalist purposes as empty explanations in Philosophical Foundations of Physics; science uses laws."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Pseudoproblems in Philosophy: idealism and realism are both meaningless theses; his working language of science was physicalist."
+  },
+  "R08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Philosophical Foundations of Physics: quantum mechanics makes basic laws apparently statistical, so strict determinism is probably false."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence that science can answer every genuine question, set against rejecting a metaphysical rational order."
+  },
+  "R10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Aufbau describes objects purely structurally, through relations, but he would refuse the metaphysical claim about natures."
+  },
+  "R11": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Pseudoproblems: the realism dispute lacks content, though ordinary empirical statements about a world before minds are plainly true."
+  },
+  "G01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "'Elimination of Metaphysics': mythical gods are refuted, the metaphysical God is meaningless; the Autobiography records abandoning belief."
+  },
+  "G02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Autobiography: moved through a Goethean, Spinozist pantheist feeling in youth, later treating it as attitude rather than doctrine."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Elimination of Metaphysics': pure reason yields only analytic truths, so no existence claim about God can be proven."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejected any source of knowledge beyond science; religious utterances express an attitude toward life, not truths."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Autobiography: scientific humanism keeps firm moral values with no supernatural basis or divine command."
+  },
+  "G06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Autobiography: came to regard belief in personal survival after death as incompatible with a scientific view of man."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of supernatural doctrines and personal immortality in the Autobiography."
+  },
+  "G08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his atheism; he relied on scientific and meaning-based objections rather than the problem of evil."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Autobiography: criticised religious dogma but respected sincere believers and saw moral value in some religious traditions."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "'Elimination of Metaphysics': supposed ineffable truths are feelings about life, better expressed in music or poetry, not knowledge."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Logical empiricism: all factual knowledge rests on experience; logic and mathematics are analytic and say nothing about the world."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Rejected synthetic a priori knowledge; allowed at most an innate capacity for inductive reasoning in late writings."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "'Testability and Meaning': empirical statements are only confirmed, never finally verified; analytic truths within a language remain certain."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Practical usefulness governs choosing frameworks, but in 'Truth and Confirmation' truth is semantic and distinct from being confirmed."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Semantic truth of a sentence is timeless and distinct from belief, though relative to a language that is freely chosen."
+  },
+  "K06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Vienna Circle manifesto and Aufbau: no genuine question lies outside science, and no other source gives factual knowledge."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Science progresses by better-confirmed theories, but 'as it really is' raises an external question he thinks lacks content."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Rejected unknowable things in themselves as metaphysics, though he agreed that we choose the linguistic frameworks we describe with."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Against Bergson and Heidegger: intuition may suggest hypotheses, but only rational testing justifies them."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Explication replaces vague everyday concepts with exact ones; scientific theories may freely overturn ordinary belief."
+  },
+  "K11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that scientific validity rests on evidence, while granting social influences on scientific work."
+  },
+  "K12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "'Elimination of Metaphysics' and Logical Syntax: traditional problems are pseudo-problems arising from misuse of language."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Logical Foundations of Probability: rational credence should match evidential support; the Autobiography urges testing all beliefs scientifically."
+  },
+  "M01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "'Psychology in Physical Language': psychological statements translate into statements about bodily states; no separate mental substance."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Aufbau: the given is subjectless, and the self is a construction, a class of elementary experiences."
+  },
+  "M03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Philosophical Foundations of Physics: genuine choice among alternatives is real and compatible with causal determination, with no metaphysical exception."
+  },
+  "M04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Philosophical Foundations of Physics: free choice and responsibility need causal regularity and do not conflict with determinism."
+  },
+  "M05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his physicalist account of psychological terms, which depend on behaviour and states rather than special substance."
+  },
+  "M06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Aufbau: no meaningful question is unanswerable in principle for science; ineffable residues of experience are not cognitive questions."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his humanist view that people shape their own lives and values, alongside a causal, scientific psychology."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Autobiography favours rational planning of life, yet value attitudes supply ends that reason alone cannot establish."
+  },
+  "M09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his openness to scientific psychology and psychoanalysis, which he personally underwent, without a stated general thesis."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No discussion of memory loss and personal identity that settles the matter."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Exactly the kind of metaphysical identity claim that 'Elimination of Metaphysics' declares devoid of cognitive meaning."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his humanism: he trusted that people could improve but made no claim of innate goodness."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Autobiography, where altruistic and humanitarian motives are treated as real and effective."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his empiricist stance: he would leave the balance of heredity and environment to science."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Vienna Circle naturalism places humans wholly within nature; differences from animals are matters of degree for science."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Autobiography stresses cooperation and community in life and science, while also prizing the free development of individuals."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Autobiography: looks to science, rational organisation, and modern planning to improve life, not to a simpler past."
+  },
+  "H07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his hopes for education, cooperation, and rational persuasion as the means of human improvement."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his progressive, egalitarian politics and empirical outlook; he did not write on it directly."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his democratic socialism and his praise for cooperative rather than authoritative work."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Autobiography's confidence that human beings and their conditions can be improved."
+  },
+  "E01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "'Replies' in the Schilpp volume and Philosophy and Logical Syntax: pure value statements lack truth-value and express attitudes."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Autobiography: denying cognitive status to values does not mean indifference; he argued firmly for humanist values over others."
+  },
+  "E03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "'Replies' in the Schilpp volume analyse moral valuation through preferences among possible outcomes; no strict utilitarian doctrine."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of absolute imperatives and his weighing of practical consequences."
+  },
+  "E05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his noncognitivism; he offered no theory ranking character against rules or outcomes."
+  },
+  "E06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Philosophy and Logical Syntax: moral utterances express wishes and attitudes; reason informs means and facts, not basic values."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his cosmopolitan socialism, support for world government, and concern for all mankind in the Autobiography."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No discussion of the comparative moral weight of animal suffering that supports a rating."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarian humanism, despite his admiration for Nietzsche as a writer."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Autobiography: concern for others' welfare and development ranks alongside one's own self-development."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Autobiography endorses a humanitarian attitude of care for others' well-being, though without naming one moral foundation."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Autobiography: strongly opposed war and militarism from the First World War on, but he did not state an absolute pacifist principle."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Replies' in the Schilpp volume: people may agree on all facts and still differ in ultimate value attitudes."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Noncognitivism allows irreducible disagreement in attitude, with no cognitive method for proving one ultimate ranking."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Autobiography names personal development, justice, and cooperation among his values, not pleasure alone."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Autobiography, which makes developing one's personality a main task of life; for him a valuation, not a fact."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his active, reforming humanism, which seeks better conditions rather than the extinction of desire."
+  },
+  "L04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his humanism, which values well-being together with personal development; no such claim could be proven."
+  },
+  "L05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his emphasis on material and social conditions, balanced by respect for inner attitudes to life."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his humanist calm about death and rejection of supernatural comfort, joined to active work on what can be changed."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography: no supernatural purposes exist, so improving life is humanity's own task."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the hopeful tone of his Autobiography and the manifesto's embrace of life."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Autobiography: gave up belief in immortality and treated death as a natural end to be met without illusion."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his life of inquiry and love of clarity, qualified by his equal concern for social improvement."
+  },
+  "L11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his wish to remove hardship by rational social organisation; he never praised suffering."
+  },
+  "L12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his modest youth-movement ideals, balanced against his wish for material improvement for everyone."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography: praises the German Youth Movement's ideal of shaping one's own life independently of convention."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from the Autobiography and manifesto: his commitment is to improving life in this world."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Autobiography ranks fruitful personal relations and love among the main values, beside development and work."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Autobiography, where cooperative and creative work is central to a worthwhile life."
+  },
+  "P01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Autobiography favours organised planning and world government, but also strong protection of individual civil liberties."
+  },
+  "P02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on civil liberty alongside support for a planned, socialist economy."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography: a lifelong supporter of socialism, seeking a just and rationally organised distribution of goods."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his socialist humanism and concern for the disadvantaged in the Autobiography."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Autobiography: held that the economy requires rational planning and some form of socialism, not unchecked private claims."
+  },
+  "P06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his democratic socialism, which criticised capitalist organisation without reducing all evils to property."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Autobiography defends democracy and civil liberties, yet relies on scientific planning and expertise."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Vienna Circle manifesto and Aufbau preface: opposes traditional metaphysics and customs with a new, rational attitude."
+  },
+  "P09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Welcomed the 1918 revolution, but preferred gradual development and democratic means in the Autobiography."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his opposition to power politics, militarism, and authoritarian rule."
+  },
+  "P11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his humanism, which gives society the task of furthering individual development as well as security."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Autobiography: supports development toward world government, internationalism, and an international language such as Esperanto."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Autobiography: major economic problems cannot be left to the free play of forces and require rational planning."
+  },
+  "P14": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Shared left-wing sympathies with Neurath but, unlike him, did not adopt a Marxist theory of history."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of democracy and individual freedom; no developed theory of legitimacy."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his deterministic treatment of choice, where responsibility matters through influencing future conduct."
+  },
+  "P17": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his socialism and his support for racial equality and civil rights activity in his last years."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Autobiography expresses hope for gradual improvement, tempered by war and the slowness of social change."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of metaphysics; improvement is a human task, not a built-in goal of history."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Vienna Circle manifesto: welcomes modern science and technical organisation; the Autobiography sees science as an instrument for better life."
+  },
+  "C04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "'Elimination of Metaphysics': art expresses an attitude toward life; it does not state truths beyond science."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Aufbau preface praises collective, step-by-step work over the heroic system of a single philosopher."
+  },
+  "C06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of modern science as liberating, against his experience of fascism and McCarthyism."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Vienna Circle manifesto and Autobiography: spreading the scientific attitude through education is a main road to social improvement."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No discussion of the intrinsic value of nature; his humanism does not settle it."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Kept logic and philosophy politically neutral, while holding that science should serve the improvement of life."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Shared with Wittgenstein the dissolving of pseudo-problems, but saw philosophy as constructive logical engineering, not healing."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Aufbau and unity of science aim at one connected system of concepts, though he later stressed plural frameworks."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Demands justification for claims and rejects inherited metaphysics, but does not require private proof of everything."
+  },
+  "S05": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Holds that genuine problems are solvable and contradictions are removed by revising or clarifying the language."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his Autobiography and manifesto, which make clear thinking an aid to shaping life well."
+  }
+ }
+}

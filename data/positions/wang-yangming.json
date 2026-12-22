@@ -1,0 +1,598 @@
+{
+ "id": "wang-yangming",
+ "profile": {
+  "displayName": "Wang Yangming",
+  "dates": "1472–1529",
+  "blurb": "Moral truth is not out in the world waiting to be studied; it is already in your own heart-mind as an inborn sense of right. To know the good is to act on it, and we form one body with all things.",
+  "primaryWork": {
+   "title": "Instructions for Practical Living",
+   "note": "Recorded conversations and letters where he explains his teaching in everyday terms."
+  },
+  "introBook": {
+   "title": "Neo-Confucianism: A Philosophical Introduction",
+   "author": "Stephen C. Angle and Justin Tiwald"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Instructions for Practical Living: 'the mind is principle'; reality is not understood as mere matter."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Principle is fully present in everyday affairs and responses; he rejects Buddhist devaluing of the ordinary world."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Confucian picture of ceaseless production and transformation, with innate knowing as the constant."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inquiry on the Great Learning: the great person forms one body with Heaven, Earth, and all things; selfish desire divides."
+  },
+  "R05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from 'there are no principles outside the mind'; nothing is said about mathematics directly."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his sharing the Confucian view of a life-giving cosmos; he rarely stresses natural purposes."
+  },
+  "R07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Instructions: no things and no principles outside the mind; innate knowing is the spirit of Heaven, Earth and things. Vital energy complicates idealism."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his demand that everyone establish their will and act; fate limits circumstances only."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Heavenly principle is real and is fully available to everyone's innate knowing."
+  },
+  "R10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "A 'thing' is whatever the mind's intention is directed at; yet innate knowing has a fixed nature."
+  },
+  "R11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Instructions, flowers in the mountain passage: without my mind's luminous knowing, heaven, earth and things would lack their being for me."
+  },
+  "G01": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Instructions for Practical Living identifies Heaven with principle and the mind's innate knowing, not a personal deity, though he keeps the traditional reverence for Heaven."
+  },
+  "G02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his identifying Heaven with innate knowing and the life of the cosmos, not something beyond it."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No personal God in his system; the question never arises."
+  },
+  "G04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Truth is self-evident to innate knowing when one looks within; it is not taken on faith."
+  },
+  "G05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his grounding of right and wrong in innate knowing, not a divine lawgiver."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Treats concern with surviving death as a selfish thought; criticizes Buddhist and Daoist hopes of escaping death."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Abandoned Buddhism and Daoism; rejects rebirth as a motive rooted in self-regard."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No all-powerful personal God in his thought; the problem does not arise."
+  },
+  "G09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Criticizes Buddhism and Daoism for selfishness, though more gently than Zhu Xi; upholds Confucian rites."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Realisation must be personal, like a mute tasting bitter melon; but he opposed quietism, urging practice amid affairs."
+  },
+  "K01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "His failed attempt to find principle by examining bamboo convinced him it is not found by observing external things."
+  },
+  "K02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Innate knowing (liangzhi), from Mencius: knowledge of good possessed without learning or reflection."
+  },
+  "K03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Innate knowing knows right and wrong with immediate certainty."
+  },
+  "K04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Knowledge and action are one, but truth is Heavenly principle, not whatever succeeds; he condemns calculating results."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Innate knowing is identical in sages and ordinary people of every age; the Way belongs to all."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Instructions: abandoned investigating external things, as with the bamboo; moral knowing of the mind is primary."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He had no concept of progressive natural science to assess."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Things are inseparable from the mind's intentions, yet innate knowing grasps principle directly and without distortion."
+  },
+  "K09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Innate knowing is immediate, like loving a beautiful colour; deliberation and calculation obscure it."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ordinary men and women share the sage's innate knowing: 'the streets are full of sages'."
+  },
+  "K11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "'Pulling Up the Root and Stopping Up the Source': learning has been corrupted by pursuit of fame and profit; yet truth remains accessible."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he blames fragmented textual scholarship for obscuring the Way, but the cure is practice, not analysis of language."
+  },
+  "K13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Accept nothing, even from Confucius, unless one's own mind confirms it; but the test is inner, not external evidence."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Instructions: body, mind, intention, knowing and things are one; without the mind no body, without the body no mind."
+  },
+  "M02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The true self is the original substance of the mind, heavenly principle, and is constant beneath selfish desires."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his teaching that anyone may establish the will and become a sage or indulge selfish desire."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from holding everyone answerable because innate knowing is never wholly lost."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Our good nature is given, but becoming a sage depends on establishing one's own resolve."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Heavenly principle must rule and selfish desires be removed; but the ruler is innate knowing, not detached reasoning."
+  },
+  "M09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Selfish desires hide like roots and must be hunted out; yet innate knowing is always aware of them."
+  },
+  "M10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from locating the true self in innate knowing rather than in accumulated experience."
+  },
+  "M11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "'The mind is principle'; innate knowing is Heaven, the original substance shared with all things."
+  },
+  "H01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Follows Mencius: everyone's original mind is good, like the sun behind clouds."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inquiry on the Great Learning: all spontaneously feel alarm for a child about to fall into a well."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Innate knowing is inborn in everyone, not acquired from outside."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Humans are the 'mind of Heaven and Earth' and take priority, yet form one body with animals and plants."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Innate knowing is extended in serving parents, ruler, and others; he faults Buddhists for fleeing relationships."
+  },
+  "H06": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "'Pulling up the root' passage: since antiquity, pursuit of profit and showy learning corrupted a simpler, unified way of life, which sagely learning can restore."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from innate goodness and his community compact relying on moral encouragement, though he used law and force against bandits."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address gender differences as such; assumed customary Confucian roles without argued position."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Pulling up the root passage: people have different abilities and should content themselves with fitting offices, though all may become sages."
+  },
+  "H10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Innate knowing is the same from ancient times to the present."
+  },
+  "E01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Heavenly principle, known by innate knowing, is right for everyone and cannot be extinguished."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Innate knowing is one and the same in every person."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Condemns the calculating pursuit of success and profit; act from innate knowing's sense of right."
+  },
+  "E04": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Instructions for Practical Living: innate knowing fits circumstances without fixed rules, as when Shun married without telling his parents. As a commander he used deception."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "No rule can be fixed in advance; the sincere mind extending innate knowing responds rightly to each case."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Innate knowing is a feeling of love and hate towards right and wrong, yet it is also heavenly principle."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Instructions for Practical Living: within one body there is a natural order of thicker and thinner concern; family first."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "We cannot bear animals' suffering, yet rightly use them to feed parents and guests."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from: moral relations express everyone's own mind; he faults empty convention but not morality as restraint on the exceptional."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Selfishness is precisely what obscures innate knowing and divides us from others."
+  },
+  "E11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Inquiry on the Great Learning: humaneness is feeling others' suffering as one's own, forming one body with all things."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "He was a general who suppressed bandits and the Prince of Ning's rebellion."
+  },
+  "E13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Unity of knowledge and action: no one truly knows and fails to act; knowing without acting is not yet knowing."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Innate knowing gives one right response for each situation, weighing conflicts by a natural order."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Pursuit of pleasure and advantage is selfish desire obscuring the mind."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his contrast between the sage's true joy and ordinary gratification."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Selfish desires obscure the mind and rob it of joy; but natural feelings are not to be eliminated."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "'Joy is the original substance of the mind', but the aim is sagehood, not happiness sought directly."
+  },
+  "L05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "He reached his own breakthrough in exile at Longchang; the mind's joy does not depend on circumstances."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "At Longchang he let go of gain, loss and even death; gentleman finds himself at ease in every situation."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Our purpose is given: to extend innate knowing and realise unity with all things."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from 'joy is the original substance of the mind'."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "One must see through the thought of life and death; his reported last words: 'This mind is luminous; what more to say?'"
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Criticizes mere book learning and speculation; real learning is done in action amid affairs."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "One must be 'polished in the midst of affairs'; he said his doctrine came from a hundred deaths and a thousand hardships."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Urges daily reduction of desires, plain living and purity of principle; simple living itself is not the goal."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Follow innate knowing even against received authority and public blame; he embraced being called 'ardent'."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Criticizes Buddhist escape from the world; the mind should respond without clinging, but within human relations."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Love of parents is innate and ineradicable, which turned him from Buddhism; it is the root that extends outward."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Scholars, farmers, artisans, and merchants follow one Way; daily duties are where learning happens."
+  },
+  "P01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "As governor he imposed registration and compacts, but held that order rests finally on awakening people's minds."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his community compacts that actively promoted virtue and corrected faults."
+  },
+  "P03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from 'Pulling Up the Root': the ideal society is one family without envy, each contributing their ability."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from one-body humaneness: the ruler must feel the people's hardships as his own."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of taxation and relief as normal government."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: selfishness, not property as an institution, is the source of social ills."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Accepted rule by emperor and worthy officials, though he believed in commoners' moral capacity."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Reveres the ancient sages and claims to restore their teaching, but puts one's own innate knowing over inherited authority."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Suppressed the Prince of Ning's rebellion and worked for loyal reform through moral transformation."
+  },
+  "P10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Condemns the hegemons' cunning and expediency, though he used stratagem in war as a commander."
+  },
+  "P11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Inquiry on the Great Learning and the Southern Ganzhou community compact: government means loving people and manifesting virtue."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The great person regards the world as one family and the Middle Kingdom as one person; loyalty to ruler still ranks high."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: disorder comes from selfish desire obscuring the mind, not from structural conflict."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of ruler-subject and father-son hierarchy as natural."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from amnesties to surrendering bandits and compacts aimed at reform, though he executed leaders as deserving punishment."
+  },
+  "P17": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of the social hierarchy, though he denied moral inferiority to any class."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Pulling Up the Root': the learning of the sages has declined since the Three Dynasties."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his narrative of decline and possible recovery rather than a goal of history."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote poetry but offered no view of art as a source of truth."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sages set the pattern, but every person has the same capacity for sagehood."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Learning to extend innate knowing is the cure for society's ills; he founded schools and wrote on teaching children."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inquiry on the Great Learning: we feel pity for broken plants and even shattered tiles, being one body with them."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Knowledge is the beginning of action and action its completion; learning that does not change conduct is not learning."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "He describes his teachings as medicine prescribed for particular illnesses of the mind."
+  },
+  "S03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Prefers the 'simple and direct' to elaborate doctrine; everything reduces to extending innate knowing."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Do not accept a saying, even of Confucius, that one's own mind finds wrong."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence that innate knowing resolves each case as it arises."
+  },
+  "S06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Calculating and over-deliberating obscure innate knowing; he criticizes endless book learning."
+  }
+ }
+}

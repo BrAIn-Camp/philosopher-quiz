@@ -1,0 +1,48 @@
+{
+ "about": "Changes made after review, applied on top of data/positions when the site is built. Scores: -3 to 3 or null. Confidence: 1 to 3.",
+ "names": {
+  "a-j-ayer": "A. J. Ayer",
+  "j-l-mackie": "J. L. Mackie",
+  "w-v-o-quine": "W. V. O. Quine",
+  "shantideva": "Shantideva",
+  "patanjali": "Patanjali"
+ },
+ "answers": {
+  "david-hume": {
+   "M10": {
+    "score": 0,
+    "confidence": 1,
+    "basis": "Treatise 1.4.6: identity is a fiction; memory helps produce it, yet we extend it beyond what we remember."
+   }
+  },
+  "david-chalmers": {
+   "M06": {
+    "score": 0.5,
+    "confidence": 1,
+    "basis": "Facing Up to the Problem of Consciousness: physical explanation leaves experience out, though a science with new psychophysical laws might cover it."
+   }
+  },
+  "vivekananda": {
+   "M03": {
+    "score": -1,
+    "confidence": 2,
+    "basis": "Karma Yoga: the will lies within causation and is not free; only the Self beyond it is, though we shape our destiny."
+   }
+  },
+  "mahavira": {
+   "M01": {
+    "basis": "The soul, whose essence is consciousness, is wholly distinct from the body."
+   }
+  },
+  "david-lewis": {
+   "R01": {
+    "basis": "He thought everything in our world rests on small physical facts, though he also believed in sets and in other possible worlds."
+   }
+  },
+  "epicurus": {
+   "E04": {
+    "basis": "Inferred from Principal Doctrine 34: injustice is bad because of the fear of being caught, which leaves no reason to forbid every lie."
+   }
+  }
+ }
+}

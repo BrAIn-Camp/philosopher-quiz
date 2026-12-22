@@ -1,0 +1,598 @@
+{
+ "id": "ajita-kesakambali",
+ "profile": {
+  "displayName": "Ajita Kesakambali",
+  "dates": "c. 6th–5th century BCE",
+  "blurb": "A person is nothing but earth, water, fire, and air, and at death these simply return to the elements. There is no soul, no afterlife, and no reward or punishment for deeds, so rites and offerings achieve nothing.",
+  "primaryWork": {
+   "title": "Samaññaphala Sutta (The Fruits of the Contemplative Life)",
+   "note": "The early Buddhist discourse that preserves the only surviving summary of his teaching."
+  },
+  "introBook": {
+   "title": "Studies on the Cārvāka/Lokāyata",
+   "author": "Ramkrishna Bhattacharya"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Samaññaphala Sutta: a person consists of the four great elements, which return to earth, water, fire, and air at death."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Samaññaphala Sutta: 'there is no other world'; only this world of the elements is real."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report of a view on change as such."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his four distinct elements; nothing suggests monism."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his restriction of reality to the four material elements."
+  },
+  "R06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his denial of any moral or cosmic order; later Lokayata explains things by their own nature."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Samaññaphala Sutta: the person is material elements; the faculties pass into space at death."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report; fatalism belonged to his contemporary Makkhali Gosala, not to him."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his materialism: the elements exist whether or not living beings are compounded from them."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his denial of another world, of spontaneously arisen beings, and of any efficacy in sacrifice."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He recognises nothing as divine; no report of reverence for nature."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his denial of anything beyond the elements."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Samaññaphala Sutta: no ascetics or brahmins have truly realised another world; such claims are 'empty, false prattle'."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He denied both gods and any fruit of deeds; what he thought remained of right and wrong is unknown."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Samaññaphala Sutta: fool and wise alike are cut off and perish at the breakup of the body."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Samaññaphala Sutta: no fruit or result of good and bad deeds, no other world, no rebirth."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report of arguments about a creator."
+  },
+  "G09": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Samaññaphala Sutta: giving, sacrifice and offering are a doctrine of fools and achieve nothing."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Samaññaphala Sutta: denies there are ascetics who have directly realised higher truths for themselves."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Standard reconstruction of Lokayata: only what is perceived is accepted; he rejects claims about unseen worlds."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his denial of any soul existing before the body."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "K05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his time."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his time."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Lokayata's ('worldly') appeal to plain perception against priestly doctrines of unseen worlds."
+  },
+  "K11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from 'giving is a doctrine of fools': teachings about merit serve those who receive the gifts."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his calling unverified claims about an afterlife 'empty, false prattle'."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Samaññaphala Sutta: nothing exists in a person apart from the four elements."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: no soul survives or underlies the compound of elements; the 'bundle' wording is not his."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report; Buddhist critics said his view removed responsibility, but his own position is unknown."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his denial of any soul or reality beyond the elements; rejects the Upanishadic self."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "H04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: all living things are compounds of elements; fool and wise alike perish."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "E01": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Samaññaphala Sutta: no fruit or result of good or bad deeds, a denial of objective moral order."
+  },
+  "E02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "E10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Samaññaphala Sutta: 'no gift, no offering, no sacrifice'; giving is a doctrine of fools."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "L01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Later Lokayata holds pleasure the sole good; not attested for Ajita, who wore an ascetic's hair blanket."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Lokayata reconstruction: with no afterlife, well-being in this life is all there is to aim at."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "L07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his denial of karma, afterlife, and any cosmic moral order."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: death is simple dissolution of the elements, with no punishment to follow."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His hair blanket suggests an austere life, but no teaching on it survives."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: there is no liberation or other world to be gained by renouncing this one."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P08": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Samaññaphala Sutta: dismisses the inherited practices of sacrifice, offering and giving as foolish and empty."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his time."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his time."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "S01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of what priests and ascetics taught about unseen things."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No report."
+  }
+ }
+}

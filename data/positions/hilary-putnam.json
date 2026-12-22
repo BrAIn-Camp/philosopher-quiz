@@ -1,0 +1,598 @@
+{
+ "id": "hilary-putnam",
+ "profile": {
+  "displayName": "Hilary Putnam",
+  "dates": "1926–2016",
+  "blurb": "There is no view from nowhere: we describe a real world, but always through human concepts and interests. Facts and values are entangled, and ethics can be objective without resting on metaphysical foundations.",
+  "primaryWork": {
+   "title": "Reason, Truth and History",
+   "note": "Sets out his middle path between metaphysical realism and relativism."
+  },
+  "introBook": {
+   "title": "Hilary Putnam",
+   "author": "Maximilian de Gaynesford"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Renewing Philosophy and Why There Isn't a Ready-Made World: rejects reductive physicalism and scientism; intentionality and value resist reduction."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Threefold Cord: natural realism; the everyday world of tables and people is fully real, not a lesser image."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his pluralism and conceptual relativity in The Many Faces of Realism."
+  },
+  "R05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Mathematics Without Foundations and Ethics Without Ontology: mathematical truth is objective, but not about independently existing Platonic objects."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of modern science, which he never supplemented with natural purposes."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reason, Truth and History: mind and world jointly make up mind and world; he denied being an idealist."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "R09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Reason, Truth and History: affirms objective reason, but denies a ready-made order awaiting one true theory."
+  },
+  "R10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Rejects self-identifying objects with built-in essences in internal realism, yet earlier held natural kinds have necessary underlying natures."
+  },
+  "R11": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Many Faces of Realism: what objects exist depends on conceptual scheme, yet he denies that we make the stars."
+  },
+  "G01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Jewish Philosophy as a Guide to Life: a practising Jew who places himself between Dewey's naturalism and Buber, without a supernatural God."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Renewing Philosophy and Jewish Philosophy as a Guide to Life: religion is a way of life, not a provable theory."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Renewing Philosophy on Wittgenstein and religious belief: religious commitment is not a failed scientific hypothesis."
+  },
+  "G05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ethics Without Ontology: ethical objectivity needs no metaphysical or theological foundation."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Jewish Philosophy as a Guide to Life: he says he does not believe in an afterlife."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalistic outlook; no trace of rebirth in his thought."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of a supernatural intervening God in Jewish Philosophy as a Guide to Life."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Jewish Philosophy as a Guide to Life: religious practice enriched his own life and can serve ethical ends."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reason, Truth and History and essays on the a priori: fallibilist, but mathematics, logic and ethics are not simply read off observation."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Innateness Hypothesis and Explanatory Models in Linguistics: argues against Chomsky that general learning abilities suffice."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Pragmatism: An Open Question: fallibilism combined with anti-scepticism; any belief may be revised, yet doubt also needs reasons."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Reason, Truth and History and Pragmatism: truth is not mere usefulness; he criticises James's and Rorty's formulations."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Reason, Truth and History: cultural relativism is self-refuting, though descriptions are relative to conceptual scheme."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Renewing Philosophy and The Collapse of the Fact/Value Dichotomy: sustained attack on scientism; ethics and interpretation yield knowledge too."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "His no-miracles argument holds science is approximately true, but he rejects talk of the world as it is in itself."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Reason, Truth and History accepts that concepts shape experience; he calls things-in-themselves incoherent, and The Threefold Cord defends direct perception."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of reasoned argument in ethics and science alike."
+  },
+  "K10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Threefold Cord defends the common-sense world against scientism, yet he proposed revising logic itself for quantum mechanics."
+  },
+  "K11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reason, Truth and History: criticises Foucault-style reduction of rational acceptability to power and ideology."
+  },
+  "K12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Renewing Philosophy: deep sympathy for Wittgenstein, yet he holds philosophical problems are real and not simply dissolved."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Pragmatism: An Open Question: defends James's Will to Believe against Clifford for existential commitments."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Threefold Cord: mind is not a thing but a system of world-involving capacities; rejects dualism and brain-identity alike."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Many Faces of Realism: Kantian sympathy for autonomy and resistance to reducing agency to physics."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Minds and Machines: mental states are multiply realisable; he later dropped computational functionalism and doubted AI research, not the possibility."
+  },
+  "M06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Threefold Cord: rejects reduction of mind to science, but also rejects the qualia framing of the problem."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The identity of self and ultimate reality has no counterpart in his thought."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Collapse of the Fact/Value Dichotomy: criticises the self-interested rational-agent model of economics, following Sen."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejected innate grammar but accepted innate general learning capacities; no overall stance on blank-slate nurture."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Meaning of Meaning: meaning depends on a linguistic community; Deweyan view that persons develop through shared practices."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics Without Ontology: defends the enlightenments as genuine advances."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Many Faces of Realism on equality and his Deweyan defence of democracy."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Collapse of the Fact/Value Dichotomy and Ethics Without Ontology: ethical judgments can be objectively right or wrong."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Reason, Truth and History: cultural relativism is incoherent; some ways of life are worse than others."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics Without Ontology: ethics has several irreducible concerns; rejects utilitarian reduction to a single measure."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Deweyan, situation-sensitive ethics, which rejects exceptionless rules."
+  },
+  "E05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Ethics without Ontology: ethics rests on several concerns (Levinasian, Kantian, Aristotelian, Deweyan); none is the foundation."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Collapse of the Fact/Value Dichotomy: rejects emotivism and non-cognitivism; value judgments are rationally arguable."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarian ethics of equal respect in The Many Faces of Realism."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Jewish Philosophy as a Guide to Life: follows Levinas on the fundamental obligation to the other person."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics Without Ontology: Levinasian concern for the other's suffering is one of ethics' basic strands, alongside others."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "An anti-war activist but never a pacifist; nothing in his ethics rules out all force."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics Without Ontology: plural ethical concerns that can conflict; yet some resolutions are objectively better than others."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reason, Truth and History: criticises Benthamite hedonism; human flourishing involves many goods."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Reason, Truth and History: a life of mere contentment is objectively poorer than a flourishing one."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Reason, Truth and History: flourishing in a rich sense matters, not happiness alone."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Deweyan pragmatism, which rejects the spectator ideal and gives practice priority."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss authenticity against social expectation in his own voice."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his this-worldly pragmatism and view of Judaism as a way of living in the world."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A lifelong man of the left; with Sen he criticises economics that ignores inequality and deprivation."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his social-democratic commitments and sympathetic engagement with Rawls."
+  },
+  "P05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Reason, Truth and History: discusses his firm disagreement with Nozick's libertarianism."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Held this in his Marxist years around 1970, then abandoned Marxism for social democracy."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Reconsideration of Deweyan Democracy, in Renewing Philosophy: democracy is the precondition for intelligent social inquiry."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics Without Ontology: enlightenment means criticising tradition, though he valued Jewish tradition."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Supported revolution in his Progressive Labor years, then repudiated that position."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His Deweyan remarks on democracy as education do not settle a view on state promotion of virtue."
+  },
+  "P12": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "His reply to Martha Nussbaum in For Love of Country argues that we need not choose between patriotism and universal reason."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Collapse of the Fact/Value Dichotomy: rejects value-free market economics; consistent social-democratic politics."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his later rejection of Marxism."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Deweyan democratic commitments."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his civil-rights and anti-war activism and left politics; not a theme of his philosophy."
+  },
+  "C01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics Without Ontology, on the three enlightenments: moral progress is real though fallible and not guaranteed."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics Without Ontology: progress is not inevitable; rejects Hegelian and Marxist laws of history."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Literature, Science, and Reflection: literature offers moral understanding that science does not."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his endorsement of Dewey's view of democracy and education."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Pragmatism: An Open Question: the primacy of practice; philosophy should matter to how we live."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Renewing Philosophy: values Wittgenstein's insights but denies philosophy is only therapy; its problems deserve constructive engagement."
+  },
+  "S03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Reason, Truth and History: rejects the idea of one true and complete description of the world."
+  },
+  "S04": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Pragmatism: An Open Question: following Peirce, doubt needs justification as much as belief does; rejects Cartesian doubt."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Realism with a Human Face: philosophical problems are unsolvable yet unavoidable, and we must keep rival insights in view."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from a life given to argument and his view of reflection as part of living well."
+  }
+ }
+}

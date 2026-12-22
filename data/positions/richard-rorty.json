@@ -1,0 +1,598 @@
+{
+ "id": "richard-rorty",
+ "profile": {
+  "displayName": "Richard Rorty",
+  "dates": "1931–2007",
+  "blurb": "Rorty thinks there is no way things really are apart from our descriptions, only more or less useful vocabularies. He wants us to drop the search for foundations and work instead at reducing cruelty and widening human solidarity.",
+  "primaryWork": {
+   "title": "Contingency, Irony, and Solidarity",
+   "note": "His clearest statement of a life without foundations, joined to liberal hope."
+  },
+  "introBook": {
+   "title": "Richard Rorty",
+   "author": "Alan Malachowski"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Non-reductive Physicalism: everything is describable physically, though he denies any description is ultimately privileged."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophy and the Mirror of Nature and later work reject the appearance and reality distinction as Platonist residue."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Contingency, Irony, and Solidarity's stress on contingency; he would not assert it as metaphysics."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of any deepest level; monism is one more attempt at metaphysics."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Anti-Platonist throughout; A World without Substances or Essences treats even numbers as relational, with no independent realm."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His Darwinism, in Philosophy and Social Hope: humans and nature are products of chance, with no built-in purposes."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects idealism as well as realism; Non-reductive Physicalism keeps a naturalist picture."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his treating freedom and determinism as a metaphysical pseudo-problem between optional vocabularies."
+  },
+  "R09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Contingency, Irony, and Solidarity: the world has no intrinsic nature and does not speak a language."
+  },
+  "R10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "A World without Substances or Essences: everything is relational through and through; nothing has an intrinsic nature."
+  },
+  "R11": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity: the world is causally independent and out there, but how it is depends on descriptions."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Self-described atheist and later anticlericalist, in The Future of Religion and Religion as Conversation-Stopper."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pragmatism as Romantic Polytheism: he would de-divinise the world, though sympathetic to Dewey's natural piety."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Clear implication of his atheism and his rejection of foundational argument in Philosophy and the Mirror of Nature."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Religious Faith, Intellectual Responsibility and Romance permits private faith, but as hope, not access to truths."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Contingency, Irony, and Solidarity: liberal morality needs no divine or metaphysical backing."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Clear implication of his physicalism and atheism."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism and atheism."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his atheism; he thought theodicy a dead question, not worth arguing."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Religion as Conversation-Stopper: public, institutional religion is dangerous to democracy; privatised religion is harmless."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Following Sellars in Philosophy and the Mirror of Nature: all awareness is linguistic; nothing ineffable grounds truth."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Philosophy and the Mirror of Nature uses Sellars and Quine against empiricism's given; justification is social."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that knowledge is a matter of acquired linguistic practice."
+  },
+  "K03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "A thorough fallibilist, though Philosophy and the Mirror of Nature says the quest for certainty should be dropped."
+  },
+  "K04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Consequences of Pragmatism follows James: true beliefs are those good to believe; he denies offering a definition."
+  },
+  "K05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Solidarity or Objectivity?: there is no view from nowhere, only justification to particular communities."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Philosophy and the Mirror of Nature: science is one vocabulary among many, with no special access."
+  },
+  "K07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Antirepresentationalism: science copes and predicts better; it does not mirror reality as it is in itself."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Following Davidson, he rejects the scheme and content distinction and the idea of things in themselves."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his preference for sentiment over argument in morals, while denying any faculty tracks truth."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity: the ironist is the opposite of common sense; progress comes by redescription."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Agrees with Kuhn and Foucault that justification is social, but resists Foucault's reduction of everything to power."
+  },
+  "K12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Linguistic Turn and Philosophy and the Mirror of Nature: traditional problems are artefacts of optional vocabularies."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Religious Faith, Intellectual Responsibility and Romance sides with James against Clifford's evidentialism."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophy and the Mirror of Nature dismantles the Cartesian mind as a historical invention."
+  },
+  "M02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Contingency, Irony, and Solidarity: the self is a centreless web of beliefs and desires."
+  },
+  "M03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his dissolving the free will debate as a clash of vocabularies."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his pragmatism: responsibility is a social practice needing no metaphysical freedom."
+  },
+  "M05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His replies to Searle and Philosophy and the Mirror of Nature: no metaphysical barrier; it turns on how we treat them."
+  },
+  "M06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Antipodeans thought experiment in Philosophy and the Mirror of Nature; sides with Dennett against qualia."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity prizes self-creation, yet holds that socialisation and chance go all the way down."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Human Rights, Rationality, and Sentimentality follows Hume and Baier in demoting reason beneath sentiment."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Freud and Moral Reflection: unconscious quasi-persons shape us; Freud showed the contingency of conscience."
+  },
+  "M10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the self as a web of beliefs, desires, and memories with no core beneath it."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity denies both a true self and an ultimate reality."
+  },
+  "H01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Human Rights, Rationality, and Sentimentality rejects the question: there is no human nature, good or bad."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his account of solidarity as real, expandable fellow-feeling."
+  },
+  "H03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity: socialisation goes all the way down; humans are flexible, self-shaping animals."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Darwinian continuity in Philosophy and Social Hope: we are cleverer animals, with no special added ingredient."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Selves are products of community and language, though he also celebrates private self-creation."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Achieving Our Country and Philosophy and Social Hope defend modern liberal societies and the idea of progress."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this Hobbesian question directly."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Feminism and Pragmatism: there is no natural essence of woman; identities are made by social practices."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarian democratic politics."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Contingency, Irony, and Solidarity: there is no ahistorical human nature, only historical contingency."
+  },
+  "E01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Contingency, Irony, and Solidarity: moral convictions are contingent, with no backing beyond our practices."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Solidarity or Objectivity?: he is frankly ethnocentric and holds liberal culture better, without neutral grounds."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Broadly Millian and Deweyan: politics should reduce suffering; but he offers no criterion or theory."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of Kantian unconditional obligations."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics Without Principles: moral progress is growing sensitivity, not better rules or calculation."
+  },
+  "E06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Human Rights, Rationality, and Sentimentality: moral progress is a progress of sentiments, not of rational knowledge."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Justice as a Larger Loyalty: obligations start with those close to us; we should hope to widen the circle."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He made only passing remarks on animals."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Contingency, Irony, and Solidarity keeps Nietzschean self-creation private and public morality liberal."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Liberals think cruelty the worst thing we do; solidarity with sufferers is his public ideal."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity: cruelty is the worst thing we do; solidarity is sensitivity to others' suffering."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his pragmatic liberalism; he supported the use of force against fascism and tyranny."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Human Rights, Rationality, and Sentimentality: the problem is lack of sympathy and security, not lack of knowledge."
+  },
+  "E14": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity: private self-creation and public justice cannot be united in one theory."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his denial that anything is good in itself, despite his utilitarian sympathies."
+  },
+  "L02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his refusal to rank private ends by any standard beyond individual lives."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his romantic celebration of new desires and richer human possibilities."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy and Social Hope: the aim of inquiry and politics is greater human happiness."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity on Orwell: torture and humiliation can unmake any self."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss Stoic acceptance."
+  },
+  "L07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Contingency, Irony, and Solidarity: nothing non-human gives life its point; we make it."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no overall tally of suffering against joy."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His late essay The Fire of Life is personal and states no doctrine."
+  },
+  "L10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Rejects the Platonic ranking of contemplation; Philosophy and the Mirror of Nature deflates philosophy's standing."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on hardship and greatness."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not advocate or reject simplicity."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity: private self-creation is a great good, bounded by not causing cruelty."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular, this-worldly humanism."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Trotsky and the Wild Orchids: private, idiosyncratic loves matter and need no justification."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position on work in the good life."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Achieving Our Country's defence of a strong reformist welfare state."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity calls Mill's balance of private liberty and preventing suffering pretty much the last word."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Achieving Our Country: economic inequality and insecurity are the Left's central concerns."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He endorsed Rawls's liberalism politically in The Priority of Democracy to Philosophy."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Achieving Our Country calls for redistribution and attacks the greed of the rich."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Achieving Our Country rejects Marxism in favour of regulated welfare-state capitalism."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Priority of Democracy to Philosophy: democratic consensus outranks philosophical or expert authority."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prizes novelty and utopian imagination; hope in the future replaces deference to the past."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Achieving Our Country favours piecemeal reform in democracies, allowing revolution only where democracy is absent."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address political dirty hands."
+  },
+  "P11": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity: the liberal state leaves private perfection alone and prevents cruelty."
+  },
+  "P12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Achieving Our Country and The Unpatriotic Academy defend national pride, alongside hope for a global community."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "A social democrat who accepted markets after 1989 but wanted strong regulation and redistribution."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Back to Class Politics: politics is largely the rich against the poor; he rejects laws of history."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that free, unforced agreement is the only authority there is."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his utilitarian leanings and his rejection of desert as metaphysics."
+  },
+  "P17": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Feminism and Pragmatism accepts that oppression can be invisible until new language is found; doubts the cultural Left's focus."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Human Rights, Rationality, and Sentimentality: the human rights culture is real, contingent moral progress."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Contingency, Irony, and Solidarity: history is contingent, with no telos or guarantee."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Baconian and Deweyan, he welcomed technology as serving happiness and rejected Heidegger's nostalgia."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity: novels do more than theory for moral progress, though not by revealing truths."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity: strong poets and revolutionary thinkers create the vocabularies others live in."
+  },
+  "C06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He held the rich democracies the freest societies yet, in Philosophy and Social Hope."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Human Rights, Rationality, and Sentimentality calls for sentimental education; also Education as Socialization and as Individualization."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his pragmatism: nothing has value apart from human needs and purposes."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy and Social Hope: thought should serve social hope, not contemplation of how things are."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy and the Mirror of Nature: the best philosophy is therapeutic and edifying, not constructive."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophy and the Mirror of Nature sides with edifying thinkers against systematic philosophy."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Anti-Cartesian: we start from where we are; wholesale doubt is a foundationalist fantasy."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Contingency, Irony, and Solidarity: the liberal ironist lives with an unbridgeable split between private and public."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this."
+  }
+ }
+}

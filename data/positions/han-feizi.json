@@ -1,0 +1,598 @@
+{
+ "id": "han-feizi",
+ "profile": {
+  "displayName": "Han Feizi",
+  "dates": "c. 280–233 BCE",
+  "blurb": "People act from self-interest, so a state stays orderly and strong only through clear laws, sure rewards, and harsh punishments. A ruler should trust impersonal systems and his own position, never the virtue of ministers or the lessons of antiquity.",
+  "primaryWork": {
+   "title": "Han Feizi: Basic Writings (translated by Burton Watson)",
+   "note": "The sharpest chapters, including The Five Vermin, in a readable short selection."
+  },
+  "introBook": {
+   "title": "Dao Companion to the Philosophy of Han Fei",
+   "author": "Paul R. Goldin (editor)"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart: he offers no account of what ultimately exists beyond the Dao commentaries."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his exclusive concern with observable facts, results and power."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Five Vermin: as ages differ, circumstances differ, and measures must change with them."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed outside the disputed Laozi commentaries; his statecraft implies no answer."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the Han Feizi implies an answer."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the Han Feizi implies an answer."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He treats conduct as predictable from incentives but never states a view on necessity."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Explaining Laozi and The Way of the Ruler: the Way and the patterns of things can be followed by the ruler."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the Han Feizi implies an answer."
+  },
+  "G01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Portents of Ruin: a ruler who relies on ghosts, spirits and divination courts ruin; he never affirms a deity."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Dao of the Laozi commentaries is not treated as divine; no clear answer."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought; never addressed."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Eminence in Learning: to be certain of something without verification is stupidity."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Standards of conduct come from the ruler's law and the needs of the age, not from Heaven."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; rebirth has no counterpart in his thought."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart to a good all-powerful God."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Portents of Ruin: devotion to divination, auspicious days and sacrifices endangers the state."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on public, checkable standards and verified speech."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Eminence in Learning: claims must be compared and verified against facts and results before being accepted."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence that comparison and verification can settle what is so."
+  },
+  "K04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Sophistry (Wen bian): words and deeds are to be judged by their practical use and results."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his ideal of law as a public, objective measure, though right policy varies with the age."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to science as an institution; never addressed."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; never addressed."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Having Regulations: rely on law and measurement, not on personal judgement, feeling or cleverness."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Eminence in Learning: the people's understanding is like an infant's and cannot be relied upon."
+  },
+  "K11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Five Vermin: in an enlightened state law is the teaching and officials the teachers; the ruler sets doctrine."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He requires names to match results but offers no diagnosis of philosophical problems as linguistic."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Eminence in Learning: certainty without verification is stupidity; relying on what cannot be verified is fraud."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He treats people as reliably moved by reward and punishment but takes no stand on free will."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from strict legal accountability combined with a view of conduct as caused by interest and circumstance."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that self-interested nature and material circumstances fix how people behave."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Way of the Ruler and The Two Handles: the ruler must conceal and master his likes and dislikes."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He exposes calculated self-interest behind professed virtue, but not unconscious motives."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in his own voice; nothing implies an answer."
+  },
+  "H01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Six Contrarieties and Eminence in Learning: people calculate advantage; a ruler cannot count on anyone's goodness."
+  },
+  "H02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Precautions Within the Palace: the carriage-maker wants people rich, the coffin-maker wants them dead; interest drives all."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Self-interest is inborn, though The Five Vermin says scarcity or abundance shapes how it shows."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms; he asks what makes people governable, not what makes them human."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Five Vermin: ancient people were generous only because goods were plentiful; antiquity is no model."
+  },
+  "H07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Eminence in Learning: do not rely on people doing good; make it impossible for them to do wrong."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Critique of the Doctrine of Position: order rests on position and law, which let even average rulers govern."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "People in every age pursue advantage and avoid harm; only circumstances, not nature, change."
+  },
+  "E01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Five Vermin: benevolence and rightness suited antiquity but not today; standards follow the times and the law."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Norms vary with the age, but some serve the state far better than others."
+  },
+  "E03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Policies and conduct are judged by whether they yield order, wealth and military strength for the state."
+  },
+  "E04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Inner Congeries of Sayings: the ruler's techniques include concealment, feigned ignorance and deceptive tests of ministers."
+  },
+  "E05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Having Regulations and Eminence in Learning: govern by law, not by virtue or the hope of good men."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He grants that affection exists but denies it can govern; he offers no theory of morality's source."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his statism: law should ignore kinship, but duties run to ruler and state, not to strangers."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He thinks conventional morality harms the state, not exceptional persons; no clear answer."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Five Vermin: private interest (si) is opposed to the public (gong) and must be subordinated to it."
+  },
+  "E11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Eminence in Learning: a loving mother has spoiled sons while a strict household has no unruly servants."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Harsh punishments and war are the state's essential instruments; farmers and soldiers are its basis."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Six Contrarieties: people do wrong when the gain outweighs the risk, so penalties must be heavy and certain."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Five Vermin: filial duty and loyalty to the ruler truly conflict, but the state's interest settles it."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his concern is the state's good, not the individual's."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He calls learning and culture useless to the state but does not rank pleasures."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Explaining Laozi says no calamity exceeds desire, but elsewhere desires are the ruler's useful handle."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He writes about the state's order, not the aim of an individual life."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in his own political chapters."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he assumes people fear death, which makes punishment effective."
+  },
+  "L10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Five Vermin: scholars are vermin; only farming and fighting are useful, and learning distracts from both."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He demands toil from farmers and soldiers but says nothing about personal greatness."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his contempt for hermits who want nothing and so cannot be moved by rewards."
+  },
+  "L13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Outer Congeries of Sayings approves executing hermits who would serve no ruler; private integrity defies the law."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Those detached from reward and punishment are useless and dangerous to the state."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Precautions Within the Palace: the ruler must not trust even wife or son; kinship too runs on interest."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He values productive labour for the state's sake, not as part of a good life."
+  },
+  "P01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Two Handles and The Five Vermin: only firm authority with reward and punishment keeps order."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The state should suppress useless learning, private virtue and any conduct not serving agriculture and war."
+  },
+  "P03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Eminence in Learning: taxing the rich to give to the poor robs the diligent to reward the lazy."
+  },
+  "P04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Eminence in Learning: relief for the poor rewards idleness and extravagance."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He opposes redistribution, but recognises no rights against the state, which may tax for war."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: disorder comes from scarcity, self-interest and weak law, not property."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Eminence in Learning: the people's minds are like infants'; seeking to please them brings disorder."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Five Vermin: the sage does not follow antiquity; clinging to old ways is like watching the stump."
+  },
+  "P09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Loyalty and Filial Piety: Tang and Wu were ministers who murdered their rulers; subjects must never overthrow."
+  },
+  "P10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Two Handles and Inner Congeries: the ruler rules through punishment, secrecy and techniques of deception."
+  },
+  "P11": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Han Feizi, 'Eminence in Learning': the ruler does not count on people being good but uses law to stop them doing wrong."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His whole aim is the strength and survival of one's own state against rivals."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Five Vermin: merchants and artisans are vermin; the state must direct people into farming and war."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Wielding Power: superior and inferior fight a hundred battles a day; politics is a contest over power."
+  },
+  "P15": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Authority rests on position and the two handles, not on the consent of the governed."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Punish light offences heavily so none dare commit grave ones; punishment exists to end the need for punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; he endorses hierarchy and has no concept of hidden oppression."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Five Vermin: people competed in virtue in antiquity and in strength today; conduct tracks scarcity, not improvement."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Five Vermin: history moves through differing ages requiring new measures, but toward no goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; never addressed."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his dismissal of literature, eloquence and culture as useless ornament."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Critique of the Doctrine of Position: do not wait for a Yao; laws and position let ordinary rulers succeed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to the modern world; nothing implies an answer."
+  },
+  "C07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Five Vermin: order comes from law and punishment; scholars and their teaching undermine it."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "S01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "On Sophistry and The Five Vermin: doctrines are worthless unless they produce results in governing."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his purely political purpose: counsel for rulers, not consolation for minds."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He joins law, technique and position coherently but states no ideal of system."
+  },
+  "S04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Eminence in Learning: verify claims about the sage kings rather than accept them; yet subjects must not question law."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Critique of the Doctrine of Position: the all-piercing spear and impenetrable shield cannot both stand."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Five Vermin: subtle and abstruse disputation is useless and harmful to governing."
+  }
+ }
+}

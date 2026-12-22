@@ -1,0 +1,598 @@
+{
+ "id": "b-r-ambedkar",
+ "profile": {
+  "displayName": "B. R. Ambedkar",
+  "dates": "1891–1956",
+  "blurb": "A society is just only when it rests on liberty, equality, and fraternity, and caste violates all three. Religion and tradition must answer to reason and morality, and inherited hierarchies should be dismantled through law, education, and organised struggle.",
+  "primaryWork": {
+   "title": "Annihilation of Caste",
+   "note": "A short, fierce, readable argument that caste must be destroyed, not reformed."
+  },
+  "introBook": {
+   "title": "Ambedkar: Towards an Enlightened India",
+   "author": "Gail Omvedt"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Buddha and His Dhamma rejects soul and the supernatural, though it treats mind as central."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects Brahmanic other-worldliness; The Buddha and His Dhamma is concerned with this world only."
+  },
+  "R03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Annihilation of Caste: nothing is fixed, eternal or sanatan; change is the law of life for individuals and society. Also anicca."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects Vedantic monism as metaphysics, though Riddles in Hinduism notes its unused democratic potential."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; his naturalism does not settle whether nature has ends."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he stresses mind's primacy in conduct but denies soul and any cosmic spirit."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Buddha and His Dhamma rejects karma as fatalism: past deeds do not fix present condition; effort counts."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rationalism and his claim that the Buddha's law of causation and moral order are intelligible."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Buddha and His Dhamma accepts dependent origination and reads emptiness as impermanence."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Buddha and His Dhamma: belief in God is not Dhamma, is unprovable and breeds superstition."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: what he calls sacred is morality, not nature or the universe."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Buddha and His Dhamma: no one has proved God; the idea rests on speculation."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejects revelation and scriptural infallibility; a religion must accord with reason and science."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Buddha and His Dhamma: in Dhamma morality takes the place of God."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Buddha and His Dhamma denies a soul; \"rebirth\" is only the recombination of material elements."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects karma across lives as a doctrine used to justify the suffering of Untouchables."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Buddha and His Dhamma uses this argument: a good creator is hard to square with misery."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Buddha or Karl Marx and elsewhere: religion is necessary for society, provided it serves morality and equality."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His Buddhism is rational and social; he downplayed meditation and mysticism."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dewey's student; held that beliefs must be tested by experience and inquiry, not authority."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his empiricism leans against it but he says nothing specific."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Buddha and His Dhamma: nothing is infallible or final; everything is open to re-examination."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Deweyan pragmatism: Philosophy of Hinduism tests a religion by utility and justice."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he applies reason and justice as universal standards against culture-bound scripture."
+  },
+  "K06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Insisted religion must conform to science and reason, yet held society also needs Dhamma for morality."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his consistent confidence in science and modern knowledge."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A rationalist throughout; appeals to reason and evidence against sentiment and custom."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He attacks custom rather than common sense; no clear view on the statement."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Annihilation of Caste and Who Were the Shudras: Brahmins monopolised learning and wrote scripture to entrench dominance."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Buddha and His Dhamma: accept nothing on authority; test it by reason and experience."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his denial of soul and account of persons as body-and-mind compounds."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Buddha and His Dhamma endorses the no-soul doctrine (anatta)."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Insists on human effort and agency against the fatalism of karma and caste."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a philosophical question."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Worth depends on what one does, not birth; though he stressed that social conditions shape people."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Rationalist; his Buddhism trains the mind to master craving and passion."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No developed view."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Denies atman and Brahman alike."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled view; he treats conduct as shaped by the social order rather than innate goodness or badness."
+  },
+  "H02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Annihilation of Caste: groups defend their interests, yet fraternity and fellow-feeling are possible."
+  },
+  "H03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Annihilation of Caste rejects hereditary capacity; environment and opportunity make the difference."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on human dignity and his complaint that Hindus valued animals above Untouchables."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Follows Dewey: society is associated living and fraternity; yet the individual is an end in himself."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Constituent Assembly, 1948: the village is a sink of localism and den of ignorance; he welcomed modernity."
+  },
+  "H07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Insisted on enforceable legal safeguards, while saying rights finally depend on society's moral conscience."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Rise and Fall of the Hindu Woman and the Hindu Code Bill: women's subordination came from Manu's laws."
+  },
+  "H09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Annihilation of Caste: rejects chaturvarnya and graded inequality; no class is born to rule or to serve."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His whole project assumes people and societies can be remade through education and institutions."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: liberty, equality and fraternity serve as his fixed standard for judging any religion or society."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Philosophy of Hinduism judges Hinduism by a universal standard of justice and finds it wanting."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Philosophy of Hinduism uses social utility, alongside justice, as a test."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Annihilation of Caste: a religion of principles, calling for responsible judgment, is better than a religion of rules."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Needs both: fraternity is fellow-feeling, but morality must be guided by reason (prajna with karuna)."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Buddha and His Dhamma: morality must be universal, not confined to one's own group as caste morality is."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he taught kindness to all beings but put human dignity first and rejected cow-veneration."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophy of Hinduism condemns the Manu–Nietzsche ideal of a morality serving a superior class."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his ethic of fraternity and his life of service to the oppressed."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Buddha and His Dhamma centres on karuna and maitri, joined with justice and equality."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Held the Buddha's ahimsa was not absolute; force may be needed to defend justice."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he explains injustice by entrenched interest and social structure, not mere ignorance."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Liberty, equality and fraternity form a trinity that cannot be divorced from one another."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: his ultimate values are dignity, justice and fraternity, not pleasure."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his devotion to learning and view that leisure exists for culture."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Buddha and His Dhamma recasts the cause of suffering as social: poverty, exploitation and conflict."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Buddha and His Dhamma: the purpose of Dhamma is to end suffering and make people happy here."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejected the glorification of poverty; material security is a condition of a decent life."
+  },
+  "L06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Rejected resignation and fate; his watchword was \"educate, agitate, organise\"."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his godless, this-worldly outlook: purpose lies in reconstructing society."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Denied that Buddhism is a gospel of pessimism."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "A prodigious scholar, but he put learning at the service of social action."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his calls to struggle for dignity and his own life."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His critique of Gandhism: machinery and abundance give leisure and make a cultured life possible."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Urged breaking with caste custom and scripture; led mass conversion out of Hinduism."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Buddha and His Dhamma: nibbana is a righteous life in this world, not withdrawal."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Annihilation of Caste: caste denies free choice of occupation; work should fit one's aptitude and choice."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Favoured a strong central state and constitution to protect minorities from social tyranny."
+  },
+  "P02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he valued liberty but backed state intervention for equality and social reform."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Constituent Assembly speech of November 1949: political democracy cannot last amid social and economic inequality."
+  },
+  "P04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Inferred from his constitutional safeguards, reservations and state socialism for the depressed classes."
+  },
+  "P05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "States and Minorities proposes state ownership of land and key industries."
+  },
+  "P06": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Buddha or Karl Marx grants that private ownership brings sorrow, but Annihilation of Caste argues that religion and social status are independent sources of oppression."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Championed universal adult suffrage, though wary of majority tyranny and hero-worship."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Annihilation of Caste: the authority of the shastras must be destroyed."
+  },
+  "P09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Constituent Assembly, 1949: abandon bloody revolution where constitutional methods exist; Buddha or Karl Marx rejects Marxist violence."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on constitutional morality and the rule of law."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Directive Principles and his use of the state as an instrument of social reform."
+  },
+  "P12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Applied universal principles but worked as a nation-builder; no explicit ranking."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "States and Minorities: state socialism and planned industrialisation."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revolution and Counter-Revolution reads Indian history as conflict between Brahmanism and Buddhism, oppressors and oppressed."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his democratic theory: government by consent and discussion."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Annihilation of Caste and Castes in India: graded inequality and control of women pervade everyday custom."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Believed progress is possible through reform but not guaranteed; India had suffered counter-revolution."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Buddha or Karl Marx: rejects the Marxist claim that history moves inevitably toward socialism."
+  },
+  "C03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Against Gandhi: machinery frees people from drudgery and gives the leisure culture requires."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ranade, Gandhi and Jinnah grants great men a real role, while warning against hero-worship."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Saw modern law, cities and industry as liberating for Untouchables, though caste persisted."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "\"Educate\" comes first in his slogan; founded colleges; but political power is also essential."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Buddha or Karl Marx endorses the view that philosophy's function is to reconstruct the world."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: for him thought serves social reconstruction, not private consolation."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on system-building."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Buddha and His Dhamma and Annihilation of Caste: question scripture and tradition by reason."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Constituent Assembly, 1949: India enters \"a life of contradictions\" that must be removed quickly."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rationalism and faith in education."
+  }
+ }
+}

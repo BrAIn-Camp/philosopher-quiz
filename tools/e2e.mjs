@@ -1,0 +1,212 @@
+// Plays the quiz in a real (headless) Edge or Chrome and checks that it works.
+//   node tools/e2e.mjs flow [size]   full play-through with checks (sizes: phone, small, desktop)
+//   node tools/e2e.mjs shots <folder>         screenshots of every screen
+//   node tools/e2e.mjs share                  rebuild docs/share.png
+import { spawn } from "node:child_process";
+import fs from "node:fs";
+import http from "node:http";
+import os from "node:os";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const [mode = "flow", arg] = process.argv.slice(2);
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const SIZES = { phone: [375, 780, 2, true], small: [320, 640, 2, true], desktop: [1280, 860, 1, false] };
+
+// Serve docs/ under a sub-path, the way GitHub Pages serves a project site.
+const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png" };
+const server = http.createServer((req, res) => {
+  const name = decodeURIComponent(req.url.split("?")[0]).replace(/^\/quiz\//, "");
+  const file = path.join(root, "docs", name || "index.html");
+  if (!req.url.startsWith("/quiz/") || !file.startsWith(path.join(root, "docs")) || !fs.existsSync(file)) { res.writeHead(404); return res.end(); }
+  res.writeHead(200, { "content-type": types[path.extname(file)] || "application/octet-stream", "cache-control": "no-store" });
+  fs.createReadStream(file).pipe(res);
+});
+await new Promise(r => server.listen(0, "127.0.0.1", r));
+const site = `http://127.0.0.1:${server.address().port}/quiz/`;
+
+const exe = [process.env.BROWSER_EXE, "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe", "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "/usr/bin/google-chrome", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"].find(f => f && fs.existsSync(f));
+const profile = fs.mkdtempSync(path.join(os.tmpdir(), "quiz-e2e-"));
+const browser = spawn(exe, ["--headless=new", "--remote-debugging-port=0", `--user-data-dir=${profile}`, "--no-first-run", "--hide-scrollbars", "about:blank"], { stdio: ["ignore", "ignore", "pipe"] });
+const wsUrl = await new Promise((ok, no) => {
+  let text = "";
+  browser.stderr.on("data", d => { text += d; const m = /ws:\/\/\S+/.exec(text); if (m) ok(m[0]); });
+  setTimeout(() => no(new Error("browser did not start")), 20000).unref();
+});
+
+async function open(size) {
+  const ws = new WebSocket(wsUrl);
+  await new Promise(r => ws.addEventListener("open", r));
+  let id = 0, session; const waiting = new Map(), errors = [];
+  const send = (method, params = {}) => new Promise((ok, no) => {
+    waiting.set(++id, m => m.error ? no(new Error(method + ": " + m.error.message)) : ok(m.result));
+    ws.send(JSON.stringify({ id, method, params, sessionId: session }));
+  });
+  ws.addEventListener("message", e => {
+    const m = JSON.parse(e.data);
+    if (m.id) { waiting.get(m.id)?.(m); waiting.delete(m.id); }
+    else if (m.method === "Runtime.exceptionThrown") errors.push(m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text);
+    else if (m.method === "Runtime.consoleAPICalled" && m.params.type === "error") errors.push(JSON.stringify(m.params.args.map(a => a.value)));
+    else if (m.method === "Network.responseReceived" && m.params.response.status >= 400) errors.push(m.params.response.status + " " + m.params.response.url);
+  });
+  const { browserContextId } = await send("Target.createBrowserContext");
+  const { targetId } = await send("Target.createTarget", { url: "about:blank", browserContextId });
+  session = (await send("Target.attachToTarget", { targetId, flatten: true })).sessionId;
+  for (const d of ["Page", "Runtime", "Network"]) await send(d + ".enable");
+  const [width, height, deviceScaleFactor, mobile] = SIZES[size];
+  await send("Emulation.setDeviceMetricsOverride", { width, height, deviceScaleFactor, mobile });
+  const js = async code => {
+    const r = await send("Runtime.evaluate", { expression: `(async()=>{${code}})()`, awaitPromise: true, returnByValue: true });
+    if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text);
+    return r.result.value;
+  };
+  const goto = async url => { await send("Page.navigate", { url }); await sleep(250); for (let i = 0; i < 60 && !await js("return document.readyState==='complete' && !!window.QUIZ || location.protocol==='file:'"); i++) await sleep(100); await js("await document.fonts.ready"); await sleep(150); };
+  const shot = async (file, full) => {
+    const p = { format: "png", captureBeyondViewport: !!full };
+    if (full) { const { cssContentSize: c } = await send("Page.getLayoutMetrics"); p.clip = { x: 0, y: 0, width, height: Math.min(c.height, 9000), scale: 1 / deviceScaleFactor * (mobile ? 1.6 : 1) }; }
+    fs.writeFileSync(file, Buffer.from((await send("Page.captureScreenshot", p)).data, "base64"));
+  };
+  const key = async k => { for (const type of ["keyDown", "keyUp"]) await send("Input.dispatchKeyEvent", { type, key: k, text: type === "keyDown" ? (k === "Enter" ? "\r" : k) : undefined, code: k === "Enter" ? "Enter" : "Digit" + k, windowsVirtualKeyCode: k === "Enter" ? 13 : k.charCodeAt(0) }); };
+  return { js, goto, shot, key, errors, send, close: () => ws.close() };
+}
+
+// Answer as the philosopher with this id would, a little unevenly, until the results appear or the limit is reached.
+const play = (id, limit = 60) => `
+  const D = window.QUIZ, me = D.people.find(p => p.id === ${JSON.stringify(id)}), $ = s => document.querySelector(s);
+  let n = 0;
+  while (!$("#quiz").hidden && n < ${limit}) {
+    const q = D.questions.findIndex(x => x.t === $("#statement").textContent);
+    let v = me.s[q]; v = v === null ? [-1, 1, 2][n % 3] : Math.round(Math.max(-3, Math.min(3, v + (n % 4 ? 0 : -1))));
+    $('input[value="' + v + '"]').click(); $('#care [value="' + (1 + n % 3) + '"]').click(); n++;
+    await new Promise(r => setTimeout(r, 5));
+  }
+  for (let i = 0; i < 40 && $("#quiz").hidden && !$("#result h1"); i++) await new Promise(r => setTimeout(r, 50));
+  return n;`;
+
+let bad = 0;
+const check = (name, ok, detail = "") => { if (!ok) bad++; console.log(`${ok ? "pass" : "FAIL"}  ${name}${ok || detail === "" ? "" : "  -> " + JSON.stringify(detail)}`); };
+
+async function flow(size) {
+  console.log("--", size);
+  const t = await open(size), wide = "return document.documentElement.scrollWidth <= document.documentElement.clientWidth";
+  await t.goto(site);
+  check("cover shows a first question", await t.js(`return !!document.querySelector("#statement").textContent && document.body.classList.contains("cover")`));
+  check("cover does not scroll sideways", await t.js(wide));
+  check("every philosopher is listed on the cover", await t.js(`return QUIZ.people.every(p => document.querySelector("#names").textContent.includes(p.n))`));
+  await t.js(`document.querySelector("#care [value='2']").click()`);
+  check("asks for an answer before moving on", await t.js(`return document.querySelector("#prompt").textContent.length > 0 && document.body.classList.contains("cover")`));
+  await t.key("6"); await t.key("Enter"); await sleep(80);
+  check("keyboard: number then Enter answers", await t.js(`return document.querySelector("#count").textContent .startsWith("Question 2 of")`));
+  await t.js(play("epictetus", 4));
+  const before = await t.js(`return document.querySelector("#statement").textContent`);
+  const spots = await t.js(`const y = () => Math.round(document.querySelector("#scale").getBoundingClientRect().top + scrollY); const out = [y()];
+    for (let i = 0; i < 5; i++) { document.querySelector('input[value="1"]').click(); document.querySelector("#care [value='1']").click(); await new Promise(r => setTimeout(r, 30)); out.push(y()); } return out;`);
+  check("answer buttons stay put between questions", new Set(spots).size === 1, spots);
+  const tall = await t.js(`const s = document.querySelector("#statement"), kids = [...s.childNodes], room = s.getBoundingClientRect().height;
+    const over = QUIZ.questions.filter(q => { s.textContent = q.t; return s.getBoundingClientRect().height > room + 1; }).map(q => q.id); s.replaceChildren(...kids); return over;`);
+  check("all statements fit the space kept for them", !tall.length, tall);
+  for (let i = 0; i < 5; i++) { await t.js("history.back()"); await sleep(60); }
+  check("Back returns to the same question", before === await t.js(`return document.querySelector("#statement").textContent`));
+  check("Back keeps the old answer selected", await t.js(`return document.querySelector("#scale input:checked")?.value === "1"`));
+  await t.goto(site);
+  check("refresh keeps your place", before === await t.js(`return document.querySelector("#statement").textContent`));
+  await t.js(`document.querySelector("#skip").click()`);
+  const kept = await t.js(`return JSON.parse(localStorage.getItem("philosopher-quiz-1")).asked.length`);
+  check("changing an old answer keeps the later ones", kept >= 9, kept);
+  await t.js(`document.querySelector("#ahead").click()`); await sleep(60);
+  check("can jump back to where you left off", await t.js(`return document.querySelector("#ahead").hidden && document.querySelector("#scale input:checked") === null`));
+  check("the new statement has focus", await t.js(`return document.activeElement.id === "ask"`));
+  check("skipping moves on", before !== await t.js(`return document.querySelector("#statement").textContent`));
+  await t.js(play("epictetus"));
+  check("a Stoic-minded player gets a Stoic", /Epictetus|Marcus|Seneca|Zeno/.test(await t.js(`return document.querySelector("#result h1").textContent`)), await t.js(`return document.querySelector("#result h1")?.textContent`));
+  check("results do not scroll sideways", await t.js(wide));
+  check("profile has a row for each scale and three lines", await t.js(`return document.querySelectorAll(".chart .marks").length === QUIZ.scales.length && document.querySelectorAll(".chart polyline").length === 3`));
+  await t.js(`document.querySelector(".near button").click()`);
+  check("a close philosopher can be laid over the profile", await t.js(`return document.querySelectorAll(".chart polyline").length === 4 && document.querySelector(".who").textContent.includes("(")`));
+  check("profile words and facts stay inside the page", await t.js(`const w = document.documentElement.clientWidth; return [...document.querySelectorAll(".chart text, .front dd, .near b, .near span")].every(e => { const r = e.getBoundingClientRect(); return r.left >= -1 && r.right <= w + 1; })`));
+  check("portraits load", await t.js(`const all = [...document.querySelectorAll("#result img")]; await Promise.all(all.map(i => i.decode().catch(() => 0))); return all.length >= 3 && all.every(i => i.naturalWidth > 0)`));
+  check("no hedging on the page", !/our reading|judgment call|None of them took/i.test(await t.js(`return document.body.textContent`)));
+  check("the card can be saved", await t.js(`return document.querySelector(".share canvas").toDataURL().length > 50000`));
+  check("reasons, profile, opposite and share card are all there", await t.js(`return document.querySelectorAll(".points li").length >= 4 && !!document.querySelector(".profile .chart") && !!document.querySelector("#opposite h2") && document.querySelectorAll(".front dd").length === 6 && !!document.querySelector(".share canvas")`));
+  const wideNames = await t.js(`const h = document.querySelector("#result h1"), cls = h.className, keep = [...h.childNodes], room = h.getBoundingClientRect().width, bad = [];
+    for (const p of QUIZ.people) { const long = p.h.split(/[ -]/).some(w => w.length > 10); h.className = long ? "long" : "";
+      for (const w of p.h.split(/[ -]/)) { const s = document.createElement("span"); s.style.whiteSpace = "nowrap"; s.textContent = w; h.replaceChildren(s); if (s.getBoundingClientRect().width > room + 1) bad.push(w); } }
+    h.className = cls; h.replaceChildren(...keep); return bad;`);
+  check("no philosopher's name has to break mid-word", !wideNames.length, wideNames);
+  const links = await t.js(`return [...document.querySelectorAll(".books a")].map(a => a.href)`);
+  check("four Amazon links", links.length === 4 && links.every(l => /^https:\/\/www\.amazon\.com\/(dp\/[A-Z0-9]{10}|s\?k=)/.test(l)), links);
+  check("nothing overflows its line", await t.js(`return [...document.querySelectorAll(".line span")].every(s => { const a = s.getBoundingClientRect(), b = s.parentNode.getBoundingClientRect(); return a.left >= b.left - 1 && a.right <= b.right + 1; })`));
+  const longTags = await t.js(`const s = document.querySelector(".line .them") || document.querySelector(".line span"), keep = s.textContent, room = s.parentNode.getBoundingClientRect().width;
+    const over = QUIZ.people.filter(p => { s.textContent = p.f + ": strongly disagree"; return s.getBoundingClientRect().width > room + 1; }).map(p => p.f); s.textContent = keep; return over;`);
+  check("every philosopher's label fits the comparison line", !longTags.length, longTags);
+  const name = await t.js(`return document.querySelector("#result h1").textContent`);
+  await t.goto(site); await sleep(400);
+  check("refresh keeps the result", name === await t.js(`return document.querySelector("#result h1")?.textContent`));
+  await t.js(`[...document.querySelectorAll("button")].find(b => b.textContent === "Answer ten more").click()`); await sleep(80);
+  const extra = await t.js(play("epictetus"));
+  check("ten more questions, then a result", extra === 10 && await t.js(`return !!document.querySelector("#result h1")`), extra);
+  await t.js(`[...document.querySelectorAll("button")].find(b => b.textContent === "Start again").click()`); await sleep(80);
+  check("start again goes back to the cover", await t.js(`return document.body.classList.contains("cover") && !document.querySelector("#quiz").hidden`));
+  await t.js(`history.back()`); await sleep(300);
+  check("Back after Start again stays in the new quiz", await t.js(`return !document.querySelector("#quiz").hidden && document.querySelector("#count").textContent.startsWith("Question 1 ")`));
+  await t.js(play("epictetus", 6));
+  await t.js(`history.go(-4)`); await sleep(150);
+  const at = () => t.js(`return document.querySelector("#quiz").hidden ? "elsewhere" : document.querySelector("#count").textContent.split(" ")[1]`);
+  const was = await at();
+  await t.js(`document.querySelector("#ahead").click()`); await sleep(100); await t.js(`document.querySelector("#back").click()`); await sleep(150);
+  check("Back steps one question after jumping ahead", was === "3" && await at() === "6", [was, await at()]);
+  await t.js(`document.querySelector("#ahead").click()`); await sleep(80);
+  await t.goto(site + "#epictetus/friedrich-nietzsche"); await t.js("location.reload()"); await sleep(300);
+  for (let i = 0; i < 80 && !await t.js(`return !!document.querySelector("#result h1")`).catch(() => false); i++) await sleep(100);
+  check("shared link shows the sender's match", await t.js(`return document.querySelector("#result h1")?.textContent`) === "Epictetus" && await t.js(wide));
+  await t.js(`[...document.querySelectorAll("button")].find(b => b.textContent === "Carry on with your quiz" || b.textContent === "Find out who agrees with you").click()`); await sleep(80);
+  check("shared page leads into the quiz", await t.js(`return !document.querySelector("#quiz").hidden`));
+  await t.js(`document.querySelector("#back").click()`); await sleep(200);
+  check("Back works after coming from a shared link", await at() === "6", await at());
+  await t.js(play("epictetus")); await sleep(100);
+  const again = `[...document.querySelectorAll("button")].find(b => b.textContent === "Answer ten more").click()`;
+  for (let i = 0; i < 3; i++) { await t.js(again); await sleep(80); await t.js("history.back()"); await sleep(250); if (await t.js(`return document.querySelector("#result").hidden`)) { await t.js(`document.querySelector("#ahead").click()`); await sleep(150); await t.js("history.back()"); await sleep(150); await t.goto(site); break; } }
+  const asked = await t.js(`return JSON.parse(localStorage.getItem("philosopher-quiz-1")).asked.map(x => x.q)`);
+  check("no statement is ever asked twice", new Set(asked).size === asked.length, asked);
+  await t.js(`localStorage.clear(); location.hash = ""`); await t.goto(site + "?y");
+  await t.js(`for (let i = 0; i < 116; i++) document.querySelector("#skip").click()`); await sleep(150);
+  check("skipping everything gives no match", /Too few/.test(await t.js(`return document.querySelector("#result h1")?.textContent`)));
+  await t.js(`localStorage.clear()`);
+  await t.goto(site + "?x#nobody/at-all"); check("broken shared link falls back to the quiz", await t.js(`return !document.querySelector("#quiz").hidden`));
+  check("no script errors or missing files", !t.errors.length, t.errors);
+  t.close();
+}
+
+async function shots(dir) {
+  fs.mkdirSync(dir, { recursive: true });
+  await Promise.all([["desktop", "epictetus"], ["phone", "simone-de-beauvoir"], ["small", "ludwig-wittgenstein-late"], ["desktop", "the-buddha-siddhartha-gautama"], ["phone", "john-stuart-mill"]].map(async ([size, who], i) => {
+    const t = await open(size), f = n => path.join(dir, `${i + 1}-${size}-${n}.png`);
+    await t.goto(site); await t.shot(f("1-cover")); if (i < 2) await t.shot(f("1-cover-full"), true);
+    await t.js(play(who, 7)); await t.js(`document.querySelector('input[value="2"]').click()`); await sleep(400); await t.shot(f("2-question"));
+    await t.js(play(who)); await sleep(700); await t.shot(f("3-result")); await t.shot(f("3-result-full"), true);
+    fs.writeFileSync(f("5-result-text").replace(".png", ".txt"), await t.js(`return document.querySelector("#result").innerText`));
+    const card = await t.js(`return document.querySelector(".share canvas").toDataURL("image/png")`);
+    fs.writeFileSync(f("4-share-card"), Buffer.from(card.split(",")[1], "base64"));
+    if (t.errors.length) { bad++; console.log("errors", t.errors); }
+    t.close();
+  }));
+  console.log(fs.readdirSync(dir).length, "screenshots in", dir);
+}
+
+try {
+  if (mode === "flow") for (const s of arg ? [arg] : ["phone", "desktop"]) await flow(s);
+  else if (mode === "shots") await shots(arg);
+  else if (mode === "share") {
+    SIZES.card = [1200, 630, 1, false];
+    const t = await open("card");
+    await t.goto("file:///" + path.join(root, "tools", "share-image.html").replace(/\\/g, "/")); await sleep(600);
+    await t.shot(path.join(root, "docs", "share.png")); t.close(); console.log("wrote docs/share.png");
+  }
+} catch (err) { bad++; console.error(err); }
+finally {
+  browser.kill(); server.close(); await sleep(400);
+  try { fs.rmSync(profile, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); } catch { /* the browser may still hold a file */ }
+}
+process.exit(bad ? 1 : 0);

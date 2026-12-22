@@ -1,0 +1,598 @@
+{
+ "id": "shankara",
+ "profile": {
+  "displayName": "Shankara",
+  "dates": "c. 700–750 CE (traditionally 788–820)",
+  "blurb": "Only Brahman, pure undivided consciousness, is ultimately real, and your innermost self is that Brahman. The world of many things is an appearance born of ignorance, and seeing through it is freedom.",
+  "primaryWork": {
+   "title": "A Thousand Teachings (Upadeśasāhasrī)",
+   "note": "His one undisputed independent work: short, direct lessons on the non-dual Self."
+  },
+  "introBook": {
+   "title": "Advaita Vedānta: A Philosophical Reconstruction",
+   "author": "Eliot Deutsch"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Brahmasutra commentary: Brahman, pure consciousness, alone is real; matter belongs to the realm of appearance."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The empirical world is an appearance superimposed on Brahman; an appearance rather than a 'copy', hence not 3."
+  },
+  "R03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Brahmasutra commentary refutes Buddhist momentariness; the Real is the changeless Self, though appearances change."
+  },
+  "R04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Central thesis of Advaita: Brahman is one without a second; plurality is due to ignorance (avidya)."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the status of mathematical objects; nothing in Advaita settles it."
+  },
+  "R06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Brahmasutra commentary: the world's order needs an intelligent cause, yet creation is purposeless play (lila) for Brahman."
+  },
+  "R07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Brahman is pure consciousness (cit); everything else is name and form superimposed on it."
+  },
+  "R08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from karma doctrine: past acts fix circumstances, yet injunctions presuppose choice; ultimately the Self never acts."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Brahmasutra commentary: unaided reasoning is inconclusive; Brahman is beyond mind and speech, known through scripture."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects Madhyamaka emptiness; things depend on Brahman, which has its own intrinsic nature, not on mutual relations."
+  },
+  "R11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The world is superimposed on consciousness through ignorance; without consciousness there is nothing, though he rejects Buddhist subjective idealism."
+  },
+  "G01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Taking God as Brahman/Ishvara: affirmed throughout, though the personal Lord belongs to the empirical standpoint; ultimate Brahman is attributeless."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Brahman transcends the world, which is mere appearance; nature itself is not the divine."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Brahmasutra-bhashya: Brahman is known through the Upanishads alone; independent reasoning is inconclusive."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Taking faith as trust in revealed scripture (shruti): it conveys what perception and inference cannot reach."
+  },
+  "G05": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from the Brahma Sutra commentary: right and wrong are known from the Veda, whose source is Brahman, and the Lord gives actions their fruits."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Self (atman) is unborn and deathless; Gita and Upanishad commentaries."
+  },
+  "G07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Transmigration governed by karma is affirmed at the empirical level throughout the Brahmasutra commentary."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Brahmasutra commentary 2.1.34–36: inequality and suffering follow souls' own karma, so the Lord is not cruel."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his life's work: Vedic revelation and renunciation are the sole route to liberation."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Brahman is beyond words ('not this, not this') and known immediately; yet that knowledge arises from scripture's words, not yogic stillness."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Perception is valid in its sphere, but scripture is an independent source for what lies beyond the senses."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: the Self is self-luminous and always known; latent impressions carry over from past lives."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Brahmasutra commentary introduction: no one doubts 'I am'; Self-knowledge is certain and unsublatable."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth is what is never sublated; practical efficacy belongs to the empirical realm, which is ultimately false."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ultimate truth is one and absolute; the two-standpoints doctrine admits a provisional empirical truth, hence not 3."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Perception and inference cannot reach Brahman; scripture is the indispensable source."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from: all empirical inquiry operates within ignorance and cannot reveal reality as it is."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Superimposition (adhyasa): we project name and form onto Brahman; but liberating knowledge does reveal reality, against 'never'."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: immediate knowledge (anubhava) outranks dry argument, but it is not feeling and reasoning supports scripture."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ordinary experience of a plural world and an embodied self is the product of ignorance."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought; never addressed knowledge as a product of social power."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; his remarks on name and form do not amount to this claim."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from intrinsic validity of cognition: scripture stands as valid unless defeated; no prior evidence is demanded."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Taking mind as conscious self: the Self is wholly distinct from body; the thinking organ itself is subtle matter."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Brahmasutra commentary refutes Buddhist no-self; the atman is the permanent witness."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Brahmasutra commentary 2.3.33ff: the soul is an agent empirically, since injunctions need one; agency is superimposed, not ultimate."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from karma: beings reap the fruit of acts although past karma shapes their dispositions."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from: consciousness is never produced by any arrangement of insentient matter."
+  },
+  "M06": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Inferred from: the witness-consciousness can never become an object of any empirical means of knowledge."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The true Self is eternally given, not made; actions cannot produce or alter it."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discrimination (viveka), calm and sense-restraint are prerequisites for knowledge; Katha Upanishad chariot commentary."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from: beginningless ignorance and latent impressions (vasanas) drive desire and action unseen."
+  },
+  "M10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Self is the pure witness, distinct from mind and memory, persisting through deep sleep and rebirth."
+  },
+  "M11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "'That thou art': atman is Brahman, the core teaching of his Upanishad commentaries."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: the Self is by nature pure and blissful, though strictly beyond moral good and evil."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Brihadaranyaka commentary: all things are dear for the sake of the Self; the unenlightened act from desire."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Karma and impressions from previous lives shape each birth."
+  },
+  "H04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "One Self in all beings, and humans act like animals in ordinary life; yet only humans qualify for dharma and knowledge."
+  },
+  "H05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Liberation comes through solitary knowledge, ideally by a renunciate who has left social ties."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed civilization versus natural simplicity as a historical question."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of dharmashastra injunctions and social order for the unenlightened."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed whether gender roles stem from nature or custom."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Upholds caste-and-stage duties and eligibility by birth in the Brahmasutra and Gita commentaries."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from: the Self is changeless and ignorance-driven desire is beginningless and universal."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Dharma is fixed by the authorless Veda, not opinion; but it varies by station and is transcended in liberation."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Vedic dharma is authoritative; conduct outside it is not equally valid."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Right action is defined by scriptural injunction, and liberation is not a result of any action."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Truthfulness is a listed virtue, but he never addresses lying to protect someone."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the fourfold qualifications: inner virtues matter more than ritual, though knowledge outranks both."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from: dharma is known from scripture, not from feeling."
+  },
+  "E07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Gita commentary: the knower sees the same Self in all; householders keep special duties."
+  },
+  "E08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Brahmasutra commentary 3.1.25 defends Vedic animal sacrifice as sinless, despite one Self in all beings."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Dharma purifies the mind; only the liberated are beyond injunctions, and they do not transgress."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The ego and its desires are bondage; renunciation is the path."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: non-harm and compassion are virtues for the seeker, but knowledge, not compassion, is central."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Gita commentary accepts the warrior's duty to fight; non-harm is absolute only for renunciates."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ignorance of the Self is the root of desire, action and all evil; the knower cannot do wrong."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Liberation is the single supreme end; all other aims are ranked beneath it."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Katha Upanishad commentary: the good (shreyas) is distinct from the pleasant (preyas)."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Taittiriya commentary: the bliss of knowing Brahman vastly exceeds all sensory joys."
+  },
+  "L03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Desire born of ignorance drives action and rebirth; ignorance, though, is the deeper root."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: liberation is the goal and is supreme bliss, but not happiness in the ordinary sense."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The one liberated while living is untouched by bodily conditions; Gita commentary on the man of steady wisdom."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Forbearance (titiksha) is a required virtue, but lasting peace comes from knowledge, not acceptance."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Liberation through Self-knowledge is the given highest human end."
+  },
+  "L08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Samsara is characterised by suffering throughout his commentaries."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Self is deathless; the knower of Brahman attains fearlessness (Taittiriya and Gita commentaries)."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The path of knowledge, pursued by the renunciate, is superior to the life of ritual action."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No view on greatness through hardship; discipline matters only as preparation for knowledge."
+  },
+  "L12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Renunciation (sannyasa) of possessions and desires is the ideal life for the seeker of knowledge."
+  },
+  "L13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from: realising the Self warrants renouncing social duties, yet he upholds scripturally ordained social order."
+  },
+  "L14": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Liberation through dispassion (vairagya) and knowledge is the highest human end."
+  },
+  "L15": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Brihadaranyaka commentary: spouse and children are dear only for the Self's sake; attachment is bondage."
+  },
+  "L16": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Action cannot produce liberation; it only purifies the mind and is finally renounced."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political theory; never addressed the need for government."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from acceptance of dharmashastra, which restricts conduct by caste, purity and ritual, not harm alone."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed economic inequality."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed distributive justice."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed taxation or property rights."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The sense of 'mine' is bondage for him, but he made no claim about social evils."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from: authority rests with the Veda and qualified teachers within a hierarchical order."
+  },
+  "P08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Gita commentary 13.2: one ignorant of the teaching tradition (sampradaya) should be disregarded, however learned."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed revolution."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed statecraft."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the purposes of government."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No concept of citizenship in his thought."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed economics."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed history in these terms."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from: the Veda's authority is intrinsic and social duties come by birth, not consent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the purpose of legal punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from: samsara is beginningless and cyclical, with no collective moral ascent."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The cosmos undergoes beginningless cycles of creation and dissolution; only individuals reach a goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic; nothing implies an answer."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No aesthetic theory in his philosophical works."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed what drives history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic; nothing implies an answer."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Knowledge liberates individuals, but he made no claim about solving social problems."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The world is appearance of Brahman; this does not settle its value apart from human use."
+  },
+  "S01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Knowledge depends on the thing known, not on action; Brahman-knowledge produces nothing and changes nothing."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Brahman-knowledge removes the ignorance that causes suffering; it is true knowledge as well as cure."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Brahmasutra commentary harmonises (samanvaya) all Upanishadic passages into one consistent teaching."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Faith in scripture and teacher (shraddha) is a prerequisite; independent reasoning is untrustworthy."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Apparent conflicts dissolve via two standpoints; yet the world-appearance itself is left indeterminable as real or unreal."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: reflection (manana) is required for liberation, though dry argument for its own sake is condemned."
+  }
+ }
+}

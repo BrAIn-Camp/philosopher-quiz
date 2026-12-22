@@ -1,0 +1,598 @@
+{
+ "id": "al-farabi",
+ "profile": {
+  "displayName": "Al-Fārābī",
+  "dates": "c. 870–950",
+  "blurb": "The universe flows in ordered ranks from a single First Cause, and human happiness lies in perfecting the intellect to understand that order. Only a well-governed city, led by a philosopher who teaches truth through religion's images, lets people reach it.",
+  "primaryWork": {
+   "title": "The Opinions of the Inhabitants of the Virtuous City",
+   "note": "His whole vision in one book: God, cosmos, soul and the ideal state."
+  },
+  "introBook": {
+   "title": "Al-Farabi, Founder of Islamic Neoplatonism: His Life, Works and Influence",
+   "author": "Majid Fakhry"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Virtuous City: the First Cause and the separate intellects are immaterial and prior to all bodies."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Virtuous City: sublunary material things are the lowest, most deficient rank of being emanating from higher intellects; real, though not mere copies."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Virtuous City and Political Regime: the First, the intellects, the heavens and species are eternal; change is confined below the moon."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Virtuous City: all beings emanate from the One, but the many ranks of being are real and distinct."
+  },
+  "R05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelian account of mathematics as abstracted by the mind from material things."
+  },
+  "R06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Virtuous City and Political Regime: every being has a proper perfection toward which it is ordered."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Virtuous City: the First Cause and the principles of the cosmos are intellects; matter is the last and lowest."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Commentary on De Interpretatione defends real contingency and human choice, though emanation from the First is necessary."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Virtuous City and Attainment of Happiness: the cosmos is an intelligible hierarchy that demonstrative philosophy can know."
+  },
+  "R10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Aristotelian substances and essences: each species has a fixed nature and proper perfection."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the cosmos does not depend on human perceivers, though it flows from intellects above us."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Virtuous City opens with the First Cause, the perfect and necessary source of all existence."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Virtuous City: the First is utterly one, immaterial and distinct from everything that emanates from it."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Attainment of Happiness and Enumeration of the Sciences: metaphysics demonstrates the First Principle."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Book of Religion and Attainment of Happiness: religion imitates in images what philosophy knows by demonstration."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: good is what leads to human perfection, known by reason; yet all order derives from the First."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Virtuous City: souls that perfect their intellect survive; ignorant souls perish. A lost commentary reportedly doubted this."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Virtuous City gives each soul a single afterlife fate with no return to bodies; standard reading is that he rejects transmigration."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Selected Aphorisms: what proceeds from the First is good and justly ordered; evil lies in voluntary human action."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Book of Religion: a virtuous religion is necessary to bring the many to happiness."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Highest knowledge is demonstrative and taught through logic; conjunction with the Active Intellect is intellectual, not wordless."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Knowledge starts from sense, but the Active Intellect supplies first intelligibles and certainty comes by demonstration."
+  },
+  "K02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Virtuous City: the mind begins as a bare capacity; first principles come naturally, without teaching, but through the Active Intellect, not at birth."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "His logical works, including The Conditions of Certainty, hold that demonstration yields certain knowledge."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth is what demonstration establishes about beings; useful persuasive images are merely imitations of it."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Attainment of Happiness and Book of Religion: truth is one; religions are varying symbols of the same truths."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Reading 'science' as demonstrative science: Book of Letters ranks it alone as certain, above dialectic, rhetoric and poetry."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Book of Letters: the sciences developed by stages until philosophy was perfected with Aristotle and reveals beings as they are."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On the Intellect: the intellect becomes one with the forms of things, grasping their essences."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Demonstration is the highest method; imagination and feeling serve only for instructing the many."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Logical works: generally accepted opinions ground dialectic only and fall short of demonstration."
+  },
+  "K11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: rulers and lawgivers shape the opinions of the many, but real knowledge rests on demonstration."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Book of Letters studies how language shapes philosophical terms, but the problems are real and answered by demonstration."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Attainment of Happiness: the many rightly accept truths through persuasion and images, without demonstration."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On the Intellect: the soul begins as a form in the body, but the acquired intellect becomes separate from matter."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The rational soul is a real substance-like form that can become an enduring intellect."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Virtuous City and Political Regime: happiness is reached through voluntary choice; the De Interpretatione commentary defends contingency."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Commentary on De Interpretatione: divine foreknowledge does not remove choice or the justice of reward and punishment."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any answer would be a guess."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any answer would be a guess."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Selected Aphorisms: no one is virtuous by nature and character comes by habituation, yet natural dispositions differ and matter."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Virtuous City: the rational faculty rules the other faculties as the heart rules the body."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: what survives is the acquired intellect, without memory or imagination, which depend on the body."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The perfected intellect conjoins with the Active Intellect, far below the First; it never becomes identical with God."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Selected Aphorisms: people are born neither virtuous nor vicious but with dispositions that habit turns either way."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Virtuous City lists the view that all beings naturally strive to overcome each other among the ignorant cities' errors."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Virtuous City and Political Regime: people differ by innate disposition, fitting them for different arts and ranks."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Virtuous City: only humans have the rational faculty and can attain happiness."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Virtuous City: humans cannot reach their perfection except through association and cooperation in a city."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Virtuous City: the city is the smallest association in which human perfection is attainable."
+  },
+  "H07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Attainment of Happiness: citizens are formed by persuasion and, for the recalcitrant, by compulsion."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He notes a few natural differences between the sexes but does not address custom; any score would be a guess."
+  },
+  "H09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Virtuous City: people are ranked by nature, and the supreme ruler needs rare inborn qualities."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his eternal world with fixed species: the human essence and its perfection are constant."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Virtuous City: true happiness is objective, and the ignorant and erring cities are simply mistaken about it."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Virtuous City ranks the virtuous city above the ignorant, immoral and erring cities."
+  },
+  "E03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Actions are noble when they lead to true happiness, a goal-based view, but not a sum of overall results."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: following Plato, the ruler teaches the many through persuasive images rather than literal truth."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Selected Aphorisms: Aristotelian virtues as states of character lying in a mean, formed by habituation."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Practical reason and deliberation determine noble action; appetite and feeling must be ruled."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the hierarchy in Political Regime, where lower beings serve higher and only humans attain happiness."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: philosophers see past religion's images, but virtue binds them most of all."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Virtuous City: each part serves the whole; Selected Aphorisms praises the virtuous man who risks death for the city."
+  },
+  "E11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: wisdom, justice and practical reason are central; compassion has no founding role."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Selected Aphorisms defines just wars; Attainment of Happiness assigns the ruler a craft of war and compulsion."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Virtuous City: the immoral city knows true happiness yet acts like the ignorant ones."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Attainment of Happiness: all goods are ordered toward one supreme happiness."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Virtuous City: the city devoted to pleasure is an ignorant city of baseness."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Intellectual perfection is true happiness; bodily pleasure, wealth and honour are only supposed goods."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms; nothing clearly implies an answer."
+  },
+  "L04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Attainment of Happiness and Virtuous City: happiness is the final end, sought for itself alone."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Happiness is intellectual, not external goods; yet Selected Aphorisms says the virtuous need a virtuous city."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Human perfection is fixed by our place in the cosmic order (Virtuous City)."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Selected Aphorisms: the virtuous person does not fear death, though the wicked have reason to."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Attainment of Happiness: theoretical perfection is supreme happiness, though the philosopher should also rule."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L12": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from Virtuous City: the ideal ruler cares little for money or bodily pleasure, and cities devoted to wealth are ignorant."
+  },
+  "L13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Selected Aphorisms: the virtuous person in a corrupt city is a stranger who should leave rather than conform."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Virtuous City: happiness is the soul's no longer needing matter; yet it is reached through political life."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the deepest value is intellectual perfection; love serves to bind the city together."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Virtuous City: each citizen performs the function suited to his nature, serving the whole."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Rulership is indispensable, but its purpose is leading citizens to happiness, not merely preventing harm."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Virtuous City: the city devoted to freedom is an ignorant city; rulers should form citizens' character."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He orders society by rank and aptitude, not wealth; no clear implication."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the city aims at the happiness attainable at each rank, not priority for the lowest."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: the wealth-seeking city is ignorant, but the root of evil is ignorance of true happiness."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Virtuous City: the philosopher-ruler should govern; the democratic city is an ignorant city."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Successors should preserve the founder's laws, but a true ruler may change them and philosophy outranks custom."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Selected Aphorisms: the virtuous person in a corrupt city should emigrate; force belongs to the rightful ruler."
+  },
+  "P10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Virtuous City: the ruler must love truth and justice, though he uses persuasive images and compulsion."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Attainment of Happiness and Virtuous City: the ruler's task is to bring citizens to virtue and happiness."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He counts city, nation and the whole inhabited world as perfect associations but assigns no priority."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; markets and planning are not discussed."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Virtuous City treats the doctrine that life is domination as a corrupt opinion of ignorant cities."
+  },
+  "P15": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Attainment of Happiness: the true king rules by his knowledge and art, whether or not anyone accepts him."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Selected Aphorisms: the ruler is a physician of souls, removing the incurable for the city's health."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Describes intellectual development in Book of Letters but makes no claim about moral progress."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: Book of Letters traces a natural sequence of arts, but the world is eternal with no final goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any answer would be a guess."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Poetry and music imitate truths for the imagination; demonstration alone grasps them as they are."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Virtuous City and Book of Religion: the first ruler, philosopher and lawgiver, founds the virtuous community."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any answer would be a guess."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Attainment of Happiness: instruction and character formation are how nations acquire the virtues."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "S01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Attainment of Happiness: a philosopher who cannot realize knowledge in cities is defective, yet understanding remains the highest end."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Selected Aphorisms likens the statesman to a physician of souls, but philosophy itself is demonstrative science."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Enumeration of the Sciences and Virtuous City order all knowledge from the First Cause down to politics."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Book of Letters: philosophy is complete and should be learned in order from its masters."
+  },
+  "S05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Demonstration admits no contradiction; the Harmonization attributed to him reconciles Plato and Aristotle."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Virtuous City: perfecting the intellect through thought is itself human happiness."
+  }
+ }
+}

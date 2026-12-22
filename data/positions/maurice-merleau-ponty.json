@@ -1,0 +1,598 @@
+{
+ "id": "maurice-merleau-ponty",
+ "profile": {
+  "displayName": "Maurice Merleau-Ponty",
+  "dates": "1908–1961",
+  "blurb": "We know the world first through our living, perceiving bodies, before any science or theory. Mind and world, self and others are woven together, and meaning arises in that contact, always open and unfinished.",
+  "primaryWork": {
+   "title": "The World of Perception",
+   "note": "Seven short radio talks that introduce his main ideas plainly."
+  },
+  "introBook": {
+   "title": "Merleau-Ponty",
+   "author": "Taylor Carman"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Structure of Behavior and Phenomenology of Perception reject naturalism's reduction of perceiving life to physical processes."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Phenomenology of Perception: the perceived world is the primary reality on which all knowledge rests."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of temporality and of meaning as always in the making; not a stated cosmology."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Visible and the Invisible: flesh is a common element, but with divergence; reversibility is never complete coincidence."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception: geometrical truths are founded in bodily perception and cultural acquisition, not a separate realm."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Structure of Behavior and the Nature lectures reject both mechanism and finalism; organisms show meaning without pre-set purposes."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Phenomenology of Perception attacks 'intellectualism' and idealism as firmly as it attacks empiricism."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception (Freedom): causal thinking fails for human conduct; we are motivated and situated, not determined."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Phenomenology of Perception, Preface: rationality emerges contingently where perspectives meet; no pre-existing Logos lies behind the world."
+  },
+  "R10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Structure of Behavior and Phenomenology of Perception: things have sense only as figures within a field of relations, yet each has its own style."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception: the world is inseparable from the embodied subject who perceives it; rejects realism's world in itself."
+  },
+  "G01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Faith and Good Faith and In Praise of Philosophy: abandoned Catholicism; philosophy cannot affirm an absolute being, though he dislikes the label atheist."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not speak of anything as divine; his late ontology of nature does not settle this."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "In Praise of Philosophy: rejects explanatory theology and any necessary being reached by pure thought."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Faith and Good Faith; his 'perceptual faith' is trust in the perceived world, not religious faith."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sense and Non-Sense: values are grounded in human coexistence and history, with no divine guarantee."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Phenomenology of Perception: the subject is its body; no disembodied existence is conceivable."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his embodied view of the self."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Faith and Good Faith and his stress on contingency and adversity."
+  },
+  "G09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Faith and Good Faith criticises the Church's conservatism yet respects religion as an expression of human experience."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He grounds truth in pre-reflective experience, but philosophy must bring mute experience to expression; he criticises intuition as silent coincidence."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Primacy of Perception: all knowledge rests on perceptual experience, though he rejects classical empiricism's account of it."
+  },
+  "K02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Phenomenology of Perception rejects intellectualism's a priori contents; the body brings pre-personal capacities, not knowledge."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Phenomenology of Perception: every perception and the cogito itself stay open to correction; only the world in general is certain."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: truth is disclosure in perception and expression, not practical success."
+  },
+  "K05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He rejects the 'view from nowhere' (high-altitude thinking); truth is reached from within a situation and perspective."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Phenomenology of Perception preface: science is a second-order expression of the lived world it presupposes."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception and Eye and Mind: science builds abstract models; it does not reveal the world more truly than perception."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception: perception reaches the things themselves, perspectivally; he rejects a hidden thing-in-itself."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Phenomenology of Perception: pre-reflective bodily experience grounds and outruns reflective reasoning."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He returns to lived experience against theory, yet treats everyday objectivist assumptions as a prejudice."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Marxist-influenced essays in Sense and Non-Sense and Humanism and Terror on ideology."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Phenomenology treats philosophical problems as real questions about experience; language is a theme, not a dissolvent."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Visible and the Invisible: perceptual faith precedes and underlies all proof and evidence."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Phenomenology of Perception: the subject is its lived body; Cartesian dualism is his chief target."
+  },
+  "M02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Phenomenology of Perception rejects both a substantial ego and the empiricist bundle; the self is embodied and temporal."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception, Freedom chapter: freedom is real but always situated and conditioned."
+  },
+  "M04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Humanism and Terror: people answer for what their acts objectively bring about within history."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Phenomenology of Perception and Eye and Mind: thought is rooted in a living body; he criticises cybernetic models of mind."
+  },
+  "M06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception: objective science presupposes lived experience and so cannot fully account for it."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception rejects both a fixed nature and Sartre's pure choice; we take up a sedimented situation."
+  },
+  "M08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his critique of intellectualism: reason is rooted in bodily and affective life."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception: much of life is anonymous and pre-personal; he reinterprets Freud's unconscious as ambiguous consciousness."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; his account of the habitual body does not settle the question."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Visible and the Invisible: I am of the world's flesh, but never coincide with it."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects the framing: humans have no fixed nature, good or bad."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Phenomenology of Perception and the Sorbonne lectures: we are from the start bound up with others; intersubjectivity is primary."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception: everything in man is both natural and manufactured; he rejects the nature and nurture split."
+  },
+  "H04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Structure of Behavior marks off a human symbolic order; his Nature lectures stress kinship with animals."
+  },
+  "H05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception: we are a network of relations; subjectivity is intersubjectivity from the start."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Phenomenology of Perception: there is no natural man beneath culture to return to."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Phenomenology of Perception: man is a historical idea, not a natural species."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarian left politics."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception: man is a historical idea and not a natural species."
+  },
+  "E01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Humanism and Terror and Sense and Non-Sense: there are no values above history; morality must be made in situations."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Humanism and Terror judges societies by the human relations they create; Signs describes a lateral universal across cultures."
+  },
+  "E03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Humanism and Terror: political action is judged by what it brings about, not by pure intentions; yet outcomes are never calculable."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Humanism and Terror's critique of moral purism."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that morality is lived practice, not a set of principles applied from above."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not develop a theory of the source of morality in these terms."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarian politics; not a theme of his."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of the self as bound up with others."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Humanism and Terror: we never choose between purity and violence, only between kinds of violence."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Humanism and Terror: action is ambiguous and good intentions can produce evil."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on ambiguity, contingency, and the tragic character of historical choice."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred; hedonism is foreign to his account of meaning and coexistence."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in terms of ranking pleasures."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Phenomenology of Perception: desire is part of our bodily openness to the world."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss happiness as the end of life."
+  },
+  "L05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Freedom chapter: there is no inner citadel untouched by one's situation."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing clearly implies an answer."
+  },
+  "L07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception: meaning is not pre-given from above but emerges in our dealings with the world, not from nothing."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in any sustained way."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "In Praise of Philosophy: the philosopher keeps distance yet must stay engaged in the world."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Authenticity is not one of his themes."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception: we are being-in-the-world through and through; detachment from it is impossible."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Phenomenology of Perception closes on Saint-Exupéry: man is a knot of relations, and these alone matter."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Marxist-influenced view of praxis and labour as how humans make meaning."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "P02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Humanism and Terror criticises abstract liberalism; Adventures of the Dialectic moves toward a new liberalism."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A man of the left throughout: Humanism and Terror and Adventures of the Dialectic."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Humanism and Terror's commitment to the proletariat and recognition among all."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his socialist commitments."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Marxist sympathies, but Adventures of the Dialectic doubts that abolishing property ends alienation."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his late support for parliamentary democracy and left politics."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "His notion of institution treats tradition as the ground of new meaning, not as superior wisdom."
+  },
+  "P09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Humanism and Terror conditionally defends revolutionary violence; Adventures of the Dialectic abandons revolution."
+  },
+  "P10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Note on Machiavelli and Humanism and Terror: politics cannot be pure; Machiavelli's realism is a serious humanism."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Humanism and Terror: liberal capitalism conceals exploitation and violence."
+  },
+  "P14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Humanism and Terror accepts class struggle and the master and slave dialectic as facts of history."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a theory of punishment."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Humanism and Terror: liberal societies rest on hidden violence such as colonialism, unemployment, and racism."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Humanism and Terror and Adventures of the Dialectic: progress is possible but never guaranteed; history is contingent."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "History has no guaranteed end; a sense may emerge but contingency is irreducible (Adventures of the Dialectic)."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Eye and Mind opens by warning against a purely operational, technical way of thinking."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Cézanne's Doubt and Eye and Mind: painting discloses our contact with the world that science passes over."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Marxist-influenced view of history as collective and intersubjective."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed directly."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as social policy."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Nature lectures: nature is not a mere object set before us for use."
+  },
+  "S01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "In Praise of Philosophy: the philosopher is engaged yet keeps distance; philosophy is relearning to see."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred; philosophy for him is interrogation and wonder, not a cure."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception, Preface: philosophy is a perpetual beginning; a complete reduction is impossible."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Phenomenology of Perception: a complete reduction is impossible; we cannot step outside our trust in the world."
+  },
+  "S05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Known as the philosopher of ambiguity; his late 'hyperdialectic' refuses a final synthesis."
+  },
+  "S06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Reflection must acknowledge unreflective life, but he does not oppose thinking to living."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "kwasi-wiredu",
+ "profile": {
+  "displayName": "Kwasi Wiredu",
+  "dates": "1931–2022",
+  "blurb": "Many philosophical puzzles come from the languages we inherit, so African thinkers should test imported concepts in their own tongues and keep only what survives. Morality rests on human well-being and sympathy, not on religion, and binds every culture.",
+  "primaryWork": {
+   "title": "Cultural Universals and Particulars: An African Perspective",
+   "note": "Essays on truth, mind, morality and democracy argued from Akan language and thought."
+  },
+  "introBook": {
+   "title": "A Short History of African Philosophy",
+   "author": "Barry Hallen"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Holds that whatever exists is spatial and that the material/spiritual contrast makes no sense in Akan; allows only quasi-physical entities."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Cultural Universals and Particulars: Akan thought is empirical and has no transcendent realm beyond this world."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his empirical pluralism about ordinary objects and persons."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Denies that concepts or abstract objects are entities; to exist, in Akan terms, is to be somewhere."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He reports Akan beliefs about destiny but states no view of his own on purposes in nature."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Mind is not an entity or stuff at all but a capacity of the person."
+  },
+  "R08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Accepts universal causation, as in the Akan maxim that nothing happens without a cause, and defends compatibilism."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the world is law-governed and open to rational, empirical inquiry."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a general thesis."
+  },
+  "R11": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "'Truth as Opinion' rejects the common-sense idea that things are what they are independently of any knower; reality must be tied to cognition."
+  },
+  "G01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Expounds the Akan supreme being sympathetically but writes as a secular humanist; his own belief is doubtful."
+  },
+  "G02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the only intelligible God, as in Akan thought, is part of the world-order, not beyond it."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his empiricism and his criticism of the idea of creation out of nothing."
+  },
+  "G04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophy and an African Culture attacks supernaturalism and belief on authority."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Central thesis: Akan morality, and morality as such, rests on human well-being, not on God."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Analyses Akan ancestor belief as quasi-material survival, but treats it as unproven and rejects disembodied existence."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his empiricism."
+  },
+  "G08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "His essays on evil in Akan thought grant that evil is a real problem for an omnipotent, good God."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he lists supernaturalism among the ills holding societies back, without condemning religion wholesale."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Committed to clarity and argument; knowledge must be communicable."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Describes his outlook and Akan thought as empirical; follows Dewey on inquiry."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Humans share biological capacities for thought and communication, but knowledge is acquired."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Fallibilist: any claim is one point of view open to revision, though he is no sceptic."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Moves from truth as opinion to a Deweyan view of truth as warranted assertibility."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Cultural Universals and Particulars rejects relativism, though truth is always from some point of view."
+  },
+  "K06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Urges a scientific outlook for Africa, with method understood broadly in Dewey's sense."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: strongly pro-science, but he rejects truth as correspondence to a view-independent reality."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Agrees knowing always involves a point of view, but finds the notion of things in themselves empty."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Rejects Senghor's exaltation of emotion; insists on rational inquiry."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: inherited beliefs must be examined critically, though he argues from ordinary speech."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Colonialism imposed foreign conceptual schemes; yet he rejects the Marxist reduction of ideas to ideology."
+  },
+  "K12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Argues that problems such as mind-body and truth-fact are tongue-dependent, arising in English but not in Akan."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy and an African Culture condemns authoritarian belief accepted without reasons."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "His essays on the Akan concept of mind: mind is not a substance of any kind."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Denies an immaterial self but offers no bundle theory; personhood is a matter of degree."
+  },
+  "M03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Compatibilist: freedom is responsiveness to rational persuasion, not an uncaused power to do otherwise."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Explicit compatibilism in his essays on free will, responsibility and Akan destiny."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "M06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism about mind."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Akan personhood is achieved through conduct, though within a given biology and community."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his rationalism; morality requires reflective control of impulse by impartiality."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism and rejection of mystical metaphysics."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: humans have a natural basis of sympathy, but need moral training."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "People are self-interested and sympathetic; morality harmonises one's interests with others'."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The human organism becomes a person only through socialisation, though on a shared biological nature."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Humans are set apart by conceptual communication and morality, within an evolutionary continuity."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Akan communitarianism: a human being is social by nature and a person only through community."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophy and an African Culture condemns anachronism and calls for modernisation."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general claim."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "A common human biological nature underlies cultural universals, though cultures change."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Sympathetic impartiality is a universal principle any human society needs, whatever its customs."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Distinguishes relative custom from universal morality and criticises practices in every culture, his own included."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Humanism: conduct is judged by its bearing on human well-being and the harmony of interests."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: rules are justified by human well-being and so allow exceptions."
+  },
+  "E05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Stresses a principle, sympathetic impartiality, while Akan ethics also prizes character."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Sympathetic impartiality needs both: a natural root in sympathy and the rational demand of impartiality."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Akan ethic of kinship obligations and reciprocity that he endorses."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his humanism, which defines morality by human interests."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: morality serves everyone's interests."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Morality is the adjustment of one's interests to those of others."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Sympathy is the motive of morality, but must be joined to impartiality."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Customs are plural, but morality in the strict sense has one principle."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the good is human well-being broadly understood, not pleasure alone."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: human well-being is the measure of value."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy should serve the practical improvement of society."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his attack on authoritarianism and call for independent thinking, within a communal ethic."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "His outlook is this-worldly throughout."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the weight he gives kinship and mutual aid."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: Akan personhood requires industry and contribution to household and community."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his preference for decentralised, consensual rule."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his communalist sympathies; he criticises Marxism but not the moral aims of socialism."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Akan duties of mutual aid he endorses."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His consensual, non-party democracy gives every group a real share in decisions."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Traditions must be critically sifted: keep what is sound, such as consensus, and drop the anachronistic."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed directly."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Criticises Marxism; consensus politics assumes interests can ultimately be reconciled."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Legitimate decisions need consensus; he defines authoritarianism as overriding a person's will without justification."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim that colonial categories persist unnoticed in language and thought."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Deweyan meliorism."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of Marxist claims about history."
+  },
+  "C03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Philosophy and an African Culture: Africa needs science, technology and modernisation."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: rational education is his remedy for authoritarian and superstitious habits."
+  },
+  "C08": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from his account of Akan stewardship: care for the land is a duty owed to ancestors and descendants, not to nature itself."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy should help guide social reconstruction in Africa."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Dissolves some pseudo-problems, but sees philosophy as constructive inquiry."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Conceptual decolonisation: test inherited concepts, colonial and traditional, by one's own reflection."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Non-contradiction is a universal norm of thought."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Calls for more critical reflection, not less."
+  }
+ }
+}

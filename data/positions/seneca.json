@@ -1,0 +1,598 @@
+{
+ "id": "seneca",
+ "profile": {
+  "displayName": "Seneca",
+  "dates": "c. 4 BCE–65 CE",
+  "blurb": "The universe is governed by a rational, providential order, and virtue is the only true good. Philosophy is daily practice: mastering the passions, using time well, and meeting fortune and death without fear.",
+  "primaryWork": {
+   "title": "Letters to Lucilius (Letters from a Stoic)",
+   "note": "Short, personal letters applying Stoic ideas to everyday worries, time, and death."
+  },
+  "introBook": {
+   "title": "The Greatest Empire: A Life of Seneca",
+   "author": "Emily Wilson"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Letters 106 and 117: orthodox Stoic corporealism; even soul, virtue and god are bodies, though god is the active reason pervading matter."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letters 58 and 65 report Plato's Forms with some sympathy, but his Stoic cosmos is itself divine and fully real."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Letter 58 endorses Heraclitean flux: bodies flow like rivers; Natural Questions describes cosmic cycles. The governing reason stays constant."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letter 95: we are limbs of one great body; the cosmos is one living whole. Individual things are still real, not illusory."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addresses the status of mathematical objects; Letter 88 only asks whether geometry makes us good."
+  },
+  "R06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "On Providence and On Benefits IV: nature is providentially ordered by divine reason for the good of the whole."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letter 65: two principles, cause (reason) and matter, both corporeal. Reason shapes everything but is not opposed to body."
+  },
+  "R08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On Providence and Letter 107: an unbreakable chain of causes; fate leads the willing and drags the unwilling."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letters 41, 66, 92 and Natural Questions: divine reason orders the cosmos and human reason is a portion of it."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Stoic physics: each thing has its own nature and quality; living well means following one's given nature."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Stoic realism: the world does not depend on our perceiving it, though it is never without divine mind."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On Providence, Letter 41, Natural Questions: god is the rational, provident governor of the universe."
+  },
+  "G02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Natural Questions and On Benefits IV: god is the mind of the universe; nature, fate and god are names for one thing."
+  },
+  "G03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Providence and Letter 117: order of the cosmos and universal human consent show the gods exist; standard Stoic arguments."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rationalism: reason is the divine element in us and the only route to truth; no notion of faith above it."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letter 41: no one is good without god. Virtue is perfected reason, itself divine, rather than obedience to commands."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Wavers: Letter 102 and Consolation to Marcia picture the soul surviving; Letters 24 and 54 treat death as possibly simple non-existence."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Letter 108: tried Pythagorean vegetarianism under Sotion but never adopts transmigration; Stoic recurrence is not moral rebirth."
+  },
+  "G08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On Providence is written to refute this: hardships are training sent by a fatherly god and are not real evils."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "His lost On Superstition (quoted by Augustine) attacks popular cult, yet he holds true piety and knowledge of god essential."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his method: truth is reached by reason and can be taught in words, as the Letters assume throughout."
+  },
+  "K01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Letter 120: we get even the notion of the good from observing and comparing things; Stoic empiricism."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Letter 120: nature gives seeds of knowledge, not knowledge itself; virtue has to be learned."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letter 88 ridicules skeptics who deny knowledge; the sage has firm knowledge, though he admits much in physics is uncertain."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Stoic epistemology: truth is how things are; philosophy must be useful, but usefulness does not make a belief true."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Letter 33: truth lies open to everyone and belongs to no school; reason is common to gods and all humans."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Natural Questions values inquiry into nature, but Letter 88 ranks such studies below philosophy, which alone gives wisdom."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Natural Questions VII: patient research over generations will bring hidden things to light; posterity will wonder at our ignorance."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Stoic view: sound impressions grasp things as they are; false opinions distort our valuations, and these can be corrected."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On Anger: passions are untrustworthy and distort judgment; reason alone should decide."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On the Happy Life 1–2 and Letter 7: the crowd's opinion is the worst guide; Stoic truths are paradoxes to ordinary opinion."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he blames false opinion on the crowd and habit, not on power."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Letters 45 and 48 mock verbal puzzles as trivial precisely because the real problems are about how to live."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "On Anger II: do not believe quickly, demand proof, give time; Stoic sage never assents to what is unclear."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters 65 and 102 call the body the soul's burden and prison, yet as a Stoic he holds the soul is itself corporeal."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letter 58: none of us is the same as yesterday. But the rational soul is the real, continuing self."
+  },
+  "M03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Fate fixes all events (On Providence); freedom is the mind's willing assent to what must be, not an open alternative."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Standard Stoic compatibilism: fate works through our own assent, so praise, blame and correction remain apt; assumed throughout On Anger."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought; any score would be a guess."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; the Stoic soul is physical breath, but he says nothing bearing on this question."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Letter 90: nature does not give virtue, becoming good is an art; yet nature fixes what we are, rational animals."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On Anger: reason must rule and passions be removed, not merely moderated."
+  },
+  "M09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Letter 50: we are blind to our own faults and blame circumstances; yet passions are judgments open to self-examination."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addresses memory and personal identity; nothing clearly implies an answer."
+  },
+  "M11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Letters 41 and 92: reason in us is a portion of the divine spirit; a part of god, not identical with it."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letter 94: nature does not incline us to vice and gives seeds of virtue; yet On Anger says we are all wicked."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "On Benefits: benefits are to be given for their own sake; On Anger and On Clemency: humans are born for mutual help."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Seeds of virtue and natural impulses are inborn, though he gives upbringing and bad company great weight in corrupting us."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letters 76 and 124: reason is the distinctive human good, shared with the gods; animals lack it."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Humans are social animals born for mutual aid (On Benefits, Letter 95), yet Letter 9: the sage is self-sufficient."
+  },
+  "H06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letter 90: early humans lived better before luxury and avarice, though innocent through ignorance rather than wise."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "On Clemency and On Anger: most people err and law must restrain them, but mercy corrects better than harshness."
+  },
+  "H08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Consolation to Marcia: women have equal capacity for virtue; elsewhere he treats womanish weakness as natural. Roles left unchallenged."
+  },
+  "H09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Letter 90: in the golden age the wisest naturally ruled. Letter 47: slavery is fortune, not nature."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letter 97 and On Benefits I: vices belong to mankind, not to the times; every age makes the same complaints."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Virtue is the only good by nature, fixed by right reason, whatever the crowd thinks; Letters 66, 71, 76."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "One natural law of reason binds all humans; virtue is the same everywhere (Letter 66)."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Benefits: the worth of an act lies in the intention, not the outcome, which fortune controls."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: On Anger recommends deceiving the angry for their own good; Stoics allowed the sage useful falsehoods."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Virtue as a perfected state of mind is the whole good; Letters 94–95 make precepts subordinate to character and doctrine."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On Clemency II: pity is a weakness of mind; virtue is right reason, and help should be given calmly."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "All humans are kin (Letter 95), but On Benefits grades obligations by relationship and benefits received."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Stoic view: animals lack reason and stand outside justice; he abandoned his youthful vegetarianism (Letter 108)."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: popular values are mistaken, but the remedy is stricter virtue for all, not licence for the exceptional."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letter 48: you must live for another if you wish to live for yourself; On Benefits praises selfless giving."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Clemency II: pity is a vice of small minds; the sage helps from reason and humanity, without sharing the distress."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Anger and On Clemency accept punishment, even execution, as a last remedy; he condemns cruelty and wars of conquest."
+  },
+  "E13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Passions are false judgments (On Anger), but Letters 94–95 stress that knowing is not enough without training and habit."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letters 66 and 71: one good, virtue; all virtues are equal and united, so real goods cannot conflict."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On the Happy Life: virtue, not pleasure, is the good; pleasure is at most a by-product."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Letter 23: true joy is a serious matter, from virtue and understanding; bodily pleasures are trivial. Strictly, no pleasure is a good."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Craving and fear, born of false judgments, make us wretched (Letters 5, 16); the root is opinion rather than desire alone."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On the Happy Life: everyone wants to live happily, but happiness simply is virtue; virtue is not chosen for its sake."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letters 66 and 92, On Providence: the sage is happy on the rack; fortune cannot touch virtue."
+  },
+  "L06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On Tranquillity of Mind and Letter 107: bear willingly what cannot be changed and follow fate."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nature and providence set our end: to live according to reason. Meaning is given, not invented."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Consolations to Marcia and Polybius paint life as full of miseries; yet philosophy shows these are not true evils."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letters 4, 24, 54 and elsewhere: death is either an end or a passage, and neither is to be feared."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Leisure and On the Shortness of Life: only those with time for philosophy truly live; but nature made us for action too."
+  },
+  "L11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On Providence: virtue withers without an adversary; disaster is virtue's opportunity."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Letters 17–18 praise simplicity and practising poverty, but On the Happy Life defends wealth as a preferred indifferent."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On the Happy Life 1: do not follow the herd. Letter 5: be inwardly different but outwardly conform."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Externals are indifferent and must not be clung to, but the highest good is virtue exercised within the world."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Letter 9 and Letter 63: friendship is deeply valued, yet the sage is self-sufficient and virtue alone is the good."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "On Tranquillity and On Leisure: be of use to others; On the Shortness of Life attacks mere busyness."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Clemency I: the ruler is the bond holding the commonwealth together; without him the people would ruin themselves."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to the liberal harm principle; freedom for him is chiefly inner freedom."
+  },
+  "P03": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "On the Happy Life defends honestly gained wealth used well; Letter 90 praises early sharing but does not make equality a demand of justice."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he urges beneficence and clemency but offers no principle of distributive justice."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; On Benefits treats giving as virtue, not taxation or property rights."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letter 90: avarice broke up the original common fellowship; but the root evil is the vice, not the institution."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Clemency and On Benefits II: the best condition of a state is under a just king; the crowd judges badly."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Letter 33: earlier thinkers are guides, not masters; Natural Questions expects later ages to know more."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "On Benefits II judges Brutus wrong to kill Caesar; he counsels endurance or withdrawal rather than revolt."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Clemency: cruelty is never a ruler's part; mercy and good faith secure the state. His own conduct under Nero was murkier."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "On Clemency: the prince is a moral exemplar and physician of his people's character; law aims at correction."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On Leisure: two commonwealths, the greater being the cosmos shared by gods and men; Letter 28: my country is the whole world."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; Letter 90 traces decline to avarice, not to a struggle between classes."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from On Clemency: kingship is natural and justified by the ruler's virtue and care, not by consent."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On Anger I and On Clemency I, citing Plato: the wise punish not because wrong was done but to prevent it."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Letter 47 urges humane treatment of slaves as fellow humans but offers no analysis of structural oppression."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letter 97: vices are constant across ages; Natural Questions VII: knowledge advances while morals do not."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Providence governs all, but the Stoic cosmos runs in cycles ending in flood or fire (Natural Questions III), not toward a historical goal."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Letter 90, against Posidonius: the crafts were invented by cleverness, not wisdom, and mainly serve luxury."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Letter 88: liberal studies and poets do not teach virtue; only philosophy's reasoning reaches the truth that matters."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Uses Cato and Socrates as moral examples, but has no view on what drives history beyond fate."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms; his own remarks concern inner freedom, available in any age."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Philosophy forms character and cures vice, but Letter 88 denies that ordinary schooling makes anyone good."
+  },
+  "C08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Natural Questions: the cosmos is divine and worth contemplating for itself; yet Stoics hold lower things exist for rational beings."
+  },
+  "S01": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Letter 20 says philosophy teaches action, but the change is in oneself; Natural Questions prizes contemplating the universe for its own sake."
+  },
+  "S02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Throughout the Letters and On Anger: philosophy is medicine for the soul and he writes as a fellow patient."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters 33 and 89: Stoic doctrine is a connected whole; yet he himself is unsystematic and borrows freely from Epicurus."
+  },
+  "S04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Letter 33: do not merely repeat authorities, make the truth your own; yet he recommends teachers and models, not wholesale doubt."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the cosmos is rationally coherent and virtue is consistency with oneself; apparent conflicts dissolve under reason."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letters 48, 88, 106 attack over-subtle learning as a distraction; but philosophy itself is the only way to live well."
+  }
+ }
+}

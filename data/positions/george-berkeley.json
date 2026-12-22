@@ -1,0 +1,598 @@
+{
+ "id": "george-berkeley",
+ "profile": {
+  "displayName": "George Berkeley",
+  "dates": "1685–1753",
+  "blurb": "Nothing exists except minds and the ideas they perceive; to be is to be perceived. The orderly world of sense is God speaking directly to us, with no hidden matter behind it.",
+  "primaryWork": {
+   "title": "Three Dialogues between Hylas and Philonous",
+   "note": "A lively conversation that argues matter away, step by step."
+  },
+  "introBook": {
+   "title": "Berkeley: An Introduction",
+   "author": "Jonathan Dancy"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Principles of Human Knowledge: material substance is a contradiction; only spirits and ideas exist."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Three Dialogues: the things we see and touch are the real things themselves, not copies of hidden originals."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Ideas are fleeting, but the spirits that perceive them and God are enduring substances."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Finite spirits are many and distinct from God, though all depend on him."
+  },
+  "R05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Principles: number is entirely a creature of the mind; arithmetic concerns signs, not abstract objects."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principles commends attention to final causes; nature is God's language, arranged for our benefit."
+  },
+  "R07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Principles and Dialogues: reality consists solely of minds and their ideas."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Spirits are free active agents; nature's regularity is God's free choice, not necessity."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Laws of nature are the settled rules by which God produces ideas, learnable by experience."
+  },
+  "R10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: sensible things have no hidden inner essence; their being consists in being perceived by a mind."
+  },
+  "R11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Esse is percipi: unperceived sensible things are a contradiction."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "God is the infinite spirit who causes and sustains all our ideas of sense."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God is a spirit distinct from the ideas that make up nature; he opposed Spinoza and the freethinkers."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Principles and Dialogues: ideas of sense independent of my will demonstrate an infinite mind."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Alciphron's seventh dialogue defends belief in mysteries such as grace and the Trinity."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Passive Obedience: moral rules are laws of God, whose will gives them obligation."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Principles: the soul is simple, uncompounded and so naturally immortal."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Anglican orthodoxy on resurrection and judgment."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Principles: apparent evils look so only from our narrow view of a wisely ordered whole."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Anglican bishop; Alciphron defends Christianity's truth and usefulness against freethinkers."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He prizes plain statement and argument; truth about God and spirits is demonstrable, not ineffable."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ideas come from sense and reflection; yet we have notions of spirits and relations that are not ideas."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Follows Locke in rejecting innate ideas, though late Siris flirts with innate notions."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "His stated aim in the Principles is to refute scepticism; we know sensible things immediately."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Treats force and grace as useful terms without ideas, but offers no pragmatic theory of truth generally."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: truth is fixed by God's order of ideas, the same for all spirits."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Natural science tracks only regular signs; knowledge of spirits, God and duty lies outside it."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "De Motu: mechanics supplies useful mathematical hypotheses, not real causes, which belong to metaphysics."
+  },
+  "K08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Three Dialogues: we perceive real things immediately; the veil between appearance and reality is abolished."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Sensible things are known immediately, but his method throughout is argument."
+  },
+  "K10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dialogues and notebooks: he claims to side with the vulgar against the philosophers."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K12": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Introduction to the Principles: most perplexities come from abuse of words and abstract ideas."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Alciphron and The Analyst defend faith in mysteries; mathematicians too accept what they cannot conceive."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Spirit is an active, simple substance wholly distinct from bodies, which are collections of ideas."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Principles: a spirit is one simple, undivided, active being. Bundle talk appears only in early notebooks."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Alciphron's seventh dialogue defends free agency against the fatalist freethinker."
+  },
+  "M04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Alciphron grounds accountability in the agent's own active power, not in determined acts."
+  },
+  "M05": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred: bodies are passive, inert ideas; only spirits think and will."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: we have no idea of spirit, and natural science deals only with ideas as signs."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Passive Obedience: rules of reason, not passion or tender feeling, must govern conduct."
+  },
+  "M09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: nothing is in the mind unperceived, though the New Theory of Vision admits unnoticed habitual suggestion."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Alciphron attacks Locke's memory criterion; the self is a simple substance."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Finite spirits live and move in God but remain distinct created substances."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Anglican doctrine of sin and his sermons on corruption."
+  },
+  "H02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Passive Obedience: self-love is the most universal principle, deeply engraved in our hearts."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from rejection of innate ideas; he does not develop an environmental theory of character."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Humans are rational, immortal spirits made for eternal happiness."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His essay on moral attraction says a natural pull toward society binds people like gravity."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Querist and Alciphron praise industry, arts and learning; he sought to civilise, not simplify."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Passive Obedience: without fixed laws and civil authority, anarchy and misery follow."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Passive Obedience: subordination to rulers is a natural moral requirement."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Passive Obedience: moral rules are eternal rules of reason, as fixed as propositions of geometry."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Moral laws are God's universal laws of nature."
+  },
+  "E03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The general good is the standard, but we must follow fixed rules, never judge each act by results."
+  },
+  "E04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Passive Obedience: negative moral precepts bind without exception."
+  },
+  "E05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His ethics is one of exceptionless divine rules."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Passive Obedience: tenderness and benevolence mislead unless ruled by reason. Alciphron attacks Shaftesbury's moral sense."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "God wills the good of all mankind, but he does not compare these duties."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: only humans are rational spirits meant for eternal happiness."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Alciphron attacks freethinkers who cast off common morality as prejudice."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Self-love moves us, but duty is obedience to God for the general good; public spirit is a virtue."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Passive Obedience warns that compassion is no rule; charity must follow God's laws."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Forbids resisting the sovereign, not the state's use of force."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: accepts sinful will and passion as sources of wrongdoing."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: one end, the general well-being willed by God, orders all rules."
+  },
+  "L01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Alciphron 2 argues against sensual hedonism; the good lies in rational and eternal happiness."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Alciphron II: pleasures of reason and imagination outrank those of sense."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Passive Obedience: eternal happiness is each person's proper end, reached through obeying God."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Christian resignation to providence."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God orders the world and our lives toward eternal happiness."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles: pain's mixture is necessary to our well-being in a good overall order."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the soul is immortal and the faithful hope for eternal happiness."
+  },
+  "L10": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Alciphron and the Principles: speculation is for practice, and study should serve God and duty."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Querist and Ruin of Great Britain praise frugality and condemn luxury, while urging industry."
+  },
+  "L13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his attacks on freethinkers and defence of established religion."
+  },
+  "L14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: Christian hope looks beyond this world, but he urges active industry and improvement."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Querist: industry is the source of wealth and well-being; idleness is ruinous."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Passive Obedience: civil government is necessary to prevent anarchy."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Discourse Addressed to Magistrates urges the state to uphold religion and suppress blasphemy."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Querist measures a nation by whether its common people are fed, clothed and housed."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Querist measures national wealth by whether the common people are fed, clothed and housed."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Querist's support for public measures and duty to sovereign authority."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: takes property for granted as part of the moral law."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Passive Obedience demands submission to supreme power, not popular rule."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Defender of established church and order, yet a philosophical radical."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Passive Obedience: resisting the supreme power is always forbidden."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Passive Obedience: negative moral laws admit no exceptions for public advantage."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourse Addressed to Magistrates and the Querist: rulers should foster religion, virtue and industry."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Querist urges a national bank and public direction of trade, consumption and industry."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P15": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Passive Obedience: loyalty is a law of nature, not founded on contract or consent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; he accepted existing hierarchies."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Saw his own age as sinking into irreligion and corruption."
+  },
+  "C02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "His verses on America picture empire and learning moving west toward a final act."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Bermuda college project, gifts to Yale and the Querist's queries on schooling."
+  },
+  "C08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: nature exists as ideas given by God for the instruction and benefit of spirits."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Principles and Querist: speculation should serve piety, virtue and public good."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Presents immaterialism as curing self-made scepticism: we raise a dust and then complain we cannot see."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: draws vision, science, mathematics and religion from a few principles."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Tests received philosophical opinion sharply, but defends common sense and faith against sceptics."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Contradictions in matter and infinitesimals are signs of error to be removed."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Notes that plain people live untroubled, but the cure for bad speculation is better philosophy."
+  }
+ }
+}

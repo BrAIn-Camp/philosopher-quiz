@@ -1,0 +1,598 @@
+{
+ "id": "emmanuel-levinas",
+ "profile": {
+  "displayName": "Emmanuel Levinas",
+  "dates": "1906–1995",
+  "blurb": "Before knowledge, freedom or self-interest comes the face of another person, which makes a demand on me that I never chose and cannot discharge. Ethics, not the study of being, is where philosophy begins.",
+  "primaryWork": {
+   "title": "Ethics and Infinity",
+   "note": "Short conversations in which he explains his main ideas in plain terms."
+  },
+  "introBook": {
+   "title": "Levinas: An Introduction",
+   "author": "Colin Davis"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Totality and Infinity and Otherwise than Being: the ethical relation points beyond being altogether, to the Infinite."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he keeps Plato's Good beyond being, but the face and sensible life are not copies of a hidden world."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a theme of his; his account of time concerns the other person, not flux."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Totality and Infinity: against totality and Parmenidean unity; separation between self and other is irreducible."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about nature."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Totality and Infinity: idealism's constituting consciousness reduces the other to the same."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: freedom is real though secondary, and time brings the genuinely new through the other."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Totality and Infinity: comprehension totalises; the Infinite overflows any idea we have of it."
+  },
+  "R10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Totality and Infinity: the Other is absolutely other and 'absolves' himself from every relation; the self is separate."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His 'there is' of anonymous being does not settle this question."
+  },
+  "G01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Of God Who Comes to Mind: God signifies through the ethical relation, though 'beyond being' rather than a supreme being."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Difficult Freedom, including 'Heidegger, Gagarin and Us': Judaism breaks with the sacred of nature and place."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Of God Who Comes to Mind: God is not reached by ontological proof; Descartes' idea of infinity is used ethically."
+  },
+  "G04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: the Infinite exceeds knowledge, but access is ethical responsibility, not belief; Difficult Freedom wants 'a religion for adults'."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "'Loving the Torah More than God': ethics holds even when God is absent; God gains meaning through ethics."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "God, Death, and Time treats death as an open question; he affirms no survival doctrine."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'Useless Suffering': after Auschwitz theodicy is finished and justifying the neighbour's pain is immoral; he keeps a non-rewarding God."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Difficult Freedom and the Talmudic readings present Judaism as an ethical discipline."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Totality and Infinity: the relation with the Other is discourse; Difficult Freedom distrusts mystical ecstasy and the numinous."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the face is not an object of observation, and ethics precedes knowledge."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The idea of infinity is put in us, but this is not innate knowledge; unclear."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He is not concerned with the theory of knowledge in these terms."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: meaning comes from the Other, before use or success."
+  },
+  "K05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "'Meaning and Sense': the face signifies before and beyond every culture; against cultural relativism."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ethics as first philosophy: the primary meaning is ethical, prior to all knowledge."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He neither denies nor affirms scientific realism."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: knowledge assimilates objects, but in the face the Other presents himself as he is."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Otherwise than Being: ethical meaning reaches us through sensibility and vulnerability before reflection; he distrusts enthusiasm."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He calls ontology a philosophy of power, but in a different sense from social power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the Saying exceeds the Said, but philosophical problems are not linguistic muddles."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; ethical obligation is not a matter of evidence for him."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Totality and Infinity and Otherwise than Being: the subject is flesh, hunger, vulnerability; only an embodied being can give."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Otherwise than Being: the self is unique and irreplaceable, singled out by responsibility; no mere bundle."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Totality and Infinity: freedom is real but 'invested' and called into question; responsibility comes first."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Otherwise than Being: responsibility precedes choice and extends beyond what I freely did."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work clearly implies an answer."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: subjectivity is ethical sensibility and cannot be made an object."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Otherwise than Being: I am elected to responsibility before any choice, 'a passivity more passive than all passivity'; against Sartre."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He questions autonomy through the Other, not through a reason-versus-passion model."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He speaks of an immemorial past but is no theorist of the unconscious."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Totality and Infinity: separation is essential; he rejects fusion, participation and mystical union."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: as beings we persist in our own being, yet goodness has claimed us before we choose."
+  },
+  "H02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Otherwise than Being: the human is the break with self-interest, 'dis-inter-estedness'."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'The Name of a Dog' and the interview 'The Paradox of Morality': the human face is the model of the ethical."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Otherwise than Being: the subject is 'for-the-other' from the start; yet Totality and Infinity insists on separation, not fusion."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Difficult Freedom: against pagan rootedness in nature; civilisation and technology serve human needs."
+  },
+  "H07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Ethics and Infinity: society may arise from limiting responsibility for the other, not from limiting man as wolf."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Time and the Other and Totality and Infinity, which treat the feminine as a distinct mode of otherness."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The 'height' of the Other is ethical and applies to everyone."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Ethics as first philosophy: the face commands before any belief, culture or choice."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Meaning and Sense': ethics gives an orientation that judges cultures and history."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Responsibility to each unique other cannot be calculated; only justice for the third party introduces comparison."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No rule-based ethics of this kind in his work."
+  },
+  "E05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: he rejects rules and calculation as the core, but also self-cultivation; ethics is response to the other, 'holiness'."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Otherwise than Being roots ethics in sensibility before reason, yet not in sympathy; Totality and Infinity makes the face reason's source."
+  },
+  "E07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Totality and Infinity: the Other is the stranger, widow and orphan; the third party makes all others my concern."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Interview 'The Paradox of Morality': concern for animals derives from the human case; the human face comes first."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The whole work opposes Nietzschean self-assertion: the other has priority over the self."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Otherwise than Being: substitution, being hostage for the other; the self's persistence in being is what ethics interrupts."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'Useless Suffering': suffering for the other's suffering is the one meaningful suffering; responsibility, though, is more than feeling."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The face says 'you shall not kill', yet he holds that defending the third party can require force."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ethics is not knowledge; Totality and Infinity opposes the Socratic priority of knowing."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: ethics has one orientation, toward the other, though duties to many others conflict and need justice."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Totality and Infinity: enjoyment is the life of the separate self, good but interrupted by the Other's claim."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Totality and Infinity: need is happily satisfied in enjoyment, and metaphysical Desire for the Other is positive."
+  },
+  "L04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Totality and Infinity: happiness is the self's egoism; responsibility for the other outranks it."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Otherwise than Being: ethics is restlessness and insomnia, not tranquillity."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "'Meaning and Sense': meaning comes from the Other before any sense I bestow."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Totality and Infinity: life is first of all enjoyment and love of life."
+  },
+  "L09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Time and the Other and Totality and Infinity: death is menace and mystery; one fears still more for the other's death."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics precedes theory and contemplation, though he valued Talmud study."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Against Heidegger's authenticity: the self is put in question by the Other, not faithful to itself."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Difficult Freedom: Judaism is this-worldly; the other's hunger is my spiritual concern."
+  },
+  "L15": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Totality and Infinity gives eros and family a real place, but faults the closed couple that forgets the third party."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He analyses labour and 'work' for the other, but states no view on work in a good life."
+  },
+  "P01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Ethics and Infinity: a state is needed for justice, but it limits responsibility rather than Hobbes's war of all."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Totality and Infinity: freedom is arbitrary until justified before the Other; not the supreme value."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his constant concern for the poor and hungry."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: justice starts from the destitute, 'the stranger, the widow, the orphan'."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Otherwise than Being's Pascal epigraph: my 'place in the sun' is already usurpation; ethics is giving one's own bread."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No doctrine; possession is needed for giving."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Talmudic readings treat tradition as living wisdom that demands constant reinterpretation."
+  },
+  "P09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Talmudic reading 'Judaism and Revolution': sympathy for revolt against injustice, wariness of where revolutionary violence leads."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Totality and Infinity: politics left to itself is tyranny; it must answer to ethics."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the face comes before nation and soil, though he held a particular loyalty to Judaism and Israel."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Totality and Infinity: history is told by survivors and being shows itself as war; but this is not class analysis."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the Other's command binds before any consent, though politically he favoured the liberal state."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His Talmudic readings on justice and forgiveness do not settle this."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Useless Suffering' surveys the twentieth century's horrors as the end of consoling narratives."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Totality and Infinity: against Hegel's history as final judge; the ethical breaks with history rather than completing it."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Heidegger, Gagarin and Us': technology frees us from the superstition of place."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Reality and Its Shadow': art is a shadow of reality and an evasion of responsibility; later essays soften this."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He prizes teaching, but makes no such social claim."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Difficult Freedom: against sacralising nature; ethical significance begins with the human face."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy is 'the wisdom of love in the service of love'; thought answers to justice, not Marxist praxis."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Philosophy should awaken and trouble good conscience, not soothe it."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Totality and Infinity: the critique of totality, following Rosenzweig."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Totality and Infinity: truth is taught by the Other from a height, not drawn from oneself."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Otherwise than Being: the Said must be endlessly unsaid; ethics and justice stay in tension."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: ethics comes before thought, but he never disparages thinking."
+  }
+ }
+}

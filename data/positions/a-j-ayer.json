@@ -1,0 +1,598 @@
+{
+ "id": "a-j-ayer",
+ "profile": {
+  "displayName": "A.J. Ayer",
+  "dates": "1910–1989",
+  "blurb": "A claim about the world means something only if experience could count for or against it. Religion and metaphysics fail that test, moral judgements express attitudes, and we must choose for ourselves what to live for.",
+  "primaryWork": {
+   "title": "Language, Truth and Logic",
+   "note": "Short, brash and readable; the classic English statement of logical positivism."
+  },
+  "introBook": {
+   "title": "A.J. Ayer: A Life",
+   "author": "Ben Rogers"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Central Questions of Philosophy resists strict mind-brain identity and builds the physical world from neutral sense-qualia."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Language, Truth and Logic opens by dismissing claims of a reality transcending the world of experience as nonsense."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offers no thesis on change as fundamental."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Language, Truth and Logic criticises monism as a metaphysical error resting on logical confusion about relations."
+  },
+  "R05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Language, Truth and Logic: mathematical truths are analytic, recording how we use symbols, and describe no realm."
+  },
+  "R06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his rejection of the design argument and cosmic purpose in Central Questions."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Language, Truth and Logic rejects both idealism and materialism as metaphysical theses about ultimate substance."
+  },
+  "R08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Freedom and Necessity: determinism is an unproven assumption, not something we must accept."
+  },
+  "R09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Language, Truth and Logic: no a priori knowledge of reality; necessity belongs to language, not the world."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He attacks internal relations but offers no general thesis on whether things have intrinsic natures."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Central Questions defends a sophisticated realism; earlier phenomenalism still allowed unperceived objects."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Language, Truth and Logic calls God-talk meaningless; later works and his humanism are plainly atheist."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Language, Truth and Logic: equating God with nature adds nothing but a misleading name."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Language, Truth and Logic: no demonstration of a transcendent God is possible."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Language, Truth and Logic: mystical or religious intuition yields no genuine propositions or knowledge."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Language, Truth and Logic: ethical statements express attitudes and need no theological backing."
+  },
+  "G06": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Language, Truth and Logic; after his 1988 near-death experience he still expected death to be the end."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his view that death ends us; he treated reincarnation as conceivable at most, not as fact."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Central Questions: the world's evil counts strongly against a benevolent, omnipotent creator."
+  },
+  "G09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "President of the British Humanist Association; essays treat religion as superstition with a poor moral record."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Language, Truth and Logic: a mystic who cannot state his truth shows he has none to state."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Language, Truth and Logic: all factual knowledge rests on experience; the rest is tautology."
+  },
+  "K02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Language, Truth and Logic rejects rationalism and any a priori knowledge of fact."
+  },
+  "K03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Empirical statements are only probable, yet The Problem of Knowledge allows real knowledge and logical truths are certain."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Truth is redundant, not utility; still, in Language, Truth and Logic theories are judged by predictive success."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from his verificationism and redundancy view: factual truth does not vary with culture."
+  },
+  "K06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Language, Truth and Logic: no field of experience lies beyond science, which continues ordinary observation."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Science improves prediction; Central Questions leans towards realism about theory, with reservations."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Language, Truth and Logic chapter 1: Kant's unknowable things-in-themselves are a metaphysical confusion."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Language, Truth and Logic: intuition is no authority unless its claims can be tested."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Central Questions defends the common-sense world of physical objects while allowing philosophical and scientific revision."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Language, Truth and Logic traces metaphysics to linguistic confusion; later works soften but keep the analytic approach."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Problem of Knowledge requires the right to be sure; his humanism demands belief proportioned to evidence."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Language, Truth and Logic dissolves the mind-body gulf: minds are no separate substances."
+  },
+  "M02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Language, Truth and Logic: the self is constructed from sense-experiences, not a substance; later adds bodily continuity."
+  },
+  "M03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Freedom and Necessity: could have done otherwise means unconstrained, not uncaused; he distrusts deeper free will."
+  },
+  "M04": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Freedom and Necessity: freedom contrasts with constraint, not causation, so responsibility survives determinism."
+  },
+  "M05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Language, Truth and Logic: whether something is conscious or a mere machine is settled by behavioural tests."
+  },
+  "M06": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Language, Truth and Logic, which sets no field of experience beyond science in principle, though he later doubted that experiences are brain states."
+  },
+  "M07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from essays: we choose our values, but character has ordinary natural and social causes."
+  },
+  "M08": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from his emotivism and sympathy with Hume: reason informs us about facts and means, but our basic ends rest on attitudes."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in his philosophy."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Problem of Knowledge: bodily continuity can fix identity where memory is lacking."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Language, Truth and Logic dismisses both the metaphysical self and ultimate reality as nonsense."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view; he would treat it as an expression of attitude."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Principle of Utility: that all action is selfish is either false or an empty tautology."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offers no view on nature against nurture beyond denying innate knowledge."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalistic, Darwinian humanism, which gives humans no special metaphysical rank."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not address communal theories of personhood."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Enlightenment humanism and confidence in science."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gives no view on the constancy of human nature."
+  },
+  "E01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Language, Truth and Logic: moral judgements state no facts and so are neither true nor false."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "On the Analysis of Moral Judgments: emotivism does not make all moralities equal, which would itself be a moral claim."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Principle of Utility recommends a modified utilitarianism as policy, not as moral truth."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his broadly utilitarian and tolerant practical ethics."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Language, Truth and Logic: ethical words express and arouse feeling; no reasoning proves ultimate values."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offers no developed view on partiality to family."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not treat the comparative moral weight of animals in his main works."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Served as an officer in the Second World War and supported the war against Hitler."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from emotivism: full factual agreement can leave moral attitudes opposed."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Language, Truth and Logic: where basic values differ, argument ends; no fact ranks them."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Principle of Utility treats pleasure as whatever people want, so hedonism is empty or false."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He enjoyed high culture but gives no theory of superior pleasures."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Claims of Philosophy: there is no single point of life, though satisfying people's aims matters."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Claims of Philosophy and The Meaning of Life: no purpose is given; each of us chooses values."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "What I Saw When I Was Dead and other essays: death is extinction, to be met without fear."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Claims of Philosophy: each person must take responsibility for choosing how to live."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his secular humanism, which finds all value within this life."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Supported Mill's position publicly, campaigning for homosexual law reform and against censorship."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Long-standing Labour supporter who favoured greater social equality, later a Social Democrat."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his support for Labour and the welfare state and rejection of natural rights."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Philosophy and Politics, which defends democracy with liberal safeguards as the least bad system."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his iconoclasm towards inherited religion, metaphysics and sexual morality."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss political deception or cruelty by rulers in any developed way."
+  },
+  "P11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Millian liberalism and denial that the state has moral truths to teach."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Labour and later Social Democratic politics."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Freedom and Necessity and his utilitarian outlook: punishment is justified by its effect on conduct."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He opposed racial discrimination but gives no view on hidden structural oppression."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Enlightenment humanism, tempered by twentieth-century barbarity."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from The Claims of Philosophy: the world has no overall end or purpose."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his strong confidence in science and modern life."
+  },
+  "C04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Language, Truth and Logic: aesthetic judgments express feeling; art conveys no special knowledge."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offers no theory of historical agency."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from humanist campaigning for secular and rational education."
+  },
+  "C08": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from his emotivism: value judgements express attitudes, so nothing in nature has value in itself; people may still value it for its own sake."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Language, Truth and Logic: philosophy's task is analysis and clarification, not changing the world."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Philosophy clears up confusion logically; he was unsympathetic to the Wittgensteinian therapy model."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Language, Truth and Logic denies that philosophy constructs a deductive or speculative system of reality."
+  },
+  "S04": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Problem of Knowledge takes scepticism seriously but holds that its demand for proof is too strict; well-supported beliefs can count as knowledge."
+  },
+  "S05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Language, Truth and Logic ends by claiming philosophical disputes can be definitively settled by analysis."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his devotion to rational argument and a humanist examined life."
+  }
+ }
+}

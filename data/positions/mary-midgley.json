@@ -1,0 +1,598 @@
+{
+ "id": "mary-midgley",
+ "profile": {
+  "displayName": "Mary Midgley",
+  "dates": "1919–2018",
+  "blurb": "Midgley holds that humans are animals through and through, with a given nature that is social, emotional and rational at once. She distrusts any single master theory, scientific or otherwise, and treats philosophy as plumbing: necessary repair work on the ideas we live by.",
+  "primaryWork": {
+   "title": "Beast and Man",
+   "note": "Her first and fullest statement of what human nature is."
+  },
+  "introBook": {
+   "title": "Mary Midgley: An Introduction",
+   "author": "Gregory S. McElwain"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Are You an Illusion? and The Myths We Live By reject nothing-but reductive materialism, though she posits no separate spirit."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "On Being Terrestrial and Beast and Man insist this earthly world is our real home."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a metaphysical thesis; nothing clearly implies an answer."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she stresses wholeness and interdependence, as in her Gaia writings, but treats individual organisms as real."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Beast and Man defends talk of function and purpose within organisms but denies any overall cosmic purpose."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects idealism as firmly as materialism; mind and body are aspects of whole living creatures."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Ethical Primate: determinism is a working assumption of regularity, not fatalism, and leaves real choice."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that our evolved faculties fit us to understand the world, partially and through many maps."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she defends real species natures, human nature included, while stressing that creatures exist only within wholes."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her realism, though she insists minds are part of the world and not an optional extra."
+  },
+  "G01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "A clergyman's daughter who said she could not make belief work, yet stayed respectful and agnostic in tone."
+  },
+  "G02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her defence of Gaia and of reverence and wonder toward nature in Evolution as a Religion."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her agnosticism and her rejection of single knock-down rational systems."
+  },
+  "G04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Evolution as a Religion treats faith as a trusting world-picture that everyone has, not a rival source of facts."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Beast and Man and The Ethical Primate ground morality in our nature as social animals."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her view of persons as whole mortal animals and her criticism of immortality fantasies."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her view of persons as whole mortal animals."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Wickedness opens with the problem of evil and turns from blaming God to understanding human motives."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Evolution as a Religion and later books repeatedly attack the claim that religion is simply harmful."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her commitment to articulating and repairing concepts in plain words, despite respect for wonder."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Science and Poetry and Wisdom, Information and Wonder defend many ways of knowing beyond observation."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Beast and Man: we are born with innate tendencies and open instincts, not blank paper."
+  },
+  "K03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "She criticises both the Cartesian demand for certainty and wholesale scepticism."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: world-pictures are judged partly by how they serve life, but she does not define truth as usefulness."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Rejects relativism while holding that many partial maps are needed to describe one world."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Science as Salvation, Evolution as a Religion and The Myths We Live By are sustained attacks on scientism."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Respects science as real knowledge, but as one map among several and always shaped by guiding myths."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: we think through imaginative pictures, but these are views of the real world, which we do know."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Heart and Mind: feeling and reason are not rivals but aspects of one process."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Are You an Illusion? defends ordinary experience of self and agency against theories that deny it."
+  },
+  "K11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: she traces thought to myths and visions, sometimes to bias, but not chiefly to power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "She rejected Oxford linguistic philosophy; Philosophical Plumbing treats the problems as real faults in our concepts."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her account of faith as background trust that no one, scientists included, can do without."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Beast and Man and Are You an Illusion? reject Cartesian dualism: we are whole organisms."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Are You an Illusion? is written against the claim that the self is illusory or a mere bundle."
+  },
+  "M03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Ethical Primate argues freedom is real, understood as acting as a whole person, not as uncaused choice."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Ethical Primate and Wickedness: causal explanation of conduct does not remove responsibility."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Science as Salvation and Utopias, Dolphins and Computers criticise machine-mind fantasies; consciousness belongs to living bodies."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Are You an Illusion?: physical science by its methods leaves out the subjective point of view."
+  },
+  "M07": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Beast and Man argues at length against the existentialist denial of human nature."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Beast and Man and Heart and Mind reject reason as a ruler set over feeling; reason orders priorities among natural motives."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Wickedness draws on the idea of the shadow and self-deception: much motivation is disowned or unseen."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work clearly implies an answer."
+  },
+  "M11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her naturalism about persons as particular animals."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Beast and Man and Wickedness: natural motives are mixed, with real capacities for affection and destructiveness."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Beast and Man, The Solitary Self and her attack on selfish-gene talk reject psychological egoism."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Beast and Man is directed against blank-slate views of human beings."
+  },
+  "H04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Beast and Man: we are not just rather like animals; we are animals."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Solitary Self and Beast and Man: humans are social animals, and the isolated individual is a myth."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Beast and Man: culture is natural to humans; she rejects the noble savage."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her account of natural sociability, against Hobbes."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Women's Choices, written with Judith Hughes, criticises denial of natural sex differences while opposing their use to justify injustice."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She notes dominance patterns in social animals but draws no clear conclusion for humans."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Beast and Man: a stable human nature underlies cultural variety, though it is expressed differently."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Trying Out One's New Sword and Heart and Mind defend moral judgment as answerable to facts about human life."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Trying Out One's New Sword attacks moral isolationism directly."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "She treats utilitarianism as one partial insight, not the whole of morality."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her pluralism about moral considerations and rejection of single absolute principles."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Shares with Foot and Murdoch a focus on motives and the whole person rather than formulae."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 3,
+   "basis": "Heart and Mind: morality needs both; the split between feeling and reason is a mistake."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Animals and Why They Matter defends the real, though not absolute, claims of nearness and kinship."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Animals and Why They Matter: animals matter seriously, but a preference for our own species is not mere prejudice."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Her criticisms of Nietzsche and of egoist individualism reject this picture."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Solitary Self and Evolution as a Religion attack egoism as a distortion of our social nature."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her use of Darwin on the social instincts: natural affection is central, among other elements."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she campaigned against nuclear weapons but was not an absolute pacifist."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Wickedness: evil involves self-deception and failure to think, but also real negative motives."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Beast and Man and The Ethical Primate: our motives and values really conflict, and morality arises from that conflict."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Beast and Man describes many distinct natural needs and goods, not one."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clearly implies an answer."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that our natural desires and feelings are the material of a good life."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her pluralism about human needs and goods."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from On Being Terrestrial and Science as Salvation: accept our mortal, earthly condition."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Beast and Man: what matters to us is set by our nature, not invented by free choice."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her criticism of technological immortality fantasies; death is part of animal life."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Beast and Man criticises the tradition of treating intellect as what alone makes us human and valuable."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her environmental writing and criticism of consumerism."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; she criticised individualism yet valued independent thinking."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Being Terrestrial and Science as Salvation: we belong to the earth, and escape fantasies are harmful."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Beast and Man treats bonds of affection with kin and friends as central to human life."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clearly implies an answer."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Solitary Self rejects Hobbes's picture of naturally warring egoists."
+  },
+  "P02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: she valued liberty but criticised the atomistic individualism behind such formulas."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her attacks on Social Darwinism and competitive individualism."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clearly implies an answer."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Solitary Self and The Myths We Live By reject the atomistic individualism behind such claims."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Wisdom, Information and Wonder and her distrust of specialist authority over common concerns."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Philosophical Plumbing: inherited conceptual schemes are indispensable but regularly need repair."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clearly implies an answer."
+  },
+  "P12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: she widens concern to the whole planet, yet defends the claims of nearness in Animals and Why They Matter."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Evolution as a Religion and The Solitary Self attack Social Darwinist and market-individualist thinking."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her criticism of pictures that reduce life to competition and conflict."
+  },
+  "P15": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Duties Concerning Islands and The Myths We Live By criticise the social contract as the sole source of obligation."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clearly implies an answer."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Women's Choices and her essays on unnoticed bias in a philosophy written by solitary men."
+  },
+  "C01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Evolution as a Religion rejects the escalator myth of progress, though she grants that moral concern has widened."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Evolution as a Religion attacks the escalator fallacy of evolution and history climbing toward a goal."
+  },
+  "C03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Science as Salvation criticises faith in technological salvation without rejecting technology itself."
+  },
+  "C04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Science and Poetry argues that poetry and imagination are needed to understand the world."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clearly implies an answer."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general claim; nothing clearly implies an answer."
+  },
+  "C08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Duties Concerning Islands and her Gaia writings argue for direct duties to the natural world."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Philosophical Plumbing and What Is Philosophy For?: philosophy is practical repair work, grounded in understanding."
+  },
+  "S02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Her plumbing image treats philosophy as fixing faulty shared concepts, a public task more than private healing."
+  },
+  "S03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "The Myths We Live By: we need many maps; no single system can describe the world."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "She rejects the Cartesian project of solitary doubt; thinking starts from within shared life."
+  },
+  "S05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from her view that conflicts within our nature are permanent and must be managed, not abolished."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is Philosophy For? argues that thinking things through is a necessity of life."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "mahavira",
+ "profile": {
+  "displayName": "Mahavira",
+  "dates": "traditionally 599–527 BCE; probably 5th century BCE",
+  "blurb": "Every living thing, down to the smallest, has an eternal soul weighed down by the residue of its own harmful acts. Strict non-violence, truthfulness, and self-denial burn that residue away and free the soul for good.",
+  "primaryWork": {
+   "title": "Acaranga Sutra",
+   "note": "The oldest Jain scripture, giving his rule of non-violence and the story of his austerities."
+  },
+  "introBook": {
+   "title": "The Jains",
+   "author": "Paul Dundas"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Jain canon: reality comprises souls (jiva) and non-soul (ajiva); soul is conscious and immaterial."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Jain realism: the world of souls and matter is fully real, uncreated, and eternal."
+  },
+  "R03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Bhagavati Sutra: things are permanent as substance and changing in their modes; a deliberate middle between flux and permanence."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "There are infinitely many distinct souls, each individually bound and individually liberated."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; Jain cosmology is numerical but takes no position on the status of numbers."
+  },
+  "R06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: no creator or design; yet each soul's nature tends upward toward liberation."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Matter (pudgala) is as real as soul; karma itself is a fine material substance."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Canonical accounts have him oppose Gosala's fatalism and affirm that human exertion and action are effective."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The cosmos is uncreated and governed by regular karmic law, wholly knowable through omniscience (kevala-jnana)."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Substances have their own essential natures, though each is many-sided and bears countless relations."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from Jain realism: matter, space, and time exist independently of any knower."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sutrakritanga rejects creation by a god; liberated souls are perfect, but none creates or rules the world."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: the only thing worthy of reverence is the perfected soul, not nature as a whole."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from the Jain denial of a creator: no such being exists, so no proof could succeed."
+  },
+  "G04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Right faith in the Jina's teaching is required, because full truth is seen only by omniscience beyond ordinary reasoning."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The law of non-violence and karma is eternal and operates without any god."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Acaranga Sutra: the soul is eternal and passes from birth to birth."
+  },
+  "G07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Acaranga and Uttaradhyayana Sutras: rebirth is governed by karma gathered through one's own acts."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Jain rejection of a creator; later Jain texts use suffering as an argument against one."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: condemned Vedic animal sacrifice, but taught a religious path as the only way to liberation."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Acaranga Sutra: words turn back from describing the liberated soul; yet Mahavira taught the truth in sermons."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Jain epistemology: sense knowledge is indirect; the highest knowledge is the soul's own direct, non-sensory cognition."
+  },
+  "K02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The soul by nature possesses infinite knowledge, which karma obscures; knowing is uncovering."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Omniscience is attainable, and he is held to have attained it; partial views are true as far as they go."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Jain realism: knowledge is of things as they are."
+  },
+  "K05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Anekantavada: reality is objective and one for the omniscient, yet ordinary true claims hold only from a standpoint."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Jain epistemology: omniscience, scripture and ascetic insight outrank ordinary observation."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart in his thought."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Karma obscures the soul and ordinary views are partial, but the omniscient know things exactly as they are."
+  },
+  "K09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: passions and feelings obstruct knowledge; direct insight comes from purification, not from feeling."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: the realist picture agrees with common sense, but teachings such as souls in water and fire go far beyond it."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Jain teaching: error comes from karma, passion and one-sided viewpoints. Careful, qualified speech helps, but the questions about soul and bondage are real."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Requires right faith alongside knowledge; the question of an ethics of belief is not addressed."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The soul, whose essence is consciousness, is wholly distinct from the body (statement read as about the soul)."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Acaranga opens by affirming a soul that persists through births; Jains reject the Buddhist no-self teaching."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Classed among those who affirm action and exertion (kiriyavada) against the fatalist Gosala."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Past karma conditions each soul's situation, yet each soul alone bears the fruit of its acts."
+  },
+  "M05": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred: consciousness belongs only to souls and can never arise from arrangements of matter."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from consciousness being the defining attribute of an immaterial soul."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Uttaradhyayana Sutra: one's own deeds make one's condition, birth and rank; yet the soul's pure nature is given."
+  },
+  "M08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Jina is the 'conqueror' of passions; anger, pride, deceit, and greed must be subdued through knowledge and restraint."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from karmic matter shaping birth, character, and impulses without one's awareness."
+  },
+  "M10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Acaranga's opening: beings do not remember former births, yet the same soul wandered through them."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Each soul is a separate reality; liberation perfects the individual soul and does not merge it into a cosmic One."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Every soul is by nature pure, knowing and blissful, but beginningless karma leaves it full of passion."
+  },
+  "H02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: passions rule the unrestrained, but selfless restraint and compassion are possible."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Each being is born with karma accumulated over countless former lives."
+  },
+  "H04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "All souls are alike in nature and all cling to life; human birth is privileged only as the gateway to liberation."
+  },
+  "H05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Acaranga: 'you are your own friend'; the soul is born, suffers, and is freed alone."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Jain cosmic history places us in a declining age; earlier people lived simply and well."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about most people."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His own view is unrecoverable; the later sects disagree about women and liberation."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; Jain texts deny status by birth but revere born ford-makers."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the soul's nature is unchanging, though conduct and capacity vary across the cosmic cycle."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Acaranga: that no living being should be harmed is 'the pure, unchangeable, eternal law'."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Non-violence binds everywhere; many-sidedness concerns descriptions of reality, not the worth of moral codes."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Harm to living beings is what counts, but carelessness, intention and vows matter; good ends never excuse violence."
+  },
+  "E04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Truthfulness is a great vow, yet Acaranga forbids speech that harms, e.g. revealing animals' whereabouts to hunters."
+  },
+  "E05": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Early Jain texts make strict vows and detailed rules of conduct central, above all non-injury, though freedom from passion and carelessness also matters."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Non-violence rests on both fellow-feeling ('as pain is unwelcome to you, so to all') and right knowledge."
+  },
+  "E07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Equal regard for all living beings and renunciation of family ties: special partiality is attachment."
+  },
+  "E08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Acaranga Sutra: all beings, down to the smallest, fear pain and must not be injured."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the eternal, universal status he gives the moral law."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The goal is one's own liberation, but through giving up every worldly interest; self-denial is the central virtue."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Non-violence (ahimsa), joined with compassion for all living things, is the first and governing vow."
+  },
+  "E12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The first great vow renounces all killing and harming, by oneself or through others, without exception."
+  },
+  "E13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Dashavaikalika Sutra puts knowledge before compassion, but passions and karma also cause wrongdoing and conduct needs discipline."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: non-violence is supreme and orders all other values."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Sense pleasures bind the soul and must be given up."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; all sense pleasure is to be renounced."
+  },
+  "L03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Uttaradhyayana: attachment and aversion are the seed of karma, and karma the source of birth, death, and misery."
+  },
+  "L04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Acaranga: all beings seek happiness and shun pain; the goal is release from suffering into the soul's own bliss."
+  },
+  "L05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Acaranga recounts his enduring abuse, cold, and hunger with unshaken equanimity."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Acaranga and Uttaradhyayana Sutras: equanimity in gain and loss, pleasure and pain; but self-mastery is strenuous."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Every soul has a built-in destiny: liberation and its own perfect nature."
+  },
+  "L08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Uttaradhyayana: birth, old age, sickness, and death are misery; the round of rebirth is misery."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Jain practice of calm voluntary fasting to death (sallekhana), modelled on his teaching; the soul never dies."
+  },
+  "L10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Omniscience is the goal, but the highest life is one of restraint and austerity more than of thought."
+  },
+  "L11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Austerity (tapas) is needed to burn off karma; he practised extreme hardship for twelve years."
+  },
+  "L12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Non-possession is one of the great vows; he gave up even clothing."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "He left home and rank to follow the soul's path; the 'self' in question is the pure soul."
+  },
+  "L14": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Uttaradhyayana Sutra: liberation comes through complete detachment from worldly things and relations."
+  },
+  "L15": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Attachment to family is a bond to be cut; Uttaradhyayana Sutra warns Gautama against affection even for Mahavira."
+  },
+  "L16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: occupations are regulated for laypeople, but the highest life renounces worldly work."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No recoverable political teaching."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No recoverable political teaching."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Laypeople should limit their possessions, but nothing is said about social arrangements."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No recoverable political teaching."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sutrakritanga's opening: owning things, even a little, binds one and leads to killing; the deeper root is passion."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No recoverable political teaching."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Rejected Vedic tradition while continuing the older ford-makers' teaching; no general view."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from the unconditional vow of non-violence."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the vows of non-violence and truthfulness, which admit no exception for rulers."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No recoverable political teaching."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; karma, not human punishment, delivers desert."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Jain cosmology: the present is a descending half-cycle in which virtue and happiness decline."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Time turns in endless cycles of ascent and decline, with no beginning, end, or goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Tirthankaras periodically restore the teaching for the world, although cosmic time turns by itself."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Knowledge is part of the path, but no view on education and social problems is recorded."
+  },
+  "C08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Acaranga's first chapter forbids injuring earth, water, fire, wind, plants, and animals, all of which have souls."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Knowledge is for the sake of renunciation and liberation; the change sought is in oneself."
+  },
+  "S02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: the path removes the karma that afflicts the soul, a cure more than a theory."
+  },
+  "S03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the comprehensive Jain system of categories and its aim of combining all partial standpoints."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Doubt about the Jina's teaching is counted a fault against right faith."
+  },
+  "S05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Opposed predicates ('is', 'is not', 'inexpressible') are reconciled by assigning each to its standpoint."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  }
+ }
+}

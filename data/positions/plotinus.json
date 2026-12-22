@@ -1,0 +1,598 @@
+{
+ "id": "plotinus",
+ "profile": {
+  "displayName": "Plotinus",
+  "dates": "c. 204/5–270 CE",
+  "blurb": "All reality flows from a single ineffable source, the One, through Intellect and Soul down to the material world. The soul's task is to turn inward and upward, away from the body, and return to that source.",
+  "primaryWork": {
+   "title": "The Enneads",
+   "note": "Begin with On Beauty (I.6), his most approachable treatise on the soul's ascent."
+  },
+  "introBook": {
+   "title": "Plotinus: An Introduction to the Enneads",
+   "author": "Dominic J. O'Meara"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Enneads IV.7 and throughout: the One, Intellect and Soul are incorporeal and prior to body; matter is near non-being."
+  },
+  "R02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Enneads V.8, II.9 and III.2: the sensible cosmos is an image of the intelligible world, beautiful but derivative."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Enneads III.7 and V.1: bodies are in flux, but true being in Intellect is eternal and changeless."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enneads VI.9 and IV.9: everything depends on the One and all souls are one; multiplicity is derivative rather than sheer illusion."
+  },
+  "R05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ennead VI.6 On Numbers: true number exists in Intellect prior to counted things, independent of human thought though not of divine Intellect."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "All things strive back toward the Good from which they come (Enneads VI.7, III.8); not through deliberate design."
+  },
+  "R07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Reality is Intellect and Soul flowing from the One; body exists in soul and matter is privation (Enneads V.1, IV.3)."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ennead III.1 On Fate rejects Stoic all-embracing determinism: soul is itself an originating cause."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Intellect is the rational order of being and the soul can rise to it (Enneads V.1, V.9); the One exceeds reason."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Each thing has its Form in Intellect, a real essence (Enneads V.9, VI.7), though Forms are all present in one another."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The sensible world is produced and held in being by Soul's contemplation (Enneads III.8, IV.3); without mind, nothing."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Ennead VI.9: the One or Good is the first principle of everything. God here means the One."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Enneads V and VI.9: the One is beyond being and beyond the cosmos; the universe is only its distant image."
+  },
+  "G03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Enneads V.4 and VI.9 reason from multiplicity to a necessary simple first principle; full grasp needs union, not argument."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: what exceeds reasoning is direct vision and union, not belief on trust; II.9 faults Gnostics for unargued claims."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Good is the source of all goodness and value (Enneads VI.7, I.7). God here means the One."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ennead IV.7 On the Immortality of the Soul: soul is incorporeal and cannot perish."
+  },
+  "G07": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Enneads III.4 and III.2: souls pass into new bodies, human or animal, according to how they have lived."
+  },
+  "G08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Enneads III.2–3 On Providence and I.8: evils are necessary at the lowest level and fit a good whole."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: reverent toward the traditional gods and cosmos in II.9, though Porphyry's Life shows him aloof from cult."
+  },
+  "G10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Enneads VI.9 and V.3: the One cannot be spoken or thought; it is known only in silent union."
+  },
+  "K01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Enneads: sense perception yields only images and opinion; knowledge belongs to Intellect grasping the Forms."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enneads IV.3 and V.3: the soul carries the Forms' rational principles within; learning is recollection, since part of us never left Intellect."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ennead V.5: Intellect possesses its objects and so has truth with certainty; the soul can share in it."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Enneads: truth is Intellect's identity with real being, not practical success."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Truth is eternal in Intellect (Enneads V.5, III.7), the same for every soul that turns to it."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Enneads: study of nature concerns images; dialectic and noetic vision are the route to real knowledge (I.3)."
+  },
+  "K07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: the world as it really is lies in the intelligible, reached by inward ascent, not by gradual inquiry into nature."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ennead V.5: the intelligibles are not outside Intellect; in intellection we grasp the realities themselves, not impressions."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Immediate intellectual vision surpasses step-by-step reasoning (Enneads V.8, V.3); but this is intellect, not feeling."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Most people take bodies for the only reality (Enneads V.9, III.6); philosophy has to reverse that outlook."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the problems concern real principles; language fails only before the One, which is still real."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethics of belief in the Enneads; nothing clearly implies an answer."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ennead IV.7: soul is incorporeal and separable; body is in soul, not soul in body (IV.3)."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Enneads IV.7 and I.1: the true self is the immortal rational soul, a real unity distinct from passing affections."
+  },
+  "M03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Enneads III.1 and VI.8: the soul is a self-determining principle; real freedom lies in acting from intellect toward the Good."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Ennead III.2-3: wrongdoers are justly blamed and punished although their acts fall within the providential order."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Ennead IV.7: no arrangement of bodies can produce soul, perception's unity or thought."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Ennead IV.7: bodily accounts cannot explain unified perception or thinking; soul is not a physical thing."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Our real self is given: the higher soul in Intellect. Yet the soul chooses its life and guiding spirit (III.4)."
+  },
+  "M08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Ennead I.2 On Virtues: virtue orders and then purifies the passions under reason and Intellect."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Enneads IV.8, I.4 and IV.4: much of the soul's activity, higher and lower, goes on without our awareness."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enneads IV.3–4: the soul in the intelligible keeps no memory of its earthly life yet is most itself."
+  },
+  "M11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enneads III.4 and VI.9: each of us is an intelligible cosmos; in union self and One are not two. Soul remains derived."
+  },
+  "H01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Enneads I.8 and IV.8: the soul is divine in origin and good; evil comes from matter and neglect."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms; all things desire the Good, which is not self-interest in the ordinary sense."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Souls pre-exist, bring characters from former lives and carry the Forms within (Enneads III.4, IV.3)."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Humans have intellect; but animals have souls too, human souls can enter animals (III.4), and he ate no meat."
+  },
+  "H05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ennead VI.9: the flight of the alone to the Alone; civic virtues are a lower stage (I.2)."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; his contrast is between body and intellect, not nature and civilisation."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed directly."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; Porphyry notes women among his devoted pupils."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ennead V.9 opens by sorting people into three kinds by how far they rise above sense; not a political doctrine."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: the human form and the soul's structure are eternal; he has no notion of historical change in our nature."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Goodness is grounded in the Good itself and the Forms, independent of opinion (Enneads VI.7, I.2)."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Virtue is likeness to the divine, one standard for every soul (Ennead I.2)."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ennead I.2 and I.4: goodness lies in the soul's inner state and likeness to God, not in outcomes."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ennead I.2 On Virtues: goodness is a state of the purified soul; the aim is to be a god, beyond rule-keeping."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Virtue belongs to reason and intellect; emotions arise from the body-soul compound and need quieting (Enneads I.1, I.2)."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Animals are ensouled and he abstained from meat, but III.2 accepts animals devouring each other as part of a ranked order."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Ennead I.2: the sage passes beyond civic virtue yet still possesses it; it is a step, not a shackle."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The aim is one's own soul's return to the Good, not worldly interest; Porphyry shows him caring for orphans."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ennead I.4: the sage is not moved by pity; the heart of ethics is purification and likeness to God."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ennead III.2: those who want safety must fight, not merely pray; the unarmed are rightly overcome."
+  },
+  "E13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ennead III.2: wrongdoing is involuntary; but its source is matter and the body's pull (I.8), not ignorance alone."
+  },
+  "E14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Every good derives from the one Good and is ranked by nearness to it (Enneads VI.7, VI.9)."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Enneads I.4 and VI.7: the good is not pleasure; well-being is the life of Intellect."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ennead I.6: the soul's delight in intelligible beauty far exceeds bodily pleasure. Strictly, the good is not pleasure."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Bodily desire binds the soul downward (Enneads I.6, I.2); but evil's root is matter and the soul's self-will (V.1)."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ennead I.4: well-being is the perfect life of Intellect; the final goal is union with the Good, beyond happiness."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ennead I.4: the sage's well-being is untouched even in the bull of Phalaris; only the lower self suffers."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Ennead I.4 and III.2: the sage is undisturbed by fortune and accepts the order of the whole."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The soul's end is fixed by its origin: return to Intellect and the One (Enneads VI.9, I.6)."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ennead II.9 Against the Gnostics: the cosmos is good and beautiful, and should not be despised."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Enneads I.7 and I.4: death is the soul's release from body and no evil for the good."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Enneads I.4 and III.8: the life of intellectual contemplation is well-being itself; action is its shadow."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ennead III.2: evils serve as exercise for virtue; yet the sage's well-being needs no misfortune (I.4)."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Lived ascetically and praised the senator Rogatianus for renouncing his property (Porphyry's Life); bodily needs should be minimal (I.4)."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ennead I.6: withdraw into yourself and keep sculpting your own statue; the true self is inner, society incidental."
+  },
+  "L14": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Enneads I.2 and I.6: purification and flight from the bodily world to the intelligible is the soul's goal."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ennead I.4: the sage's well-being does not depend on family or friends; love's true object is the Good (VI.7, VI.9)."
+  },
+  "L16": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ennead III.8: action and making are a weakened substitute for contemplation."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he has no political philosophy."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ennead II.9: the good person does not look for equality in wealth; riches and poverty do not matter."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; the source of evil for him is matter, not any institution."
+  },
+  "P07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Platonism and the Platonopolis plan (Porphyry's Life): a city under Plato's laws, guided by philosophers."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ennead V.1: his doctrines are not new but ancient, an exposition of Plato; II.9 attacks Gnostic innovators."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Platonopolis and Ennead I.2: civic virtues order the soul, and a city should live by Plato's laws."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; our true homeland is the intelligible realm, not world or country."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Ennead III.2: cosmic justice gives each soul what it deserves across lives; such penalties also correct and restore order."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: the cosmos is eternal and always the same in kind (II.9, III.2); progress is the single soul's ascent."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The world is everlasting and moves in recurring cycles (Enneads II.1, V.7); no historical goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enneads I.6 and V.8: beauty leads the soul to Intellect and art reaches the Forms directly; it outruns discursive reasoning."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; freedom for him is the soul's independence from body."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; education in I.3 is the single soul's upward path, not a social remedy."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ennead II.9: the visible cosmos is beautiful and a god in its own right, though its worth derives from above."
+  },
+  "S01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ennead III.8: contemplation is the end of everything; action is a weak substitute for it."
+  },
+  "S02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Philosophy purifies the soul (I.2), which resembles therapy, but its aim is ascent to truth and union, not relief."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Everything is derived in order from one principle: One, Intellect, Soul, nature (V.1, V.2); the treatises themselves are unsystematic."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ennead V.1 and Porphyry's Life: he reveres Plato and the ancients as authorities to be interpreted."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He speaks of the One in paradoxes (VI.9), but as language's failure before perfect unity, not real contradiction."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The best life is intellect's activity (I.4); only discursive reasoning is surpassed, in union with the One."
+  }
+ }
+}

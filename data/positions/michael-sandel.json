@@ -1,0 +1,595 @@
+{
+ "id": "michael-sandel",
+ "profile": {
+  "displayName": "Michael Sandel",
+  "dates": "b. 1953",
+  "blurb": "We are not free-floating choosers but members of families, communities and nations whose stories shape who we are and what we owe. Politics cannot stay neutral about the good life; citizens must argue together about virtue and the common good.",
+  "primaryWork": {
+   "title": "Justice: What's the Right Thing to Do?",
+   "note": "His famous Harvard course as a book, ending with his own view."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He reasons teleologically about social practices in Justice, but makes no claim about purposes in nature."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as metaphysics."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He keeps his own belief private; The Case against Perfection allows religious or secular readings of giftedness."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: his moral reasoning proceeds by argument and example without theological premises, though religion may inform it."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Public Philosophy and Justice: religious convictions enrich public debate and should not be excluded from it."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Denies that justice is whatever a community happens to believe, though reasoning always starts from somewhere."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Tyranny of Merit: technocratic expertise cannot answer moral and political questions."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Justice: moral reflection moves back and forth between intuitions about cases and principles, each correcting the other."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He starts from ordinary moral opinions but states no doctrine of common sense."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His encumbered self is constituted by attachments, which is not the bundle view; no position."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Presents Kant on freedom in Justice without endorsing a metaphysical view."
+  },
+  "M04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: The Tyranny of Merit stresses luck against desert, yet he keeps moral and civic responsibility."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Liberalism and the Limits of Justice: the self is constituted by unchosen attachments, not prior to them."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general claim."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Money Can't Buy: civic spirit and altruism are real and grow with exercise."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Liberalism and the Limits of Justice: the unencumbered self is a fiction; community partly constitutes identity."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Tyranny of Merit attacks hierarchies of esteem and defends democratic equality."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Holds that moral argument can reach better and worse answers about justice and the good."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Liberalism and the Limits of Justice, second edition preface: rejects the relativist reading of communitarianism."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Justice: utilitarianism fails to respect persons and flattens all goods into one measure."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Justice treats Kant on lying with sympathy, exploring misleading truths, but does not endorse the absolute ban."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Justice: his preferred approach ties justice to virtue and the common good."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: moral loyalties count for him, but they must be tested by reasoned argument."
+  },
+  "E07": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Justice, on dilemmas of loyalty: obligations of solidarity to family and community exceed what we owe strangers."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of shared civic virtue and solidarity."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Democracy's Discontent and Justice call for sacrifice and service to the common good."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He centres solidarity, humility and the common good; no claim about compassion's place."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his discussions of just war and military service as civic duty in Justice."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Accepts that modern societies disagree deeply about the good, but hopes public argument can make progress."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Justice rejects Bentham's hedonism; What Money Can't Buy defends goods no pleasure measure captures."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Justice sides with Mill's higher pleasures as showing that some ways of valuing are worthier."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelian stress on virtue, honour and the common good."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Case against Perfection: openness to the unbidden and humility before what we cannot master."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects the view that meaning and obligation arise only from individual choice; they come from shared stories and purposes."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his civic republicanism, where sharing in self-government is part of the good life."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general claim."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Criticises market values, not possessions as such."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: obligations of membership bind us whether or not they match our chosen self-image."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: attachments are constitutive of who we are."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Liberalism and the Limits of Justice: a person without constitutive attachments to family and friends lacks character."
+  },
+  "L16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Tyranny of Merit: the dignity of work and contributing to the common good are central to a good life."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never framed this way."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejects liberal neutrality: law cannot and should not bracket judgments about the good (Democracy's Discontent; Justice)."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Justice and What Money Can't Buy: wide inequality destroys the shared civic life democracy needs."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Accepts Rawls's point that talents are morally arbitrary, but rejects his framework."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Justice rejects libertarian self-ownership; success depends on luck and community."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "What Money Can't Buy: the problem is a market society, not markets or property as such."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Tyranny of Merit and Democracy's Discontent: against technocracy, for self-government by citizens."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Values inherited communal understandings but insists they be argued over, not deferred to."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Democracy's Discontent: a formative politics should cultivate civic virtue."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Democracy's Discontent and Justice: particular loyalties and patriotism have moral force that cosmopolitanism ignores."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "What Money Can't Buy: market triumphalism crowds out moral and civic goods."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of history of this kind."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Justice: some obligations of solidarity and membership bind without consent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Defends desert and honour in distributive questions; no stated theory of punishment."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Tyranny of Merit: credentialism and class condescension pervade public life largely unnoticed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general claim."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Tyranny of Merit criticises talk of the right side of history as hubris."
+  },
+  "C03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Case against Perfection fears biotechnology's drive to mastery but does not condemn technology generally."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Democracy's Discontent: despite wider choice, citizens have lost control of the forces governing their lives."
+  },
+  "C07": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Tyranny of Merit: treating education as the answer to inequality blames those left behind."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "What Money Can't Buy: treating nature merely as a commodity corrupts our proper regard for it."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A public philosopher: Justice and Public Philosophy aim to improve civic debate, not only to analyse."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his conception of philosophy as public moral argument."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Reasoning starts from the convictions and traditions we inherit, then examines them."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Justice: philosophical reflection is unsettling but unavoidable in everyday life."
+  }
+ }
+}

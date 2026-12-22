@@ -1,0 +1,598 @@
+{
+ "id": "gilles-deleuze",
+ "profile": {
+  "displayName": "Gilles Deleuze",
+  "dates": "1925–1995",
+  "blurb": "Reality is not a set of fixed things but a ceaseless production of differences, flows, and becomings. Philosophy's job is to invent concepts that open new ways of living, not to judge life by standards set above it.",
+  "primaryWork": {
+   "title": "Spinoza: Practical Philosophy",
+   "note": "Short and clear; shows his ethics of joy and immanence at work."
+  },
+  "introBook": {
+   "title": "Gilles Deleuze: An Introduction",
+   "author": "Todd May"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Calls himself a materialist of immanence, yet Logic of Sense and Difference and Repetition make incorporeal events and the virtual fully real."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Difference and Repetition and Logic of Sense: the task of philosophy is to overturn Platonism and affirm simulacra."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Difference and Repetition: being is becoming; identity is a secondary effect of difference and repetition."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Difference and Repetition: being is univocal, but it is said of difference itself; multiplicity is real, not illusion."
+  },
+  "R05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: Ideas are real virtual multiplicities modeled on calculus, but he rejects Platonic self-identical essences."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Spinoza: Practical Philosophy and A Thousand Plateaus: no final causes; nature and desire have no goal."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Spinozism and from Cinema 1: matter and image are one; consciousness is not the foundation."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nietzsche and Philosophy and Difference and Repetition: affirm chance, the dice throw, and the production of the genuinely new."
+  },
+  "R09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Difference and Repetition's critique of the image of thought: thought has no natural affinity with truth; chaos underlies order."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Spinoza: Practical Philosophy: a body is defined by relations and capacities to affect, not essence; yet relations stay external to terms."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism of immanence: the plane of immanence is not immanent to a subject or consciousness."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Atheism is assumed throughout; What Is Philosophy? treats it as the philosopher's serenity."
+  },
+  "G02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Spinozism (God or Nature as immanent substance), though he would not keep the word divine."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his rejection of transcendence and of the rationalist image of thought."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He rejects religious transcendence, though Cinema 2 speaks of needing belief in this world."
+  },
+  "G05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Spinoza: Practical Philosophy: an ethics of good and bad encounters replaces a morality of Good and Evil from above."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "No soul survives; only an impersonal life runs through individuals."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His eternal return is the return of difference, not personal rebirth or karma."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never engages theodicy; God is rejected on other grounds."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Nietzsche and Philosophy: the priest, ressentiment and bad conscience; but he draws freely on religious thinkers."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "What Is Philosophy?: philosophy is the creation of concepts, an activity, not silent contemplation."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Calls his position transcendental empiricism (Difference and Repetition), though it concerns conditions of real experience, not observation reports."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Difference and Repetition: against innateness and reminiscence; thinking has to be engendered in thought by an encounter."
+  },
+  "K03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects the frame: philosophy is judged by the interesting and important, not by certainty (What Is Philosophy?)."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A Thousand Plateaus and his remark that theory is a toolbox: ask what a concept does; not a theory of truth."
+  },
+  "K05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nietzsche and Philosophy and The Fold: perspectivism; not relativity of truth but the truth of the relative."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "What Is Philosophy?: philosophy, science and art are three distinct and equal ways of thinking."
+  },
+  "K07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "What Is Philosophy?: science really confronts chaos, but by constructing functions on a plane of reference."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: rejects the constituting subject and the thing-in-itself, though representation does cover over intensive difference."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Proust and Signs: truths found by good-willed intelligence lack necessity; thought is forced by signs and sensation."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Difference and Repetition ch. 3: common sense and good sense are the dogmatic image of thought."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His Foucault book endorses power-knowledge; A Thousand Plateaus ties the classic image of thought to the State."
+  },
+  "K12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Hostile to the Wittgensteinian approach; for him problems are real and objective (Difference and Repetition)."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The evidentialist frame is foreign to his account of thought."
+  },
+  "M01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Spinoza books: parallelism; mind and body are one thing expressed two ways; What Is Philosophy? on the brain."
+  },
+  "M02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Empiricism and Subjectivity (on Hume) and Difference and Repetition: the self is a habit, a collection of larval subjects."
+  },
+  "M03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Follows Spinoza and Nietzsche: free will is an illusion tied to moral judgment."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Nietzsche and Philosophy and Essays Critical and Clinical: blame and judgment belong to ressentiment."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his machinic vocabulary does not settle it."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "No fixed nature, but becomings are pre-personal events, not the choices of a sovereign subject."
+  },
+  "M08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Anti-Oedipus: desire is productive and primary; reason is only a relation among affects."
+  },
+  "M09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Anti-Oedipus: the unconscious is a factory of desiring-production investing the whole social field."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Rejects the presupposed stable \"me\"; no answer either way."
+  },
+  "M11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: there is no true self; yet his last essay on immanence speaks of an impersonal life."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects the frame: no human nature and no moral good or evil, only active and reactive forces."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Empiricism and Subjectivity: man is partial, not egoistic; Anti-Oedipus: people desire against their own interests."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Empiricism and Subjectivity: the subject is formed within the given; but pre-individual singularities are not a blank."
+  },
+  "H04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A Thousand Plateaus (becoming-animal) and univocity: no hierarchy of being."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A Thousand Plateaus: the individual is an effect of assemblages and packs; but he is no communitarian humanist."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Anti-Oedipus criticizes the civilized capitalist machine but offers no return to nature."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Instincts and Institutions and his Hume and Sade-Masoch studies: prefers inventive institutions to limiting law."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "A Thousand Plateaus: the two sexes are molar categories; there are n sexes."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rhizomatic anti-hierarchy, despite the Nietzschean typology of noble and base."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "No human nature: Foucault and A Thousand Plateaus treat the human as a passing form."
+  },
+  "E01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Spinoza: Practical Philosophy: no transcendent values; ethics is immanent evaluation of modes of existence."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: denies universal morality but ranks ways of living as active or reactive, joyful or sad."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: asks what a mode of life can do, not which act maximizes overall outcomes."
+  },
+  "E04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Cinema 2 and Nietzsche and Philosophy: the powers of the false; no absolute duty of truthfulness."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Spinoza: Practical Philosophy: ethics as ethology, a typology of ways of existing, replaces rules."
+  },
+  "E06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Empiricism and Subjectivity: with Hume, morality extends sympathy through institutions; affects are central in his Spinoza."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Becoming-animal is not an ethics of animal suffering; no clear position."
+  },
+  "E09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Nietzsche and Philosophy: morality is the triumph of reactive forces separating active force from what it can do."
+  },
+  "E10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Spinozist increase of one's power and rejection of ascetic sacrifice, but no self whose interest is to be served."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Follows Nietzsche and Spinoza: pity is a sad passion."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "A Thousand Plateaus (war machine) and his support for militant causes."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Anti-Oedipus, after Reich: the masses were not deceived, they desired fascism; the problem is desire, not ignorance."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his pluralism and perspectivism, though affirmation serves him as a criterion."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Desire and Pleasure (notes on Foucault): pleasure interrupts desire; joy as increase of power is what counts."
+  },
+  "L02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects the pleasure frame; art matters as creation of sensation, not as a higher pleasure."
+  },
+  "L03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Anti-Oedipus: desire lacks nothing; it is productive, and the doctrine of lack is the priest's."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: joy matters, but life's point is creation and becoming, not happiness as a state."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Logic of Sense: the Stoic ethic of being worthy of what happens to us (Joë Bousquet)."
+  },
+  "L06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Logic of Sense affirms amor fati and counter-actualization, but as active affirmation, not resignation for peace of mind."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nietzsche and Philosophy and Logic of Sense: sense and values are produced, created, never given."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nietzsche and Philosophy: against Schopenhauerian pessimism; philosophy of affirmation and joy."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Spinoza: Practical Philosophy: death comes from outside; the free person thinks of life."
+  },
+  "L10": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "What Is Philosophy? rejects philosophy as contemplation and ranks art and science as its equals; he values creating over understanding."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Proust and Signs, Essays Critical and Clinical: thought needs the violence of an encounter; the writer's frail health."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: no true self to be faithful to, but lines of flight and becoming-minoritarian break with the majority norm."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Cinema 2 and Nietzsche and Philosophy: belief in this world; affirmation of life against ascetic withdrawal."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Creation is central for him, but he does not frame it as work."
+  },
+  "P01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A Thousand Plateaus: the State is an apparatus of capture."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Does not think in the liberal framework of rights and harm."
+  },
+  "P03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his anti-capitalism and self-description as on the left; no theory of distributive justice."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; distributive-justice framing is foreign to him."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his anti-capitalism."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Anti-Oedipus: Marxist-inflected critique of capitalism, though the capitalist axiomatic, not property as such, is the target."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Against experts and elites, but also against the majority: politics is becoming-minoritarian."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His whole philosophy values the creation of the new over the reproduction of the same."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He affirms people's revolutionary becoming while doubting what revolutions become."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of the State, moral judgment and normalization."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from A Thousand Plateaus: nomadism and deterritorialization against national identity."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Anti-Oedipus and Postscript on the Societies of Control: sustained critique of capitalism and the market."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "A Thousand Plateaus: a society is defined by its lines of flight, not its contradictions or classes."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: anti-authoritarian, but prefers Hume's convention to contract and notes that people desire their own subjection."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his attack on judgment and debt (after Nietzsche) and his work with the Prisons Information Group."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Thousand Plateaus: micropolitics, microfascism and binary machines of class, sex and race segment daily life."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "No progress narrative; What Is Philosophy? speaks of shame at being human."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Anti-Hegelian throughout; Anti-Oedipus calls universal history one of contingencies."
+  },
+  "C03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "No technophobia, but \"Postscript on the Societies of Control\" warns about new technologies of control."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Proust and Signs and What Is Philosophy?: art thinks through percepts and affects that nothing else can give."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Admires great creators but treats creation as impersonal; history is made by assemblages."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Postscript on the Societies of Control: discipline gives way to subtler continuous control."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Spinozist, non-anthropocentric view of Nature."
+  },
+  "S01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "What Is Philosophy?: concepts resist the present and call for a new earth and a new people."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Essays Critical and Clinical makes the writer a physician of culture, but philosophy's task is creating concepts."
+  },
+  "S03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Says he believes in philosophy as system, but an open one in perpetual heterogeneity, never complete."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Difference and Repetition ch. 3 criticizes Cartesian doubt for keeping its presuppositions; thought begins in an encounter."
+  },
+  "S05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Difference and Repetition rejects contradiction as the key category; divergences are affirmed, not resolved or endured."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nietzsche and Philosophy: thought should affirm life and life should activate thought."
+  }
+ }
+}

@@ -1,0 +1,595 @@
+{
+ "id": "bell-hooks",
+ "profile": {
+  "displayName": "bell hooks",
+  "dates": "1952–2021",
+  "blurb": "Racism, sexism and class exploitation interlock in one system of domination that shapes everyday life and thought. Love, practised as care, honesty and commitment within community, is the force that can undo it.",
+  "primaryWork": {
+   "title": "All About Love: New Visions",
+   "note": "Her most widely read book, plain and personal, on love as an ethic."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "All About Love, on spirituality: affirms divine spirit and a spiritual dimension to life."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Buddhist influences aside, she makes no metaphysical claim about change."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Draws on Thich Nhat Hanh's interbeing and speaks of love as communion; not developed as metaphysics."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Teaching to Transgress and All About Love: people can choose love and freedom despite the conditioning of domination."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a metaphysical claim."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "All About Love speaks of divine love and God as love; she described herself as Buddhist Christian."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She calls the earth sacred but also speaks of divine spirit; no clear position."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "All About Love: spiritual awakening and faith open us to love in ways intellect alone does not."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "All About Love, on loss and destiny: love outlasts death; she writes of angels."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Despite Buddhist practice she does not affirm rebirth."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Attacks patriarchal fundamentalism but values spiritual life, the Black church and liberation theology."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Values contemplative practice, yet her work insists on naming and speaking (Talking Back)."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Teaching to Transgress: lived experience is a vital way of knowing, though not an unquestionable authority."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Teaching to Transgress, Theory as Liberatory Practice: theory is tested by whether it helps people heal and resist."
+  },
+  "K05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Feminist Theory: From Margin to Center: knowledge depends on social location; false universals hide privileged standpoints."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Teaching to Transgress and All About Love: experience, spirit, art and passion are genuine sources of knowledge."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Teaching to Transgress values feeling and passion in knowing, while Teaching Critical Thinking defends careful reasoning; she refuses the split."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Teaching Critical Thinking and Feminism Is for Everybody: received common sense carries sexist and racist socialisation and must be questioned."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Central throughout: the dominant culture decides whose knowledge counts (Talking Back; Teaching to Transgress)."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that the major problems are domination and lovelessness; language matters as a site of struggle."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Teaching to Transgress rejects the mind-body split and seeks wholeness of mind, body and spirit."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She speaks of self-recovery and does not take up the Buddhist no-self doctrine."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "All About Love: love is an act of will, a choice; people can decide to change."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Demands accountability from individuals even while naming the systems that shaped them."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Teaching to Transgress and Feminism Is for Everybody: identities are made by socialisation and self-actualising choice, not fixed by nature."
+  },
+  "M08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Teaching to Transgress criticises the rule of mind over body and feeling."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Internalised racism and sexism and childhood wounds drive us without our awareness (Sisters of the Yam)."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Will to Change and All About Love: children arrive able to love; domination teaches otherwise."
+  },
+  "H02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "All About Love treats greed and narcissism as cultural products and genuine love as possible."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Stresses socialisation into patriarchy, racism and class as what forms us."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Belonging: A Culture of Place, where humans are part of the natural world."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "All About Love: communities sustain life and healing is communal; she attacks the myth of rugged individualism."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Belonging praises agrarian Kentucky black folk life close to land over consumer modernity, without romanticising racism or patriarchy."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects punishment and domination as models for raising children or ordering society (All About Love)."
+  },
+  "H08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Feminism Is for Everybody and The Will to Change: gender roles are products of patriarchal socialisation."
+  },
+  "H09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Her whole work opposes hierarchy and the ethic of domination."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Holds that people and cultures can be transformed."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from All About Love: domination is wrong and love right as an ethic for all, whatever a culture accepts."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Feminist and love ethics condemn sexist and racist customs in any culture; Outlaw Culture refuses excusing misogyny as culture."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "All About Love, on honesty: lying, even to spare feelings, undermines love and trust."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "A love ethic is a practised way of being, not a rule set."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "All About Love defines love as will, intention and action rather than mere feeling, while making care and empathy central."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Extends love to all in beloved community but never compares obligations."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: conventional morality serves domination in her view, not the restraint of the exceptional."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Attacks the culture of greed, while also rejecting the demand that women sacrifice themselves."
+  },
+  "E11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "All About Love: an ethic of love, including care, compassion and forgiveness, should guide all conduct."
+  },
+  "E12": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Feminist Theory seeks to end violence as social control and she admired King, but Killing Rage defends militant resistance; she was no absolute pacifist."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She says we are not taught how to love, but makes no general claim."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "All About Love criticises hedonistic consumer culture."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She values both popular culture and art and does not rank pleasures."
+  },
+  "L03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Criticises greed and craving in Buddhist terms, yet affirms eros and passion."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: love and freedom, not happiness as such, are the point."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Buddhist acceptance and activist resistance both appear; no settled statement."
+  },
+  "L07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her spiritual view that love gives life meaning."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "All About Love, on loss: love lets us face death without fear."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Teaching to Transgress loves the intellectual life but insists it be joined with practice, love and community."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Writes of surviving pain without holding hardship necessary."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Where We Stand: Class Matters and All About Love urge living simply against consumerism."
+  },
+  "L13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Talking Back and Outlaw Culture: defy the roles a dominating society assigns."
+  },
+  "L14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her engaged Buddhism: letting go of greed matters, but love, place and political commitment bind us to the world."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "All About Love: love is life's deepest value, though it must reach beyond couple and family to community."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sisters of the Yam, on work: right livelihood, work that fulfils, is part of well-being."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her critique of the state as an instrument of domination."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Where We Stand: Class Matters condemns the widening gap between rich and poor and calls for redistribution and sharing."
+  },
+  "P04": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Feminist Theory: From Margin to Center and Where We Stand put the poorest and most marginalised at the centre of justice."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Where We Stand: wealth should be shared and redistributed."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Names capitalism as one of several interlocking systems of domination, not the single root."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Feminism Is for Everybody and Talking Back favour mass-based, participatory movements over elite leadership."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Most traditions carry patriarchy, though Belonging honours the wisdom of Black rural elders."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Feminist Theory calls for revolution transforming society, but prefers cultural and nonviolent transformation to force."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from All About Love: lying and cruelty are tools of domination that a love ethic excludes from public life."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "All About Love calls for a love ethic to shape public policy."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her anti-imperialism and global view of feminism."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Where We Stand and Feminism Is for Everybody attack capitalism and market consumerism as exploitative."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Her analysis of society starts from systems of domination and those who resist them."
+  },
+  "P15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from engaged pedagogy's sharing of authority and her opposition to coercive hierarchy."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from All About Love and her remarks on forgiveness and accountability, favouring transformation over retribution."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Her defining claim: interlocking systems of race, sex and class oppression pervade ordinary life."
+  },
+  "C01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Feminism Is for Everybody and All About Love credit feminist and civil rights gains but describe backlash and growing lovelessness."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "All About Love and her media criticism fault television and consumer technology for alienation, while seeing some liberating uses."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Art on My Mind and her essays on aesthetics treat art as visionary, healing and able to disclose what is unseen."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Feminist Theory: From Margin to Center looks to mass movements and ordinary people, though she honours leaders such as King."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Killing Rage and Feminism Is for Everybody: rights have widened, yet domination and consumer culture still bind people."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Teaching to Transgress: education as the practice of freedom is central to social change, joined with political struggle."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Belonging: A Culture of Place: reverence for the earth."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Following Freire: theory exists for liberatory practice."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Teaching to Transgress says she came to theory in pain and found in it a location for healing."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her essayistic, personal, anti-systematic method."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Teaching Critical Thinking urges questioning everything taught, but she values trust, ancestral wisdom and faith over individual proof."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Writes of living with contradiction and paradox in her own life and politics."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Defends critical thinking and intellectual life against anti-intellectualism (Teaching Critical Thinking)."
+  }
+ }
+}

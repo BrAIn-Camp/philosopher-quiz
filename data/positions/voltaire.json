@@ -1,0 +1,598 @@
+{
+ "id": "voltaire",
+ "profile": {
+  "displayName": "Voltaire",
+  "dates": "1694–1778",
+  "blurb": "A wise creator made the orderly universe, but priests, fanatics and system-builders have filled it with cruelty and nonsense. We should trust experience and reason, tolerate one another, and get on with useful work.",
+  "primaryWork": {
+   "title": "Candide",
+   "note": "A short, funny tale that demolishes easy optimism."
+  },
+  "introBook": {
+   "title": "Voltaire: A Very Short Introduction",
+   "author": "Nicholas Cronk"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Deist: a supreme intelligence exists; but, following Locke, he thought matter might think and doubted immaterial souls."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mocked Platonic and metaphysical other-worlds; knowledge stays with experience."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a metaphysical theme for him."
+  },
+  "R04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Late pieces say all is in God, but he kept God as a distinct intelligence and opposed Spinoza."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "R06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Philosophical Dictionary on final causes: eyes are made to see; he mocks only abuses like Pangloss's noses."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Lockean empiricism and Newtonianism; he ridiculed immaterialist metaphysics."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Ignorant Philosopher and Dictionary article on destiny: everything is a necessary link in an eternal chain."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Newton reveals an eternal geometer's order, but The Ignorant Philosopher stresses how little we can know."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Newtonian realism; he ridiculed immaterialism."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Lifelong deist: the world's order requires a supreme intelligence."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "God is the intelligent maker of nature, against Spinoza and d'Holbach; late writings blur the line."
+  },
+  "G03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Natural reason proves a maker from design and first cause, as a watch proves a watchmaker."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophical Dictionary on faith: it means believing what reason finds false; revelation and mysteries are imposture."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Justice is a universal natural law, but God implanted it and belief in him sustains it."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Dictionary article on the soul: we know nothing of it; inclined to doubt survival."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Treats metempsychosis as an old fable."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Poem on the Lisbon Disaster and Candide: evil is real and optimism cannot explain it away."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Waged war on fanaticism and priestcraft, yet held a simple natural religion socially necessary."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Scorned mystics and enthusiasts; truth is clear and stateable."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letters Concerning the English Nation champions Locke and Newton against Cartesian speculation."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Follows Locke against innate ideas, while allowing a natural instinct for justice."
+  },
+  "K03": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Philosophical Dictionary, on certainty: one's own existence and geometry are certain, though most other beliefs are only probable."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Prized useful truths but offered no theory of truth as usefulness."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "There is one morality as there is one geometry; sects exist only where truth is unknown."
+  },
+  "K06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Experience and reason on Newton's model are the guide; metaphysics and theology yield nothing."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Elements of Newton's Philosophy: science discovers nature's real laws, though first principles stay hidden."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Holds we do not know the inner nature of things, without any doctrine of mind shaping the world."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his steady appeal to reason and evidence against enthusiasm."
+  },
+  "K10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Appeals constantly to good sense against the systems of metaphysicians and theologians."
+  },
+  "K11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Priests and rulers keep peoples ignorant and superstitious; censorship guards error."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Often says metaphysical quarrels turn on words nobody understands."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Attacks credulity, miracles and tradition accepted without proof."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Letters on Locke: God could give matter thought; an immaterial soul is unproven."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Dictionary on identity: personal identity is memory; soul names a faculty we do not understand."
+  },
+  "M03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ignorant Philosopher: liberty is only power to do what one wills; the will itself is determined."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dictionary on destiny: necessity does not abolish punishment, which is itself part of the chain."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed, though he allowed thinking matter."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ignorant Philosopher: how we think will remain unknown to us."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dictionary on character: it is given by nature and cannot be changed."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Passions are God-given springs of action, like winds in sails; reason should steer them."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dictionary on identity: without memory one is no longer the same person."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his deism: the creature is wholly distinct from the supreme being."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Dictionary on the wicked: man is not born evil; rejects original sin and Pascal's gloom."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Remarks on Pascal: self-love is the basis of society, though natural benevolence exists."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Lockean on ideas, but holds character and moral instinct are inborn."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Micromégas mocks human self-importance; he defends animals' feeling against Descartes."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Against Rousseau: humans are naturally sociable; solitary natural man is a fantasy."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The poem Le Mondain and his reply to Rousseau celebrate civilization, luxury and the arts."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Wanted the populace, and his servants, to believe in a punishing God so as to be robbed less."
+  },
+  "H08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Admired Émilie du Châtelet's genius; Dictionary on women cites both physical nature and custom."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Dictionary on equality: equal by nature, but dependence and subordination are unavoidable; favoured enlightened rulers."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essay on the Manners of Nations: nature is everywhere the same; custom makes the variety."
+  },
+  "E01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Ignorant Philosopher and Philosophical Dictionary, 'Just and Unjust': a universal natural law of justice."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Customs vary, but the core of morality is the same in every nation."
+  },
+  "E03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Treatise on Metaphysics: virtue is whatever is useful to society, vice what harms it."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Wrote to a friend that lying is a vice only when it does harm."
+  },
+  "E05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Dictionary on virtue: virtue is doing good to one's neighbour, not private dispositions."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "God gave both an instinct of pity and universal reason; morality draws on each."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: humane toward all, but treats self-love and nearer ties as natural starting points."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Dictionary on beasts attacks cruelty and the animal-machine; late works sympathize with vegetarianism."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his universal morality of justice and beneficence."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Virtue is beneficence toward others, though self-love is natural and useful."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Humanity and beneficence are his core of virtue, as in the Calas campaign."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Hated war and admired the Quakers, but accepted defensive war as necessary."
+  },
+  "E13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Blames crimes chiefly on fanaticism and superstition curable by enlightenment, while admitting passions."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "There is one morality for all mankind."
+  },
+  "L01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Le Mondain and his letters lean hedonist, though he also prizes virtue and usefulness."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his devotion to taste, letters and the arts."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Passions and desires are necessary to life and activity."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Discourses in Verse on Man treat happiness as our aim, however limited."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Candide and his mockery of Stoic boasts: pain and misery are real evils."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Candide ends with resignation from grand questions, yet he fought injustice actively."
+  },
+  "L07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "God designed nature, but Candide suggests no discernible plan for us; we make life bearable by work."
+  },
+  "L08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Lisbon poem and Candide; earlier he had defended life against Pascal."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled position."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Remarks on Pascal: man is born for action. Candide prefers gardening to metaphysics."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Le Mondain: the superfluous is a very necessary thing."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Defended freedom of thought against church and state, while observing social forms."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His attacks on monasticism and asceticism and his praise of worldly life in Le Mondain."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his many tributes to friendship."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Candide: work keeps away boredom, vice and need; we must cultivate our garden."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Backed strong enlightened monarchy and firm laws against church and parlements."
+  },
+  "P02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Liberty of thought and worship; commentary on Beccaria: punish only acts that harm society."
+  },
+  "P03": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Dictionary on equality: society cannot exist without many people who own nothing."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: wanted the poor unoppressed, but accepted their poverty as necessary."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Property is sacred, but he supported fair taxation, especially of clergy and nobles."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Liberty and property was his watchword; he ridiculed Rousseau's Discourse on Inequality."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Distrusted the populace and favoured enlightened rulers; late republican writings soften this."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Made war on inherited prejudice and urged replacing bad old laws."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Wanted reform from above by enlightened rulers."
+  },
+  "P10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He edited and promoted Frederick's Anti-Machiavel, which rejects this doctrine."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: government should secure liberty, property and tolerance; he distrusted enforced virtue."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dictionary on fatherland: patriotism means wishing neighbours ill; better to be a citizen of the universe."
+  },
+  "P13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Letters on England praise commerce and the Exchange; he supported Turgot's free grain trade."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "History is a record of crimes and follies; the deeper contest is reason against superstition."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his support for enlightened monarchs."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Commentary on Beccaria: punishments must be useful; a hanged man is good for nothing."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Exposed religious persecution and slavery, but accepted class hierarchy; no clear counterpart."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Believed reason and humanity were slowly advancing, with frequent relapses."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essay on the Manners of Nations rejects Bossuet's providential plan in history."
+  },
+  "C03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Le Mondain praises modern arts, comforts and industry."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: a poet who prized taste, but never claimed art exceeds reason in truth."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Age of Louis XIV honours great men, especially thinkers and artists, alongside the spirit of nations."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of English liberty and of his own century's enlightenment."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Enlightenment is the remedy for fanaticism, though he doubted educating labourers."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Said he wrote in order to act; campaigned for Calas, Sirven and legal reform."
+  },
+  "S02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the Philosophical Dictionary: philosophy cures fanaticism, but its main work is public, exposing error and teaching virtue and tolerance."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Ignorant Philosopher and Candide ridicule the spirit of system."
+  },
+  "S04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Urges examining every received opinion and authority by one's own reason."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Lisbon poem: the problem of evil stays unsolved; we must admit ignorance."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Story of a Good Brahmin and Candide: reasoning brings unhappiness, yet he would not give it up."
+  }
+ }
+}

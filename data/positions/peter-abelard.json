@@ -1,0 +1,598 @@
+{
+ "id": "peter-abelard",
+ "profile": {
+  "displayName": "Peter Abelard",
+  "dates": "1079–1142",
+  "blurb": "Only individual things exist; universals are words, not things. An act's moral worth lies in the intention and consent behind it, and reason and careful questioning are the way to understand what faith teaches.",
+  "primaryWork": {
+   "title": "Ethics (Know Yourself)",
+   "note": "Short and bold: argues that sin lies in consent, not in deeds."
+  },
+  "introBook": {
+   "title": "Abelard: A Medieval Life",
+   "author": "M. T. Clanchy"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Theologia and Ethics: God and the rational soul are incorporeal."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Logica Ingredientibus: only individuals exist and are fully real; divine ideas are patterns, not a truer world."
+  },
+  "R03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Theologia: God is immutable and the basic fact; created substances persist through their changes."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Logica Ingredientibus: everything that exists is a discrete individual; shared universal things are denied."
+  },
+  "R05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of real universals and abstract things; universality belongs to words."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Theologia Scholarium: God orders everything for the best and does nothing without a reason."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Expositio in Hexaemeron: God creates a genuinely material world; matter is real, not a form of mind."
+  },
+  "R08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He held that God cannot act otherwise than he does, yet defended contingent futures and free human consent in his logical commentaries."
+  },
+  "R09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Theologia Christiana: God's Word is reason; pagan philosophers grasped divine truths by reasoning."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Logica Ingredientibus: individuals agree through their own natures or status, not through relations alone."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism about individuals; only universality is mind- and language-dependent."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Theologia Summi Boni, Theologia Christiana, Theologia Scholarium."
+  },
+  "G02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Theologia: God is the transcendent creator; he treats Plato's world soul only as an image for the Holy Spirit."
+  },
+  "G03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Theologia Christiana: philosophers knew God, even hints of the Trinity, by natural reason."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Faith concerns things unseen and the Trinity is shown only by analogies, yet belief requires understanding."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics: sin is contempt of God, consent to what one believes offends him."
+  },
+  "G06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Christian teaching he defends throughout; the Collationes places the supreme good in the life to come."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from Christian teaching on resurrection and judgment in the Collationes."
+  },
+  "G08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Theologia Scholarium: God always does what is best and could not make things better."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A monk and theologian; the Collationes argues that Christian law completes natural and Mosaic law."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dialectic and precise language are his route to truth; he was opposed by the mystic Bernard."
+  },
+  "K01": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Understanding begins with sense and imagination, but works by the mind's own attention; reasoning and revelation also yield truth."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelian account of abstraction, though natural law is accessible to all."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sic et Non prologue: doubting leads to inquiry and inquiry to truth."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "In his logic a proposition is true when what it says is so, whatever anyone gains from it."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Collationes: philosopher, Jew and Christian argue before one shared standard of reason."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his reliance on dialectic and Scripture."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Logica Ingredientibus: abstraction attends to things otherwise than they exist, yet does not falsify them."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his championing of dialectic above all other arts."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his readiness to overturn received opinions and masters by argument."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He treated the problem of universals as one about words and signification, and Sic et Non resolves conflicts by distinguishing word senses."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He criticised those who believe hastily without understanding, yet defended faith in what cannot be fully shown."
+  },
+  "M01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Inferred from his teaching that the soul is an incorporeal substance surviving death."
+  },
+  "M02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from the soul as an enduring individual substance, bearer of consent and merit."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Ethics: sin lies in consent, which is in our power; free choice is defended in the logical works."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Holds both providence and free consent; his answer to this wording is unclear."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics: natural dispositions to vice are not our fault; moral standing comes from consent."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics: we cannot help desires, but must resist them by refusing consent."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from the Creator–creature distinction and individual souls."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Commentary on Romans: we inherit Adam's punishment, not his guilt; the Collationes praises virtuous pagans living by natural law."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Commentary on Romans: true charity loves God for himself, not for reward."
+  },
+  "H03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ethics opens with inborn dispositions of mind and body, such as proneness to anger."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Ethics: only rational beings can consent and so sin or merit."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics: human courts rightly punish outward deeds severely as a public deterrent and example."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letters to Heloise praise women's dignity yet adapt the Paraclete rule to their \"weaker\" nature."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Collationes: one natural law binds all peoples and ages."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Collationes: natural law is universal; Ethics measures intention against what truly pleases God."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Collationes compares laws and ranks them; natural law underlies all."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ethics: deeds and their results add nothing to merit; intention alone counts."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled treatment known to me."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Collationes treats virtue as the good on the way; Ethics locates merit in intention, not rules or outcomes."
+  },
+  "E06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Collationes: morality is known by natural reason and completed by charity understood as love of God, not feeling."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed clearly."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from confining moral standing to rational beings."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from natural law and charity binding everyone alike."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Commentary on Romans: Christ's self-giving love is the model that kindles ours."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Commentary on Romans: charity, awakened by Christ's example, is the root of virtue; compassion read as love."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ethics accepts that judges may lawfully punish and execute for the common good."
+  },
+  "E13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ethics: sin proper is knowing consent against conscience; those acting in ignorance do not strictly sin."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Collationes seeks a single highest good for humans."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Collationes: the highest good is God and the love of God, not pleasure."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from ranking goods of the soul and virtue above bodily satisfaction."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Ethics: desire itself is no sin and gives occasion for merit; evil lies in consent."
+  },
+  "L04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Collationes makes beatitude man's supreme good; the Commentary on Romans says God must be loved for himself, not for our happiness."
+  },
+  "L05": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Collationes: the Philosopher ties happiness to virtue, but the argument moves toward true blessedness in the next life, free of bodily hindrance."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Historia calamitatum closes by accepting all as God's ordering: \"Thy will be done.\""
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God made humans for himself; the purpose of life is given, as the Collationes on the supreme good argues."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Recounts his own calamities but makes no general claim."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Historia calamitatum: he gave up inheritance and arms for philosophy; Theologia Christiana praises the philosophers' life."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Ethics: vices give us material for struggle, so that victory may win the crown."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Theologia Christiana praises the ancient philosophers' frugality and continence; he wrote a monastic rule for the Paraclete."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics: acting against one's conscience is sin; he defied masters and councils."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Monastic renunciation matters to him, but the supreme good is love of God, not detachment itself."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letters to Heloise: he recasts their love as lust and redirects her to Christ."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Sic et Non: the Fathers conflict, so reason must test them; Collationes criticises faith held by mere custom."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed politically."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics: human courts punish to deter, even the blameless; judging desert belongs to God."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Collationes: natural law is succeeded by the Old Law and perfected by the Gospel."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Christian providential history, which his theology assumes: creation, redemption, final judgement."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a social claim."
+  },
+  "C08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Theologia: all God made is good and made for the best."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: inquiry aims at understanding truth and loving God."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy is rational inquiry by dialectic, not consolation."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Theologia Scholarium attempts an ordered summary of doctrine; Sic et Non seeks to harmonise authorities."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Sic et Non prologue: question the authorities diligently; Scripture alone is exempt."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sic et Non gives rules for resolving apparent contradictions among authorities."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his lifelong devotion to dialectic and inquiry."
+  }
+ }
+}

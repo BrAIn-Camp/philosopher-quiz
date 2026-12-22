@@ -1,0 +1,598 @@
+{
+ "id": "arthur-schopenhauer",
+ "profile": {
+  "displayName": "Arthur Schopenhauer",
+  "dates": "1788–1860",
+  "blurb": "The world we perceive is only appearance; its inner nature is a single blind, insatiable will that makes life mostly suffering. Relief comes through art, compassion for all that suffers, and finally the quieting of desire itself.",
+  "primaryWork": {
+   "title": "The World as Will and Representation",
+   "note": "His whole philosophy in one book, and unusually clear prose for a German metaphysician."
+  },
+  "introBook": {
+   "title": "Schopenhauer: A Very Short Introduction",
+   "author": "Christopher Janaway"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "World as Will and Representation: materialism forgets the subject; matter exists only as representation."
+  },
+  "R02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "World as Will and Representation: the perceived world is representation, the veil of Maya; the thing-in-itself is will."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Phenomena are ceaseless becoming and passing away, but the will itself lies outside time and change."
+  },
+  "R04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "World as Will and Representation: plurality belongs only to the principle of individuation; the will is one."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fourfold Root: mathematics rests on a priori intuitions of space and time, which are forms of the subject."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "World as Will and Representation: the will is blind, endless striving with no final goal, despite organic adaptation."
+  },
+  "R07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The world as representation depends on a subject, but its inner essence is unconscious will, not mind."
+  },
+  "R08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Prize Essay on the Freedom of the Will: everything that happens follows with strict necessity."
+  },
+  "R09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "World as Will and Representation: the core of reality is blind, irrational will; intellect is its servant."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Phenomena exist only relatively, yet each thing has a fixed essence: action follows from being; Ideas are unchanging."
+  },
+  "R11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "World as Will and Representation opens: the world is my representation; no object without a subject."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Explicit atheist; Parerga and the main work reject theism as incompatible with the world's character."
+  },
+  "G02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Parerga, on pantheism: calling this world of suffering God is absurd; nothing here deserves the name."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Fourfold Root and the critique of Kantian philosophy dismiss the ontological and cosmological proofs."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Parerga, Dialogue on Religion: religion is truth in allegorical dress for the many; philosophy needs no faith."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On the Basis of Morality: rejects theological ethics; morality rests on compassion."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "WWR II ch. 41: our true nature, the will, is indestructible by death, though individual consciousness ends."
+  },
+  "G07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "He prefers palingenesis to transmigration and treats rebirth as the best mythical expression of eternal justice."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "World as Will, volume two: the world's misery refutes optimism and any good creator."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Parerga, Dialogue on Religion: the people's necessary metaphysics, yet a source of intolerance and persecution; left balanced."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "World as Will, volume two: where philosophy ends in negation, the mystic's incommunicable knowledge begins."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "All concepts draw their content from perception, but space, time, and causality are known a priori."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Fourfold Root: space, time, and causality are innate forms of the intellect, known prior to experience."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A priori truths and the truth that the world is representation are certain; scepticism is not his position."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Fourfold Root: truth is a judgment's relation to its sufficient ground, not its usefulness."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He is anti-historicist: the same truth appears in Plato, Kant, and the Upanishads."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "World as Will: science follows the principle of sufficient reason and never reaches inner nature; philosophy and art do."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "World as Will: science explains only relations among phenomena, never the thing-in-itself."
+  },
+  "K08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "He upholds Kant's transcendental idealism, with one exception: inner awareness of will reaches the thing-in-itself."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "World as Will: intuitive perception is the source of insight; abstract reason only stores and arranges it."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Common-sense realism about an independent material world is the error idealism corrects."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Parerga, On Philosophy at the Universities: state and church pay for the philosophy that serves them."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "WWR II ch. 17: the riddle of existence is real, though he mocks Hegelian word-juggling."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his demand for intellectual honesty and contempt for faith, while granting the masses their allegories."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "WWR II ch. 19 to 20: intellect is a function of the brain; body is the will made visible."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The knowing ego is transient, but the will and one's unalterable character form a permanent core."
+  },
+  "M03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Prize Essay on the Freedom of the Will: with given character and motive, only one action is possible."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Prize Essay: actions are necessitated, yet responsibility is real and attaches to what we are."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the question postdates him."
+  },
+  "M06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "World as Will: natural science always leaves an unexplained residue; inner nature is known only from within."
+  },
+  "M07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Prize Essay and Parerga: character is inborn and unalterable; we only learn what we are."
+  },
+  "M08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Intellect is by nature the will's servant; he values its rare emancipation but denies reason can simply command."
+  },
+  "M09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "World as Will, volume two: the will works unconsciously; the intellect learns its decisions only afterwards."
+  },
+  "M10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "World as Will, volume two: personal identity rests on the identical will, not on memory or consciousness."
+  },
+  "M11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "World as Will: the will in me is the inner essence of everything; tat tvam asi."
+  },
+  "H01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "On the Basis of Morality: egoism is boundless and the chief human incentive, with malice beside it."
+  },
+  "H02": {
+   "score": -1,
+   "confidence": 3,
+   "basis": "On the Basis of Morality: egoism is the chief incentive, but genuine compassion also exists and is the source of all moral worth."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Prize Essay and Parerga: character is innate and constant; intellect is inherited too."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "On the Basis of Morality: animals share our essence; the difference is only the degree of intellect."
+  },
+  "H05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Aphorisms on the Wisdom of Life: the worthwhile person is self-sufficient and seeks solitude; sociability shows inner poverty."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Suffering belongs to the will itself in every condition; civilization only muzzles egoism."
+  },
+  "H07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "WWR I §62: the state exists to restrain egoism by threat of punishment."
+  },
+  "H08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Parerga, On Women: asserts natural, innate differences fitting women for subordinate roles."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Parerga: nature creates an aristocracy of intellect; he favours monarchy as natural to humankind."
+  },
+  "H10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "World as Will: history shows the same thing under different forms; character never changes."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He denies absolute oughts, yet insists conduct has real metaphysical moral significance grounded in the unity of beings."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On the Basis of Morality: compassion is morality's one foundation everywhere; he ranks religions' ethics by it."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On the Basis of Morality: moral worth lies in the motive, compassion, not in results."
+  },
+  "E04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On the Basis of Morality: explicitly defends lying in self-defence and against intrusive questions, attacking Kant."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "On the Basis of Morality: conduct flows from character; virtue cannot be taught and rules produce no goodness."
+  },
+  "E06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On the Basis of Morality: compassion, not Kant's reason, is the sole source of moral worth."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that true virtue sees through individuation and makes less distinction between self and others."
+  },
+  "E08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "On the Basis of Morality: animals are owed compassion, but humans suffer more through greater intellect."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His elitism concerns intellect only; morality of justice and loving-kindness binds everyone."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On the Basis of Morality: egoism is the anti-moral incentive; self-denial marks the highest goodness."
+  },
+  "E11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On the Basis of Morality: compassion is the basis of all justice and loving-kindness."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "World as Will: there is a right to repel wrong by force, a right of coercion."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "WWR I §55 and §66: will, not knowledge, determines conduct; virtue cannot be taught."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his single foundation for ethics, compassion, and single path of salvation."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "WWR I §58: pleasure is merely negative, the cessation of want."
+  },
+  "L02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Aphorisms on the Wisdom of Life: intellectual and aesthetic pleasures rank far above sensual ones."
+  },
+  "L03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "World as Will: all willing springs from lack, and so from suffering."
+  },
+  "L04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "World as Will, volume two: the one inborn error is that we exist in order to be happy."
+  },
+  "L05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "What one is matters more than what one has, but positive happiness is impossible and the Stoic sage unreal."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "World as Will on acquired character and resignation; knowing necessity brings calm."
+  },
+  "L07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The will has no aim, yet existence has moral significance and a single lesson: denial, not self-made meaning."
+  },
+  "L08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "World as Will: life swings between pain and boredom; suffering far outweighs joy."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "World as Will, volume two: death cannot touch our true being; fear of it is the will's illusion."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Aphorisms: the life of the mind is the best available; yet the ascetic saint ranks above the thinker."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Suffering purifies and can turn the will; but genius and greatness are inborn gifts."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Aphorisms recommend limiting wants; the main work praises voluntary poverty."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Aphorisms on the Wisdom of Life: what others think of us matters least; live by one's own nature."
+  },
+  "L14": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "World as Will, book four: denial of the will-to-live is salvation."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Metaphysics of Sexual Love: romantic love is the species' deception; true friendship is rare."
+  },
+  "L16": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Aphorisms: free leisure for the mind is the great good; most work is need and drudgery."
+  },
+  "P01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "World as Will and Parerga: the state is a necessary muzzle on human egoism."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "World as Will: the state's sole task is protection against wrong; it has no business with morals."
+  },
+  "P03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He likens poverty to slavery, yet was politically conservative and proposed no levelling."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed distributive justice in these terms."
+  },
+  "P05": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from The World as Will and Representation: labour grounds a natural right to property, and the state enforces justice, not charity."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "World as Will: property rightly rests on labour; evil springs from the will, not from institutions."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Parerga, On Jurisprudence and Politics: the masses are unfit to rule; hereditary monarchy is best."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Politically conservative, yet contemptuous of received opinion, religion, and the authority of the many."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "He abhorred the 1848 uprisings and left his estate to soldiers wounded suppressing them."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of cunning against force and his Hobbesian realism about states."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "World as Will: the state is a protective institution only, not a means of moral improvement."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Aphorisms: national pride is the cheapest pride; he was cosmopolitan in culture and outlook."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed economic policy."
+  },
+  "P14": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from The World as Will and Representation: history repeats the will's strife of all against all, with no deeper social pattern."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The state arises from a contract of mutual egoism, but he defends hereditary monarchy regardless of consent."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "World as Will: punishment's only purpose is deterrence; retribution is mere revenge."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He denounced slavery and factory labour but offered no account of hidden structural oppression."
+  },
+  "C01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "World as Will: character and the will never change; talk of moral progress is illusion."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "World as Will, volume two, On History: against Hegel, history has no plan or goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled view on technology; he denied only that material progress changes life's character."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "World as Will, book three: art knows the Ideas; music expresses the will itself."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Geniuses alone give humanity lasting insight, but history as a whole does not move forward."
+  },
+  "C06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his denial of real freedom and of any essential change in the human condition."
+  },
+  "C07": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Character and intellect are inborn; teaching alters knowledge and conduct's means, never the will."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that all nature shares our inner essence and animals count morally."
+  },
+  "S01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "World as Will, book four: philosophy can only interpret and explain what is; it cannot prescribe."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Philosophy's task is truth about the world's nature; any consolation is a by-product."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "World as Will, Preface: the work unfolds a single thought as an organic whole."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Parerga, On Thinking for Oneself: prize your own thinking over book-learning; not methodical universal doubt."
+  },
+  "S05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He admits limits and unresolved tensions in his system but aims at a consistent single thought."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Knowledge increases suffering, yet the life of the mind is the best life and the path to release."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "jeremy-bentham",
+ "profile": {
+  "displayName": "Jeremy Bentham",
+  "dates": "1748–1832",
+  "blurb": "Pleasure and pain are the only real measures of good and bad, and every pleasure counts equally whoever feels it. Laws, institutions and morals should be judged solely by whether they produce the greatest happiness of the greatest number.",
+  "primaryWork": {
+   "title": "An Introduction to the Principles of Morals and Legislation",
+   "note": "The founding statement of utilitarianism; the opening chapters are clear and direct."
+  },
+  "introBook": {
+   "title": "Bentham: A Guide for the Perplexed",
+   "author": "Philip Schofield"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His ontology of real and fictitious entities: only perceptible bodies are real; soul and God are at most inferential."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Theory of fictions: only perceptible individual things are real; abstractions behind them are linguistic fictions."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his nominalism: only individual perceptible things are real."
+  },
+  "R05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Theory of fictions: quantity, number and other abstractions are fictitious entities owing their existence to language."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Introduction to the Principles of Morals and Legislation: nature gives pleasure and pain as masters, no purposes; he rejects natural-law teleology."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his ontology: bodies are the real entities; mind-terms mostly name fictions."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his psychology: action is governed by pleasure and pain; he thought the free-will dispute idle."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No view on a rational core of the universe."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A Fragment on Ontology treats bodies as real entities, while granting perceptions are known more directly."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Privately irreligious; Analysis of the Influence of Natural Religion finds no experiential basis for a benevolent deity."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejected talk of the divine; no view on pantheism."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Analysis of the Influence of Natural Religion: unaided reason gives no evidence for the God of natural religion."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Demanded evidence for every belief; attacked creeds and articles of faith in Church-of-Englandism."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Introduction to the Principles of Morals and Legislation: the theological principle is no separate standard; utility alone decides."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Analysis of the Influence of Natural Religion treats expectations of an afterlife as groundless."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of any afterlife as lacking evidence."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Analysis of the Influence of Natural Religion: a deity inferred from experience would seem capricious, not benevolent."
+  },
+  "G09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Analysis of the Influence of Natural Religion on the Temporal Happiness of Mankind argues religion diminishes happiness."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Insisted on clear exposition and verification; unanalysable claims are fictions or nonsense."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Empiricist throughout: real entities are known by perception; legislation must rest on observation."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Introduction, chapter 2: rejects moral sense, common sense and innate understanding as disguised prejudice."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Rationale of Judicial Evidence: belief comes in degrees of probability but practical certainty is attainable."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: fictions are justified by usefulness, but truth is a matter of fact and evidence."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: the principle of utility and facts of pleasure and pain hold everywhere; laws adapt to place."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Wanted morals and legislation made an experimental science; rejected intuition, authority and revelation."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of advancing knowledge in A Fragment on Government and his empiricist ontology."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Introduction, chapter 2: the principle of sympathy and antipathy is mere caprice posing as a standard."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Introduction lists common sense among disguises of prejudice; Book of Fallacies attacks ancestral wisdom."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Book of Fallacies: ruling groups with sinister interests spread fallacies and interest-begotten prejudice."
+  },
+  "K12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Theory of fictions: disputes arise from treating names of fictitious entities as real; paraphrasis dissolves them."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Rationale of Judicial Evidence and his attacks on oaths and subscription to articles demand belief proportioned to evidence."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Theory of fictions: mind is spoken of through fictions; a separate soul is a doubtful inference."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity."
+  },
+  "M03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that pleasure and pain determine all we do."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Introduction: punishment is justified by its effect on motives, which presupposes that actions are caused."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Introduction opens: nature has placed mankind under two sovereign masters, pain and pleasure."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reasoned calculation should replace caprice, but reason serves the pursuit of pleasure."
+  },
+  "M09": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Table of the Springs of Action: self-interest can bias people unawares, but pleasures and pains, which move us, are generally felt and calculated."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his nominalist empiricism."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Constitutional Code: self-preference predominates in human nature, so institutions must check it."
+  },
+  "H02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Constitutional Code's self-preference principle; yet the Introduction lists sympathy and benevolence among real motives."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Following Helvetius, education and law shape conduct; but the Introduction, chapter 6, lists innate circumstances influencing sensibility."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Introduction, chapter 17 note: the question is not whether animals can reason or talk but whether they can suffer."
+  },
+  "H05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Introduction: the community is a fictitious body; its interest is the sum of individual interests."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Principles of the Civil Code: law and security create property, industry and happiness; savage life is wretched."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Introduction: sanctions are needed to make each person's interest coincide with duty."
+  },
+  "H08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Supported women's suffrage in principle in later writings, though the Introduction notes differences of sensibility."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Constitutional Code: rulers follow sinister interest; aptitude must be secured by election and accountability."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Introduction: pleasure and pain govern all people in all they do."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Introduction: utility is the one right standard whatever people's opinions; not a metaphysical realist."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Introduction: one standard, utility, judges every society's laws and customs."
+  },
+  "E03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Introduction, chapter 1: the principle of utility approves actions by their tendency to augment happiness."
+  },
+  "E04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Introduction: falsehood taken by itself is no offence; its wrongness depends on effects."
+  },
+  "E05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Introduction: motives and dispositions are good or bad only through their consequences."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Introduction, chapter 2 rejects sentiment as a standard; utility requires reasoned calculation of pleasures and pains."
+  },
+  "E07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Each person's happiness counts equally in the calculation; he granted we serve those near us most effectively."
+  },
+  "E08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Introduction, chapter 17 note: animal suffering counts; he still permitted killing animals for food."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from equal counting of everyone's happiness."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Introduction rejects asceticism and expects self-preference, but the standard is general happiness."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Introduction: good-will is the motive most coincident with utility; the standard is calculation."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Introduction: punishment and coercion are justified when they prevent greater evil."
+  },
+  "E13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Wrongdoing mainly reflects interest diverging from duty; miscalculation also plays a part."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Introduction: all values reduce to pleasure and pain, measurable on one scale."
+  },
+  "L01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Introduction, chapter 1: pleasure is the only good in itself, pain the only evil."
+  },
+  "L02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Rationale of Reward: prejudice apart, push-pin is of equal value with music and poetry."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Introduction rejects the principle of asceticism; satisfying desire is good."
+  },
+  "L04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The greatest happiness principle makes happiness the sole end of action and legislation."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Introduction: happiness is pleasure and absence of pain; pain is evil for anyone."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a theme; any score would be a guess."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He denies natural purposes yet says nature fixes pleasure and pain as ends; the framing does not fit."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No overall tally found in his works."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his calm practical treatment of his own death in Auto-Icon."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rationale of Reward: pursuits are valued only by the pleasure they yield."
+  },
+  "L11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Introduction: pain is in itself evil; asceticism is a confusion."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles of the Civil Code: abundance is an end of law; asceticism is rejected."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Each person is the best judge of his own pleasures; defended harmless unconventional tastes."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Introduction, chapter 2: the principle of asceticism is the reverse of utility and is rejected."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Introduction lists pleasures of amity as one kind among many, with no special rank."
+  },
+  "L16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Table of the Springs of Action: labour as such is felt as pain; ease is desired."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principles of the Civil Code: security is law's chief object; yet all coercion is an evil to minimise."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Introduction, chapter 17 and Defence of Usury: punishing self-regarding conduct is unprofitable; utility is the test."
+  },
+  "P03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Principles of the Civil Code: equality is an end of law but must yield to security."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The aim is greatest total happiness, not priority to the worst off; subsistence is guaranteed."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Anarchical Fallacies: natural rights are nonsense upon stilts; property exists only through law."
+  },
+  "P06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Principles of the Civil Code: property and law are born together and die together."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Constitutional Code: near-universal suffrage and a Public Opinion Tribunal keep officials accountable."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Book of Fallacies: the wisdom-of-ancestors fallacy; old ages were less experienced."
+  },
+  "P09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "A Fragment on Government: resist only when its mischiefs are less than those of submission; obey punctually, censure freely."
+  },
+  "P10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: no act is wrong in itself, but official secrecy serves sinister interest and publicity is the safeguard."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Introduction, chapter 17: legislation aims at happiness and leaves most private ethics to individuals."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Coined the word international; Principles of International Law aim at the common utility of all nations."
+  },
+  "P13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Defence of Usury and Manual of Political Economy: government's general rule is to be quiet."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Later writings: the ruling few pursue sinister interest at the expense of the subject many."
+  },
+  "P15": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "A Fragment on Government rejects the original contract; government rests on utility and habit of obedience."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Introduction and Rationale of Punishment: all punishment is evil, justified only by preventing greater evil."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Book of Fallacies and writings on legal fictions: delusion conceals misrule; he opposed slavery and women's exclusion."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "A Fragment on Government, preface: knowledge is advancing and reform in the moral world can follow."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: improvement depends on reform and has no destined course."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his enthusiasm for useful inventions and applied knowledge in Chrestomathia."
+  },
+  "C04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rationale of Reward: poetry and truth are naturally opposed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view of what drives history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Chrestomathia promotes useful schooling, but laws and institutions are his main lever."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Introduction: only the pleasures and pains of sentient beings count."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "A Fragment on Government: the censor's task is to show what law ought to be; he was a lifelong reformer."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Clearing confusion is for him a tool of reform, not a cure of souls."
+  },
+  "S03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Sought a complete code of laws, the Pannomion, and exhaustive classification by bipartite division."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Fragment on Government and Book of Fallacies: reject authority and custom; test everything by utility."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his belief that calculation on a single standard settles every question."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on calculation as the basis of prudent conduct."
+  }
+ }
+}

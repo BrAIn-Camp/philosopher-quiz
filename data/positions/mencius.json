@@ -1,0 +1,598 @@
+{
+ "id": "mencius",
+ "profile": {
+  "displayName": "Mencius",
+  "dates": "c. 372–289 BCE",
+  "blurb": "Everyone is born with the beginnings of goodness, such as spontaneous compassion and shame, which grow into full virtue if nurtured. A ruler's job is to care for the people so those beginnings can flourish.",
+  "primaryWork": {
+   "title": "Mencius (Mengzi)",
+   "note": "Lively dialogues with kings and rivals, full of memorable stories and arguments."
+  },
+  "introBook": {
+   "title": "Introduction to Classical Chinese Philosophy",
+   "author": "Bryan W. Van Norden"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Mencius 2A2 and 7A1: moral Heaven and flood-like qi joined with rightness; neither materialist nor dualist."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: wholly concerned with this world of family, government and the heart; no higher realm behind appearances."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Mencius 7A4 says all things are complete in me, but graded love presupposes real distinctions."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 6A: each kind has a nature that develops in a set direction, as sprouts and barley do."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Mencius 7A2-3: there is fate (ming) for outcomes, but virtue is found by seeking and lost by neglect."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 7A1: by fully using the heart one knows one's nature, and so knows Heaven."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mencius 6A: things, and humans above all, have their own natures (xing), as water tends downward."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reading God as Tian: Mencius 5A5 has Heaven bestow the throne and intend things, though it does not speak."
+  },
+  "G02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Heaven in Mencius is neither a transcendent person nor simply nature; it works through nature and the people."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "G05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Mencius 7A1 and 6A6: morality is rooted in the human heart, which is itself what Heaven gave."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Ancestral rites are valued, but survival after death is never discussed."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of mourning and sacrificial rites as expressions of filial feeling."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Mencius 2A2 calls flood-like qi hard to describe, yet he argues at length and teaches through words."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mencius 7A15: what one knows without reflection is good knowing (liangzhi); moral knowledge is not from observation."
+  },
+  "K02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Mencius 7A15 and 6A6: infants know to love parents; the four hearts are not welded on from outside."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from 6A and 2A2: the heart reliably knows right from wrong; he claims to understand words."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 6A7 and 4B1: all hearts agree in approving rightness; sages of different ages and lands match like tallies."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Science as a distinct way of knowing has no counterpart in his thought."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 2A6, 3A5, 4B26: spontaneous reactions of the heart reveal rightness; clever theorising forces and distorts."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 6A7 and 3B9: he appeals to shared reactions and rejects the extreme doctrines of Yang and Mo."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Mencius 7B3 urges critical reading of the Documents, but gives no ethics of belief."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from 2A2 and 7A21: will leads qi, and virtue shows in face and limbs; heart and body are continuous."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from 6A8 and 6A11: there is a constant original heart that can be lost and recovered."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 1A7 and 6A6: failing to act is not doing, not inability; seek and you find it."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He both blames people and says want drives them to crime (1A7); no worked-out view."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Mencius 6A6 and 6A15: nature supplies the sprouts; choosing to follow the greater part makes one great or petty."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Mencius 6A15: the heart, which thinks, should lead the senses; but the heart is also the seat of moral feeling."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Mencius 7A1 and 7A4: to know one's nature is to know Heaven; all things are complete in me."
+  },
+  "H01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Mencius 6A2 and 6A6: human nature tends to good as water flows downward."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mencius 2A6: anyone seeing a child about to fall into a well feels alarm, not for gain or reputation."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mencius 6A1-6 against Gaozi: the four sprouts are inborn, as we have four limbs."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 4B19 and 2A6: what separates humans from beasts is slight but decisive; without the four hearts, not human."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Mencius 3A4 and 3B9: without taught human relationships people are close to beasts; no father, no ruler is bestial."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mencius 3A4: against Xu Xing's primitivism; sage-kings tamed floods, taught farming and human relations."
+  },
+  "H07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Mencius 1A5 and 1A7: lighten punishments; secure livelihoods and teach, and people follow goodness readily."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed beyond naming distinction between husband and wife."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Mencius 3A4: mind-workers govern and muscle-workers are governed; yet 6B2: anyone can become a Yao or Shun."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 6A7: sages and I are the same in kind; the heart's preferences are common to all ages."
+  },
+  "E01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Mencius 6A7: order and rightness are what all hearts have in common, grounded in Heaven-given nature."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Mencius 3A4: Chinese ways transform the barbarians, never the reverse; one standard, the sages' Way."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Mencius 1A1 and 2A2: why speak of profit; he would not kill one innocent to gain the empire."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mencius 4B11 and 5A2: a great person's words need not be kept, only right; Shun married without telling."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Mencius 2A6 and 4A17: virtues grow from the heart's sprouts; discretion overrides ritual rules to save a drowning sister-in-law."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 2A6: compassion, shame, deference and approval are the sprouts of virtue; the heart feels and judges."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mencius 3B9, 3A5, 7A45: Mozi's impartial care denies one's father; love is graded outward from kin."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Mencius 7A45: one is sparing with creatures but not humane to them; 1A7 puts people before the ox."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: greatness lies in fulfilling common human relations; he scorns village worthies, not morality."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mencius 7A26, 3B9, 6A10: Yang Zhu's egoism is condemned; give up life to keep rightness."
+  },
+  "E11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Mencius 2A6 and 1A7: the heart that cannot bear others' suffering is the sprout of humaneness and of good government."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Mencius 1B8 and 4A14: punishing a tyrant is right, though those who love war deserve the harshest penalty."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Mencius 6A15 and 4A10: wrong comes from not reflecting, a starved environment and throwing oneself away, not mere ignorance."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Mencius 6A10: fish or bear's paw, life or rightness; conflicts are settled by weighing, and rightness wins."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Mencius 6A10: there are things I want more than life and hate more than death."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 6A7 and 6A14-15: rightness delights the heart as meat does the mouth; nourish the greater part."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Mencius 7B35 advises few desires to nourish the heart, but 1B5 accepts desires shared with the people."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from 6A10 and 4A27: rightness outranks life itself; joy follows virtue but is not the aim."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 3B2, 7A9, 7A20: poverty cannot shift the great man; his three delights owe nothing to power."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 7A1-3: cultivate yourself and await fate; seek what is within you, accept what lies outside."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Mencius 7A1: preserving the heart and nourishing one's nature is how one serves Heaven; the task is given."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Mencius 6A10 and 7A1: there are worse things than death; early death or long life need not divide the mind."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Inferred: reflection matters for recovering the heart, but the highest life is the sage's active humaneness."
+  },
+  "L11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Mencius 6B15: Heaven first tests those it will use with suffering; we thrive in adversity and perish in ease."
+  },
+  "L12": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Mencius 7B35 praises few desires, but 3B4 and 3B10 defend his retinue and mock Chen Zhong's austerity."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 2A2, 3B2, 7B37: if upright on self-examination, go forward against thousands; contempt for the conforming village worthy."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Mencius 3B10 and 3B9: withdrawal from family and ruler is a perversion; fulfilment is in human relationships."
+  },
+  "L15": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Mencius 4A27, 7A20, 7A35: serving parents is humaneness's core; Shun would abandon the empire for his father."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He defends the division of labour but has no view of work as central to the good life."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Mencius 1A5-7 and 3A4: government is needed to order and teach, but through humaneness, not strength."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Mencius 3A3-4: rulers must establish schools and teach the human relationships; freedom is not his standard."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Mencius 1A4 and 3A3 attack starving people beside fat stables and propose equal fields; 3A4 accepts rank."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 1B5: King Wen's humane government put first widows, widowers, orphans and the childless old."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mencius 3A3 and 6B10: he prescribes a tithe and rejects a far lower tax as fit for barbarians."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mencius 1A7 and 3A3: only with a constant livelihood do people have constant hearts."
+  },
+  "P07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Mencius 7B14, 5A5, 3A4: the people matter most and their acceptance shows Heaven's will, but mind-workers govern."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 4A1: no one has ever erred by following the laws of the former kings."
+  },
+  "P09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 1B8: Wu punished the outcast Zhou, not a king; a ruler who ravages humaneness may be removed."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mencius 2A2: no sage would do one wrong deed or kill one innocent to win the empire."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Mencius 3A3 and 1A7: secure livelihoods, then schools teaching filial and fraternal duty; that is kingly government."
+  },
+  "P12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He hopes for all-under-heaven united by humaneness, but duties are graded from family outward."
+  },
+  "P13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Mencius 2A5 wants markets and passes untaxed; 3A3 has the state allot land in well-fields."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from 3B9: history alternates order and disorder according to sages and bad doctrines, not class conflict."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Mencius 5A5 and 7B14: the people's acceptance confirms a ruler; but parental authority needs no consent."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Mencius 1A7: punishing people driven to crime by want is entrapping them; prevention through livelihood and teaching."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms; anachronistic."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mencius 6B7: the hegemons offended against the kings, today's lords against the hegemons; decline since antiquity."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Mencius 3B9 and 2B13: order and disorder alternate; a true king arises every five hundred years."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Music and the Odes are valued, but no claim about truths beyond reason."
+  },
+  "C05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Mencius 3B9 and 7B15: Yu, the Duke of Zhou and Confucius each rescued the world; sages teach a hundred generations."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 3A3-4 and 1A7: teaching the human relationships is essential, once livelihood is secure."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Mencius 1A3 and 7A45: conserve fish and timber so people have enough; things merit care, not humaneness."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mencius 3B9: he argues only because he must, to correct hearts and stop doctrines that ruin the world."
+  },
+  "S02": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Mencius 6A11: learning is simply seeking the lost heart; but the aim is moral goodness and humane government, not peace of mind."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mencius 4A1: follow the former kings; 7B3 allows doubting texts by the heart's standard, not proof."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Mencius 6A15: think and you get it; but forcing things, like pulling up sprouts (2A2), does harm."
+  }
+ }
+}

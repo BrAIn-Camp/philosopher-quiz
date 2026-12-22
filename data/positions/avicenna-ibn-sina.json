@@ -1,0 +1,598 @@
+{
+ "id": "avicenna-ibn-sina",
+ "profile": {
+  "displayName": "Avicenna (Ibn Sīnā)",
+  "dates": "c. 980–1037",
+  "blurb": "Everything that exists flows by necessity from one Necessary Existent, down through a chain of intellects to our world. The human soul is an immaterial substance whose happiness lies in knowing that order.",
+  "primaryWork": {
+   "title": "The Metaphysics of The Healing",
+   "note": "The fullest statement of his system: God, emanation, the soul's destiny, prophecy and law."
+  },
+  "introBook": {
+   "title": "Avicenna",
+   "author": "Jon McGinnis"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Metaphysics of the Healing: God, the celestial intellects and the rational soul are immaterial substances."
+  },
+  "R02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Rejects Platonic Forms in the Metaphysics of the Healing, yet makes the material world the lowest emanation from higher intelligible realities."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Change belongs to the sublunary world; essences, the celestial intellects and the Necessary Existent are unchanging."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Emanation scheme in the Healing: real multiplicity flows from the One; creatures are distinct from the Necessary Existent."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing criticises Platonists and Pythagoreans; mathematical objects are abstracted from matter, not separate existents."
+  },
+  "R06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Physics and Metaphysics of the Healing defend the final cause as prior among causes; nature acts for ends under providence."
+  },
+  "R07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from emanation: everything flows from God's self-intellection, yet matter and bodies are real, not mental."
+  },
+  "R08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing: whatever exists is necessary through its cause; the standard reading (e.g. Belo) is thoroughgoing necessitarianism."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Healing: the cosmos is an intelligible order emanating from intellect, knowable by demonstration through conjunction with the Active Intellect."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing: each thing has a quiddity or essence in itself, distinct from its existence and from its relations."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism: the world does not depend on human perception, though it emanates from divine and celestial intellects."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Proof of the Necessary Existent in the Metaphysics of the Healing and the Pointers and Reminders."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Necessary Existent is simple, immaterial and wholly distinct from the contingent world it causes."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "His proof from contingency to a Necessary Existent, the 'proof of the truthful', proceeds from existence alone."
+  },
+  "G04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Prophecy is supreme intellect clothed in imagery for the masses; philosophers know the same truths demonstratively, though bodily resurrection rests on revelation."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: all good flows from the Necessary Existent as pure good, though moral maxims are classed as widely accepted opinions."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Psychology of the Healing: the rational soul is an immaterial substance that survives the body's death."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Psychology of the Healing argues explicitly against transmigration: each soul originates with one body."
+  },
+  "G08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing, on providence: evil is privation, rare and accidental, a necessary by-product of an overwhelmingly good order."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing: prophecy and religious law are necessary for human society and welfare."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Metaphysics is demonstrative science; yet the closing parts of the Pointers and Reminders grant the knowers stations beyond description."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Psychology of the Healing: sense prepares the soul, but intelligibles come from the Active Intellect; self-awareness needs no senses."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Psychology of the Healing: the soul starts as mere potential intellect and he rejects recollection; only self-awareness is always present."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Book of Demonstration in the Healing: demonstration yields certain knowledge."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his view of truth as the correspondence of a statement to what exists (Metaphysics of the Healing)."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Demonstrative truth is universal and necessary; religions express one truth in symbols."
+  },
+  "K06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Taking 'science' as demonstrative knowledge: demonstration is the path to certainty, but prophetic insight also conveys truth."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Treats philosophy as a demonstrative science of reality that advances, correcting and completing Aristotle."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The intellect grasps the very quiddities of things; knowledge is reception of the forms of real things."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His 'intuition' (hads) is swift grasp of a syllogism's middle term, a rational power; feeling has no cognitive authority."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Logic of the Healing: widely accepted opinions are not demonstrative premises and are often false."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Logic of the Healing: logic concerns intelligibles, not words; metaphysical problems are about being itself."
+  },
+  "K13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Metaphysics of the Healing, book ten: philosophers must demonstrate, but the masses should accept prophetic teaching without proof."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Flying Man argument: the self is aware of itself without the body; the rational soul is immaterial."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The soul is a single enduring immaterial substance, continuously self-aware (Psychology of the Healing)."
+  },
+  "M03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Human volition exists but is necessitated by its causes within a necessitarian emanation scheme."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from combining universal necessitation with law, reward and punishment as consequences of the soul's acquired state."
+  },
+  "M05": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from: intellection belongs to an immaterial rational soul emanated to a suitably tempered living body."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His science of the soul treats self-awareness as immaterial and primitive; how he would take the modern question is a guess."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Human essence is fixed as rational animal; one perfects, but does not create, one's nature."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Practical intellect should govern the bodily faculties, appetite and anger (Psychology and ethics of the Healing)."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim that the soul is always aware of itself, though the estimative faculty acts unreflectively."
+  },
+  "M10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Inferred from the Flying Man and his locating memory in the brain: the self is the soul, not its memories."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The soul is a created substance distinct from God; its perfection is conjunction with the Active Intellect, not identity."
+  },
+  "H01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from: the soul begins morally neutral and acquires character by habit; most people end in a middle state."
+  },
+  "H02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Each thing seeks its own perfection, but the knower loves and worships the First for its own sake (Pointers and Reminders)."
+  },
+  "H03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Psychology of the Healing: intellect begins as pure potentiality and character comes by habituation, though temperament and intuitive power differ innately."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Only humans have a rational, immortal soul (Psychology of the Healing)."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing: humans cannot live well alone and need partnership and law; yet final perfection is individual intellection."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing: cities, law and division of labour are necessary for properly human life."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing: a lawgiver, with promised reward and punishment, is needed to keep people just."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing on marriage treats women as less rational by nature and prescribes their seclusion."
+  },
+  "H09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing: the prophet is naturally distinguished; some peoples are held fit by nature to serve."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from essentialism: the human species has one fixed nature."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Human perfection is objective, but his logic classes maxims like 'injustice is bad' as widely accepted opinions, not rational first principles."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The prophetic law is objectively best for human welfare; cultures are not morally equal."
+  },
+  "E03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his perfectionist virtue ethics: the aim is the soul's perfection, not aggregate outcomes."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his endorsing the prophet's concealing the truth from the masses behind symbols."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Aristotelian virtues as means, acquired by habit, alongside obedience to the revealed law."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Practical intellect should rule; though he grants that accepted moral maxims arise partly from habit, shame and sympathy."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the law he outlines in the Metaphysics of the Healing, which centres on household and city."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the hierarchy of souls: animals lack the rational soul and rank below humans."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Law and common morality are needed by all; philosophers too must keep the law."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from: one's goal is the soul's own perfection, yet justice and service to the city are virtues."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethics, which centres on justice, the mean and intellectual perfection rather than compassion."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing prescribes war against opponents of the law and punishment of offenders."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Metaphysics of the Healing, on the return: souls with knowledge but bad dispositions still suffer; vice is not ignorance alone."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Goods form one hierarchy topped by intellectual perfection."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The good is perfection and existence; pleasure is the perception of attained perfection, not the good itself."
+  },
+  "L02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Pointers and Reminders and the Metaphysics of the Healing: intellectual pleasures far exceed sensory ones."
+  },
+  "L03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Bodily desires cause afterlife misery, but desire for perfection is good and evil is fundamentally privation."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Felicity (sa'ada), the soul's intellectual perfection, is the ultimate human end."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "True happiness is intellectual and independent of bodily fortune; the knower is cheerful in every condition (Pointers and Reminders)."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his necessitarianism and his portrait of the contented knower in the Pointers and Reminders."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Human purpose is fixed by nature: perfection of the rational soul and return to its source."
+  },
+  "L08": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Metaphysics of the Healing on providence argues that good predominates and evil is the exception."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing on the return: death frees the perfected soul for its highest bliss; only the vicious need fear."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Human perfection is theoretical knowledge, the soul becoming an intelligible world (Metaphysics of the Healing)."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "L12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Pointers and Reminders ranks the ascetic below the knower; detachment matters, simplicity for its own sake does not."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his insistence that philosophers uphold the law outwardly and keep higher truths from the public."
+  },
+  "L14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Highest good is intellectual conjunction; turning away from the body and world is its precondition (Pointers and Reminders)."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The deepest value is knowledge and love of the First; personal ties serve household and city."
+  },
+  "L16": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Metaphysics of the Healing forbids idleness and assigns everyone a function in the city, but the good life is contemplative."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing: without law and a lawgiver people would quarrel over what is just."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The lawgiver he describes prescribes worship and regulates marriage and trades, well beyond preventing harm."
+  },
+  "P03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his city of ranked classes, masters and servants, with a common fund only for the incapable."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing prescribes levies for a common fund supporting guardians and the infirm."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His law protects property, inheritance and contracts; he does not blame ownership for social evils."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rule belongs to the prophet-lawgiver and a qualified caliph, not to the multitude."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The lawgiver's tradition must be preserved in the city, yet in philosophy he judged for himself and corrected predecessors."
+  },
+  "P09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Metaphysics of the Healing: citizens must fight and kill a usurper of the caliphate; resistance is tied to legitimacy."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his lawgiver deliberately teaching the masses symbols rather than literal truth, and from the harsh penalties he prescribes."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Metaphysics of the Healing: the law shapes morals and worship to direct citizens to virtue and the afterlife."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving works clearly implies an answer."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The contrast of free markets with government planning has no counterpart in his thought."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his providential view: society rests on prophecy, law and cooperation, not struggle."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Authority derives from prophecy and designation or agreement of the elders, not from individual consent."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Legal punishments deter; afterlife punishment is the natural consequence of the soul's state, not retribution."
+  },
+  "P17": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his treating hierarchies of sex, rank and servitude as natural and lawful."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his eternal cosmos, which has no doctrine of collective moral progress."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The world is eternal and emanates necessarily; history has no overall goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Modern technology is outside his horizon; nothing implies a view."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Poetics in the Healing: poetry moves the imagination; it yields no truths beyond demonstration."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Metaphysics of the Healing: the prophet-lawgiver founds and sustains civilisation."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Modern society is outside his horizon; nothing implies a view."
+  },
+  "C07": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the Healing, Metaphysics X: social order rests on prophetic law and worship, since most people cannot grasp philosophical truth."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from: all existence is good as flowing from the Pure Good, and the higher does not exist for the lower."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Theoretical philosophy aims at truth for its own sake and ranks above practical philosophy."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He named his summa The Healing, curing the soul's ignorance, but philosophy is chiefly knowledge of things as they are."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Healing: one comprehensive, ordered summa of logic, natural science, mathematics and metaphysics."
+  },
+  "S04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "He checked the sciences for himself, but the Healing accepts bodily afterlife on prophetic authority and warns against stirring doubts in ordinary believers."
+  },
+  "S05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his demonstrative ideal: truth is consistent and contradictions signal error."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Thinking is the human perfection and source of the highest happiness."
+  }
+ }
+}

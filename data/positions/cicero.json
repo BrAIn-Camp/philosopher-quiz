@@ -1,0 +1,598 @@
+{
+ "id": "cicero",
+ "profile": {
+  "displayName": "Cicero",
+  "dates": "106–43 BCE",
+  "blurb": "Certainty is out of reach, so we should weigh every side and follow what seems most probable. What seems most probable is a natural law of reason that binds all peoples and calls us to serve our community.",
+  "primaryWork": {
+   "title": "On Duties (De Officiis)",
+   "note": "Practical, readable advice on honour, justice and public life, written for his son."
+  },
+  "introBook": {
+   "title": "Cicero: The Philosophy of a Roman Sceptic",
+   "author": "Raphael Woolf"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tusculan Disputations 1 and the Dream of Scipio: the soul is divine, not of earthly stuff."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Dream of Scipio and the Orator's use of Platonic Forms: earthly things are small beside the eternal."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis of his own; any score would be a guess."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his writings generally: individual persons, peoples and things are real; no monism appears anywhere."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Natura Deorum ends with Cicero judging the Stoic case for a purposive, providential world the more probable; De Legibus 1 agrees."
+  },
+  "R07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from De Legibus 1 and the Dream of Scipio: a divine mind governs the world, but matter is real."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "De Fato: argues against Stoic fate that some motions of the mind are in our own power."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Legibus 1: reason is common to gods and humans and law is right reason in nature; Academic caution limits certainty."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Natura Deorum (closing verdict), De Legibus 1 and Tusculans 1: the gods exist and govern, as universal consent suggests."
+  },
+  "G02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Finds the Stoic world-god probable in De Natura Deorum, yet the Dream of Scipio has a supreme god ruling the world."
+  },
+  "G03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "De Natura Deorum 3: Cotta shows the Stoic proofs fail; Cicero calls the Stoic view only nearer the truth."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: Cotta accepts ancestral religion on authority (De Natura Deorum 3), but De Divinatione 2 subjects belief to reason."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "De Legibus 1–2 and De Re Publica 3: true law comes from the divine mind, with god its author and enforcer."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tusculans 1, De Senectute and the Dream of Scipio argue for the soul's immortality, as a probable hope."
+  },
+  "G07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: in the Dream of Scipio good souls return to the heavens for ever; he reports Platonic rebirth without adopting it."
+  },
+  "G08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he voices the argument through Cotta (De Natura Deorum 3) but sides with providence at the close."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "De Divinatione 2 closes by rooting out superstition while preserving religion; De Legibus 2 makes religion a foundation of the state."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Oratore and De Inventione: wisdom must be joined to eloquence; truth is sought through argued speech."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tusculans 1, sympathetic to Platonic recollection, and from his doctrine of inborn seeds of virtue."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tusculans 3 and De Legibus 1: nature gives us inborn seeds of virtue and rudimentary notions, including of gods."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Academica: nothing can be grasped with certainty; the wise follow what is probable."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Academica: the probable is our guide for action, but it is not what makes a belief true."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Re Publica 3: true law is not one thing at Rome and another at Athens; truth exists though hard to find."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Academica: physics is conjecture; ethics, history and the experience of ancestors guide us more."
+  },
+  "K07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Academica (Lucullus): nature's secrets are deeply hidden, yet inquiry into them nourishes the mind and approaches likelihood."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Academica: true and false impressions cannot be told apart, so things themselves stay hidden; not a Kantian thesis."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Tusculans 3–4 and De Officiis 1: emotions are disturbances; judgment belongs to reason and careful argument on both sides."
+  },
+  "K10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Appeals to universal consent (Tusculans 1); mocks Stoic paradoxes that offend common sense (Pro Murena; De Finibus 4)."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "De Finibus 4 calls the Stoic quarrel with the Peripatetics largely verbal, but he treats questions about gods, goods and duty as real."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Academica: rash assent is disgraceful; the wise withhold assent where evidence is lacking."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tusculans 1: the soul is of divine origin and nothing in it is mixed or bodily."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dream of Scipio: the mind of each man is the man himself, and it is immortal."
+  },
+  "M03": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "De Fato: voluntary motions of the mind are in our power and not fixed by antecedent causes."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Fato: if everything were fated, praise, blame and punishment would be unjust; he sides with Carneades against Chrysippus."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "De Officiis 1: four roles shape us, universal nature, individual nature, circumstance and choice; nature must not be fought."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Officiis 1: reason commands and appetite obeys; Tusculans 3–4 on curing the passions."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Dream of Scipio ('know that you are a god'): the soul is akin to the ruling god, not identical."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Tusculans 3 and De Legibus 1: nature plants seeds of virtue in us, soon corrupted by bad habits and opinions."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Finibus II and De Amicitia: against Epicurus, virtue and friendship are sought for their own sake, not for advantage."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tusculans 3 and De Legibus 1: inborn seeds of virtue and a shared rational nature."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Officiis 1 and De Legibus 1: humans alone share reason with the gods and far surpass beasts."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Officiis 1: we are not born for ourselves alone; country and friends claim a share in us."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Inventione 1 and De Oratore 1: wisdom and eloquence led scattered, savage humans into cities and law."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from De Legibus: laws and penalties restrain the wicked, though the good act rightly from nature."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a question."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Re Publica 1 and 3: it is natural and best for the best men to govern the rest."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from De Legibus 1: all humans are alike in reason and in their capacity for virtue."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Re Publica 3 and De Legibus 1: true law is right reason in agreement with nature, eternal and unchanging."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De Legibus 1: most foolish of all is to think everything just that is found in peoples' customs or laws."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Officiis 3: the honourable comes first; nothing dishonourable is ever truly expedient, whatever it seems to yield."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "De Officiis 1 and 3: deceit is condemned, yet promises and truthful dealing give way when keeping them would do harm."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "De Officiis builds ethics on four virtues, but as a book of duties it also supplies rules for cases."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Legibus 1: law and right are grounded in right reason; natural affection supports but does not found them."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "De Officiis 1: degrees of fellowship rank country and parents first, then children, kin and friends, above strangers."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Finibus 3 and De Natura Deorum 2 present, without his dissent, the view that beasts exist for human use."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "De Officiis: greatness of spirit must serve justice and the common good; he attacks Caesar's lawless ambition."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De Officiis and De Finibus 2: against Epicurus; dying for one's country is the highest glory."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "De Officiis 1: justice, with beneficence, is the crown of the virtues; Tusculans 4 treats pity as a disturbance."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Pro Milone: self-defence is a law of nature; De Officiis 1 and De Re Publica 3 on just war."
+  },
+  "E13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Tusculans 3–4 trace the passions to false opinion, yet treat them as voluntary; his speeches assume willed wickedness."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Officiis 3: the honourable and the useful never truly conflict; Book 1 ranks duties when they seem to."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De Finibus 2: a sustained refutation of Epicurean hedonism."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Officiis 1: bodily pleasure is unworthy of human dignity; De Senectute praises the pleasures of study."
+  },
+  "L03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Tusculans 3–4: desire is one of four disturbances, but their root is false opinion, and some distress is natural."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De Finibus and Tusculans 5 take the happy life as the ethical end, but duty and honour come first."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tusculans 5 argues that virtue suffices for a happy life even under torture; De Finibus 5 shows lingering doubt."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tusculans 3: bear the human lot humanly; foreseeing and accepting what must come blunts distress."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Legibus 1 and De Officiis 1: we are born for justice and fellowship; nature sets our ends."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: Tusculans 1 cites laments on life's evils, but his settled outlook affirms an honourable and useful life."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Tusculans 1 and De Senectute: death is either a passage to a better life or no evil at all."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "De Officiis 1: duties of justice and community outrank the pursuit of knowledge; De Re Publica 1 prefers the statesman's life."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Tusculans 2 and his own career as a new man: virtue and glory are won through toil and danger."
+  },
+  "L12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Paradoxa Stoicorum and Tusculan Disputations V praise frugality, but De Officiis accepts wealth and standing honourably gained and used."
+  },
+  "L13": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "De Officiis 1: follow your own nature, but within decorum and respect for others; the Cynics' defiance is rejected."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "De Officiis 1 and De Re Publica 1: withdrawal from public life is a failure of duty."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De Amicitia: friendship is the best gift of the gods after wisdom; De Officiis 1 places country above all loves."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "De Officiis 1 and 3: active public service and worthy use of leisure; but hired manual labour he calls sordid."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "De Legibus 3: nothing can stand without authority; but De Re Publica 1 traces the state to sociability, not fear."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "De Legibus 2–3: law rightly regulates religion and morals, with censors overseeing conduct."
+  },
+  "P03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "De Officiis 2: equalizing property is the worst of plagues; he opposed agrarian laws and cancelling debts."
+  },
+  "P04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from De Officiis II and De Re Publica: the state exists to secure each his own and a harmony of ranks."
+  },
+  "P05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Officiis 2: states exist chiefly to protect property; taking from some to give to others destroys justice. Necessary taxes allowed."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De Officiis 2: securing each man's property is the chief purpose of the state."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "De Re Publica 1–2 and De Legibus 3: a mixed constitution in which the people have liberty and the Senate authority."
+  },
+  "P08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Re Publica 2 and 5: Rome's constitution, built by many generations, surpasses any single lawgiver's; ancestral custom sustains the state."
+  },
+  "P09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "De Officiis 3 praises tyrannicide as noble, yet he abhors social revolution and sedition (the Catilinarians, the Gracchi)."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "De Officiis III: nothing dishonourable is ever expedient, for states as for persons; cruelty and rule by fear condemned."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Re Publica 4–5 and De Legibus: the statesman and the laws aim at citizens' virtue and honourable life."
+  },
+  "P12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "De Legibus 1 affirms a common city of gods and humans, but De Officiis 1 puts country before every tie."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from De Re Publica 1: a commonwealth is a partnership in justice; his ideal was concord of the orders."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De Re Publica 1 and 3: a commonwealth is the people's affair, united by agreement about right; tyranny is none."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De Officiis 1: punish without anger, for the public good, enough to bring repentance and deter others."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Re Publica 5: through our vices we keep the republic in name only; the ancestors' morals were better."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from De Re Publica 1–2: constitutions cycle and decay; Rome grew by nature and prudence, with no stated goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pro Archia: poetry inspires and commemorates virtue, but truth is sought by reasoned argument."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Dream of Scipio honours saviours of the country, but De Re Publica II credits Rome to many men over ages."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from De Oratore and De Re Publica: liberal education forms the statesman; but character and custom matter more."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "De Natura Deorum II and De Officiis: following the Stoics, the world and its creatures exist for gods and humans."
+  },
+  "S01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "De Officiis 1: knowledge is barren unless it issues in action for the community; he sought to preserve, not transform."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tusculan Disputations III: philosophy is the medicine of the soul, to which we must apply ourselves as our own physicians."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Academica and Tusculans 5: he keeps Academic freedom, following whatever seems most probable case by case."
+  },
+  "S04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "De Natura Deorum 1: reason, not a master's authority, should decide; yet proof is unavailable and ancestral custom stands."
+  },
+  "S05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his Academic method: argue both sides, and rest with the probable where no resolution is possible."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Tusculans 5 hails philosophy as guide of life; De Officiis 1 faults study of obscure matters that keeps us from duty."
+  }
+ }
+}

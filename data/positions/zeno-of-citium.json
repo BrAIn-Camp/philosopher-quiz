@@ -1,0 +1,598 @@
+{
+ "id": "zeno-of-citium",
+ "profile": {
+  "displayName": "Zeno of Citium",
+  "dates": "c. 334–c. 262 BCE",
+  "blurb": "The universe is a single living body ordered throughout by divine reason, and everything in it happens by fate. Virtue, living in agreement with that reason, is the only good; health, wealth and even life itself are indifferent.",
+  "primaryWork": {
+   "title": "Lives of Eminent Philosophers, Book 7 (Diogenes Laertius)",
+   "note": "Zeno's own books are lost; this ancient life preserves his sayings and doctrines."
+  },
+  "introBook": {
+   "title": "Stoicism",
+   "author": "John Sellars"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reported in Diogenes Laertius 7 and Cicero's Academica: only bodies act or are acted on; even god and soul are bodies."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Stobaeus reports that Zeno called the Platonic Forms mere concepts of ours, with no reality."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Heraclitean physics of fire and periodic conflagration; yet the governing reason stays constant."
+  },
+  "R04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Stoic physics: the cosmos is one living whole, but the individual bodies within it are real, not illusory."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his corporealism and his reported view that universals are mere concepts."
+  },
+  "R06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7 and Cicero, De Natura Deorum 2: nature is a craftsmanlike fire proceeding methodically; the world is providentially ordered."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The cosmos is rational and ensouled (Zeno's syllogisms in Cicero and Sextus), but mind itself is a body."
+  },
+  "R08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: all things happen by fate, the chain of causes; the dog-and-cart image is attributed to Zeno."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: reason pervades the cosmos, and human reason, a part of it, can grasp things securely."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Stoic physics: each thing has its own nature and peculiar quality, though all are linked in one whole."
+  },
+  "R11": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from his theory of knowledge: impressions report an independent world, though the Stoic cosmos is itself pervaded by divine reason."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Zeno's syllogisms for the rationality and divinity of the cosmos, reported in Cicero, De Natura Deorum 2, and Sextus Empiricus."
+  },
+  "G02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: Zeno says the substance of god is the whole cosmos and the heaven."
+  },
+  "G03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He offered short syllogistic proofs of the gods, reported by Cicero (De Natura Deorum 2) and Sextus Empiricus."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his epistemology: knowledge rests on secure cognitive impressions and reason, never on unsupported assent."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius 7: the common law is right reason, identical with Zeus; morality rests on divine reason, not commands."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Reported Stoic view going back to Zeno: the soul is long-lasting breath that outlives the body for a time, not for ever."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: the world recurs identically after each conflagration, but there is no rebirth shaped by one's deeds."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Clear implication of his providential cosmology: the world is governed for the best by divine reason."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: his Republic forbade building temples (Plutarch; Clement), yet true piety toward the divine is a virtue."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Clear implication of his system: truth is rational, articulated in logic and taught in words."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reported Stoic doctrine: the mind starts like a blank sheet and knowledge is built from cognitive impressions of the senses."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Reported Stoic doctrine (Aetius): at birth the mind is like blank paper; conceptions arise naturally from experience."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Cicero, Academica: Zeno's cognitive impression and his hand simile, from open palm to clenched fist, for secure knowledge."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Cicero, Academica: a cognitive impression is true because it is stamped from what is, exactly as it is."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Clear implication of one common reason and one natural law governing all rational beings (Diogenes Laertius 7)."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: knowledge also comes through logic, and the Stoics from Zeno on accepted divination (Cicero, De Divinatione)."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that the cosmos is rationally ordered and graspable; he had no notion of scientific progress."
+  },
+  "K08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Cicero, Academica: the cognitive impression reproduces its object exactly as it is."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7 and Cicero's Tusculans: Zeno defined passion as an irrational movement of soul contrary to nature."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: Stoic ethics is famous for paradoxes against common opinion, and his Republic defied custom."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart in the reports."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Cicero, Academica: Zeno held the wise man never opines and assents only to cognitive impressions."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Zeno argued the soul is body, warm breath, since it interacts with the body and leaves it at death."
+  },
+  "M02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: the commanding faculty is a unified self, though it does not last beyond the conflagration."
+  },
+  "M03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: everything happens by fate; what is ours is how we assent, not an open alternative."
+  },
+  "M04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: the slave pleads he was fated to steal; Zeno replies, and to be flogged."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his formula of the goal: living in agreement with nature, which gives us reason and our end."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7 and Cicero's Tusculans: passions are excessive impulses disobedient to reason; the wise are free of them."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Stoic psychology: impulses follow assent of the commanding faculty, which is open to us."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius 7: human reason is a fragment of the divine reason that pervades the cosmos."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius 7: nature gives uncorrupted starting points toward virtue; corruption comes from outside, yet nearly all are fools."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: first impulse is self-preservation (Diogenes Laertius 7), but virtue is chosen for itself and concern widens to others."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: the mind begins blank, yet nature supplies impulses and a rational constitution shared by all."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Reported Stoic doctrine (Diogenes Laertius 7; Cicero): reason is shared only by humans and gods; animals lack it."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: humans are by nature parts of a rational community, though the sage is self-sufficient."
+  },
+  "H06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Cynic training under Crates and his Republic, which abolished temples, law courts, gymnasia and coinage."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear report; his ideal city has no law courts, but it is a city of the wise."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from reports of his Republic (Diogenes Laertius 7): men and women wear the same dress; virtue is the same for both."
+  },
+  "H09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius 7: only the wise are fit to rule, but wisdom is not a matter of birth."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his goal formula: one rational human nature, the same everywhere, sets the standard."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: the common law is right reason pervading everything; the just exists by nature, not convention."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: justice is by nature; his Republic judged existing customs against reason."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: virtue alone is good; outcomes such as health or wealth are indifferent."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Stoic reports (Stobaeus): the sage never lies, yet may say something false for good reason without deceiving himself."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: virtue is a consistent disposition of soul, and right action flows from it."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: virtue is knowledge and right reason; feelings such as pity are passions to be removed."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Plutarch: his Republic would have us regard all people as fellow citizens; yet appropriate acts still honour parents and country."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7 reports the Stoic view that there is no justice between us and other animals."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: his Republic flouted convention, but in the name of virtue for all, not of exceptional individuals."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius 7: the goal is virtue, and the wise will die for country or friends."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: the wise are not pitying; pity is a distress, one of the passions."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius 7: the wise take part in public life and may die for their country."
+  },
+  "E13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7; Plutarch: virtue is knowledge, and vice and passion are errors of judgment."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Plutarch reports Zeno defining each virtue as wisdom in a different sphere; virtue is the single good."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: pleasure is not a good; Zeno classed it among the indifferents."
+  },
+  "L02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he rejects the framing, since no pleasure is a good; only wisdom and virtue have real worth."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius 7: desire is one of the four passions, and the passions, as false judgments, make people wretched."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Stobaeus: Zeno defined happiness as a good flow of life and the end as living in agreement."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7 and Cicero, De Finibus: virtue is sufficient for happiness; poverty and pain are indifferent."
+  },
+  "L06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Living in agreement with nature; the dog tied to the cart follows willingly or is dragged (Hippolytus)."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Clear implication of his goal formula and providence: our end is set by nature and reason."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from providence: the world is ordered for the best, and pain and joy are indifferents."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Seneca's Letters report Zeno's syllogism that death is not an evil; Diogenes Laertius 7 lists death among indifferents."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius 7: the Stoics prefer the rational life, combining contemplation and action, over pure contemplation."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Cynic training: toil and hardship train virtue, though they are indifferent in themselves."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: his frugal diet and plain cloak were proverbial; but wealth is a preferred indifferent, not an evil."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: one must live consistently with reason whatever convention says, as his Republic shows; but not self-expression."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: externals are indifferent and the sage is free of passion, yet the highest good is virtue, exercised in the world."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius 7: virtue is the only good; friendship exists only among the wise."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear counterpart; Stoic appropriate actions concern duties, not work as a source of meaning."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from reports of his Republic: the ideal community is held together by virtue and love, without law courts."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from reports of his Republic (Diogenes Laertius 7): coinage is abolished in a community of equals in virtue."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; wealth is an indifferent and no view on taxation is reported."
+  },
+  "P06": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from his ethics: evil lies in vice and false judgment, and possessions are indifferent, though his Republic abolished coinage."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius 7: only the wise are true kings, magistrates and judges."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Republic, which rejected customary education, temples, courts and marriage customs."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius 7: the wise ruler acts only virtuously; nothing shameful can be beneficial."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from reports of his Republic: the city's aim is virtue and concord, with Love as its guardian (Athenaeus)."
+  },
+  "P12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Plutarch, On the Fortune of Alexander: Zeno's Republic urges one way of life and order for all people under common law."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius 7: the wise do not remit the penalties the law lays down as deserved."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the cosmos runs in identical cycles and nearly everyone remains a fool."
+  },
+  "C02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: providence orders every event, but in endlessly recurring cycles with no final goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he read Homer for hidden doctrine, but reason and knowledge are the only route to truth."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: virtue is knowledge and teachable, though his Republic called the ordinary curriculum useless (Diogenes Laertius 7)."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the cosmos is divine and perfect in itself, though lesser creatures exist for the sake of rational beings."
+  },
+  "S01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy is an art of living to be practised, and he sketched an ideal city, but the aim is virtue."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy removes the passions, but its main aim is wisdom and virtue; therapy became explicit with Chrysippus."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 7: Zeno first divided philosophy into logic, physics and ethics, taught as one interlocking whole."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: withhold assent from what is unclear, but cognitive impressions give certainty without wholesale doubt."
+  },
+  "S05": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Stobaeus: Zeno's formula for the end is living consistently, since those in conflict with themselves are unhappy."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Clear implication of his view that virtue is knowledge and the good life is the rational life."
+  }
+ }
+}

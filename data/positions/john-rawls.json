@@ -1,0 +1,598 @@
+{
+ "id": "john-rawls",
+ "profile": {
+  "displayName": "John Rawls",
+  "dates": "1921–2002",
+  "blurb": "A just society is one whose rules free and equal people would choose without knowing their own place in it. It protects everyone's basic liberties first and allows inequalities only when they work to the benefit of the least well off.",
+  "primaryWork": {
+   "title": "Justice as Fairness: A Restatement",
+   "note": "His own short, late summary of the theory; far easier than A Theory of Justice."
+  },
+  "introBook": {
+   "title": "John Rawls: His Life and Theory of Justice",
+   "author": "Thomas Pogge"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Political Liberalism's method of avoidance: he takes no position on metaphysical questions of this kind."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Political Liberalism's method of avoidance: he takes no position on metaphysical questions of this kind."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his political philosophy deliberately avoids metaphysics."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from A Theory of Justice: utilitarianism fails to take seriously the distinction between persons."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies a view on mathematical objects."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his political philosophy deliberately avoids metaphysics."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Political Liberalism's method of avoidance: he takes no position on metaphysical questions of this kind."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Takes no stand on determinism; the political conception of the person is 'not metaphysical'."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about the universe; his concern is practical reason in politics."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Political Liberalism's method of avoidance: he takes no position on metaphysical questions of this kind."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Political Liberalism's method of avoidance: he takes no position on metaphysical questions of this kind."
+  },
+  "G01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "'On My Religion': left orthodox Christianity without clearly giving up theism; Political Liberalism takes no position."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the burdens of judgment (Political Liberalism): free reason leads to lasting reasonable disagreement about religion."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Public reason neither affirms nor denies claims of faith; no personal position stated."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'On My Religion' rejects grounding right in God's will; justice as fairness is built from practical reason alone."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'On My Religion': the Holocaust and the war made him unable to accept providence or petitionary prayer."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Political Liberalism counts reasonable religions within the overlapping consensus, though he notes religion's history of persecution."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general theory of knowledge; only a method for moral theory."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He compares the sense of justice to grammatical competence (A Theory of Justice) but asserts no innate knowledge."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reflective equilibrium is always revisable and the burdens of judgment limit certainty; not a sceptic."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Political Liberalism sets aside the concept of truth in favour of the 'reasonable'; no theory of truth."
+  },
+  "K05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Political Liberalism deliberately avoids claims about truth; any score would be a guess."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Public reason accepts uncontroversial science, but he gives no general account of knowledge."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Public reason relies on established science, but he takes no stand on scientific realism."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His Kantian constructivism deliberately drops Kant's transcendental idealism; no position."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "A Theory of Justice: considered judgments are data, but intuitionism without systematic principles is inadequate."
+  },
+  "K10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Reflective equilibrium: firm considered judgments test theories, yet principles may also revise judgments."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed directly; the publicity condition guards against ideology, but he offers no such thesis."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Theory of Justice: analysis of meaning and definitions has no special place in substantive moral theory."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from treating religious and other comprehensive doctrines as reasonable despite the burdens of judgment."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Political Liberalism's method of avoidance: he takes no position on metaphysical questions of this kind."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "'The Independence of Moral Theory' holds that moral theory need not settle personal identity."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Citizens are 'free' in a political sense only; he avoids the metaphysics of free will."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Citizens are responsible for their ends, though character and effort depend on undeserved circumstances (A Theory of Justice)."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Persons choose and revise their ends, yet talents and character come from natural and social fortune."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Kantian: the reasonable frames a rational plan of life; but moral sentiments are essential (A Theory of Justice, Part III)."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he avoids questions of personal identity."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Political Liberalism's method of avoidance: he takes no position on metaphysical questions of this kind."
+  },
+  "H01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "A sense of justice develops naturally under just institutions; The Law of Peoples: human nature permits a 'realistic utopia'."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Theory of Justice: mutual disinterest is only a device of the original position; real persons have a sense of justice."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "A Theory of Justice: institutions shape wants and character, but natural endowments are distributed by a natural lottery."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Theory of Justice: moral personality grounds equal justice; animals are owed compassion but not strict justice."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Theory of Justice on social union: only in cooperation with others is the individual complete; no one deserves their start."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of constitutional democracy as achievement and hope for a realistic utopia."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "A Theory of Justice: sanctions give assurance, but in a well-ordered society people mostly comply from a sense of justice."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "'The Idea of Public Reason Revisited': the gendered division of labour is historical and unjust unless fully voluntary."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Citizens are free and equal; offices open to all under fair equality of opportunity, though talents differ."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "A Theory of Justice: institutions shape citizens' wants and character, within general laws of moral psychology."
+  },
+  "E01": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Political Liberalism: slavery is unjust whatever anyone thinks, and judgments can be objective; but he avoids claiming an independent moral order."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Law of Peoples: human rights bind all; outlaw states are condemned, though decent non-liberal peoples are tolerated."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "A Theory of Justice: the right is prior to the good; sustained rejection of utilitarianism."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his treatment of duties as weighed and prioritised rather than exceptionless; lying is not discussed."
+  },
+  "E05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Theory of Justice: virtues are dispositions to act on principles of right; principles and institutions come first."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Kantian constructivism: principles come from practical reason; moral sentiments support but do not ground them."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Law of Peoples: no global difference principle; only a duty of assistance to burdened societies."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "A Theory of Justice: cruelty to animals is wrong, but they fall outside justice and lack equal status."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A Theory of Justice rejects Nietzschean perfectionism outright."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "A Theory of Justice: egoism is not a moral conception; natural duty of mutual aid; supererogation is admirable."
+  },
+  "E11": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Justice is the first virtue of institutions; the difference principle expresses reciprocity, not compassion."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Law of Peoples: just war in self-defence; A Theory of Justice rejects general pacifism."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his moral psychology: injustice can come from a weak sense of justice or free-riding, not just ignorance."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Political Liberalism: reasonable pluralism is permanent; with Berlin, no social world without loss. Justice still has priority rules."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "A Theory of Justice argues against hedonism as a method of choice; the good is a rational plan."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Aristotelian Principle favours complex activities, and he grants excellence differs, but not as a basis for justice."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "A Theory of Justice: happiness is success in a rational plan, not a dominant end; the right constrains it."
+  },
+  "L05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: primary goods and the social bases of self-respect are needed for a good life."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Citizens form their own conceptions of the good, but he avoids saying whether meaning is built in."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects perfectionist rankings of ways of life; a person's good is relative to their rational plan."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "A Theory of Justice: great wealth is unnecessary and can hinder, but people reasonably pursue many different plans of life; none is best for all."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Liberty of conscience, self-respect, and civil disobedience (A Theory of Justice) protect following one's own convictions."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; a question for comprehensive doctrines."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Attachments figure in moral development (A Theory of Justice, Part III), but he does not rank life's values."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Theory of Justice and the Restatement: meaningful work supports self-respect; society as employer of last resort."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Theory of Justice: coercive institutions are needed for assurance and stability, though fair cooperation is the point."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Basic liberties may be limited only for liberty's sake, but economic freedom is regulated for fairness."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Difference principle, fair value of political liberties, and property-owning democracy all oppose large concentrations of wealth."
+  },
+  "P04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The difference principle, within equal basic liberties and fair equality of opportunity (A Theory of Justice)."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "A Theory of Justice: entitlements arise within just institutions, including taxation; no pre-institutional claim to earnings."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Personal property is a basic liberty; Restatement leaves ownership of productive means open (property-owning democracy or liberal socialism)."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Equal political liberties at fair value; constitutional limits, but final constituent power rests with the people."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Draws on democratic public culture, but tests it by reflective equilibrium; no deference to tradition."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A Theory of Justice centres on civil disobedience but allows that deeply unjust regimes may warrant militant resistance."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Publicity condition and limits on just war; The Law of Peoples allows only a narrow 'supreme emergency' exemption."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Political Liberalism: the state must not promote a comprehensive conception of the good, only political virtues."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Law of Peoples: peoples, not individuals, are the units; rejects cosmopolitan global justice."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Markets are useful only within background institutions that correct distribution; laissez-faire is rejected."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No philosophy of history of this kind; any score would be a guess."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Liberal principle of legitimacy requires terms all can reasonably accept; but political duty rests on natural duty, not actual consent."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "'Two Concepts of Rules': the practice of punishment is justified by its effects; retribution applies within it."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the basic structure's pervasive, unchosen effects on life prospects; he admitted neglecting race and gender."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Political Liberalism and The Law of Peoples cite toleration, abolition, and constitutional democracy; hope, not guarantee."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "A 'realistic utopia' is a reasonable hope, not a claim that history has a goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Law of Peoples praises statesmen, but offers no thesis about what drives history."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that constitutional democracies secure basic liberties as never before, though they remain seriously unjust."
+  },
+  "C07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Fair equality of opportunity requires education for all, but just basic institutions as a whole are the key."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "A Theory of Justice says relations to nature depend on metaphysics outside the theory of justice."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Restatement: political philosophy has practical roles (orientation, reconciliation, realistic utopia); but he is a theorist, not an activist."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "'Reconciliation' may calm our anger at the social world, but philosophy's main task is justification."
+  },
+  "S03": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "A Theory of Justice: justification means everything fitting together into one coherent view; Political Liberalism, however, leaves complete worldviews to individuals."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reflective equilibrium starts from considered convictions; A Theory of Justice rejects Cartesian foundations for mutual support."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reasonable pluralism is permanent and we must live with deep disagreement; within theory he seeks coherence."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the ideal of a deliberately chosen rational plan; he grants deliberation has costs and limits."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "friedrich-nietzsche",
+ "profile": {
+  "displayName": "Friedrich Nietzsche",
+  "dates": "1844–1900",
+  "blurb": "Nietzsche holds that there is no God and no moral order behind the world, only striving life. He asks us to say yes to that life, suffering included, and to create values that make people stronger rather than tamer.",
+  "primaryWork": {
+   "title": "Beyond Good and Evil",
+   "note": "His mature themes in short, sharp sections: morality, truth, and human greatness."
+  },
+  "introBook": {
+   "title": "Nietzsche: A Very Short Introduction",
+   "author": "Michael Tanner"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil rejects materialistic atomism and treats physics as interpretation, though he admits nothing supernatural."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Twilight of the Idols, How the Real World Finally Became a Fable: the true world behind appearances is abolished."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Twilight of the Idols, Reason in Philosophy: becoming is real and being is a fiction; he sides with Heraclitus."
+  },
+  "R04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Mature works drop The Birth of Tragedy's primal unity; the world is a plurality of contending forces, though separate things are fictions too."
+  },
+  "R05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil and Twilight of the Idols: logic and mathematics are useful fictions that falsify the world."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Gay Science and Twilight of the Idols: nature has no purposes; ends are a human projection."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Gay Science: consciousness is a late, superficial development; reality is drives and will to power, not mind."
+  },
+  "R08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Twilight of the Idols: each person is a piece of fate; amor fati affirms necessity, though he rejects mechanical cause and effect."
+  },
+  "R09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Gay Science: the world's overall character is chaos; order and rationality are human impositions."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On the Genealogy of Morality and the late notebooks: no thing-in-itself, no doer behind the deed; a thing is its effects."
+  },
+  "R11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Gay Science 54 and 374: rejects a world stripped of all perspective, yet naturalism places nature before minds."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Gay Science and Thus Spoke Zarathustra: God is dead."
+  },
+  "G02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Gay Science urges de-deifying nature, yet his late Dionysian affirmation reveres earthly existence itself."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejects God and the theological use of reason throughout; Beyond Good and Evil, The Antichrist."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Antichrist: faith is not wanting to know what is true."
+  },
+  "G05": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "Twilight of the Idols: Christian morality collapses without God, and there are no moral facts anyway; yet new values can still be created."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Zarathustra, On the Despisers of the Body: the soul is something about the body and perishes with it."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Eternal recurrence is the identical life again, not rebirth shaped by conduct; he rejects any moral world order."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Genealogy II 7 and Ecce Homo: God is an objection to existence, but suffering is not an objection to life."
+  },
+  "G09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Antichrist calls Christianity a curse; Beyond Good and Evil grants religions use as tools of discipline."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Beyond Good and Evil 16 and 54 attacks immediate certainty; Gay Science 126 calls mystical explanations shallow."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Twilight of the Idols, Reason in Philosophy: the senses do not lie; yet he denies there are bare facts without interpretation."
+  },
+  "K02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil: so-called a priori judgments are inherited, life-serving falsifications, not inborn knowledge."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil attacks immediate certainties; perspectivism allows no view from nowhere."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil and The Gay Science: life-preserving beliefs may be false; usefulness is no proof of truth."
+  },
+  "K05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Genealogy III 12 and Beyond Good and Evil 43: there is only perspectival knowing, no truth for everyone."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Gay Science: science rests on an unproven faith in truth; The Antichrist still prizes scientific method over theology."
+  },
+  "K07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil: physics too is only an interpretation and arrangement of the world, not an explanation."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Agrees that we shape and falsify experience, but calls the thing-in-itself a contradiction; Beyond Good and Evil."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Zarathustra on the body's great reason and Twilight on Socrates favour instinct; Daybreak warns that feelings are inherited judgments."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil treats common opinion as herd prejudice built into grammar and custom."
+  },
+  "K11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "On the Genealogy of Morality: values and names are imposed by those with power, and will to truth has a history."
+  },
+  "K12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil and Twilight of the Idols: philosophers are seduced by grammar into belief in subject, substance and God."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Gay Science praises the intellectual conscience and scorns unexamined belief, yet also values necessary illusions."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Zarathustra, On the Despisers of the Body: body am I entirely, and soul is a word for something about the body."
+  },
+  "M02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Beyond Good and Evil: the subject is a multiplicity of drives; the unified ego is a grammatical fiction."
+  },
+  "M03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Twilight of the Idols, The Four Great Errors, and Beyond Good and Evil: free will is a theologians' invention."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Twilight of the Idols: no one is accountable; he seeks to restore the innocence of becoming."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Held consciousness superficial and science interpretive, but took no position on this question."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Become what you are: character is largely fate, though The Gay Science speaks of giving style to it."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Twilight of the Idols, The Problem of Socrates: making reason a tyrant over instinct is a symptom of decline."
+  },
+  "M09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Gay Science and Daybreak: most of our mental life is unconscious; drives we do not know direct us."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Zarathustra's claim that the self is the body and its drives, not conscious memory."
+  },
+  "M11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his mature rejection of Schopenhauer's metaphysics; late notes do say we are will to power like the world."
+  },
+  "H01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Rejects Rousseau's natural goodness in Twilight of the Idols; the Genealogy describes the human as the sick animal."
+  },
+  "H02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Holds there are no unegoistic actions and all is will to power, but denies people seek utility or happiness."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil: one cannot erase from the soul what one's ancestors did; type and descent decide much."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Antichrist: man is not the crown of creation but the sickliest animal; still the most interesting."
+  },
+  "H05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Zarathustra and Beyond Good and Evil prize solitude and distance from the herd as the condition of higher humanity."
+  },
+  "H06": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Genealogy: civilization sickened man but also made him deep and interesting; Twilight of the Idols scorns Rousseau's return to nature."
+  },
+  "H07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Genealogy II: punishment and custom made man calculable; yet he distrusts the impulse to punish."
+  },
+  "H08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Beyond Good and Evil, Our Virtues: the difference between the sexes is basic, and equalising them is a symptom of shallowness."
+  },
+  "H09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Beyond Good and Evil, What Is Noble: an order of rank among human beings is fundamental."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil calls man the not yet determined animal; the Genealogy shows humans remade by history."
+  },
+  "E01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Twilight of the Idols: there are no moral facts at all."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Zarathustra, On the Thousand and One Goals, grants moral variety; but he ranks moralities, noble above slavish."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Beyond Good and Evil ridicules utilitarianism and the measuring of value by pleasure and pain."
+  },
+  "E04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil: untruth is a condition of life; he mocks Kantian absolutes."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil, What Is Noble: worth lies in what a person is, the noble soul's rank, not in rules followed."
+  },
+  "E06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil: moralities are a sign-language of the affects; but he denies sympathy is their source."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil: noble morality owes duties only to peers; equal concern for all is herd morality."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his refusal to measure value by suffering at all."
+  },
+  "E09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On the Genealogy of Morality and Beyond Good and Evil: herd morality levels and hinders the higher type."
+  },
+  "E10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Zarathustra praises healthy selfishness and attacks selflessness, but honours sacrifice for one's work and despises petty self-interest."
+  },
+  "E11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Antichrist and the Genealogy's preface: the morality of pity is a danger and a denial of life."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Zarathustra and Beyond Good and Evil: conflict, war and hardness belong to ascending life."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Twilight of the Idols, The Problem of Socrates: the equation of reason, virtue and happiness is a decadent's formula."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil: what is right for one is not right for another; yet he insists on an order of rank."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Beyond Good and Evil: hedonism is a foreground philosophy; pleasure and pain are mere accompaniments."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Zarathustra scorns the last man's comfort; creation and knowledge rank far higher, though not as pleasures."
+  },
+  "L03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Twilight of the Idols, Morality as Anti-Nature: attacking the passions at the root is attacking life."
+  },
+  "L04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Twilight of the Idols: man does not strive for happiness; only the Englishman does."
+  },
+  "L05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of both terms: happiness is not the aim, yet the strong affirm life in pain."
+  },
+  "L06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Amor fati loves what is necessary, but Twilight of the Idols scorns peace of soul as an ideal."
+  },
+  "L07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Gay Science and Zarathustra: with God dead there is no given meaning; humans must create values and a goal."
+  },
+  "L08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Zarathustra: joy is deeper than woe; Twilight of the Idols denies the value of life can be assessed."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Zarathustra, On Free Death: die at the right time, as a consummation rather than a terror."
+  },
+  "L10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Ranks the philosopher highest, but as creator and legislator; Beyond Good and Evil belittles the purely objective scholar."
+  },
+  "L11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Beyond Good and Evil: the discipline of great suffering has created every enhancement of humanity so far."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Genealogy, third essay: poverty suits the philosopher's work, but the ascetic ideal is life-denying; he wants strong desires."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Gay Science: become who you are; Schopenhauer as Educator and Zarathustra demand breaking with the herd."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Zarathustra: remain faithful to the earth; the Genealogy attacks world-renouncing ideals as nihilism."
+  },
+  "L15": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Zarathustra values friendship as a spur, but one's task and creation rank above personal attachments."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Zarathustra strives for his work, not happiness; yet Daybreak scorns mere industriousness."
+  },
+  "P01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Zarathustra calls the state the coldest of cold monsters; Daybreak scorns security as the highest aim."
+  },
+  "P02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil: making mutual non-injury society's basic principle is a will to the denial of life."
+  },
+  "P03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Beyond Good and Evil and The Antichrist: equality is a levelling doctrine; inequality is a condition of culture."
+  },
+  "P04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Beyond Good and Evil, What Is Noble: society exists as scaffolding for a higher type, not for the many."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address taxation or rights to earnings."
+  },
+  "P06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Human, All Too Human criticises socialism and defends property against envy-driven redistribution."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Beyond Good and Evil: democracy is a form of the decline and diminution of man."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Twilight of the Idols laments the modern loss of will to tradition, yet his project is a revaluation of all inherited values."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Twilight and The Antichrist treat revolution and demands for justice as ressentiment; inequality is not injustice."
+  },
+  "P10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Twilight of the Idols admires Machiavelli and Thucydides; The Antichrist accepts the holy lie where ends are high."
+  },
+  "P11": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Twilight of the Idols: 'improving' mankind means taming it, and the state is culture's rival; yet he wants societies that cultivate higher types."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil: a good European against nationalism, but not a believer in universal equal citizenship."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Despised both commercial society and socialism; well-being was not his standard."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On the Genealogy of Morality, first essay: the conflict of master and slave valuations runs through history."
+  },
+  "P15": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil: a healthy aristocracy accepts the subordination of many without their consent."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Daybreak urges treating criminals as ill and dropping the concept of punishment; Zarathustra seeks deliverance from revenge."
+  },
+  "P17": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Genealogy uncovers hidden domination in ordinary values, but he denies that rank and exploitation are injustices."
+  },
+  "C01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Antichrist: progress is merely a modern, false idea; modern man is no advance on the Renaissance."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Zarathustra, On the Thousand and One Goals: humanity as yet has no goal; On the Uses and Disadvantages of History attacks historical teleology."
+  },
+  "C03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Human, All Too Human on the machine age and Zarathustra's last man: modern comfort and haste make people smaller."
+  },
+  "C04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Mature view: art is worth more than truth because it is life-serving illusion; The Birth of Tragedy held otherwise."
+  },
+  "C05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Schopenhauer as Educator: humanity's goal lies in its highest specimens."
+  },
+  "C06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Twilight of the Idols: liberal institutions undermine freedom once attained; modern man is a herd animal."
+  },
+  "C07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Twilight of the Idols, What the Germans Lack: mass education ruins culture; higher education is for the few."
+  },
+  "C08": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "The Gay Science: nature is in itself always value-less; whatever value it has was bestowed by us."
+  },
+  "S01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Beyond Good and Evil: genuine philosophers are commanders and legislators whose knowing is creating."
+  },
+  "S02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Gay Science's preface treats the philosopher as a physician of culture, but he scorns consolation and tranquillity."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Twilight of the Idols: the will to a system is a lack of integrity."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Antichrist: great spirits are sceptics; question every inherited value, though he does not expect proof."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Twilight of the Idols: one is fruitful only by being rich in contradictions; tragic wisdom affirms them."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On the Uses and Disadvantages of History: excess of knowledge paralyses life; yet he prizes intellectual honesty."
+  }
+ }
+}

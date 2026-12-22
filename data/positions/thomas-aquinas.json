@@ -1,0 +1,598 @@
+{
+ "id": "thomas-aquinas",
+ "profile": {
+  "displayName": "Thomas Aquinas",
+  "dates": "c. 1225–1274",
+  "blurb": "The world is an ordered creation of real natures, each aiming at its own good and ultimately at God. Reason and faith cannot conflict: reason proves much, revelation completes it, and human happiness lies in seeing God.",
+  "primaryWork": {
+   "title": "Summa Theologiae",
+   "note": "His mature synthesis; the treatises on happiness and law are approachable starting points."
+  },
+  "introBook": {
+   "title": "Thomas Aquinas: A Very Short Introduction",
+   "author": "Fergus Kerr"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Summa Theologiae I: God, angels and the human intellect are immaterial."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Follows Aristotle: sensible substances are fully real, though their being is participated and reflects God."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "ST I q9: God is wholly immutable; substances persist through accidental change."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Summa contra Gentiles I: God is not the being of all things; creatures are really distinct."
+  },
+  "R05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Commentary on Boethius' De Trinitate: mathematical objects are abstracted from sensible things; truth is eternal only in God's mind."
+  },
+  "R06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "ST I q2 a3 (Fifth Way); SCG III: every agent acts for an end."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Hylomorphism: material substances are real composites of matter and form, created by God."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "ST I q19 and q22: providence does not impose necessity; contingency and free choice are real."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "ST I: creation reflects divine wisdom, and the intellect is naturally fitted to know being."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On Being and Essence: substances have real essences that make them what they are."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "De veritate q1: natural things do not depend on the human intellect, which is measured by them."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "ST I q2 a3."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "ST I q3: God is simple, transcendent, and enters into composition with nothing."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "ST I q2 a2–3: God's existence is demonstrable from effects; the Five Ways."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "ST I q1 a1; SCG I: the Trinity and Incarnation exceed reason and are held by faith."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "ST I-II q91 and q93: natural law is the rational creature's participation in God's eternal law."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "ST I q75 a6: the intellectual soul is incorruptible; the body will be raised."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "SCG II argues against transmigration: each soul is the form of its own body."
+  },
+  "G08": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "ST I q2 a3 ad 1: God permits evil only to draw good from it."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "ST II-II q81: religion is a moral virtue, giving God his due."
+  },
+  "G10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The beatific vision and God's essence exceed words, but in this life we reason discursively and by analogy."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "ST I q84: all natural knowledge begins from the senses, but revelation also gives knowledge."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "ST I q84 a3: no innate ideas; the intellect begins as a blank tablet."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "First principles are self-evident, demonstration yields certain science, and faith is most certain of all."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De veritate q1; ST I q16: truth is the conformity of intellect and thing."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Summa Theologiae I q16: truth is grounded in things and ultimately in the one divine intellect."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "ST I q1: sacred doctrine and metaphysics give knowledge beyond natural science."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: natural philosophy knows real natures, though he treats astronomical hypotheses as provisional."
+  },
+  "K08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "ST I q85 a2: the species is that by which we know, not what we know; we know things."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "ST II-II q45: wisdom can judge by connaturality, but reasoned knowledge is the norm."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelian respect for what is commonly held and for naturally known principles."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice: careful distinctions of terms serve real metaphysical questions."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "ST II-II q1–2; SCG I.6: faith assents without seeing, though not lightly, given signs of credibility."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "ST I q75–76: the soul is the body's form, not a separate thing, yet intellect is immaterial and subsistent."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Summa Theologiae I q75-76: a person is one enduring substance with a subsistent soul."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "ST I q83; De malo q6: humans have free choice, or counsel, exhortation and punishment would be vain."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Summa Theologiae I q83 and I-II: God moves the will as first cause, yet acts remain voluntary and imputable."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from ST I q75: understanding is not the act of any bodily organ."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: intellect exceeds matter, so the study of bodies cannot exhaust it."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "ST I-II: nature and its ends are given; choices form habits within that nature."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "ST I q81 a3; I-II q24: reason rules the passions by political, not despotic, rule."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: human acts proceed from deliberate will following intellect."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: identity rests on the same soul informing the same body, not on memory."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "ST I q90 a1: the soul is not of God's substance; SCG I rejects pantheism."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "ST I-II q85: sin wounds nature but does not destroy its inclination to virtue."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "ST I q60 a5: by nature we love God more than self; charity seeks another's good."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The intellect starts blank (ST I q84), but nature, natural inclinations and original sin are inborn."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "ST I q93: humans alone among bodily creatures are made in God's image through intellect."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De regno I: man is by nature a social and political animal, unable to live well alone."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "ST I q96 a4: political rule would have existed even in the state of innocence."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "ST I-II q95 a1: some are prone to vice and must be restrained by force and fear."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "ST I q92 a1: woman is naturally subject to man."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "ST I q96 a4; SCG III: those superior in understanding naturally rule."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "ST I-II q94: natural law's first principles are the same for all and cannot be erased."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "ST I-II q94: natural law precepts bind all."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "ST I-II q94 a4: natural law is the same for all; corrupt customs are simply mistaken."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "ST I-II q18–20: acts are specified by object and end; evil may not be done for good."
+  },
+  "E04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "ST II-II q110 a3: every lie is a sin, even to save another from danger."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "ST I-II and II-II are organised around the virtues, alongside law and grace."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "ST I-II q90 and q94: law is an ordinance of reason; practical reason grasps the good."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "ST II-II q26: the order of charity requires loving those nearest to us more."
+  },
+  "E08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "ST II-II q64 a1; SCG III.112: animals lack reason and are ordered to human use."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from natural law binding all and magnanimity operating within virtue."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "ST II-II: the common good outranks private good and martyrdom is fortitude's highest act; ordered self-love is allowed."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "ST II-II q30: mercy is the greatest virtue toward neighbours, but charity toward God is higher."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "ST II-II q40 and q64 a7: just war and proportionate self-defence are lawful."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "ST I-II q76–78: sin arises from ignorance, passion and deliberate malice; Socrates was only partly right."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "ST I-II q1: there is one ultimate end to which all goods are ordered."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "ST I-II q2 a6: happiness does not consist in pleasure."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "ST I-II q31 a5: intellectual and spiritual pleasures are greater than bodily ones."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "ST I-II: desire is natural and good when ordered; sorrow comes from present evil."
+  },
+  "L04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "ST I-II q1–5: beatitude, the vision of God, is the last end of human life."
+  },
+  "L05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "ST I-II q4–5: perfect happiness is impossible in this life; imperfect happiness needs bodily and external goods."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "ST II-II q29: peace is an effect of charity and rightly ordered desire; patience bears evils."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "ST I-II q1: human life has a natural and supernatural end set by God."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not weigh suffering against joy; being is good, yet this life cannot give happiness."
+  },
+  "L09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "ST II-II q123: death is the most fearful bodily evil; fortitude masters, not abolishes, that fear."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "ST II-II q182 a1: the contemplative life is simply better than the active."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "ST II-II: virtue concerns the difficult, but goodness, not difficulty, measures merit."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "ST II-II q186 and q188: voluntary poverty aids perfection but is an instrument, not perfection itself."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "ST I-II q19 a5: even an erring conscience binds; he defied his family to become a friar."
+  },
+  "L14": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "ST II-II q184: perfection consists in charity; detachment only removes obstacles, and the world is good."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "ST I-II q4 a8: friends are not essential to perfect happiness, which is the vision of God."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He treats manual labour only in relation to religious life; no view of work as central."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De regno I: government directs a multitude to the common good; coercion restrains the wicked."
+  },
+  "P02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "ST I-II q92 and q96: law aims at virtue, though it forbids mainly graver vices harming others."
+  },
+  "P03": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Summa Theologiae: surplus wealth is owed to the needy, and he praises Old Law limits on accumulating property; he accepts ranks."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He thinks in terms of the common good; no implied answer to this principle."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "ST II-II q66: possession is by human agreement, and rulers may justly exact for the common good."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "ST II-II q66 a2: private possession is lawful and useful for care, order and peace."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "ST I-II q105 a1: the best regime mixes kingship, aristocracy and popular election."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "ST I-II q97 a2–3: custom has the force of law; laws should rarely be changed."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De regno I and ST II-II q42: tyranny may be resisted by public authority if worse disorder is avoided."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "ST II-II q40 a3 and q110: no lying or broken promises, even to enemies in war."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "ST I-II q92 a1: the proper effect of law is to make people good."
+  },
+  "P12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "ST II-II q101 and q26: piety is owed to one's country and fellow citizens come first."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his just-price teaching, ban on usury and wariness of commerce in De regno."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: political community is natural cooperation for a common good."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "ST I q96 a4: authority is natural and from God; popular choice of rulers is useful, not required."
+  },
+  "P16": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "ST II-II q66 and q108; I-II q87: this life's punishments are chiefly medicinal, yet punishment also restores justice."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "ST I-II q97 a1: human law and science improve gradually; q106: no age surpasses the New Law."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "ST I q22 and q103: providence governs all things toward their end in God."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "ST I q1 a9: poetry is the lowest teaching; beauty pleases cognition but adds no truths."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: teaching matters, but virtue needs habituation, law and grace."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "ST I q5 and q65 a2: every being is good and serves the universe's perfection, though lower creatures serve humans."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "ST II-II q182; Metaphysics commentary: speculative knowledge is sought for its own sake."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: philosophy is ordered knowledge of causes, culminating in wisdom."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Summa's plan; SCG I.1: it belongs to the wise to order things."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "ST II-II q2: faith and trust in teachers are needed; the learner must first believe."
+  },
+  "S05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "SCG I.7: truths of faith and reason cannot contradict; apparent conflicts are resolvable."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "ST I-II q3: human happiness consists in an act of the speculative intellect."
+  }
+ }
+}

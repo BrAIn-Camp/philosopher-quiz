@@ -1,0 +1,598 @@
+{
+ "id": "niccolo-machiavelli",
+ "profile": {
+  "displayName": "Niccolò Machiavelli",
+  "dates": "1469–1527",
+  "blurb": "Politics must be understood as it really is, not as we wish it were: people are fickle and self-seeking, and fortune is fickle too. A state survives through boldness, good laws, good arms, and leaders willing to do what necessity demands.",
+  "primaryWork": {
+   "title": "The Prince",
+   "note": "Short, blunt and vivid; the clearest statement of his political realism."
+  },
+  "introBook": {
+   "title": "Machiavelli: A Very Short Introduction",
+   "author": "Quentin Skinner"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalistic outlook and study of Lucretius; he never states a metaphysics."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prince 15: he goes to the effectual truth of things, not imagined republics and principalities."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourses II preface and Florentine Histories V: human affairs are always in motion, rising or falling; fortune varies."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Prince 25: fortune rules perhaps half our actions but leaves the other half to us."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: political life shows regularities that the prudent learn from history (Discourses I preface), though fortune limits foresight."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He speaks of God conventionally (Prince 26; Exhortation to Penitence); scholars dispute his belief, from Viroli's believer to Strauss's unbeliever."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He treats religion by its political effects and says nothing on faith as a source of truth."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Discourses I.11 treats fear of God as socially necessary for good conduct, but he takes no view on morality's foundation."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No serious statement on an afterlife."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourses I.11-12: religion is essential to a healthy state; he attacks the Roman Church and Christian meekness, not religion."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prince dedication: his knowledge comes from long experience of modern affairs and continual reading of ancient ones."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the 'effectual truth' of Prince 15: he tests counsel by what succeeds, without offering a theory of truth."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: because people are always the same, history's lessons hold in every age (Discourses I.39)."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; Prince 18 on appearances concerns political reputation, not perception."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No view on intuition as a route to truth."
+  },
+  "K10": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Prince 15-18 overturns accepted opinion and says most people judge by appearances, though he prefers experience to imagined ideals."
+  },
+  "K11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Discourses II preface (writers follow the victors' fortune) and I.11 (rulers use religion to shape belief)."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prince 25: he refuses to let fortune extinguish our free will."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Prince 25 and Discourses III.9: men cannot depart from what their nature inclines them to."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: prudence should direct action, yet he prizes ambition and thinks impetuosity often beats caution (Prince 25)."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He stresses insatiable desire and ambition but not hidden motives."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Prince 17: men are ungrateful, fickle, deceivers; Discourses I.3: a lawgiver must presume all men bad."
+  },
+  "H02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prince 17: men forget a father's death sooner than the loss of patrimony; yet he praises citizens who sacrifice for their country."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Human passions are fixed in every age, though laws, religion and education shape peoples (Discourses I.3, III.43)."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; Prince 18 says a prince must know how to use the beast as well as the man."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No explicit view."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He praises uncorrupted rustic peoples and blames luxury and idleness (Discourses I.55), yet prizes Rome's civic greatness."
+  },
+  "H07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourses I.3: men never do good except by necessity; laws make them good."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Prince 9 and Discourses I.4-5: every city has the few who want to command and the many who want not to be oppressed."
+  },
+  "H10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourses I.39 and III.43: in all cities and peoples the same desires and humours exist and always have."
+  },
+  "E01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He keeps calling cruelty and fraud evil even while advising them (Prince 15, 18); he does not redefine good."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Discourses II.2: ancient Roman education and religion made better, stronger citizens than modern ones."
+  },
+  "E03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prince 18: in the actions of princes one looks to the end; Discourses I.9: the result excuses the deed."
+  },
+  "E04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Prince 18: a prudent ruler cannot and should not keep faith when it works against him."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Prince 15-18: a ruler must vary conduct with circumstances; results, not steady goodness, count."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Devotion to one's own country comes first; Discourses III.41: the fatherland is to be defended by any means."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Prince 15: whoever insists on being good among so many who are not comes to ruin; Discourses II.2 on Christian humility."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourses II.2: the common good, not private good, makes cities great; he praises sacrifice for the patria."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prince 17: ill-used mercy does more harm than well-used cruelty."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Prince 12-14, 26 and the Art of War: good arms are the foundation of every state."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Men do wrong knowingly, out of ambition and greed (Discourses I.37)."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Berlin's reading in 'The Originality of Machiavelli': Christian and civic-pagan virtues are incompatible; disputed, since he clearly prefers the latter."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he prizes glory, virtù, liberty and the greatness of one's country, not pleasure."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Discourses II preface and I.37: desire always exceeds what can be attained, hence constant discontent; he does not counsel renouncing desire."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: fortune matters greatly; his own letters lament poverty and exclusion from office."
+  },
+  "L06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prince 25: fortune is to be resisted with dykes and beaten by boldness, not accepted."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general assessment."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Discourses II.2 faults Christianity for honouring contemplative over active men; Florentine Histories V.1: letters and leisure breed decline."
+  },
+  "L11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Prince 6: founders needed adversity as their opportunity; Discourses I.1 and III.12: necessity produces virtù."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Discourses I.37 and III.25: well-ordered republics keep the public rich and citizens poor; praise of Cincinnatus."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear view: he urges adapting to the times yet says men cannot change their nature."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Discourses II.2: otherworldly contempt for worldly things has made the world weak."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letter to Vettori, 1527: he loves his native city more than his own soul."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Letter to Vettori, December 1513: he longs to be employed by the Medici, even at rolling a stone."
+  },
+  "P01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Prince and Discourses I.3: only good laws backed by good arms restrain men."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the state may do whatever its security and greatness require."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourses I.55: republics require equality and cannot survive idle gentlemen; I.37: keep citizens poor."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Prince 16-17 advises leaving subjects' property alone on prudential grounds, not as a right."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: ambition and corruption, not property, cause disorder; property disputes are one arena (Discourses I.37)."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Discourses I.5 and I.58: the people are the best guardians of liberty and wiser than princes; yet he favours a mixed republic."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He reveres ancient orders and urges return to beginnings (Discourses III.1), while offering 'new modes and orders'."
+  },
+  "P09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Discourses I.17-18: a corrupt city can be reordered only by extraordinary means, violence and arms; Prince 26."
+  },
+  "P10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Prince 15-18: the prince must learn to be able not to be good, and to use cruelty and deceit well."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourses I.3-4 and I.11: good laws, religion and education produce good citizens."
+  },
+  "P12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Love of patria is his supreme loyalty (Prince 26; Discourses III.41)."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prince 9, Discourses I.4, Florentine Histories: the conflict of the great and the people runs through every city's history."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prince treats rule won by arms and fortune as fact; popular goodwill matters for security, not legitimacy."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourses III.1: memorable punishments restore fear and bring a state back to its beginnings."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "C01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Discourses II preface: the world has always been the same, with as much good as bad, merely moving between regions."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Discourses I.2: regimes turn in a cycle; Florentine Histories V.1: order leads to ruin and back again."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prince 6: Moses, Cyrus, Romulus, Theseus; Discourses I.9: a state must be founded or reformed by one man alone."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Discourses II.2: ancient peoples loved liberty more, and there were more free republics then."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Discourses II.2 traces modern weakness to education and religion, but laws and arms matter as much."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Prince 15: his aim is to write something useful to whoever understands it; Prince 26 calls for action."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he writes to guide action; study consoles him (letter to Vettori) but that is not its purpose."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he reasons from cases and examples and builds no system."
+  },
+  "S04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he departs from earlier writers yet takes the ancients as authorities."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred, with Berlin: being good and keeping the state can clash, and a ruler must simply bear it."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Prince 25: better impetuous than cautious; Florentine Histories V.1: philosophy brings idleness that corrupts cities."
+  }
+ }
+}

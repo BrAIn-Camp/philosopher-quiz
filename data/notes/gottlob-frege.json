@@ -1,0 +1,21 @@
+{
+ "why": {
+  "R01": "Numbers and thoughts are not physical things, and they are not in our heads either, so he gave them a realm of their own (The Thought).",
+  "R03": "If everything were always changing nothing could be known, and numbers at least never change (The Foundations of Arithmetic, introduction).",
+  "R05": "A mathematician can no more create numbers than a geographer can create a sea, he wrote, because they are already there to be found (The Foundations of Arithmetic).",
+  "R07": "My idea of the moon is in my mind and the moon is not: he argued at length that the world is more than ideas (The Thought; Basic Laws of Arithmetic, preface).",
+  "R11": "A planet was there before anyone saw it, and in the same way a truth holds before anyone thinks of it (The Thought).",
+  "K01": "Arithmetic needs only logic and no help from experience, he argued, and he mocked Mill for tying numbers to pebbles and gingerbread (The Foundations of Arithmetic).",
+  "K03": "Starting from pure logic and leaving no gaps, his proofs were meant to put arithmetic beyond all doubt (Basic Laws of Arithmetic).",
+  "K04": "Being true is one thing, he insisted, and being believed or being useful is quite another (Basic Laws of Arithmetic, preface; The Thought).",
+  "K05": "The theorem of Pythagoras was true before anyone found it, and it is true for everyone (The Thought).",
+  "K08": "When we grasp a thought we grasp the thing itself, he held, and he rejected the view that we know only our own ideas (The Thought).",
+  "K09": "Intuition sneaks into proofs unnoticed, he warned, so he invented a notation in which every step has to be written out (Begriffsschrift; The Foundations of Arithmetic).",
+  "M02": "I have my ideas, but I am not one of them or a collection of them (The Thought).",
+  "S05": "When Bertrand Russell wrote to him about a contradiction in his system, he saw at once that the whole foundation was shaken."
+ },
+ "books": [
+  "What is a number? Surprisingly good reading.",
+  "Kenny takes the main works one at a time and teaches you the logic as you need it."
+ ]
+}

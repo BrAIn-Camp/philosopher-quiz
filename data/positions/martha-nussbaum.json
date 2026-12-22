@@ -1,0 +1,595 @@
+{
+ "id": "martha-nussbaum",
+ "profile": {
+  "displayName": "Martha Nussbaum",
+  "dates": "b. 1947",
+  "blurb": "A good life is made of many distinct goods, such as love, health, thought and play, and all of them are vulnerable to luck. A just society secures every person, and every animal, the real opportunity to flourish.",
+  "primaryWork": {
+   "title": "Creating Capabilities: The Human Development Approach",
+   "note": "A short, clear statement of her capabilities approach to justice."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Aristotelian, non-reductive view of living beings (essays with Putnam on Aristotle's psychology)."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Fragility of Goodness sides with Aristotle's saving of the appearances against Platonic flight from the human world."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a metaphysical thesis."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Insists on the separateness of persons and the worth of particulars (Love's Knowledge; capabilities approach)."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Speaks of each creature striving to flourish in its form of life, but rejects Aristotle's metaphysical biology."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her Aristotelian view of minds as capacities of embodied animals."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Fragility's sympathy for Aristotle's internal realism is suggestive, but she takes no firm metaphysical stand."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "A convert to Reform Judaism whose religion centres on justice in this world; she avoids metaphysical claims."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her political liberalism, which treats religious doctrines as beyond public proof."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Her capabilities ethics is deliberately freestanding, justified without religious premises."
+  },
+  "G06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Therapy of Desire treats mortality as final and as shaping human value."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her acceptance of mortality as final."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She has not argued the problem of evil."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Liberty of Conscience and The New Religious Intolerance defend religion's place in human life and equal respect for it."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Love's Knowledge, Transcending Humanity: distrusts aspirations beyond the human; truth needs articulate language, especially literature."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as an epistemological thesis."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Defends universal norms against relativism (Women and Human Development), though justified from within human experience."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Love's Knowledge and Not for Profit: literature, the humanities and emotions give knowledge science cannot."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: she relies on scientific findings about emotion and animals without defending strong realism."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Internalist essentialism: we know the world only through human interpretation, not as bare given."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Upheavals of Thought: emotions are intelligent judgments of value, often seeing what detached intellect misses."
+  },
+  "K10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Aristotelian respect for shared beliefs, but she attacks common prejudices rooted in disgust and shame."
+  },
+  "K11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Accepts that power distorts preferences and norms, but The Professor of Parody rejects reducing truth to power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her substantive ethical and political philosophy."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Aristotelian hylomorphism: mind is the functioning of a living body, not a separate thing."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her stress on the separate, continuing individual who lives one life."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed directly."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Anger and Forgiveness keeps accountability for wrongdoing while acknowledging its social causes."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in her mature work."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Capabilities are innate powers that need social support; choice matters but works on given nature."
+  },
+  "M08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Upheavals of Thought rejects opposing reason to emotion; emotions are themselves evaluative thought."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Upheavals of Thought and Hiding from Humanity trace adult emotions to infantile, largely unconscious roots."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her rejection of transcendence and her focus on particular mortal individuals."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Political Emotions: humans have capacities for compassion and for narcissism, disgust and domination."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Upheavals of Thought: compassion and love take others' good as ends."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Emotions are socially shaped, but rest on a shared human nature of needs, vulnerability and capacities."
+  },
+  "H04": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Frontiers of Justice and Justice for Animals reject any ranking that puts humans above other animals."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Aristotelian: we are political animals; affiliation organises the capabilities. Yet each person remains the unit of concern."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her defence of development, education and liberal institutions."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sex and Social Justice: gender roles are largely socially constructed and open to criticism."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Equal human dignity is the base of the capabilities approach."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Non-Relative Virtues and the capabilities list assume shared human features across cultures, though specified historically."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Defends universal values valid across cultures, though argued from within human experience."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Sex and Social Justice and Women and Human Development argue directly against cultural relativism."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Rejects utilitarian aggregation and the single metric of value; capabilities are entitlements for each person."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Love's Knowledge, The Discernment of Perception: Aristotelian judgment of particulars over exceptionless rules."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Stresses perception and character, but denies virtue ethics is a distinct category and keeps principles and rights."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Emotions are forms of reasoning, so she rejects the contrast the statement draws."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Her later work accepts special ties to family and nation alongside duties to all."
+  },
+  "E08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Justice for Animals: every sentient creature is owed justice; she rejects ranking species by worth."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from her egalitarian ethics of equal dignity."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Compassion and justice toward others are central to her ethics."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Upheavals of Thought treats compassion as the basic social emotion, though it needs principles to correct its partiality."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Anger and Forgiveness admires nonviolent movements but accepts self-defence and just war."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Fragility of Goodness takes weakness of will and tragic conflict seriously against Socratic intellectualism."
+  },
+  "E14": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Fragility of Goodness: goods are plural and incommensurable and can conflict tragically."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Rejects hedonism; the capabilities list names many distinct intrinsic goods."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Praises Mill's qualitative distinctions among pleasures, though she stresses difference in kind more than ranking."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Therapy of Desire criticises the Hellenistic project of rooting out desire and passion."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Accepts flourishing as the aim but rejects happiness understood as a feeling of satisfaction."
+  },
+  "L05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Fragility of Goodness: a good life can be wrecked by luck; rejects Stoic invulnerability."
+  },
+  "L06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Therapy of Desire and Upheavals of Thought reject Stoic detachment; grief and vulnerability are fitting."
+  },
+  "L07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: flourishing has objective elements rooted in the human form of life, without cosmic purpose."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view."
+  },
+  "L09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Therapy of Desire argues against Epicurus and Lucretius that death is a real loss."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects ranking contemplation highest; a good life includes many goods, among them love and political action."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general claim."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: capabilities require material resources; she does not praise austerity."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Hiding from Humanity and her Millian liberalism defend individual choice against shame and convention."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Love's Knowledge and Upheavals of Thought: attachment to vulnerable people and things is essential to a human life."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Love's Knowledge: love of particular persons is among the deepest goods, though one good among several."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The capabilities list includes working as a human being, exercising practical reason."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the state must secure capabilities and protect bodily integrity."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hiding from Humanity defends Mill's harm principle against laws based on disgust or shame."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Requires everyone to reach a threshold of each capability; some capabilities demand equality."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Close to Rawls, but her standard is a threshold for all rather than maximising the lowest position."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The capabilities approach requires redistribution to secure everyone's central entitlements."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Property rights appear on her capabilities list under control over one's environment."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Democratic, but with constitutionally protected entitlements and courts as safeguards."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Women and Human Development: tradition often entrenches subordination and must face critical scrutiny."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Anger and Forgiveness favours nonviolent, forward-looking change on the model of King and Mandela."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her insistence on treating each person as an end."
+  },
+  "P11": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Political liberal, opposed to state perfectionism, yet Political Emotions wants public cultivation of compassion and love."
+  },
+  "P12": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Patriotism and Cosmopolitanism said yes; The Cosmopolitan Tradition later affirms the nation's moral importance."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Creating Capabilities: growth and markets alone do not secure capabilities; active public provision is needed."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she analyses injustice through dignity and capability, not through a single power struggle."
+  },
+  "P15": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Frontiers of Justice criticises contract theories for excluding those who cannot consent."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Anger and Forgiveness rejects retributive payback in favour of forward-looking welfare."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Writes of stigma, disgust and adapted preferences sustaining hierarchies of sex, caste and sexuality."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her hopeful account of expanding rights for women, minorities and animals."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her stress on luck, tragedy and contingency."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never a theme; her worry in Not for Profit is profit-driven education."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Love's Knowledge: novels convey truths about how to live that abstract theory cannot state."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general view."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her defence of liberal freedoms and women's gains, with large gaps remaining."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cultivating Humanity and Not for Profit: liberal education sustains democracy and world citizenship."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Justice for Animals: animals matter in themselves; she is unsure that plants or ecosystems do."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Therapy of Desire and her development work: philosophy should be practical and compassionate."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Therapy of Desire is sympathetic to the medical model of philosophy but criticises its excesses."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Favours attention to particulars and plural goods over system."
+  },
+  "S04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Cultivating Humanity prizes the examined life, though her method begins from received appearances."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Fragility of Goodness: some conflicts of value are tragic and cannot be dissolved."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cultivating Humanity defends the Socratic examined life."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "zhu-xi",
+ "profile": {
+  "displayName": "Zhu Xi",
+  "dates": "1130–1200",
+  "blurb": "Everything is formed of vital stuff (qi) patterned by one moral principle (li), which is also our own good nature. By patient study and self-discipline we can clear away selfish desire and become sages.",
+  "primaryWork": {
+   "title": "Reflections on Things at Hand",
+   "note": "His own anthology of Neo-Confucian teaching, arranged as a step-by-step course of learning."
+  },
+  "introBook": {
+   "title": "Neo-Confucianism: A Philosophical Introduction",
+   "author": "Stephen C. Angle and Justin Tiwald"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Classified Conversations: principle (li) is formless, 'above shapes', and logically prior to material qi; reality is not qi alone."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Principle is prior, but it is fully present in concrete things; he attacks Buddhists for treating the world as unreal."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Following the Book of Changes, qi ceaselessly transforms and produces; yet principle itself is constant and unchanging."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "'Principle is one, its manifestations many': unity of principle, but real differences; rejects Buddhist claims that distinctions are illusory."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim that principle exists before any thing or thinker; he also took number-patterns in the Changes seriously."
+  },
+  "R06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Every thing has its principle, the norm of what it should be; 'the mind of Heaven and Earth is to produce things'."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reality is principle and qi; he criticizes Buddhists and Lu Jiuyuan for collapsing everything into mind."
+  },
+  "R08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Qi endowment and fate (ming) fix much of one's lot, but moral self-transformation remains open to effort."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Commentary on the Great Learning: investigating things lets the mind penetrate the principles that order the whole world."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Each thing has a determinate nature, its principle, received from Heaven; not a product of relations alone."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Classified Conversations: principle would exist even before heaven, earth, and people; it does not depend on minds."
+  },
+  "G01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Heaven or the Supreme Ultimate governs as principle; denies a personal judge in the sky, yet says something does direct things."
+  },
+  "G02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his identifying Heaven with principle immanent in the natural cosmos rather than a being beyond it."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No personal God in his system, so the question of proving one never arises."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth is reached by investigating things, study, and reflection; he distrusts leaps beyond patient inquiry."
+  },
+  "G05": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from his grounding of morality in principle (li), present in human nature; he identifies Heaven with principle, not a personal lawgiver."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Classified Conversations on ghosts and spirits: at death qi disperses; ancestral qi lingers only for a time."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Explicitly rejects Buddhist transmigration: dispersed qi does not return to form another person."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No all-powerful personal God in his thought; the problem does not arise."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Attacks Buddhism and Daoism as harmful, yet upholds ancestral sacrifice and ritual as essential to moral order."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Practised quiet-sitting but insisted on book learning and stepwise inquiry; criticized Chan-style wordless sudden insight."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Knowledge needs investigating things, but the mind already holds all principles; investigation awakens rather than supplies them."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Great Learning commentary: the 'luminous virtue' received from Heaven contains all principles from birth, though obscured by qi."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "After long effort one achieves 'sudden thorough penetration' in which all principles become clear."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his debate with Chen Liang: success does not show rightness; truth is accord with principle."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Principle is one and the same for all people and ages; sages early and late share one mind."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that moral principle is learned chiefly through the classics, reflection, and self-cultivation."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his investigation of things, including natural phenomena such as fossils and the heavens, as revealing real principles."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The cultivated mind can grasp the principles of things exactly as they are; nothing is left unknowable."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Against Lu Jiuyuan's reliance on the intuitive mind, he insists on careful study, analysis, and inquiry."
+  },
+  "K10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Confucian preference for ordinary human affairs over 'lofty' Buddhist and Daoist speculation."
+  },
+  "K11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his belief that true learning tracks principle, although he saw court politics ban his own teaching."
+  },
+  "K12": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his treatment of metaphysical questions about principle and qi as substantive."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reading method: stay open-minded, doubt, and test interpretations; but the sages' classics retain great authority."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Mind is the most refined and numinous qi, joined to the body; not a separate immaterial substance."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Each person has a real nature (principle) beneath changing feelings; he rejects Buddhist no-self, though no immortal soul."
+  },
+  "M03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his insistence that anyone can choose to exert effort and transform their physical endowment."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that unequal qi endowments explain but never excuse moral failure."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his thought settles it."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart to the question in his thought."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Our nature is conferred by Heaven (Doctrine of the Mean); choices only uncover or obscure it."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "'Preserve Heavenly principle, eliminate human desire'; the moral mind must master the human mind; mind commands nature and feelings."
+  },
+  "M09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Selfish desires arise subtly and need constant watchfulness, yet the mind is luminous and can know itself."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his locating identity in Heaven-conferred nature and qi endowment, not in memory."
+  },
+  "M11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "'Nature is principle': each person contains the Supreme Ultimate whole, like the moon reflected in many waters."
+  },
+  "H01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Follows Mencius: original nature is purely good principle; badness comes from turbid qi endowment."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Mencius commentary: spontaneous compassion at a child about to fall into a well shows innate unselfish humaneness."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Humaneness, rightness, propriety, and wisdom are innate in the nature from birth."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Humans receive the clearest, most balanced qi and the full range of principle; animals receive it only partially."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Way is realised only in the five relationships; he condemns Buddhists for abandoning family and ruler."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Rites, learning, and the sages' institutions perfect people; he rejects Daoist primitivism."
+  },
+  "H07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Follows Analects: lead by virtue and ritual rather than punishments; yet he thought firm penalties necessary."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his grounding of distinct roles for husband and wife in yin-yang cosmic order."
+  },
+  "H09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Qi endowments differ, making some sages and worthies; yet anyone can become a sage through learning."
+  },
+  "H10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The original nature is the same principle in all people of every age."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Heavenly principle is objective and unchanging, whatever people think or desire."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "One principle underlies morality everywhere; he treats the sages' Way as simply correct."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Letters to Chen Liang: rightness, not results or profit, is the measure; he denounces utilitarian learning."
+  },
+  "E04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Prizes sincerity, but his Analects commentary approves father and son concealing for each other, and he allows weighing of exceptional circumstances."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Learning aims at becoming a person of humaneness and reverence; rituals express and train character."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Treatise on Humaneness: humaneness is the principle of love, not the feeling itself; feelings issue from principle."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Defends graded love against Mohist impartial care; duty begins with parents and family."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Animals have a share of principle but lesser standing; care is graded and humans come first."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Ritual and the common Way are what make anyone excellent; sages fulfil them rather than transcend them."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Selfishness (si) is the root of evil; one must overcome the self and return to ritual."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Treatise on Humaneness: humaneness, expressed as compassion, is the chief virtue that includes all the others."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Memorials to the throne urged war to recover the north from the Jurchen; he accepted punishment and just war."
+  },
+  "E13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Genuine knowledge necessarily issues in action; those who act wrongly do not yet truly know, though turbid qi also obstructs."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "All values are aspects of one principle and harmonise when properly understood."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Pursuit of pleasure belongs to 'human desire', which must yield to Heavenly principle."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of the joy of learning and of Yan Hui over material comfort."
+  },
+  "L03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Selfish human desires obscure principle and cause evil; but ordinary desires such as hunger are legitimate."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The aim is sagehood and fulfilling one's nature; joy follows but is not the goal."
+  },
+  "L05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Analects commentary: Yan Hui kept his joy in a mean alley on meagre food."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Accept fate (ming) calmly and attend to one's own duty; follows Mencius on awaiting destiny."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Heaven endows each person with a nature and a task: to realise principle."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of the Buddhist view of life as suffering; Heaven and Earth's mind is life-giving."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Following Zhang Zai: in life I serve, in death I rest; death is natural dispersal of qi."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Study is indispensable, but its purpose is moral practice and sagehood, not contemplation for its own sake."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Commentary on Mencius: hardship tempers those given great tasks; stresses strenuous, painful effort in learning."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Endorses Mencius: nothing nourishes the mind better than having few desires; but not ascetic withdrawal."
+  },
+  "L13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "One should hold to principle against a corrupt age, but the true self is fulfilled in social roles."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Condemns Buddhist and Daoist detachment as selfish abandonment of human relations."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Filial and family love is the root of humaneness and the core of a human life."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his ideal of learning in order to serve family, community, and state."
+  },
+  "P01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Order requires a ruler and laws, but it rests on the ruler's virtue and ritual, not on force."
+  },
+  "P02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that government exists to morally renew the people, not merely prevent harm."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Admired the well-field ideal; pursued land surveys and community granaries to relieve the poor."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from humane government's priority on relief of the poor and helpless, within a hierarchical order."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of taxation and granary relief as duties of humane government."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: selfish desire, not property, is the root of evil; he sought fair landholding, not its abolition."
+  },
+  "P07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Government belongs to a virtuous ruler advised by learned, morally cultivated officials."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The sages transmitted the Way (daotong); learning means recovering it through the classics."
+  },
+  "P09": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "His Mencius commentary allows removing a tyrant only in extreme cases and by the truly virtuous; he otherwise stressed loyalty and moral reform."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letters to Chen Liang deny that Han and Tang rulers' success excused their expedients; the ruler must rectify his mind."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Great Learning commentary: the ruler manifests his virtue and then 'renews the people'."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from graded obligations beginning with family and state, and his sharp Chinese-barbarian distinction."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Opposed both profit-seeking and Wang Anshi's state schemes; no clear position on markets versus planning."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "History turns on whether rulers' minds follow the Way, not on a contest between classes."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Authority rests on Heaven's mandate and virtue within natural hierarchies of ruler, father, and husband."
+  },
+  "P16": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Urged firm penalties fitted to the crime, yet framed punishment as an aid to moral teaching."
+  },
+  "P17": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that hierarchies of rank, age, and gender express natural principle."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letters to Chen Liang: since the Three Dynasties the Way has not been practised for fifteen hundred years."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "History runs in cycles of order and disorder, like yin and yang, without a final goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Literature is a vehicle for the Way; art without moral learning is a distraction."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sages such as Yao, Shun, and Confucius establish and transmit the Way; the ruler's mind is the root of order."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Great Learning preface and his academy work: schooling from childhood is the basis of personal and political order."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "All things share principle, and he endorses the Western Inscription's kinship with all things; but value is graded toward humans."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Learning is 'for oneself' and for ordering family and state; knowledge and action advance together."
+  },
+  "S02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Learning transforms one's turbid endowment, but it is positive pursuit of principle, not mainly cure."
+  },
+  "S03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "He wove principle, qi, nature, mind, and the Four Books into a single comprehensive synthesis."
+  },
+  "S04": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Classified Conversations: raise doubts while reading and make the learning your own, but start from reverent trust in the sages."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his conviction that all principles cohere in one Supreme Ultimate."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Doctrine of the Mean commentary: broad study, careful thought, and clear discrimination are steps to right action."
+  }
+ }
+}

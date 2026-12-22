@@ -1,0 +1,598 @@
+{
+ "id": "leo-tolstoy",
+ "profile": {
+  "displayName": "Leo Tolstoy",
+  "dates": "1828–1910",
+  "blurb": "The meaning of life is to serve God by loving every person and never answering evil with violence. States, churches, wealth, and refined culture rest on force and lies; truth lives in simple labor and conscience.",
+  "primaryWork": {
+   "title": "A Confession",
+   "note": "Brief, honest account of his crisis over life's meaning and how he came through."
+  },
+  "introBook": {
+   "title": "Tolstoy: A Very Short Introduction",
+   "author": "Liza Knapp"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A Confession and On Life: materialist science cannot touch real life, which is spiritual."
+  },
+  "R02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "On Life: true life is reasonable consciousness, outside space and time; bodily existence is only its visible shadow."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis about reality."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "On Life and late diaries: separateness belongs to the animal personality; one divine spirit lives in all."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from A Confession and War and Peace: life serves the will of the one who sent us, though purposes are hidden."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from On Life: reasonable consciousness is what truly is, and the spatial world is its appearance."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "War and Peace's epilogue stresses necessity; The Kingdom of God leaves freedom only to recognize truth or not."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "On Life: reason is the law of human life; yet A Confession denies that rational science finds life's meaning."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "A Confession: to know God and to live are one; God is life."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his God as spirit and love within us, neither nature nor a separate person."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Confession: accepts Kant's refutation of the proofs; God is found by living, not arguing."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Confession: faith supplies the meaning reason cannot; later works insist faith must not contradict reason."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Religion and Morality: morality cannot stand independent of religion; right is God's will."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On Life: true life in love is not destroyed by death; he rejects personal resurrection and heaven."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Occasional sympathetic remarks on rebirth in letters and diaries; no settled doctrine."
+  },
+  "G08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from On Life: suffering comes from breaking the law of love and serves spiritual growth."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Kingdom of God Is Within You: church religion is a harmful fraud, but true religion is life's foundation."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from What I Believe: Christ's teaching is plain, simple, and can be stated to a child."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "A Confession: experimental science cannot answer the one question that matters."
+  },
+  "K02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Anna Karenina, Levin's discovery: knowledge of the good is given to all, not reasoned out."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Held the law of love to be certain and evident to every unspoiled conscience."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from A Confession: he accepts faith because it alone makes living possible."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "What Is Religion and A Calendar of Wisdom: one truth is taught by all the sages of all peoples."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A Confession and On Life: science is silent or false on what life is and how to live."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "On Life: science studies externals and trifles and mistakes them for life itself."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from On Life's use of Kant: space and time are forms of our perception."
+  },
+  "K09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Levin in Anna Karenina trusts the heart over argument; later he calls this same insight reason."
+  },
+  "K10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "A Confession: the plain understanding of working people is right where the learned are lost."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "What Then Must We Do and The Kingdom of God: science, art, and church doctrine justify the rulers' violence."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejects belief on authority but also lives by faith; no evidentialist position."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "On Life: reasonable consciousness is distinct from the animal personality and body."
+  },
+  "M02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Disputed: the bodily personality is fleeting and illusory, but the true self is outside time."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Kingdom of God, conclusion: we are free only in accepting or refusing the truth; much else is necessity."
+  },
+  "M04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Disputed: each must answer to conscience, but Resurrection denies anyone the right to judge and punish."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Life: life and consciousness are known only from within, never by external science."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Disputed: our true nature is given by God; our only choice is whether to live by it."
+  },
+  "M08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "On Life: the animal personality must be subordinated to reasonable consciousness; The Kreutzer Sonata on passion."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his fiction's self-deceivers and The Kingdom of God's hypnotized masses."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from On Life: the self is not memory or continuous consciousness but one's basic relation to the world."
+  },
+  "M11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Kingdom of God Is Within You: the divine spirit in each person is the true self."
+  },
+  "H01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Following Rousseau: the child is born innocent and good; society and upbringing spoil it."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "On Life: only the animal personality seeks its own good; true life is love."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The child comes with innate goodness and conscience, not blank; yet false upbringing does corrupt."
+  },
+  "H04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "On Life: reasonable consciousness marks humans off; The First Step still demands mercy to animals."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from life as love and brotherhood, though conscience stands alone against society."
+  },
+  "H06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "A Confession and What Then Must We Do: the cultured classes are corrupt; peasant simplicity is right."
+  },
+  "H07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Kingdom of God Is Within You: punishment and coercion breed evil; people need neither."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Then Must We Do: woman's vocation of motherhood is given by nature."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "War and Peace shows commanders do not lead; the later works deny anyone the right to rule."
+  },
+  "H10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Disputed: the divine core is constant, but The Kingdom of God describes humanity's understanding of life growing."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "What I Believe: Christ's law of love and non-resistance binds all, always."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "One moral law in all true religions; national and class moralities are deceptions."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Kingdom of God: we cannot know consequences; obey the law of love whatever follows."
+  },
+  "E04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his demand for complete truthfulness; he gave no explicit ruling on protective lies."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Afterword to The Kreutzer Sonata: Christ gives an ideal to strive toward inwardly, not external rules."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "On Life: love is the essence of goodness, but it is what reason itself demands."
+  },
+  "E07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Life: true love has no preferences; exclusive love of family is enlarged selfishness."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The First Step: killing animals is cruel and wrong; vegetarianism is the first moral step."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "The law of love binds all equally; pride in being exceptional is a sin."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On Life: happiness lies in renouncing personal welfare for others."
+  },
+  "E11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Law of Love and the Law of Violence: love is the supreme law of human life."
+  },
+  "E12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Kingdom of God Is Within You: resist not evil by force, with no exceptions."
+  },
+  "E13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Disputed: people are deceived by false teaching, yet they also know the truth and evade it."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "One law, love, ranks everything; he denied genuine conflict among true duties."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On Life: seeking personal pleasure is the animal life that destroys itself."
+  },
+  "L02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is Art rejects the superiority of refined art and learning; plain labor comes first."
+  },
+  "L03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "A Confession and On Life: craving for personal good is the source of misery, as Buddha and Schopenhauer saw."
+  },
+  "L04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "On Life: life is the striving for good, but real good comes only by giving up personal happiness."
+  },
+  "L05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "War and Peace: Pierre and Karataev find happiness in captivity; the later teaching says the same."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "War and Peace and A Confession: peace comes with submission to God's will."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "A Confession: meaning is given by God and found, not made; self-made meanings collapsed."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "A Confession once held life an evil; he came to see true life as joy."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Life and The Death of Ivan Ilyich: for one living in love there is no death."
+  },
+  "L10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "A Confession repudiates the life of intellectuals for the laboring life of peasants."
+  },
+  "L11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from On Life: suffering is needed for spiritual growth; greatness is not his aim."
+  },
+  "L12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "What Then Must We Do: give up wealth, live by one's own labor with the fewest wants."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Followed conscience against state, church, and class; the self to be true to is God within."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Renounce the animal self and possessions, yet serve others actively in the world (Father Sergius)."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Life and the afterword to The Kreutzer Sonata: preferential love is a form of egoism."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "What Then Must We Do: manual bread labor is everyone's duty and a source of joy."
+  },
+  "P01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Kingdom of God Is Within You: government is organized violence and should cease."
+  },
+  "P02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Non-resistance denies any right to coerce, even to prevent harm."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "What Then Must We Do: the wealth of the few is robbery of the working many."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his siding with the poor, though he rejects arranging society from above."
+  },
+  "P05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Taxes are extortion by violence, but so is the property of the rich; no right to holdings."
+  },
+  "P06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "What Then Must We Do: property is the root of evil; he backed Henry George on land."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Disputed: he trusts peasants over elites but rejects all rule, majority rule included."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of church and state tradition, alongside reverence for ancient sages and peasant ways."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Kingdom of God and The Law of Love and the Law of Violence: revolutionary force only renews oppression."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Kingdom of God: no end justifies violence or deceit; rulers' crimes are simply crimes."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The state is violence and cannot make anyone good; goodness comes from within."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Christianity and Patriotism, and Patriotism and Government: patriotism is an evil; all people are brothers."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Slavery of Our Times: wage labor and money are slavery, and so is state socialism."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Slavery of Our Times: the few have always enslaved the many by violence; War and Peace differs."
+  },
+  "P15": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Kingdom of God: every coercive authority is illegitimate; refuse oaths, taxes, and service."
+  },
+  "P16": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Resurrection: no one has the right to punish at all, for desert or for prevention."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Slavery of Our Times: the comfortable do not see the slavery their daily life rests on."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Kingdom of God expects humanity to grow into the Christian view of life; A Confession scorns faith in progress."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Kingdom of God: humanity moves toward God's kingdom; War and Peace leaves the goal inscrutable."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Slavery of Our Times: railways and factories serve luxury and oppression, not the people's good."
+  },
+  "C04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "What Is Art: art transmits feeling, not truth; beauty is no criterion."
+  },
+  "C05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "War and Peace: great men are history's labels, moved by events they think they direct."
+  },
+  "C06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Slavery of Our Times: modern workers are slaves under new forms."
+  },
+  "C07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that state schooling deceives; the cure is religious awakening, though he taught peasant children."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his reverence for all life in The First Step and the late diaries."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "What Then Must We Do: thought matters only as an answer to how to live and act."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from A Confession: philosophy's sole worth is answering the despair about life's meaning."
+  },
+  "S03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Disputed: War and Peace distrusts systems, while the late works press everything into one doctrine."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Confession and What I Believe: he re-examined church teaching and the Gospels for himself."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Kingdom of God: the contradiction between conscience and life must be resolved by changing life."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Confession: speculation led him toward suicide while unreflective peasants lived well."
+  }
+ }
+}

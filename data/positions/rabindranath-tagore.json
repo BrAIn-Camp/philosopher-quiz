@@ -1,0 +1,598 @@
+{
+ "id": "rabindranath-tagore",
+ "profile": {
+  "displayName": "Rabindranath Tagore",
+  "dates": "1861–1941",
+  "blurb": "The world is the joyful self-expression of an infinite Person, and we find truth through love, beauty, creative work and kinship with nature. Human freedom and unity matter more than nation, machine or dogma.",
+  "primaryWork": {
+   "title": "Sadhana: The Realisation of Life",
+   "note": "Short, lyrical lectures giving his philosophy of life in plain prose."
+  },
+  "introBook": {
+   "title": "Rabindranath Tagore: The Myriad-Minded Man",
+   "author": "Krishna Dutta and Andrew Robinson"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Sadhana and The Religion of Man: reality is spiritual and personal; a merely physical account misses it."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Sadhana and Gitanjali affirm the world as the Infinite's real, joyful expression, rejecting world-denying illusionism."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Celebrates movement, rhythm and becoming in poems and essays, yet finds an abiding One within the flow."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Sadhana: unity underlies all and isolated selfhood is maya, but individuality is real and needed for love."
+  },
+  "R05": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "1930 conversation with Einstein, who cited geometry: Tagore replied that truth is realised through the human and universal mind and cannot exist apart from it."
+  },
+  "R06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Sadhana: creation springs from joy and play, which he contrasts with purpose and utility."
+  },
+  "R07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Religion of Man and Einstein conversation: reality is that of a universal mind or Supreme Person."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Nature has law, but spirit is free and creative; freedom is central throughout his essays."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sadhana: the law of the universe is one with our reason; truth is harmony with the universal mind."
+  },
+  "R10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Personality and The Religion of Man: relationship is the fundamental truth of the world."
+  },
+  "R11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Conversation with Einstein (1930): truth and beauty are not independent of man; this is a human world."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Gitanjali, Sadhana, The Religion of Man: the infinite Supreme Person is his constant theme."
+  },
+  "G02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "God is immanent in nature and humanity, yet a Person in loving relation with us, not nature alone."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sadhana: the Infinite is realised through love and joy, not reached by argument."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Treats faith and loving intuition as reaching what reasoning cannot, while rejecting blind dogma."
+  },
+  "G05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Religion of Man: goodness is realising the universal Man within, not obeying divine command."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Gitanjali's death poems treat death as passage into the Infinite, not extinction."
+  },
+  "G07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from poetic imagery of many births; no doctrinal commitment, and wary of fatalistic karma."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sadhana, 'The Problem of Evil': evil and pain are imperfection on the way, not final truths."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Fierce critic of sectarian, institutional religion and dogma, but deeply religious in The Religion of Man."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Truth is realised directly rather than argued, but in love and activity too, and poetry can voice it."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: science is valid, but deeper truth comes through love, intuition and inner realisation."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed innate knowledge."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: realisation gives inner assurance, though his late poems dwell on unanswered mystery."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Personality and Sadhana oppose reducing truth and value to utility."
+  },
+  "K05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Truth belongs to universal humanity beyond nation or creed, though not independent of mind as such."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Personality, 'What is Art?': science gives impersonal fact; art and religion reveal the personal truth."
+  },
+  "K07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Admired science and popularised it, but held its truth abstract, partial and still a human truth."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Einstein conversation: the world is shaped by human mind, yet there is no further truth apart from it."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Stray Birds warns that a mind all logic is a knife all blade; yet he also prized clear reason."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed common sense as a standard."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of colonial education as serving rulers' needs."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Opposed superstition and 'dead habit' in the name of reason, yet valued faith beyond evidence."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: spirit exceeds matter, but he resists splitting soul from body and world."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Personality: the person is real and of ultimate significance, though the narrow ego must be outgrown."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Religion of Man: creative freedom is what distinguishes the human spirit."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed compatibilism."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic; nothing implies a clear answer."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Personality: science deals with the impersonal and cannot capture the personal."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: man is a self-creating artist, yet carries a given infinite nature within."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: seeks harmony of the whole person, with love and joy leading, not rule by intellect."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on unconscious motivation."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Sadhana: the soul is realised in the Supreme, but as union in love that preserves difference."
+  },
+  "H01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Crisis in Civilization: losing faith in Man would be a sin; abiding trust in human goodness."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Religion of Man: the human 'surplus' shows in disinterested love, creation and sacrifice."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his educational writings: children bring innate curiosity and creativity, though surroundings matter greatly."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Religion of Man: humans alone have a creative surplus; Sadhana stresses kinship with all life."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Religion of Man: the individual finds truth in relationship and in universal humanity; isolation is untruth."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sadhana contrasts forest-born harmony with walled city civilisation; Nationalism attacks machine society, but he is no primitivist."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Educational essays and Santiniketan practice: against punishment and rigid discipline; freedom and trust."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Personality, 'Woman': attributes a distinctive nature to women, while his fiction attacks their oppression."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his mature rejection of caste hierarchy and stress on every person's dignity."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: man is unfinished, ever creating and surpassing himself."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nationalism judges nations by a universal moral law binding on all."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Respects all cultures but criticises customs, his own included, by universal human standards."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Consistently anti-utilitarian: goodness is realisation of a larger self, not calculation."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the protective lie."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inner spirit and love outrank mechanical rule and custom throughout his essays and fiction."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Stresses sympathy and love as the moral core, without setting them against reason."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his universal humanism, tempered by affirming particular loves as the path to it."
+  },
+  "E08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Sadhana's kinship with all life and his play against animal sacrifice; humans remain distinctive."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from: convention stifles everyone's life, and he condemns the cult of power."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Sadhana: self-realisation comes through love and self-giving; egoism is the prison."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Love and sympathy are the heart of his ethics in Sadhana and The Religion of Man."
+  },
+  "E12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from novels condemning political violence and his horror of war; not a doctrinaire absolutist."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sadhana: sin is avidya, ignorance of our true self and its unity with others."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Creative Unity: diversity is real but finds harmony; conflict is not final."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Distinguishes joy (ananda) from pleasure; the good lies in love and realisation."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Religion of Man: art and the 'surplus' beyond need are what make us human."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Gitanjali rejects deliverance by renunciation and refuses to shut the doors of the senses."
+  },
+  "L04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Joy is creation's source in Sadhana, but life's point is love, creation and realisation, not happiness."
+  },
+  "L05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from: inner freedom and joy are possible anywhere, yet he fought material deprivation."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from poems accepting loss and death, alongside prayers for courage rather than shelter."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sadhana: the world expresses love and joy; humans also create meaning as artists."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sadhana: joy is the fundamental truth; pain is real but not final."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Gitanjali: loving life, he knows he will love death as well."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Fullness of life in love, creation and action outranks intellect alone."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from poems on truth won through sorrow; he does not glorify struggle."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Praised simplicity and attacked greed, but loved life's richness and rejected asceticism."
+  },
+  "L13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "'Walk alone' song, Gora and Nationalism: follow truth and conscience against crowd, orthodoxy and nation."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Gitanjali: deliverance is not for him in renunciation; freedom is found within the world's bonds of delight."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from: human love is where the Infinite is met, though it opens toward the universal."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sadhana, 'Realisation in Action', and Gitanjali: God is with the tiller and the pathmaker."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nationalism and 'Swadeshi Samaj': distrusts the state machine; prefers self-reliant society."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No statement of a harm principle; his love of freedom does not settle it."
+  },
+  "P03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Letters from Russia and his rural cooperative work: attacks greed and mass poverty."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Gitanjali's God among the poorest and lowliest and his village reconstruction work."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of wealth as a social responsibility."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Letters from Russia: property expresses personality; the evil is greed, not ownership."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from: wanted self-governing villages and popular education, but distrusted crowd passions in mass politics."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Honours India's heritage, but his constant target is 'dead habit' and orthodoxy."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Home and the World and Four Chapters condemn revolutionary violence."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nationalism: condemns the nation-state's suspension of morality for its own interest."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: moral growth comes through education and society, not state machinery."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Nationalism and Visva-Bharati: humanity comes before patriotism."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: attacks commercial greed and favours cooperatives, without endorsing state coercion."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Nationalism: India's history is social and spiritual accommodation of peoples, not political power struggle."
+  },
+  "P15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his opposition to colonial rule and to all coercion of mind."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of punishment in education and humane outlook."
+  },
+  "P17": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from fiction exposing everyday caste and gender oppression, and his writing on racial arrogance."
+  },
+  "C01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Crisis in Civilization: bitter disillusion with modern civilisation, yet unbroken faith in a new dawn."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Religion of Man: humanity moves toward realising its unity; no fixed historical law."
+  },
+  "C03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Plays attack the dehumanising machine, yet he defended science and machinery against Gandhi."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Personality, 'What is Art?': art reveals the personal truth of reality that science cannot."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his tributes to figures such as Buddha and Rammohun Roy as path-makers."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Nationalism: modern organisation and the nation enslave people, though it freed minds from some superstition."
+  },
+  "C07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letters from Russia and his life's work at Santiniketan: lack of education underlies India's miseries."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sadhana: nature is kin, not resource; he criticises the drive to subdue it. Value still relates to spirit."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his practical work in education and villages, balanced by valuing realisation for itself."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never characterised philosophy this way."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Disclaimed being a systematic philosopher; distrusted abstraction and system."
+  },
+  "S04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his call for a mind free of dead habit and rote learning; not methodical doubt."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Sadhana and Creative Unity: opposites such as finite and infinite are harmonised, not left in conflict."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Warns against a mind that is all logic and against bookish education, while championing reason."
+  }
+ }
+}

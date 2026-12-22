@@ -1,0 +1,598 @@
+{
+ "id": "ramanuja",
+ "profile": {
+  "displayName": "Ramanuja",
+  "dates": "c. 1017–1137 CE (traditional)",
+  "blurb": "A personal God is the one supreme reality, and real souls and a real material world exist as his body, wholly dependent on him. Loving devotion and surrender to God, not bare knowledge, bring liberation.",
+  "primaryWork": {
+   "title": "Vedārthasaṅgraha (Summary of the Meaning of the Vedas)",
+   "note": "His compact statement of the whole system, shorter than the great commentaries."
+  },
+  "introBook": {
+   "title": "The Theology of Rāmānuja: An Essay in Interreligious Understanding",
+   "author": "John Braisted Carman"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Sri Bhashya: three realities, God, conscious souls and matter; souls and God are not material."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sri Bhashya's long refutation of the illusion doctrine: the perceived world is fully real, God's body."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Matter transforms, but God and souls are eternal and unchanging in their essential nature."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Sri Bhashya: differences are real; reality is one only as God qualified by real souls and matter."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the status of mathematical objects."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Vedarthasangraha: everything exists as subservient (shesha) to the Lord and for his purposes."
+  },
+  "R07": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Sri Bhashya: matter is a real, distinct mode of Brahman's body, not consciousness; yet its ground is a conscious supreme Person."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Sri Bhashya 2.3: souls are real agents acting with God's permission; karma conditions but does not fix choices."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: the world is ordered by God and truly knowable, though God himself is known through scripture."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Substances have real essential natures and attributes, though all depend on God as his modes."
+  },
+  "R11": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Sri Bhashya defends a real world against Buddhist idealism: objects do not depend on finite perceivers, though everything depends on God."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Brahman is the supreme Person, Narayana, possessed of infinite auspicious qualities."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The universe is God's body, but God is its inner self, a transcendent Person distinct from it."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Sri Bhashya 1.1.3 rejects inferential proofs of God, including the design argument; scripture alone makes him known."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "God is known only from scripture and reached through loving devotion (bhakti), beyond what inference attains."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from: dharma is the Lord's command expressed in Veda, and he is the inner ruler and judge."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The individual soul is eternal; Gita Bhashya chapter 2."
+  },
+  "G07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Karma and rebirth continue until liberation through devotion and grace."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Sri Bhashya 2.1.34–35: souls' own beginningless karma explains unequal suffering; God is free of all defect."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his life as theologian and organiser of Srivaishnava devotion."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects an ineffable attributeless Brahman; scripture's words truly describe God, known in devotional meditation."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Accepts three means of knowledge: perception, inference and scripture, with scripture indispensable for the supersensible."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: knowledge is the soul's eternal essential attribute, merely contracted by karma."
+  },
+  "K03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Sri Bhashya: all cognition is of the real and intrinsically valid; scepticism is self-defeating."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism: cognition is true by grasping a real object; practical success only confirms it."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rejects two levels of truth; one reality is truly described by scripture and perception alike."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Perception and inference cannot reach Brahman or dharma; scripture is required, per Sri Bhashya 1.1.3."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism: the world is real and perception and inference disclose it truly."
+  },
+  "K08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Sri Bhashya's theory that every cognition, even error, apprehends something real (satkhyati)."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: loving devotion is itself the highest knowing, surpassing bare reasoning, which still has its place."
+  },
+  "K10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Sri Bhashya defends ordinary perception of a plural world; scripture cannot contradict it."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from Sri Bhashya: claims need a valid means of knowledge, and undifferentiated Brahman is rejected for lacking one; scripture counts."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Reading mind as conscious self: the atman is distinct from body, senses and the material mind."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The soul is an eternal individual knower; Sri Bhashya refutes Buddhist views."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sri Bhashya 2.3.33–41: the soul is a genuine agent, its power to act granted and permitted by God."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Souls bear the fruit of their acts although God permits them and past karma inclines them."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from: consciousness belongs only to souls, never to arrangements of insentient matter."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from: the soul is a non-material knower outside the reach of study of matter."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The soul's essential nature is given: it exists as God's servant and dependent (shesha)."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Gita Bhashya: senses and desires must be mastered by discerning intellect, itself directed to devotion."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: beginningless karma and latent impressions shape inclinations unnoticed."
+  },
+  "M10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The same soul persists through many births without memory of them."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Reads 'tat tvam asi' as the self being Brahman's body and mode, inseparable but never identical."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: the soul's essential nature is pure knowledge and bliss, obscured by karma."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from: the soul's true nature is to exist for God's sake, not its own."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Karma from previous lives shapes each birth."
+  },
+  "H04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from: all souls are alike in nature, bodies differ by karma; human birth uniquely permits devotion."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: the soul is essentially relational and dependent, on God above all; self-sufficiency is illusion."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed directly; karmic retribution and scriptural injunction do not clearly imply a view on human lawlessness."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed nature versus custom in gender roles."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Gita Bhashya and Sri Bhashya accept duties and eligibility by caste, arising from inborn qualities."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from: the soul's essential nature is eternal and unchanging."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dharma is fixed by eternal scripture and God's will, independent of opinion."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Vedic dharma is authoritative for all; rival codes are not equal."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Gita Bhashya: perform ordained duty as worship, renouncing concern for results."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Truthfulness is a listed virtue, but he never addresses lying to protect someone."
+  },
+  "E05": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Sri Bhashya: scripturally ordained duties remain binding throughout life; virtues such as compassion and truthfulness support devotion alongside them."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Right and wrong are known from scripture, not from sentiment."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Gita Bhashya: all souls are equal in nature, yet station-specific duties to family remain."
+  },
+  "E08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Sri Bhashya 3.1.25 defends Vedic animal sacrifice as not truly harmful."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Scriptural duty binds everyone, including the wise, for life."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The soul exists for God; service and self-surrender (prapatti) are its fulfilment."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: compassion is a required virtue and a chief attribute of God; devotion is the centre."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Gita Bhashya endorses Arjuna's duty to fight a righteous war."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: karma-born ignorance of one's nature leads to wrongdoing, though wilful transgression is possible."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "One supreme end, attaining and serving God, orders all other goods."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sense pleasure is fleeting; the good is communion with God."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The bliss of experiencing Brahman immeasurably exceeds worldly pleasures, per Vedarthasangraha."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Gita Bhashya: desire for sense objects is the enemy, but the deeper root is karma, and desire for God is good."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: the goal is blissful service of God, sought for his sake rather than for happiness."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Gita Bhashya: the devotee who knows the self is equal in pleasure and pain."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Surrender to the Lord (Sharanagati Gadya) and equanimity toward results bring peace."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Every soul's given purpose is to know, love and serve God."
+  },
+  "L08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Samsara is characterised as a realm of sorrow from which liberation is sought."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The soul is eternal and the devotee goes to God."
+  },
+  "L10": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Sri Bhashya and Gita commentary: knowledge must become loving, steady devotion to the Lord; intellectual understanding alone does not liberate."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed greatness through struggle."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: detachment is praised and he was a renunciate, but householder devotion is fully valid."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: one's true nature is service to God within scripturally ordained duties, not individual self-expression."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Liberation is release from samsara, but positively it is eternal communion with and service of God."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Love of God is the supreme value; worldly attachments are subordinate."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from: duties done as worship and loving service (kainkarya) express the soul's very nature."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political theory."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political theory; concept foreign to his framework."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from: authority rests with scripture, teachers and a hierarchical order."
+  },
+  "P08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Sri Bhashya opens by claiming fidelity to earlier teachers; scripture and tradition outrank independent reasoning."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of government; guessing from dharmashastra would be speculation."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from: God's lordship and scripture's authority do not rest on consent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the inherited doctrine of declining world-ages and beginningless samsara."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Creation and dissolution recur cyclically; only individual souls reach a final goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No aesthetic theory."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from: nature is real, God's body and glory; its worth is for God rather than human use."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from: inquiry into Brahman aims at liberation, not social change."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: Vedanta inquiry is undertaken to end samsaric suffering, but through knowing and loving God."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Vedarthasangraha reconciles texts of difference and non-difference into one coherent body-soul doctrine."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Scripture and tradition are authoritative; independent reasoning cannot reach God."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sri Bhashya attacks 'inexplicable' ignorance as incoherent and insists apparent scriptural conflicts be harmonised."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  }
+ }
+}

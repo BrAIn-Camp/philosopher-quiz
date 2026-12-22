@@ -1,0 +1,598 @@
+{
+ "id": "paul-feyerabend",
+ "profile": {
+  "displayName": "Paul Feyerabend",
+  "dates": "1924–1994",
+  "blurb": "No single method, scientific or otherwise, has a monopoly on knowledge. The world is richer than any theory, and a free society lets many traditions flourish without bowing to experts.",
+  "primaryWork": {
+   "title": "Against Method",
+   "note": "His provocative case, argued through Galileo, that science follows no fixed rules."
+  },
+  "introBook": {
+   "title": "Feyerabend: Philosophy, Science and Society",
+   "author": "John Preston"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Early papers defended materialism, but Farewell to Reason and Conquest of Abundance treat it as one limited picture among many."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Conquest of Abundance: attacks the Parmenidean and Platonic split between a real world and mere appearance."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Conquest of Abundance: criticises Parmenides' One; reality is abundant and plural, not a hidden unity."
+  },
+  "R05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his treatment of abstractions as human constructions with a history, in Conquest of Abundance."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Defended Aristotelian physics as reasonable in its day, but never took a position on purpose in nature."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position after his early materialism."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Farewell to Reason and Conquest of Abundance: ultimate reality is not graspable, and universal rationality is a myth."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "R11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Conquest of Abundance: inquirers are sculptors of reality; Being responds differently to different approaches, producing different manifest worlds."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Farewell to Reason and Killing Time: not a believer, yet held that gods are as real within their traditions as scientific entities."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of universal rational proof in Against Method and Farewell to Reason."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Science in a Free Society and Farewell to Reason: myth, religion and other non-rational traditions carry knowledge that rationalism misses."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Against Method and Farewell to Reason: defends the Church's handling of Galileo and the equal standing of religious traditions."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Conquest of Abundance: draws on Pseudo-Dionysius to call ultimate Being ineffable; stillness plays no part."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Against Method and Problems of Empiricism: observation is theory-laden; progress often needs counterinduction against the evidence."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Against Method: no theory or standard is secure; even well-confirmed views should face rivals."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Science in a Free Society: traditions are to be judged by how they serve the lives of those who hold them."
+  },
+  "K05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Science in a Free Society and Farewell to Reason defend a Protagorean relativism, though his last writings softened it."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Against Method and Science in a Free Society: science is one tradition among many, with no claim to exclusive authority."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mature works drop his early realism: science gives one manifest reality among several, not the world as it really is."
+  },
+  "K08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Against Method on natural interpretations; Conquest of Abundance: we meet only manifest realities shaped by our approach, never Being itself."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Against Method: Galileo prevailed by persuasion, emotion and style; reason has no privileged access to truth."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Against Method: counterinduction, deliberately developing theories that clash with accepted facts and common sense, drives progress."
+  },
+  "K11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Science in a Free Society: science's dominance rests on institutional and political power, not on proven superiority."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His criticisms of ordinary-language philosophy reject the idea that analysing usage settles substantive questions."
+  },
+  "K13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Against Method: principles of tenacity and counterinduction recommend holding and developing views that the evidence currently contradicts."
+  },
+  "M01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Early papers argued for materialism about mind; later he treated materialism and its rivals as options within different traditions."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Farewell to Reason: opposes the rule of Reason over the rest of human life."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "H06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Farewell to Reason: the spread of Western rationalist civilisation destroyed richer ways of life; no call to return to nature."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Science in a Free Society: lay citizens can and should judge experts; no class is entitled to direct others."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Against Method's discussion of Homeric Greece: perception and self-understanding differ deeply between cultures."
+  },
+  "E01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Science in a Free Society: traditions are neither good nor bad in themselves; values are judged only from within a tradition."
+  },
+  "E02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Science in a Free Society: relativism about traditions, each with equal rights; qualified in his last writings."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Against Method: approves of Galileo's propaganda and psychological tricks."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Killing Time and late essays: love and kindness matter more than intellectual achievement."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E14": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Science in a Free Society and Farewell to Reason: many traditions and values, with no neutral standard for ranking them."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Against Method and Science in a Free Society: human happiness and full development are the measure for judging science."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Science in a Free Society: mocks intellectuals' claim that the life of the mind is superior to other ways of living."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Against Method leans on Mill's On Liberty: individuality and the freedom to deviate are essential to a humane life."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Killing Time: his autobiography closes by placing love and friendship above his intellectual work."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Admirer of Mill's On Liberty; Science in a Free Society: the state must stay neutral among traditions."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Science in a Free Society: citizens' democratic councils, not experts, should have the last word, including over science."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Science in a Free Society: defends traditional medicine and non-Western traditions against scientific dismissal, while also urging the proliferation of new ideas."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Science in a Free Society: the state must stay neutral between traditions, as it does between churches."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Science in a Free Society: all traditions have equal rights, and none may be imposed on others."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Farewell to Reason: doubts the West's story of progress, stressing what it destroyed."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Against Method: history is complex and contingent, richer than any methodology or law."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Farewell to Reason: science-based civilisation spreads uniformity and impoverishes cultural variety."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Wissenschaft als Kunst and Conquest of Abundance: arts and sciences are comparable ways of approaching reality, neither superior."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Science in a Free Society: modern states impose science much as older ones imposed religion."
+  },
+  "C07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Against Method: compulsory science education works as indoctrination into one tradition."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Science in a Free Society: philosophy should serve people's lives and freedom, not abstract standards."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Against Method presents epistemological anarchism as medicine for epistemology, to be dropped once it has worked."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Against Method: theoretical pluralism and proliferation; any single complete system would impoverish knowledge."
+  },
+  "S04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Urges challenging received authority, but denies that proof by universal reason is available or is the right test."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Against Method: rejects the consistency condition; incommensurable views can be held side by side to good effect."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Conquest of Abundance: abstraction strips away the richness of lived experience."
+  }
+ }
+}

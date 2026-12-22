@@ -1,0 +1,598 @@
+{
+ "id": "michel-de-montaigne",
+ "profile": {
+  "displayName": "Michel de Montaigne",
+  "dates": "1533–1592",
+  "blurb": "Human reason is weak, vain, and endlessly changeable, so we should hold our opinions lightly and study ourselves honestly. The best life accepts the ordinary human condition, body and mind together, with good humour and without cruelty.",
+  "primaryWork": {
+   "title": "Essays",
+   "note": "Candid, wandering self-portraits; start with \"Of Experience\", \"Of Cannibals\", and \"Of Friendship\"."
+  },
+  "introBook": {
+   "title": "How to Live: Or A Life of Montaigne in One Question and Twenty Attempts at an Answer",
+   "author": "Sarah Bakewell"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his professed Catholic belief in God and soul, though the Apology mocks every philosophical theory of what the soul is."
+  },
+  "R02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Apology for Raymond Sebond ends saying only God truly is and we have no communication with being; yet he mocks Platonic Forms."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Of Repentance: the world is a perennial seesaw; \"I do not portray being, I portray passing.\" The Apology closes on universal flux."
+  },
+  "R04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Of Experience, where diversity and dissimilarity are the most universal qualities of things; no monism anywhere in the Essays."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the status of numbers; nothing in the Essays implies an answer."
+  },
+  "R06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Apology's mockery of the belief that nature's order serves human ends, tempered by his trust in Nature as a wise guide."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on idealism versus matter; the Apology treats all such theories as presumptuous guesses."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Speaks constantly of fortune and chance but takes no stand on universal necessity."
+  },
+  "R09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Apology for Raymond Sebond: human reason is vain and presumptuous and cannot grasp the order of things."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Apology: both the judging and the judged are in continual change, and things reach us altered by our own condition."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Apology's attack on anthropocentrism: the world does not exist for, or depend on, human beings."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Professes Catholic faith throughout the Essays; the sincerity is debated, but the standard reading takes his fideism as genuine."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Reveres Nature as guide, but the Apology keeps God infinitely above creation and human comprehension."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Apology nominally defends Sebond's natural theology but in fact demolishes reason's power to establish anything about God."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Apology: faith alone, by divine grace, embraces the high mysteries; reason goes astray unaided."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the largely secular ethics of the Essays: his hatred of cruelty rests on nature and judgment, not divine command."
+  },
+  "G06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Apology: reason cannot establish the soul's immortality; he accepts it on faith alone."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Apology treats Pythagorean and Platonic transmigration as one more fanciful philosophical opinion."
+  },
+  "G08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Apology: God's ways are inscrutable, and it is presumption to judge them by human measure."
+  },
+  "G09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Condemns religious zeal as cover for cruelty in the civil wars, yet defends the established Catholic Church and its role."
+  },
+  "G10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Of Experience, which distrusts ecstatic, transcendental humours and wants us to stay within the human condition."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Apology: all knowledge reaches us through the senses, but the senses are unreliable; Of Experience calls experience a weaker, though usable, means."
+  },
+  "K02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Apology: supposed natural laws known to all are nowhere actually found; custom writes what we take to be innate."
+  },
+  "K03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "\"What do I know?\" The Apology's Pyrrhonism denies humans any certain knowledge, leaving only faith."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice: he follows custom for living without claiming that what serves us is therefore true."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Apology: truth ought to have one universal face, and a truth bounded by mountains is none; but humans never reach it."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Apology and the essays on medicine ridicule the pretensions of the learned sciences of his day."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Apology: Copernicus overturned Ptolemy, and a third opinion may overturn both; theories succeed each other without nearing truth."
+  },
+  "K08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Apology: the senses and our condition alter everything we receive; we know things as they appear to us, not as they are."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Of Physiognomy and Of Experience: nature's untutored promptings and peasants' simple wisdom serve better than learned reasoning."
+  },
+  "K10": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "It Is Folly to Measure the True and False by Our Own Capacity: what seems incredible may be true; common opinion is often mere custom."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Of Custom: what passes for reason and truth is fixed by local custom and authority, though he stresses habit more than power."
+  },
+  "K12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Of Experience and the Apology: most disputes are verbal, and many of the world's troubles are grammatical."
+  },
+  "K13": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Attacks credulity about witches and miracles (Of Cripples), yet warns against rejecting the unlikely and accepts faith without proof."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Of Experience: soul and body are closely stitched together, and those who try to split them are mistaken; still believes in a soul."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Of Repentance and Of the Inconstancy of Our Actions: we are patchwork, changing by the minute; yet each has a ruling pattern."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Catholic assumptions and talk of repentance, weakened by his stress on how fortune, habit, and humours carry us along."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed responsibility under causal determination."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to thinking machines in his thought."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Apology: we cannot understand what the soul is or how it is joined to the body."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Of Repentance: natural inclinations and each person's ruling form are not uprooted by education or will."
+  },
+  "M08": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Of Experience and Of Husbanding Your Will: judgment should preside and keep passions moderate, but not suppress natural appetites as Stoics wish."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Of Practice and Of the Inconsistency: motives are obscure and tangled, needing arduous self-observation."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Jokes about his poor memory but never considers total memory loss and identity."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Apology: an infinite distance separates humans from God; man has no communication with being."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Of Cannibals praises natural goodness; Of Cruelty fears nature has given man an instinct for inhumanity."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Notes hidden vanity and mixed motives, but Of Friendship and Of Cato the Younger defend genuine generosity and virtue."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Of Custom: habit shapes nearly everything; Of Repentance: inborn inclinations persist beneath all training."
+  },
+  "H04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Apology for Raymond Sebond: at length denies human superiority to animals and attacks human presumption."
+  },
+  "H05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Of Solitude: keep a back room wholly your own and do not let happiness depend on others, though friendship and conversation matter greatly."
+  },
+  "H06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Of Cannibals: the New World peoples live closer to nature's laws and are less barbarous than corrupted Europeans."
+  },
+  "H07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his horror at civil-war licence and respect for law, against his praise of the lawless cannibals and hatred of harsh punishment."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Some Verses of Virgil: males and females are cast in one mould; education and custom make the difference."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Of the Inequality and Apology: kings and cobblers have souls cast in the same mould; rank is mostly outward."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Of Repentance: each person bears the whole form of the human condition, though customs vary enormously."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Of the Useful and the Honourable: a natural, universal justice exists above national laws, though the Apology shows we scarcely know it."
+  },
+  "E02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Of Cannibals: everyone calls barbarous what is not his own custom; yet he still judges cruelty worse wherever found."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Of the Useful and the Honourable: refuses to let public utility override honesty in his own conduct."
+  },
+  "E04": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "Of Liars calls lying an accursed vice and doubts he could lie even to escape grave danger; Of the Useful concedes rare public necessity."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Of Cruelty: goodness is a matter of settled nature and temperament, as in Socrates, more than rule or effort."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Of Cruelty: his goodness comes from natural softness and sympathy more than reasoning, while admiring reasoned virtue."
+  },
+  "E07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Of Vanity embraces a Pole as a Frenchman, but Of Friendship exalts one incomparable particular bond."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Of Cruelty: we owe justice to men and kindness to animals; real fellowship, but not strict equality of obligation."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Of Custom: the wise man keeps his judgment free inwardly but follows received forms outwardly."
+  },
+  "E10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Of Husbanding Your Will: lend yourself to others but give yourself only to yourself; wary of sacrificing oneself to public business."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Of Cruelty: cruelty is the worst of vices; he confesses a great tenderness toward mercy."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A nobleman who admires military valour throughout the Essays, while condemning cruelty and torture."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Of Pedantry and Of the Inconstancy of Our Actions: learning does not make us better; we see the good and do otherwise."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Of the Useful and the Honourable, where the honest and the useful really conflict, and from his delight in human variety."
+  },
+  "L01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "That to Philosophize Is to Learn to Die: pleasure is our aim, even in virtue; Of Experience defends pleasure."
+  },
+  "L02": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Of Experience: defends bodily pleasures against those who disdain them and refuses to split mind's pleasures from body's."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Of Experience: he counsels moderating desires but treats bodily pain, such as his kidney stone, as real evil."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Of Experience: our great masterpiece is to live appropriately and enjoy our being rightfully."
+  },
+  "L05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Doubts Stoic heroics: pain and poverty are real evils, though habit and temperament can lighten them (Of Experience)."
+  },
+  "L06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Of Experience: accept illness, age, and death as part of nature's order; one must learn to suffer what cannot be avoided."
+  },
+  "L07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his faith, though he says life is neither good nor evil in itself but what you make it."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Of Experience: he loves life and cultivates it as God has granted it, finding it worth relishing."
+  },
+  "L09": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "That to Philosophize Is to Learn to Die and Of Physiognomy: death is natural, and nature teaches us how to do it."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Of Experience: the finest lives follow the common human pattern, without miracle or extravagance; mocks philosophers' pretensions."
+  },
+  "L11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Of Cruelty first says virtue needs difficulty, then ranks Socrates' easy, habitual goodness higher."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Admires the simple lives of peasants and cannibals and counsels moderation, yet enjoyed comfort, travel, and his estate."
+  },
+  "L13": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "Of Repentance: judge yourself by your own inner pattern. Of Custom: keep that freedom inward and follow accepted forms outwardly."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Of Solitude advises loosening our ties; Of Experience embraces bodily, worldly life as God's gift."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Of Friendship: his bond with La Boétie was the supreme good of his life, though Of Solitude warns against dependence."
+  },
+  "L16": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Of Experience: to have lived well is the great task; public occupations are lesser props and he prized leisure."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Values order and obedience to established law above all in an age of civil war (Of Custom, Of Vanity)."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No principle limiting state power appears in the Essays; any score would be a guess."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Of Cannibals reports with sympathy Brazilians' shock at beggars beside the rich; proposes no redistribution."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed distributive principles of this kind."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed taxation as a question of right."
+  },
+  "P06": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred: Of Cannibals admires a people without riches, but he traces most evils to vanity and cruelty and opposed upsetting institutions."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Calls popular rule the most natural and equitable, but holds each nation's best government is the one it already has."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Of Custom and Of Vanity: innovation is dangerous; keep inherited laws, less because they are wise than because change is worse."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Of Custom and Of Vanity: detests innovation and rebellion; the cure is worse than the disease."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Of the Useful and the Honorable: states need such vices, but only under dire necessity, and he refuses the role."
+  },
+  "P11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Of Experience: laws hold credit because they are laws, not because they are just; they cannot make us good."
+  },
+  "P12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Of Vanity: considers all men compatriots, placing the universal human bond before the national one."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general theory of history as struggle."
+  },
+  "P15": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Of Experience: the authority of law rests on custom, its \"mystic foundation\", not on consent or justice."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Of the Art of Discussion: we do not correct the man we hang but others through him; opposes torture and cruel penalties."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "On Virgil exposes men's unfair rules for women; Of Custom shows habit hides injustice from us."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Regards his own age as corrupt and cruel; Of Coaches condemns the conquest of the New World."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Of Coaches and Of Repentance: the world fluctuates without steady direction, ruled largely by fortune."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic; his few remarks on inventions do not settle it."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Of Cato the Younger: supreme poetry is above rules and reason and ravishes judgment."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Admires Socrates, Cato and Epaminondas, but says fortune governs events far more than great men do."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Contrasts servile, corrupt Europe with free Brazilian peoples and ancient liberty."
+  },
+  "C07": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "Of Anger says everything in a state depends on how children are raised, though Of Pedantry denies that mere learning improves people."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Of Cruelty: we owe a general duty of humanity to animals and even to trees and plants."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "His subject is himself; he distrusts every scheme to reform the world (Of Vanity)."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "That to Philosophize Is to Learn to Die and Of the Education of Children: philosophy calms the soul and teaches living."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Essays are deliberately unsystematic trials of judgment; he mocks system-builders."
+  },
+  "S04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Of the Education of Children: the pupil should sift everything and lodge nothing on authority; yet he accepts custom and faith unproved."
+  },
+  "S05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Of Repentance: he may contradict himself; accepts human inconsistency rather than resolving it."
+  },
+  "S06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Of Physiognomy: unlettered peasants live and die better than Aristotle; learning often burdens us."
+  }
+ }
+}

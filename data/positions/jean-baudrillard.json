@@ -1,0 +1,598 @@
+{
+ "id": "jean-baudrillard",
+ "profile": {
+  "displayName": "Jean Baudrillard",
+  "dates": "1929–2007",
+  "blurb": "We live among signs and images that no longer point to anything real; they have replaced it. The more the world is modeled, screened, and explained, the more its mystery and its capacity to surprise us slip away.",
+  "primaryWork": {
+   "title": "Simulacra and Simulation",
+   "note": "His defining statement on simulation and the hyperreal; short essays, though demanding."
+  },
+  "introBook": {
+   "title": "Jean Baudrillard",
+   "author": "Richard J. Lane"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Mirror of Production and his focus on signs and symbolic exchange: hostile to materialism, though no metaphysician."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Simulacra and Simulation: simulacra hide no deeper truth; there is no real behind them to be copied."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He speaks of reversibility and of history freezing into recycling; no clear stance on flux as such."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fatal Strategies and The Intelligence of Evil: duality is irreducible; he calls his outlook Manichaean."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he speaks of destiny and the fatal, but explicitly not of purposes or ends."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a metaphysical thesis."
+  },
+  "R08": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "Fatal Strategies rejects both chance and ordinary causality: events are fated, but not by what came before."
+  },
+  "R09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Perfect Crime and Impossible Exchange: the world is a radical illusion, enigmatic and unintelligible."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The System of Objects and Critique of the Political Economy of the Sign: objects get meaning only from differential relations."
+  },
+  "R11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Perfect Crime: objective reality is a recent construct over a radical illusion; yet the object is indifferent to us."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Simulacra and Simulation: perhaps God was only ever his own simulacrum; atheist throughout."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his atheism and his rejection of rational foundations."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejects both God and objective morality; the conditional gets no clear answer."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Symbolic Exchange and Death: immortality and the afterlife arise from the social separation of life from death."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred; he toys with metamorphosis and reversibility of forms, not moral rebirth."
+  },
+  "G08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Manichaean principle of Evil in The Transparency of Evil: the world is not ruled by the Good."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear verdict."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He prizes secrecy and what escapes meaning, but through writing and paradox, not stillness."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Perfect Crime: theory does not reflect the real; it anticipates and challenges it."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Impossible Exchange: radical uncertainty is the rule; nothing can be verified against an outside."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his contempt for operational, functional criteria; what works is the logic of simulation."
+  },
+  "K05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Perfect Crime and Seduction: truth is an effect of signs; illusion and appearance are more fundamental."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his view that science produces its object and that the object eludes it."
+  },
+  "K07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Perfect Crime and Simulacra and Simulation: models precede the real; science does not unveil it."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Simulacra and Simulation: codes, models and media shape what counts as real; but there is no thing-in-itself behind."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He prefers seduction and poetic play to reasoning but denies there is truth for intuition to reach."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His method reverses received opinion through extreme hypotheses."
+  },
+  "K11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Early work: the code serves social control; Forget Foucault: power itself has become a simulation."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: the problem is the disappearance of the real, not linguistic confusion."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Perfect Crime: radical thought is a wager without proof."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Ecstasy of Communication and The Transparency of Evil: the subject is dispersed, fractal, a terminal of networks."
+  },
+  "M03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Fatal Strategies: will and freedom are illusions of the subject; destiny, rule and seduction outrank choice."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Transparency of Evil (Xerox and Infinity): machines lack artifice, pleasure and illusion, so they do not think."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that the object always escapes scientific capture."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Consumer Society: personal choice is the system's ideology; identity is assigned by the code of signs."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Seduction: seduction, challenge and appearance are stronger than rational mastery."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Seduction and Forget Foucault attack psychoanalysis and the cult of the unconscious; surfaces matter more than depths."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of identity and unity in favor of otherness and duality."
+  },
+  "H01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Transparency of Evil: the principle of Evil is ineradicable; humanist optimism is naive."
+  },
+  "H02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Consumer Society and Symbolic Exchange and Death: against homo economicus; gift, sacrifice and expenditure are deeper."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Simulacra and Simulation (The Animals): human superiority rests on excluding and silencing animals."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Symbolic exchange is reciprocal, and the individual is a product of the code; yet he declares the social dead."
+  },
+  "H06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Symbolic Exchange and Death sets primitive symbolic exchange above modern society, while denying nostalgia."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He prefers the rule of games and ritual to law, which does not answer this."
+  },
+  "H08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Seduction: treats the feminine as a symbolic principle of appearance and attacks feminist accounts."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Consumer Society and The Mirror of Production: needs and human essence are products of the system."
+  },
+  "E01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Transparency of Evil: beyond moral truth; Good and Evil are reversible and inseparable."
+  },
+  "E02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Transparency of Evil: cultures are radically other and incomparable; but he mocks tolerant relativism."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His whole work attacks utility and calculation (Critique of the Political Economy of the Sign)."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Seduction: artifice, illusion and secrecy are valued above truthfulness."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Illusion of the End and essays on Sarajevo deride humanitarian universalism."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He writes on animals but rejects the humanitarian frame of comparing suffering."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Symbolic Exchange and Death: sacrifice and the gift are exalted against interest and accumulation."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Transparency of Evil and The Illusion of the End: contempt for pity and victim culture."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Spirit of Terrorism and Symbolic Exchange and Death: symbolic violence is the only answer to the system."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Intelligence of Evil: evil is a principle with its own lucidity, not a lack of knowledge."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his irreducible duality and radical otherness, though he thinks values have dissolved."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Consumer Society: enjoyment has become a duty, a fun morality serving the system."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He criticises theories of desire but does not treat it as the source of suffering."
+  },
+  "L04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Consumer Society: happiness is the central myth of consumer ideology."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "L07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "No built-in meaning; but making more meaning is the modern disease, and the world's illusion should be respected."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Symbolic Exchange and Death: modern fear of death comes from excluding the dead; death should be exchanged."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Transparency of Evil: a world purged of negativity and adversity loses its immunity and vitality."
+  },
+  "L12": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from The Consumer Society and Symbolic Exchange and Death: he admires gift and lavish expenditure, and treats rejecting consumption as another status sign."
+  },
+  "L13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Authenticity and identity are myths for him; he favors seduction and becoming other (Impossible Exchange)."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Seduction and Fatal Strategies rank seduction and the dual relation above sentimental love."
+  },
+  "L16": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Mirror of Production: attacks Marxism's glorification of labor and production."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Consumer Society says growth produces inequality, but he offers no theory of a just society."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Mirror of Production: Marxism stays inside political economy; the code, not ownership, is the problem."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "In the Shadow of the Silent Majorities: representation is simulated; the masses resist by inertia."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He praises ritual and ceremony but takes no position on tradition's wisdom."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Symbolic Exchange and Death: revolution is absorbed by the system; only symbolic challenge and reversal remain."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his attack on enforced goodness and positivity."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essays in Screened Out and Paroxysm: against globalization and the universal, for irreducible singularities."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of consumer capitalism, though he offers no planning alternative."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "He drops class struggle; The Agony of Power: domination has given way to hegemony without an outside."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Consumer Society: consumption codes class distinction unnoticed; later he ridicules the discourse of liberation."
+  },
+  "C01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Illusion of the End and The Transparency of Evil: progress is a spent illusion."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Illusion of the End: history has no end; it reverses and recycles itself."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Ecstasy of Communication and The Perfect Crime: screens and the virtual abolish distance, illusion and the real."
+  },
+  "C04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Appearance and illusion exceed truth, which is not his standard; The Conspiracy of Art calls contemporary art null."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "C06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Transparency of Evil (After the Orgy): liberation has left only simulation and compulsion."
+  },
+  "C07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of Enlightenment remedies."
+  },
+  "C08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Illusion of the End mocks ecology's managed nature, yet he honors the otherness of objects and animals."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Perfect Crime: the world came to us enigmatic, and thought should make it more so."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Impossible Exchange: thought should make the world more enigmatic, not cure anyone."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Cool Memories and Fragments: he writes in fragments and aphorisms against system."
+  },
+  "S04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He doubts everything, but holds that nothing can be proved, so the second half fails."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Intelligence of Evil and Passwords: duality cannot be reconciled; he rejects dialectical synthesis."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  }
+ }
+}

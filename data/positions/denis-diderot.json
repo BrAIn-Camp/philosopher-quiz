@@ -1,0 +1,598 @@
+{
+ "id": "denis-diderot",
+ "profile": {
+  "displayName": "Denis Diderot",
+  "dates": "1713–1784",
+  "blurb": "Nature is one restless, self-organising whole of living matter, and humans are a passing part of it, with no soul, no free will and no God. Knowledge, spread freely and tested by experiment, is our best hope of happiness.",
+  "primaryWork": {
+   "title": "D'Alembert's Dream",
+   "note": "A witty dialogue setting out his materialist picture of life and mind."
+  },
+  "introBook": {
+   "title": "Diderot and the Art of Thinking Freely",
+   "author": "Andrew S. Curran"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "D'Alembert's Dream: only matter exists, and sensibility is a property of matter."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Materialist: the sensible, material world is the only reality, studied by experiment (On the Interpretation of Nature)."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "D'Alembert's Dream: everything changes and passes, only the whole remains; species themselves are in flux."
+  },
+  "R04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "D'Alembert's Dream: there is one great individual, the whole; talk of separate individuals is misleading."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On the Interpretation of Nature: mathematics is a game of conventions whose objects do not exist in nature."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letter on the Blind (Saunderson's speech) and Interpretation of Nature: rejects final causes; apparent order is what happened to survive."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letter on the Blind calls Berkeley's idealism extravagant; his mature view is thoroughgoing materialism."
+  },
+  "R08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Letter to Landois and D'Alembert's Dream: every event and act is a necessary effect; Jacques the Fatalist plays on the theme."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "On the Interpretation of Nature: nature is veiled and in flux; we grope by experiment, and any order is passing."
+  },
+  "R10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "D'Alembert's Dream: all beings circulate into one another, and nothing belongs to the fixed essence of a particular being."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Materialist realism: matter and its motion precede and outlast any perceiver."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Mature atheism: Letter on the Blind, D'Alembert's Dream, Conversation with the Maréchale; his early deism was abandoned."
+  },
+  "G02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Early Philosophical Thoughts urge enlarging God, and nature takes God's place; but the mature atheist drops the word divine."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letter on the Blind: Saunderson demolishes the design argument, the proof Diderot had earlier thought strongest."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Addition to the Philosophical Thoughts: reason is our only light in the dark forest, and theology asks us to snuff it."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Conversation with the Maréchale: an atheist can be perfectly virtuous; morality rests on human nature."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "No soul apart from the body; the only immortality is posterity's memory (letters to Falconet)."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Matter recirculates after death, but there is no continuing soul or moral carry-over."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophical Thoughts and later dialogues use evil and suffering against providence."
+  },
+  "G09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Conversation with the Maréchale: religion's benefits are trifling beside the hatred, wars and persecutions it has caused."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his experimental, conversational method and hostility to mystical enthusiasm."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On the Interpretation of Nature: observation, reflection and experiment are our only means of knowing."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "No innate ideas; but the Refutation of Helvétius insists on inborn differences of organisation and aptitude."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Pensées philosophiques: scepticism is the first step toward truth; he is tentative and probabilist, not a Pyrrhonist."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Prizes useful knowledge in the Encyclopédie but gives no account of truth as usefulness."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Enlightenment universalist about nature and morals, yet Letter on the Blind shows ideas varying with one's senses."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On the Interpretation of Nature: experimental philosophy replaces metaphysics, with room for conjecture and the crafts."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Encyclopédie and On the Interpretation of Nature: experiment steadily extends real knowledge of nature."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letter on the Blind: our metaphysics and morals depend on our organs; other senses would give another world."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Interpretation of Nature credits experimenters' \"divination\"; Paradox of the Actor sets cool judgement above sensibility."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Loves paradox; the Encyclopédie's aim is to overturn common prejudices."
+  },
+  "K11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Encyclopédie articles and late political writings: priests and despots keep peoples ignorant to rule them."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Follows Locke and Condillac on the abuse of words; calls liberty a word void of meaning (Letter to Landois)."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophical Thoughts: what has never been questioned has not been proved; belief requires examination."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "D'Alembert's Dream and Elements of Physiology: thought is a function of organised, sensitive matter."
+  },
+  "M02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "D'Alembert's Dream: the self is a changing organisation held together only by memory and gradual change."
+  },
+  "M03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Letter to Landois: free will is a word without meaning; we are what the general order makes us."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letter to Landois: no desert, but people are modifiable, so reward and punishment still have their use."
+  },
+  "M05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from D'Alembert's Dream: thinking beings are organised matter, likened to a sensitive harpsichord."
+  },
+  "M06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "D'Alembert's Dream explains consciousness by sensitive matter, though he admits the transition to sensibility is obscure."
+  },
+  "M07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letter to Landois and Refutation of Helvétius: organisation, education and the chain of events make us."
+  },
+  "M08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Philosophical Thoughts open by defending the passions: only great passions raise the soul to great things."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "D'Alembert's Dream and Rameau's Nephew show bodily and instinctual forces working beneath awareness."
+  },
+  "M10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "D'Alembert's Dream: without memory there would be no self, only disconnected sensations."
+  },
+  "M11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "We are passing parts of the one material whole, but he has no notion of a truest self."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letters to Sophie Volland: bad laws and education corrupt us, not nature; yet some are born ill-organised."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Refutation of Helvétius denies that all motives reduce to self-interest or physical pleasure."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Refutation of Helvétius: innate organisation sets limits no education can remove."
+  },
+  "H04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "D'Alembert's Dream: a continuous chain of beings; man differs by organisation, not in kind."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Encyclopédie article Natural Right and The Natural Son: man is sociable; only the wicked man lives alone."
+  },
+  "H06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Supplement to Bougainville's Voyage praises Tahiti over Europe, yet he champions arts and sciences and rejects a return."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: bad laws make bad morals; people are modifiable by incentives but not naturally wicked."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "On Women: female character is rooted in physiology, though law and education wrongly keep women subject."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Encyclopédie, Political Authority: nature gives no one the right to command, though talents are unequal."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Supplement to Bougainville's Voyage appeals to a constant natural code, yet metaphysically species themselves change."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Natural Right and the Refutation of Helvétius: a universal morality founded on shared human organisation, not on any transcendent order."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Supplement to Bougainville's Voyage judges European morals worse by the standard of nature."
+  },
+  "E03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Virtue is beneficence; the general good of the species is the measure (Natural Right, Supplement)."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Conversation of a Father with His Children weighs bending rules for good ends; his plays feature benevolent deception."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His dramas and Eulogy of Richardson aim at forming virtuous feeling and character, alongside appeals to utility."
+  },
+  "E06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Shaftesburian moral sense in early works and praise of sensibility; later adds general utility as a reasoned criterion."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Natural Right is universalist, but Letter on the Blind notes that distance weakens pity, and he prized friendship."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he sees continuity between animals and humans, but Natural Right confines right to the human species."
+  },
+  "E09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rameau's Nephew weighs genius against ordinary morality without deciding; his attacks on convention are for everyone's sake."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Virtue is beneficence toward others, and he admires sacrifice, while holding that virtue brings happiness."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Sensibility and beneficence are central in his moral writings and dramas, qualified by utility and by Paradox of the Actor."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "His contributions to Raynal's History of the Two Indies justify revolt by the enslaved and oppressed."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Vice comes from organisation, bad laws and education; Rameau's nephew knows the good and ignores it."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Supplement: natural, civil and religious codes conflict; his dialogues often leave moral tensions open."
+  },
+  "L01": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Refutation of Helvétius rejects reducing human motives to physical pleasure; he makes happiness the goal but ties it closely to virtue."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rameau's Nephew and the Refutation of Helvétius: a good deed or a discovery outweighs sensual pleasure."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophical Thoughts: the passions are the source of all pleasure and greatness."
+  },
+  "L04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Elements of Physiology, conclusion: there is only one duty, to be happy."
+  },
+  "L05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He wanted virtue to guarantee happiness but conceded in Refutation of Helvétius and Rameau's Nephew that it often does not."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Jacques the Fatalist and Elements of Physiology suggest calm from seeing necessity and not overvaluing life."
+  },
+  "L07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "No final causes; the Encyclopédie says only man's presence gives nature interest and meaning."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his life-affirming temperament and the belief that many evils are remediable."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Elements of Physiology, conclusion: do not fear death; D'Alembert's Dream: dying is a change of form."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Essay on the Reigns of Claudius and Nero defends the philosopher engaged in public life; knowledge should serve society."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Praises strong passions and energy, and says great art arises in turbulent times; denies need alone makes talent."
+  },
+  "L12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Regrets on Parting with My Old Dressing Gown mocks luxury, yet he defends refinement and luxury born of general prosperity."
+  },
+  "L13": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Supplement's conclusion: speak against senseless laws but obey them meanwhile; yet he prizes originality."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Nun and Philosophical Thoughts treat ascetic renunciation as a violation of nature."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the letters to Sophie Volland and his cult of friendship."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Encyclopédie's dignifying of trades and useful labour, and his own life of work."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Refutation of Helvétius and Observations on the Nakaz: even a just despot's arbitrary rule is bad; laws must limit rulers."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Supplement to Bougainville's Voyage: law should not police acts, such as sex, that harm no one."
+  },
+  "P03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Observations on the Nakaz and Refutation of Helvétius: extremes of opulence and misery ruin a nation."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He appeals to general happiness but states no priority for the worst-off; any score would be a guess."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he defends property but supports fair taxation, including of the privileged."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Supplement flirts with Tahitian community of goods, but his political writings treat property as basic to citizenship."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Observations on the Nakaz: the nation is the only true sovereign; yet he distrusts the multitude's judgment."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Encyclopédie: aims to change the common way of thinking and overturn prejudice, authority and antiquity."
+  },
+  "P09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Late contributions to Raynal's History of the Two Indies endorse revolt against tyrants and colonial oppressors."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Encyclopédie, Machiavellianism: a detestable politics; he reads The Prince as a warning."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Good laws make good morals, and his Plan of a University proposes public education; but no state creed."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Natural Right: the general will of the whole human species is the standard of justice."
+  },
+  "P13": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "First sympathetic to the physiocrats, then sided with Galiani against dogmatic free trade in grain."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from History of the Two Indies, which narrates oppressors, kings and priests against peoples."
+  },
+  "P15": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Encyclopédie, Political Authority: no man has from nature the right to command; authority comes from consent."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Letter to Landois: no one deserves punishment; it serves only to modify and deter."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his attacks on slavery, colonialism and women's legal subjection, sustained by habit and prejudice."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Encyclopédie's hope for enlightenment, tempered late by belief that nations rise and decay."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "No teleology in nature or history; everything is born, grows and perishes."
+  },
+  "C03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Encyclopédie celebrates the mechanical arts and their improvement of life."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Salons and writings on drama: art moves and instructs through its own truth to nature."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Rameau's Nephew: 'Moi' argues that men of genius, whatever their faults, change the face of the world."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he saw contemporary Europe as despotic and civilised man as burdened by conflicting codes."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Refutation of Helvétius: education does much but not everything; the Encyclopédie is itself a project of instruction."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Encyclopédie, article Encyclopédie: without man nature is a mute, desolate scene; man makes beings interesting."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Encyclopédie aims to change how people think; On the Interpretation of Nature: make philosophy popular."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy is inquiry and public enlightenment, not chiefly inner healing."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Believes nature is one linked whole, but rejects the spirit of system; his work is conjectural and dialogic."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophical Thoughts: scepticism is the first step; the Encyclopédie says everything must be examined without exception."
+  },
+  "S05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Admitted his heart rejects the determinism his mind accepts; the dialogues leave such conflicts standing."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his delight in thought and conversation as part of living well."
+  }
+ }
+}

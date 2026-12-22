@@ -1,0 +1,598 @@
+{
+ "id": "marcus-aurelius",
+ "profile": {
+  "displayName": "Marcus Aurelius",
+  "dates": "121–180 CE",
+  "blurb": "The universe is a single living whole governed by reason, in which everything changes and soon passes. Our task is to accept what happens, act justly for the common good, and keep the mind undisturbed.",
+  "primaryWork": {
+   "title": "Meditations",
+   "note": "A Roman emperor's private notebook of Stoic self-reminders; short, direct entries."
+  },
+  "introBook": {
+   "title": "The Inner Citadel: The Meditations of Marcus Aurelius",
+   "author": "Pierre Hadot"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Stoic corporealism; yet Meditations sets mind or daimon sharply apart from flesh and breath (2.2, 12.3)."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Meditations: the one cosmos is the divine whole itself; things are fleeting but not copies of another realm."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Meditations 4.3, 5.23, 6.15: the universe is change; existence is a river in ceaseless flow."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Meditations 4.40 and 7.9: one living being, one substance, one soul; all things interwoven. Parts are real, not illusory."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in the Meditations."
+  },
+  "R06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Meditations 8.19: everything, a horse, a vine, exists for some end; lower things for higher (5.16)."
+  },
+  "R07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Stoic physics: governing reason pervades matter and is itself a fine body; neither is reduced to the other."
+  },
+  "R08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Meditations 10.5 and 4.26: whatever happens was prepared from eternity in the web of causes."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Meditations: the cosmos is governed by logos, and human reason is a fragment of it able to follow universal nature."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "All things are interlinked (7.9), yet he keeps asking what each thing is in its own constitution (8.11)."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: things stand outside us and do not touch the soul (4.3); but the world is never without universal mind."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Meditations 2.11 and 12.28: the gods exist and care for humans; he reveres them from experience of their power."
+  },
+  "G02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Meditations 4.23 addresses Nature as source and end of all; universal reason is immanent. He also speaks of gods traditionally."
+  },
+  "G03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Meditations 12.28: he knows the gods from their effects, as he knows his own soul; no formal proofs offered."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the mind's reason is the divine element and sole guide; no faculty of faith above it."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Meditations 6.44 and 12.14: even if gods take no thought or all is chance, I can still follow my own reason."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Meditations 4.21, 7.32, 12.5: leaves it open between extinction, dispersal and brief survival; leans to reabsorption into the whole."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "No moral rebirth in the Meditations; souls are reabsorbed into the universe's generative reason (4.21)."
+  },
+  "G08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Meditations 2.11: the gods would not let us fall into real evil; what strikes good and bad alike is neither."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Book 1 thanks the gods; 9.1 treats injustice and lying as impiety; he was scrupulous in public religion."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Meditations 4.3 prizes retreat into inner stillness, but what is found there are rational principles stated in words."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Stoic epistemology: knowledge starts from impressions; he says little directly."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in the Meditations; nothing clearly implies an answer."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Meditations 5.10: things are so veiled that all our assent is fallible; yet he holds Stoic principles firmly."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: truth is seeing each thing as it is (3.11, 6.13); doctrines help him live, but that is not what makes them true."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Meditations 4.4 and 7.9: one reason, one truth, one law common to all rational beings."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Meditations 1.17: thankful he was not lost in studying the heavens; philosophy alone guides (2.17)."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to cumulative science; he doubts how much is knowable about nature and does not address progress in inquiry."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Meditations: judgments colour how things seem, but the discipline is to strip them bare and see each thing as it is."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The governing reason must judge impressions and stay unmoved by the flesh's feelings (5.26, 8.48)."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he constantly sets Stoic judgment against what most people prize, such as fame, pleasure and fear of death."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he traces troubles to false value judgments, not to language."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Book 1 praises disbelief in wonder-workers and careful scrutiny; assent only to what the impression truly shows (8.49)."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Meditations 2.2 and 12.3 divide flesh, breath and governing mind, the last alone being oneself; within a Stoic bodily universe."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Body and breath are in constant flux (2.17), but the governing mind or daimon is a real self to be kept intact."
+  },
+  "M03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Stoic compatibilism: assent is up to us, but everything, including our choices, is woven into fate."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Standard Stoic compatibilism: judgment is ours within fate; he holds himself strictly to account while pardoning others."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Character is dyed by one's thoughts (5.16), but our constitution as rational, social beings is set by nature (7.55)."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The governing faculty must rule and not be pulled like a puppet by impulse (2.2, 7.55)."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he assumes the mind can inspect and correct its own judgments; puppet-like impulses can be seen and resisted."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he dwells on forgetting and being forgotten without drawing a view of identity."
+  },
+  "M11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Meditations 5.27 and 12.26: each person's mind is a god, a fragment of Zeus; a portion of universal reason."
+  },
+  "H01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Meditations 2.1: we are made for cooperation and share one mind; people do wrong unwillingly, yet most do wrong."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Meditations 5.6: do good as a vine bears grapes, seeking nothing in return; we exist for one another (8.59)."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Nature gives us a rational and social constitution (7.55); Book 1 also credits family and teachers for his character."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Meditations 6.23 and 5.16: animals lack reason and exist for rational beings, who exist for one another."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Meditations 8.34 and 7.13: one who cuts himself off from others is a severed limb; yet the mind is self-sufficient."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Praises plain living and Antoninus's simplicity (1.16), but accepts court and civic life as his station."
+  },
+  "H07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He enforced law as emperor and expects daily wrongdoing (2.1), but his remedy is teaching and patience (8.59)."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in the Meditations."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Meditations 11.18: born to lead them as the ram leads the flock; yet all share reason and exist for each other."
+  },
+  "H10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Meditations 4.32 and 7.49: Vespasian's age, Trajan's, ours, always the same scenes; see the present and you have seen all."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Justice, truth and the common good are fixed by universal nature and reason, the one law for all (4.4)."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Meditations 4.4: one reason and one law make all humans fellow citizens; right is not local custom."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Stoic ethics: virtue is the only good and outcomes are indifferent, though one must always act for the common good."
+  },
+  "E04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Meditations 9.1: whoever lies, even unwillingly, is impious toward Nature, whose name is Truth."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Meditations: stop arguing about what a good man is and be one; virtue of character is the only good."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Right action issues from the governing reason and correct judgment; feelings of the flesh must not sway it."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "All rational beings are kin (2.1), but he acts through particular roles as Roman, ruler, father and friend (6.44)."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Meditations 6.23: use animals generously, since you have reason and they have none; they exist for us."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Meditations: virtue is the same for all and lies in justice and service to the community."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Meditations 6.54 and 9.23: what does not benefit the hive does not benefit the bee; every act should serve the community."
+  },
+  "E11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Kindness and love of humankind are constant themes (7.22, 11.18), but grounded in reason and justice rather than fellow-feeling."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He led long frontier wars as duty, though 10.10 likens taking Sarmatian captives to a robber's pride."
+  },
+  "E13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Meditations 2.1 and 7.63: they do wrong through ignorance of good and evil; no soul loses truth willingly."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: one nature and one reason set a single standard for all; he never suggests genuine goods can clash."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Meditations 9.1: pursuing pleasure as good is impiety; pleasure is indifferent and shared by the worst people."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the mind's activity of understanding and justice outranks bodily sensation; strictly, pleasure is no good at all."
+  },
+  "L03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Disturbance comes from our own opinions about things (4.3, 8.47); craving is one symptom of false judgment."
+  },
+  "L04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "A good flow of life comes from acting according to nature; duty and virtue, not contentment, are the aim."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Meditations: nothing external can harm the ruling faculty; well-being depends on virtue alone."
+  },
+  "L06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Meditations 4.23 and 10.6: welcome whatever the whole assigns; things outside the mind cannot disturb it."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Nature made us for a task, rational and social action (5.1, 8.19); even on the atoms hypothesis he keeps that duty."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The tone is bleak, life as bathwater and warfare (8.24, 2.17), yet he insists none of it is truly evil."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Meditations 2.12 and 9.3: death is a work of nature, like birth; only a child fears it."
+  },
+  "L10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Philosophy is his guide and refuge (2.17, 6.12), but his calling is active duty to the commonwealth."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Meditations 5.20 and 4.1: the obstacle becomes the way; the mind turns hindrances into fuel like fire."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Meditations 1.3, 1.16 and 7.67: plain living, few needs; very little is required for a happy life."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Meditations 7.15: whatever anyone does or says, I must be good, as the emerald keeps its colour."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He practises detachment from fame, body and possessions, but the good is just and social action in the world."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Meditations: love those fate gives you, but as mortal; life's worth lies in virtue, not in particular attachments."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Meditations 5.1: at dawn, I rise to do the work of a human being, for which I was born."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rule and 1.14: a commonwealth under equal law and a kingship that respects subjects' freedom."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No statement on the limits of legitimate coercion."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; wealth is an indifferent in the Meditations."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he speaks of the common good, not of priority for the worst off."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice as emperor and 6.54: the part exists for the whole; contributing to the community is natural."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: evils come from false judgments of good and bad, not from institutions."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Meditations 1.14 admires equal law and free speech, but under a king; he ruled as monarch."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Meditations 1.16 praises Antoninus for keeping ancestral ways without show; reason, though, is the final test."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Meditations 9.29: do not hope for Plato's Republic; be content with the smallest progress. Teach or bear with people."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Meditations 6.30 and 9.1: do not be Caesarified; stay simple, just and truthful. Lying and injustice are impiety."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: the ruler should serve the common good and teach (8.59, 6.30), though he expects little (9.29)."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Meditations 6.44 and 3.11: as Antoninus my city is Rome, as a human being the cosmos, the highest city."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from 4.32 and 7.49: history is the same human scenes endlessly repeated under providence, not a class struggle."
+  },
+  "P15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he treats his imperial station as assigned by nature and fate, to be justified by service, not by consent."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Meditations 8.59 and 11.18: wrongdoers err unwillingly; teach them or bear with them, without anger."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Meditations 4.32, 7.1, 7.49: every age shows the same vices and the same scenes; nothing new."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Meditations 9.28 and 11.1: the universe moves in recurring cycles, up and down, age after age."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in the Meditations."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Finds beauty in nature's by-products (3.2) and moral use in tragedy (11.6), but reason is the judge of truth."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Meditations: Alexander, Caesar and Pompey are dust; he ranks them below philosophers and denies conquerors lasting importance."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart in his thought."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Meditations 8.59: teach them or bear with them. Error is ignorance, but he doubts most can be changed (9.29)."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The whole is divine and its smallest details have charm (3.2); yet lower things exist for the higher (5.16)."
+  },
+  "S01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He thinks in order to act justly, but the world's order is to be accepted; what changes is oneself."
+  },
+  "S02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Meditations 5.9: return to philosophy as to a salve for sore eyes; the notebook itself is self-treatment."
+  },
+  "S03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Believes all things form one interwoven order (7.9) and relies on Stoic doctrine, but writes fragments, not a system."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Book 1 gratefully adopts what teachers gave him; impressions are tested, received principles are rehearsed."
+  },
+  "S05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The whole is rational and harmonious; yet he lives with the open question of providence or atoms (12.14)."
+  },
+  "S06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Meditations 2.2–2.3 and 10.16: put away the books, stop debating; but disciplined reflection is his daily practice."
+  }
+ }
+}

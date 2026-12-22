@@ -1,0 +1,598 @@
+{
+ "id": "karl-popper",
+ "profile": {
+  "displayName": "Karl Popper",
+  "dates": "1902–1994",
+  "blurb": "Popper believed we learn by making bold guesses and trying hard to prove them wrong. No knowledge is certain and history has no destiny, so a free, open society should fix its mistakes through peaceful reform.",
+  "primaryWork": {
+   "title": "The Open Society and Its Enemies",
+   "note": "Vivid defence of democracy against Plato, Hegel, and Marx, readable without technical background."
+  },
+  "introBook": {
+   "title": "Popper",
+   "author": "Bryan Magee"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Self and Its Brain and Objective Knowledge: minds and objective contents (Worlds 2 and 3) are real alongside physical things."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Conjectures and Refutations rejects essentialism; science finds deeper levels, but the everyday world is equally real."
+  },
+  "R03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "A World of Propensities and Unended Quest picture an open, evolving universe of processes, though he criticised Heraclitean historicism."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Self and Its Brain: a pluralist who defends genuine distinctions between matter, minds, and theories."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 3,
+   "basis": "Objective Knowledge: numbers are human creations, yet autonomous, with real properties that wait to be discovered."
+  },
+  "R06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Objective Knowledge explains apparent purpose through Darwinian problem-solving; organisms have aims, but nature as a whole does not."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Objective Knowledge defends realism against idealism, which he considered absurd; mind emerged late in evolution."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Open Universe argues directly for indeterminism: the future is not fixed by the past."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Logic of Scientific Discovery treats the search for laws as reasonable faith, but our grasp stays conjectural."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Propensities are relational to situations and essentialism is rejected, but things have real structural properties."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Objective Knowledge: commonsense realism holds that the world exists independently of us, though minds have changed it."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Called himself an agnostic; in a published 1969 interview he said he did not know whether God exists."
+  },
+  "G02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his agnosticism and reverence before the world; he did not defend pantheism."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from The Logic of Scientific Discovery: pure logic proves no existence claims, and he was agnostic."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Open Society opposes irrationalism; faith may express moral commitment, but gives no protected truths."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Open Society: moral decisions are our own responsibility; even obeying God would require a moral judgement."
+  },
+  "G06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Self and Its Brain: he did not believe in survival, and found the prospect of endless life unappealing."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from The Self and Its Brain, which ties the self to its living brain and rejects survival."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his agnosticism and lifelong preoccupation with avoidable suffering; he rarely used this argument."
+  },
+  "G09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Open Society attacks authoritarian religion but honours Christian conscience and brotherly concern."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Open Society attacks mysticism, criticising Wittgenstein's ineffable; truths should be publicly stated and discussed."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Conjectures and Refutations: knowledge begins with guesses and problems, not observation; experience tests but does not supply theories."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Conjectures and Refutations and Objective Knowledge: organisms are born with expectations, prior to experience though fallible."
+  },
+  "K03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Logic of Scientific Discovery and Objective Knowledge: all knowledge is conjectural and nothing is finally justified."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Conjectures and Refutations rejects pragmatist and instrumentalist truth: false theories can work well; truth is correspondence."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Open Society's addendum and 'The Myth of the Framework': truth is absolute and relativism is a betrayal of reason."
+  },
+  "K06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Conjectures and Refutations: science is our best critical inquiry, but metaphysics, history, and everyday knowledge can be rationally discussed."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Conjectures and Refutations and Objective Knowledge: theories approach truth about reality, although we never know we have arrived."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Accepts Kant's point that we impose theories on the world, but holds that reality can refute them."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Intuition helps in making conjectures, but The Open Society defends critical reason over feeling as judge."
+  },
+  "K10": {
+   "score": 0.5,
+   "confidence": 3,
+   "basis": "Objective Knowledge: common sense is the starting point, but science and philosophy must criticise and often correct it."
+  },
+  "K11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Open Society rejects the sociology of knowledge: objectivity rests on public criticism, not on social position."
+  },
+  "K12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Conjectures and Refutations and Unended Quest: genuine philosophical problems exist; linguistic puzzles are a distraction."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Critical rationalism denies that beliefs can be justified by evidence; we should hold them tentatively and test them."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "The Self and Its Brain defends interactionism: self-conscious mind and brain are distinct and influence one another."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Self and Its Brain: opposes Hume's bundle; the self is an active pilot, though changing and no pure substance."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Open Universe and 'Of Clouds and Clocks': human freedom is real, requiring openness plus critical control."
+  },
+  "M04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "'Of Clouds and Clocks': a fully determined world would make reasons and creativity illusory, undermining responsible choice."
+  },
+  "M05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Self and Its Brain: computers are tools like a pencil and will never have conscious minds."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Self and Its Brain and The Open Universe: reduction of consciousness to physics is likely never to succeed."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Self and Its Brain and The Open Society: we make ourselves through action and criticism, given inherited dispositions."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Open Society: calls for reason, understood as openness to criticism, against emotional irrationalism, though it admits reason serves passions."
+  },
+  "M09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Conjectures and Refutations attacks Freud's theory as untestable, though many of our dispositions are admitted to be unconscious."
+  },
+  "M10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from The Self and Its Brain, where memory matters for selfhood but bodily continuity and action matter too."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his pluralism and his treatment of the self as an evolved product of brain, language and culture."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Conjectures and Refutations ch. 19: most people are good-willed but rather stupid; institutions must guard against bad rulers."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Open Society separates individualism from egoism and stresses the reality of altruism."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Objective Knowledge rejects the 'bucket theory of mind' and stresses inborn dispositions and activity."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Self and Its Brain: argumentative language, criticism, and World 3 distinguish humans, although they evolved from animals."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Self and Its Brain: we learn to be selves through others and language, yet The Open Society champions individuals."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Open Society: longing for closed tribal community is a dangerous illusion; we must go on into the open society."
+  },
+  "H07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Open Society I ch. 6: the state must protect against aggression; but he trusts ordinary people's decency."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rarely discusses gender; Open Society's remarks on Plato and women do not settle the cause of differences."
+  },
+  "H09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Open Society attacks Plato's idea of natural rulers; ask not who should rule but how to limit bad rulers."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Poverty of Historicism and The Open Society: human nature varies with institutions and cannot ground laws of society."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Open Society: moral standards are made by us, yet criticism and learning about them are possible, unlike arbitrary relativism."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Open Society II addendum: attacks moral relativism as the main philosophical malady of the time."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Open Society: replaces maximising happiness with minimising avoidable suffering; sacrificing some for others' gain is wrong."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his strong demand for truthfulness, limited by concern for reducing suffering."
+  },
+  "E05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from The Open Society, where conscience, humane rules, and suffering all matter; no virtue theory is offered."
+  },
+  "E06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Open Society: humanitarian feeling matters, but rational argument and responsible decision must shape morality."
+  },
+  "E07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Open Society II ch. 24: we cannot love everyone, but impartial reason and duty to aid extend to all."
+  },
+  "E08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his emphasis on suffering, though he never clearly equated animals and humans."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Open Society attacks Nietzschean and heroic contempt for ordinary, humanitarian morality."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Open Society: defends altruistic individualism and refuses the idea that caring for others is mere self-interest."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Open Society: moral urgency lies in helping those who suffer, joined with tolerance and respect for persons."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Open Society: force is justified against tyranny and against aggression by the intolerant."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Admires Socrates' moral search but denies that knowledge guarantees decision; choosing standards is our responsibility."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Unended Quest: values can conflict, as liberty and equality do, and no science of ends can rank them for everyone."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Open Society criticises utilitarian pleasure-maximising; freedom, truth, and individual dignity count in themselves."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Open Society I notes and In Search of a Better World: higher values are personal but truly worthwhile."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of problem-solving, striving, and creative activity as what makes life valuable."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Open Society: happiness is a private concern, and politics aims at reducing suffering; truth and freedom matter too."
+  },
+  "L05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his admiration for Socrates, against his urgent insistence that misery is a real evil."
+  },
+  "L06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his combination of acceptance of fallibility with a strong demand to act against evils."
+  },
+  "L07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Open Society: history and life have no given meaning; we can give them meaning by our decisions and aims."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "In late lectures collected in In Search of a Better World he praises life as wonderful and calls optimism a duty."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Self and Its Brain: mortality helps give life its value; endless survival would be undesirable."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Unended Quest celebrates inquiry as deeply happy work, but The Open Society puts responsible action beside thought."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of growth through hard problems, although he rejects the romantic cult of heroic struggle."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his modest, work-centred life in Unended Quest; he did not defend it as a universal rule."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Open Society: individual responsibility and critical conscience, as shown by Socrates, outrank conformity."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from Open Society and In Search of a Better World: engagement with the world and its improvement matter."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Open Society II ch. 24: love belongs to concrete personal relations, not politics; he does not rank it highest."
+  },
+  "L16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Unended Quest and late lectures: happiness comes from absorbing work on problems one loves."
+  },
+  "P01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Open Society: the state must protect freedom and the weak, but its power is dangerous and must be checked."
+  },
+  "P02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Open Society: freedom limits itself by protecting everyone's equal freedom; he also allows some paternal protection and suffering-reduction."
+  },
+  "P03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Unended Quest: he gave up hope of socialism because freedom matters more than equality, while opposing misery and exploitation."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Open Society: fight the greatest avoidable suffering first; he did not state a maximin principle."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Open Society: unrestrained economic power must be controlled by democratic institutions for the protection of the weak."
+  },
+  "P06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Open Society rejects Marx's view that ownership explains all evils; political power is fundamental."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Open Society: democracy means removable rulers, not rule by the people; experts, too, must answer to criticism."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "'Towards a Rational Theory of Tradition': traditions are needed starting points, but must be criticised and changed."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 3,
+   "basis": "The Open Society: piecemeal reform is preferred; violence is justified only to establish or defend democracy against tyranny."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Open Society condemns Plato's noble lie and the claim that state interest overrides morality."
+  },
+  "P11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Open Society: government should fight evils, not impose virtue or moralise politics, though it should protect education."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Open Society attacks nationalism and defends equal membership in mankind and international order."
+  },
+  "P13": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Open Society: markets are valuable, but unlimited economic freedom is self-defeating and needs intervention."
+  },
+  "P14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Open Society rejects Marx's thesis that all history is class struggle as a misleading oversimplification."
+  },
+  "P15": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Open Society: legitimacy turns on being able to dismiss rulers peacefully, not on universal prior consent."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Open Society, where law exists to protect freedom and prevent suffering."
+  },
+  "P17": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Conjectures and Refutations ch. 19: rejects claims of pervasive hidden oppression in open societies, while admitting injustices."
+  },
+  "C01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "In Search of a Better World: open societies have improved morally, but The Open Society denies any law of progress."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Poverty of Historicism and The Open Society: history has no goal, laws of destiny, or meaning."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "In Search of a Better World defends modern technology's benefits, while admitting unwanted consequences needing correction."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Unended Quest: art creates World 3 problems and values, but he rejects expressionist and prophetic claims to special truth."
+  },
+  "C05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Open Society attacks history as the story of great men and power, although individuals' ideas do matter."
+  },
+  "C06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Conjectures and Refutations ch. 19 and later lectures: Western open societies are the freest and fairest in history."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Open Society: values education for critical citizenship, but relies above all on institutions and warns against state indoctrination."
+  },
+  "C08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his concern in late work with a clean environment and life's value; his ethics centres on persons."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Open Society wants thought to serve reform, but Objective Knowledge prizes truth for its own sake."
+  },
+  "S02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Conjectures and Refutations and Unended Quest oppose therapeutic and linguistic philosophy; philosophy addresses real problems about the world."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Open Society and Unended Quest: knowledge stays unfinished; closed total systems resist criticism."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Critical rationalism questions any teaching, but Conjectures and Refutations denies proof and starts from inherited beliefs and traditions."
+  },
+  "S05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "'What is Dialectic?': accepting contradictions destroys criticism; they should lead us to change our theories."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Open Society and In Search of a Better World: critical thinking makes life freer, better, and more humane."
+  }
+ }
+}

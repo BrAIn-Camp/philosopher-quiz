@@ -1,0 +1,598 @@
+{
+ "id": "ralph-waldo-emerson",
+ "profile": {
+  "displayName": "Ralph Waldo Emerson",
+  "dates": "1803–1882",
+  "blurb": "One divine spirit runs through nature and every person, and each of us can reach it directly by intuition. So trust yourself rather than custom, churches, or the past, and live from your own genius.",
+  "primaryWork": {
+   "title": "Essays: First Series",
+   "note": "Contains Self-Reliance and The Over-Soul, his clearest and most quotable statements."
+  },
+  "introBook": {
+   "title": "Emerson: The Mind on Fire",
+   "author": "Robert D. Richardson"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Nature and The Transcendentalist: matter is a phenomenon of spirit; he sides with idealists against materialists."
+  },
+  "R02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Nature: the visible world is a symbol and expression of spirit, though a vivid one rather than a faint copy."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Circles: there are no fixtures in nature; the universe is fluid and volatile, though an eternal generator abides."
+  },
+  "R04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Over-Soul: every particular being is contained in one universal soul and made one with all others."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; his Platonism is too loose to settle it."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nature: the world serves ends of commodity, beauty, language, and discipline; all parts work for the soul's education."
+  },
+  "R07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Nature and \"The Transcendentalist\": mind is the only reality, and nature is thought precipitated."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Fate: we must accept necessity yet equally affirm liberty; intellect and will annul fate."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Nature and The American Scholar: the laws of nature answer to the laws of mind."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Each and All and Circles: nothing is complete alone and all is fluid, yet spirit underlies everything."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nature and The Poet: the universe is the externalisation of the soul, not independent of mind."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Divinity School Address and The Over-Soul: affirms God as impersonal universal soul, rejecting a personal deity."
+  },
+  "G02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Nature: God is immanent in nature and the soul, not a separate being; yet spirit exceeds nature."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Divinity School Address: the divine is known by intuition of the moral sentiment, not by argument."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Taking faith as intuition: The Over-Soul says revelation outruns the understanding; faith resting on authority he rejects."
+  },
+  "G05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Divinity School Address: the moral law and the divine are one; he rejects a commanding God as morality's source."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Immortality essay: the soul is eternal, but he declines to affirm personal survival in any definite form."
+  },
+  "G07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "History and Compensation: toys with transmigration as an image; compensation works within this life."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Compensation and Divinity School Address: evil is merely privative; every loss is balanced by gain."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Divinity School Address: attacks formal, historical Christianity but treats the religious sentiment as humanity's highest."
+  },
+  "G10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Over-Soul: truth comes by revelation in the silent soul, and words fall short of it."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Transcendentalist: against Locke's sensationalism, intuitions of the mind are not derived from experience."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Self-Reliance: primary wisdom is Intuition, given in the soul before all teaching."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Montaigne essay respects scepticism, but Self-Reliance and The Over-Soul hold intuition to be self-certifying."
+  },
+  "K04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "The American Scholar tests thought in action, but Self-Reliance makes intuition the source of truth, not good results."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "History: one mind is common to all men; though Experience admits each sees through his own temperament."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Nature: empirical science alone clouds the sight; intuition and poetry reach what it cannot."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Nature and The American Scholar: science reveals laws matching mind, but only partially without spiritual insight."
+  },
+  "K08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Experience: we see mediately through coloured, distorting lenses; yet elsewhere intuition gives direct access."
+  },
+  "K09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Self-Reliance: Intuition is primary wisdom, all later teachings are tuitions; Reason outranks Understanding."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Prudence respects common sense, but his essays consistently set higher insight above received opinion."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He attacks conformity, but offers no account of knowledge as shaped by power."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Self-Reliance: trust your own intuition and spontaneous perception without waiting for proof."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nature: soul is primary and the body part of the 'not me'; an idealist rather than a Cartesian dualist."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Experience: life is a train of moods; yet Self-Reliance posits an aboriginal Self beneath them."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fate: freedom is as real as necessity; 'so far as a man thinks, he is free'."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Fate and Compensation: necessity and moral accountability stand together."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the essays implies an answer."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Nature: empirical science cannot reach spirit, which is known only from within."
+  },
+  "M07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "\"Self-Reliance\" and \"Spiritual Laws\": obey your own constitution and calling, a given genius rather than a made one."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Self-Reliance prizes spontaneity and instinct; his 'Reason' is intuition, not calculating control."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Over-Soul: man is a stream whose source is hidden; our being descends from we know not whence."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Self-Reliance: do not drag about the corpse of memory; the self lives in the present soul."
+  },
+  "M11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Nature and The Over-Soul: 'I am part or particle of God'; the soul is one with the universal soul."
+  },
+  "H01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Divinity School Address and Self-Reliance: the divine dwells in every person."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Heroism and Friendship: people act from principle, love, and the moral sentiment."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Self-Reliance and The Transcendentalist: each has inborn genius and intuition; rejects Lockean empiricism."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Nature places man at the centre of the world, but stresses continuity of all forms striving toward man."
+  },
+  "H05": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Self-Reliance: society is in conspiracy against the manhood of every one of its members."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Self-Reliance: society never advances; civilised man gains a coach and loses his feet. Not a primitivist."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Politics: the less government the better; character, not force, is the true basis of order."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "His 1855 lecture Woman backs women's rights but assumes a distinct feminine nature of sentiment and intuition."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Representative Men and Aristocracy: a natural aristocracy of talent exists, yet every person has genius."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "History: one mind common to all ages makes every era intelligible from our own experience."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Divinity School Address: the moral law is eternal, universal, and self-executing."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Divinity School Address: one moral sentiment and law for all souls."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Self-Reliance: act from integrity and inner law, not from calculated benefit or philanthropy."
+  },
+  "E04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Prudence: every violation of truth stabs at the health of society; no exceptionless rule stated."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Character and Self-Reliance: virtue is what a person is, not conformity to rules."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Divinity School Address: morality is known by the moral sentiment, an intuition of objective law, not by sympathy."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Self-Reliance: 'Are they my poor?'; love afar is spite at home."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a question he addresses; no clear implication."
+  },
+  "E09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Self-Reliance: whoso would be a man must be a nonconformist; yet the true moral law binds all."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Self-Reliance mocks dutiful charity, but Heroism honours sacrifice for principle; self-reliance is not self-interest."
+  },
+  "E11": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Self-Reliance: goodness must have some edge to it; integrity and self-trust come before pity."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "His speeches on John Brown and support for the Union war accept violence in a just cause."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Divinity School Address: evil is privative, a lapse from the soul's insight."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: Experience admits unreconciled 'lords of life', but he trusts an underlying unity of moral law."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Self-Reliance and Compensation: the good is integrity of soul, not pleasure."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Nature and The Poet: beauty and insight far outrank commodity."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Circles: he celebrates insatiable aspiration; suffering comes from conformity and self-distrust."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Self-Reliance: the point is to live from one's own genius; happiness is incidental."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Compensation and Self-Reliance: nothing can bring you peace but yourself; character is untouched by fortune."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Fate: build altars to the Beautiful Necessity; yet peace chiefly comes from the triumph of principles."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Nature: the universe is saturated with spiritual meaning for each soul to read."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Compensation: every evil has its good; a settled optimism."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Immortality and The Over-Soul: the soul lives in the eternal and need not dread death."
+  },
+  "L10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The American Scholar: Man Thinking is the ideal, but action is essential to him."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "\"The American Scholar\" and \"Compensation\": drudgery, calamity and want instruct; our strength grows out of weakness."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ode to Channing: 'things are in the saddle'; yet the essay Wealth praises productive wealth."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Self-Reliance: trust thyself; a foolish consistency and conformity are the enemies."
+  },
+  "L14": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "He warns against leaning on property and persons, yet Nature celebrates the world as spirit's expression; the aim is self-trust, not withdrawal."
+  },
+  "L15": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Love and Friendship: personal affection is a stage toward impersonal love; Experience says souls never touch."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "\"Self-Reliance\" and \"Spiritual Laws\": do your work; each person has a calling in which the soul speaks."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Politics: the less government we have the better; the State is a temporary makeshift."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Politics: no man may rightly govern another; laws should be few."
+  },
+  "P03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Wealth and Politics: accepts inequality from differing powers while disliking property's undue influence."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from New England Reformers and Self-Reliance: sceptical of organised schemes of social arrangement and philanthropy."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on taxation as such; sympathy with Thoreau's protest was partial."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Man the Reformer questions the property system, but he declined Brook Farm and Wealth defends acquisition."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Politics prefers democracy; Considerations by the Way scorns 'the masses' and wants individuals."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Nature and Self-Reliance: demand an original relation to the universe, not the sepulchres of the fathers."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Fugitive Slave Law and John Brown speeches endorse resistance; generally he expects reform from individuals."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Napoleon in Representative Men: power gained without conscience comes to nothing."
+  },
+  "P11": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Politics: the State exists to educate the wise man, but character cannot be legislated and government should shrink."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Universalist about the soul yet a cultural nationalist in The American Scholar; no clear ranking."
+  },
+  "P13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Wealth: the basis of political economy is non-interference; do not legislate, trust demand and supply."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "History: history is the record of the one mind, read as biography."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Politics: good men must not obey the laws too well; government rests on persons' assent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Compensation says wrongs punish themselves; no view on aims of legal punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "An abolitionist, but structural oppression is not a concept in his thought."
+  },
+  "C01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Self-Reliance: society never advances; later essays such as Fate speak of melioration."
+  },
+  "C02": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Self-Reliance denies that society advances, but the later essay Fate sees the whole tending toward the better, with no fixed end point."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Works and Days: machines can unman their users; yet he also admired invention."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Poet: the poet is the sayer who reveals what the understanding cannot."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Self-Reliance: an institution is the lengthened shadow of one man; Representative Men."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Self-Reliance: modern society is ruled by conformity and timid dependence."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He trusts self-culture and inspired teaching more than schools or reform schemes."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "\"The Rhodora\": beauty is its own excuse for being; but Nature treats the world as serving the soul."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The American Scholar: seeing is the scholar's office, but thought without action never ripens."
+  },
+  "S02": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Representative Men, on Plato: philosophy is the mind's account to itself of how the world is constituted. Insight comes first, not healing."
+  },
+  "S03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Self-Reliance: a foolish consistency is the hobgoblin of little minds; he disclaimed any system."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Self-Reliance: reject authority and tradition, but trust intuition rather than demand proof."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Fate: hold both fate and freedom; polarity runs through things, though he trusts a final unity."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Experience: life is not dialectics; intellectual tasting will not supersede sturdy living."
+  }
+ }
+}

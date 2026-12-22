@@ -1,0 +1,598 @@
+{
+ "id": "democritus",
+ "profile": {
+  "displayName": "Democritus",
+  "dates": "c. 460–c. 370 BCE",
+  "blurb": "Nothing exists but atoms moving in empty space; colours, tastes, souls and worlds are all arrangements of them, formed by necessity and not by design. The good life is steady cheerfulness, won through moderation, understanding and freedom from superstitious fear.",
+  "primaryWork": {
+   "title": "Fragments",
+   "note": "His books are lost; the surviving sayings on ethics and atoms are brief and clear."
+  },
+  "introBook": {
+   "title": "Democritus",
+   "author": "Paul Cartledge"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Fragment: by convention sweet, bitter, hot, cold, colour; in reality atoms and void."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reality (atoms and void) lies hidden behind sense qualities, 'truth is in the depths'; but the world is not a copy."
+  },
+  "R03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Atoms move eternally and compounds form and dissolve, but the atoms themselves never change."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Infinitely many atoms and void; atomism answers the Eleatics by affirming plurality and motion."
+  },
+  "R05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from 'in reality atoms and void'; he wrote on mathematics but nothing implies independent numbers."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "All comes about by necessity through atomic collisions; Aristotle complains he ignores the final cause."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Soul and mind are themselves fine spherical atoms; only atoms and void are real."
+  },
+  "R08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Leucippus: nothing happens at random but all from reason and by necessity; Democritus is reported to agree."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A lawlike necessity that 'legitimate' reasoning can reach, yet no governing mind, and 'in reality we know nothing'."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Atoms have intrinsic shape and size; only sensible qualities depend on relation to a perceiver."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Atoms and void exist independently; only colours, tastes and the like exist 'by convention'."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sextus: gods are large, long-lived images, and belief arose from fear of thunder and eclipses; no supreme ruler."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Testimony on his theology is thin and conflicting; any score would be a guess."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalistic account of how belief in gods arose."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Fragment on two kinds of knowing: only reasoning is 'legitimate'; afterlife beliefs are called fables."
+  },
+  "G05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ethical fragments ground right action in cheerfulness, understanding and self-respect, not divine command."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Soul atoms disperse at death; a fragment mocks fables about the time after death."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The soul is an atomic compound dissolved at death; no rebirth."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No surviving discussion of evil as an argument against providence."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Religion springs from fear, and afterlife fables fill lives with distress; he does not attack worship as such."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from truth being reached by reasoning about causes and set out in treatises."
+  },
+  "K01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Senses give only 'bastard' knowledge, yet a fragment has them warn mind that it takes its evidence from them."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No surviving position on innate knowledge."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Fragments: in reality we know nothing, truth is in the depths; yet he asserts atoms and void firmly."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his reported argument against Protagoras and the contrast of convention with reality."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Fragment: for all people the same thing is good and true, though the pleasant differs; he argued against Protagoras."
+  },
+  "K06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his devotion to causal explanation of nature by reason; the modern term is anachronistic."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "He would rather find one causal explanation than gain the Persian kingdom; tempered by sceptical fragments."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Fragment: what we perceive shifts with the body's condition; but reason reaches the atoms themselves."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fragment on two kinds of knowing: 'legitimate' knowledge belongs to reasoning, not to the senses."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Sweet, hot and colour are mere convention; yet theory must answer to the senses' evidence."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He held names conventional, but offered no such diagnosis."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No surviving statement on the ethics of belief."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Aristotle's De Anima: for Democritus soul is fine, spherical fire-like atoms spread through the body."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from soul as an aggregate of atoms that scatters; he draws no ethical no-self doctrine."
+  },
+  "M03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Everything happens by necessity; Epicurus later added the swerve to escape this."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: he exhorts, blames and demands punishment of wrongdoers while holding all things necessitated."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Theophrastus's On the Senses reports his atomic explanations of perception and thinking."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Fragments: teaching reshapes a person and so makes their nature; more become good by practice than by nature."
+  },
+  "M08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Fragments: wisdom frees the soul from passions as medicine heals the body; mastering desire marks the rational man."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the self is a temporary compound of atoms; nothing mystical unites it with the whole."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Fragments: more become good through practice than by nature; laws exist because people harm one another."
+  },
+  "H02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The goal is one's own cheerfulness, yet he urges duty, self-respect and help for the poor."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Fragments: nature and teaching are alike, for teaching reshapes the person; natural endowment still counts."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Fragments: we are pupils of animals in weaving, building and song; animals know their needs, humans do not."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A well-run city is the greatest protection and contains everything; yet the wise are self-sufficient."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from accounts of culture advancing through need and learning; music is called a recent art."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Laws restrain mutual harm, but a fragment says persuasion makes people better than law and compulsion."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Fragments: a woman should not practise argument; being ruled by a woman is the worst insult to a man."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fragments: rule belongs by nature to the superior; it is better for fools to be ruled."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from teaching reshaping nature."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Fragment: for all people the same thing is good and true."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The good is the same for everyone; only the pleasant varies."
+  },
+  "E03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Joy and distress mark what benefits and harms, yet he stresses intention: goodness is not even wishing to wrong."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He praises truthful speech, but no absolute rule is attested."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fragments: avoid wrong from duty, not fear; feel shame before yourself; persuasion beats law."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Fragment: the cause of wrongdoing is ignorance of the better; wisdom and understanding guide conduct."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Fragments permit killing any animal that does or may do harm, likening them to enemies."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for law, shame and duty."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Cheerfulness is the goal, yet he praises the rich aiding the poor and defending the wronged."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He commends pity and mutual help, but wisdom and moderation are the core of his ethics."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Fragments: it is right to kill dangerous animals, brigands and enemies; sparing wrongdoers is unjust."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Fragment: the cause of error is ignorance of the better; though desire is also hard to fight."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Fragment: the same thing is good for all people."
+  },
+  "L01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The goal is cheerfulness, which Diogenes Laertius says is not pleasure; accept no pleasure unless beneficial."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fragments: choose pleasure in what is noble; goods of the soul are more divine than the body's."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Fragments: immoderate desire breeds want and distress; if you desire little, a little seems much."
+  },
+  "L04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The end is euthymia, cheerfulness: best to live as cheerfully and with as little distress as possible."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Fragments: happiness dwells not in herds or gold but in the soul; exile teaches self-sufficiency on barley bread."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fragment on cheerfulness: be content with what is possible and present; do not envy or overreach."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: atoms and void carry no purpose, but he holds there is a natural human good common to all."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Life is brief and troubled, he says, yet steady cheerfulness is achievable through moderation."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fragments: fools fear death; terror of the afterlife rests on fables, since our nature simply dissolves."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "He prefers one causal discovery to the Persian throne; wisdom and goods of the soul rank highest."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Fragments: learning achieves fine things through toil; chosen labours make unchosen ones easier to bear."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Moderation and few desires, but not austerity: a life without festivals is a long road without an inn."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "One should feel shame before oneself above all, yet also yield to law and to the wiser."
+  },
+  "L14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he recommends measured enjoyment of life, not renunciation."
+  },
+  "L15": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Life without one good friend is not worth living; yet he advises against having children."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "A few fragments praise toil, but nothing makes work central to the good life."
+  },
+  "P01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Fragments: a well-governed city is the greatest safeguard; laws exist to stop people harming each other."
+  },
+  "P02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Fragment: the laws would not stop each living as he pleased if people did not harm one another."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Fragment: when the well-off lend and give to the poor, there is pity, comradeship and concord."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He blames greed and misuse, not property: wealth used with sense is beneficial."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Poverty under democracy beats prosperity under despots; yet rule belongs to the better and fools should be ruled."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He counsels yielding to law yet treats many received beliefs as mere convention; no clear view."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Fragment: civil strife is an evil for both sides, destroying victors and vanquished alike."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Law aims to benefit people's lives; encouraging virtue by persuasion works better than compulsion."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Fragment: the whole earth is open to the wise and the cosmos is a good soul's homeland; yet civic duties matter most."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Wrongdoers are to be removed like harmful beasts, a preventive aim, yet acquitting them is called unjust."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Material progress is implied in the anthropology ascribed to him; nothing on moral progress."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Worlds form and perish by necessity without plan or goal."
+  },
+  "C03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from seeing the arts as human advances driven by need."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He spoke of poets writing with inspiration, but not of art disclosing truths beyond reason."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Fragments: teaching reshapes nature; education adorns the fortunate and shelters the unfortunate."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He would rather discover one causal explanation than become king of Persia."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Fragment: medicine cures the body's ills, wisdom rids the soul of passions; but he is equally a natural scientist."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Atomism covers cosmology, perception, soul and culture; ancient catalogues list works on every subject."
+  },
+  "S04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a method."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Fragment: cultivate much thinking rather than much learning."
+  }
+ }
+}

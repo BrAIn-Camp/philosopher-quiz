@@ -1,0 +1,18 @@
+[
+  {
+    "kind": "own",
+    "title": "The Foundations of Arithmetic",
+    "author": "Gottlob Frege, translated by J. L. Austin",
+    "asin": "0810106051",
+    "seen": "https://www.amazon.com/Foundations-Arithmetic-Logico-Mathematical-Enquiry-Concept/dp/0810106051",
+    "why": "A short book in ordinary prose asking what a number actually is."
+  },
+  {
+    "kind": "intro",
+    "title": "Frege: An Introduction to the Founder of Modern Analytic Philosophy",
+    "author": "Anthony Kenny",
+    "asin": "0631222316",
+    "seen": "https://www.amazon.com/Frege-Introduction-Founder-Analytic-Philosophy/dp/0631222316",
+    "why": "Kenny goes through Frege's main works in turn, explaining the logic as he goes."
+  }
+]

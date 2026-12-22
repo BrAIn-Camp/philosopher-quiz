@@ -1,0 +1,598 @@
+{
+ "id": "yang-zhu",
+ "profile": {
+  "displayName": "Yang Zhu",
+  "dates": "c. 440–c. 360 BCE",
+  "blurb": "Your own life and body are the most precious things you have, worth more than power, fame or possessions. Keep your nature whole and refuse to sacrifice yourself for the world's demands.",
+  "primaryWork": {
+   "title": "Liezi, chapter 7 (\"Yang Zhu\")",
+   "note": "A later and doubtful text, but the only extended one bearing his name."
+  },
+  "introBook": {
+   "title": "Disputers of the Tao: Philosophical Argument in Ancient China",
+   "author": "A. C. Graham"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No metaphysical doctrine is reported for Yang Zhu; the sources concern how to live, not what exists."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No surviving report addresses appearance and reality; any score would be a guess."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not reliably attested; fatalist passages in the Liezi are late."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "G01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Liezi Yang Zhu chapter: in life sage and tyrant differ, in death both are rotten bones."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "K05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Huainanzi report: his teaching was keeping one's nature intact and protecting one's genuineness; the self is given."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Yangist chapters of Lüshi Chunqiu (per Graham): the sage checks sense desires whenever they would harm life."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Nature is to be preserved, but its moral goodness is not discussed."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says we should value self; whether everyone in fact does is not attested."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Huainanzi report: there is a given nature and genuineness to keep whole."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "H05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mencius 3B9: Yang's each-for-himself denies the ruler; Huainanzi: do not let things entangle the body."
+  },
+  "H06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Graham's reconstruction: office, wealth and reputation endanger one's nature; keep it genuine and unentangled."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Liezi Yang Zhu chapter: if no one gave a hair or tried to benefit the world, it would be in order."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "E01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "E02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Mencius 7A26: he would not pluck out one hair even if it benefited the whole world."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Mencius 7A26 and 3B9: the direct opposite of Mozi's impartial care; concern begins and ends with oneself."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He thinks reputation and duty endanger everyone's life, not specifically the exceptional."
+  },
+  "E10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Mencius 7A26; Lüshi Chunqiu says Yang valued self: one's own life outweighs any service to the world."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Mencius 7A26: he refuses even trivial sacrifice for others."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Yangists shun armies and danger out of prudence; no principle about violence is attested."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "L01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Liezi chapter is hedonist; Graham's reconstruction makes life and health the good, with sense satisfaction as part."
+  },
+  "L02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Liezi chapter and Lüshi Chunqiu: satisfactions of ear, eye, mouth and body are what count."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Lüshi Chunqiu (Yangist chapters, per Graham): desires are natural; a life with desires thwarted is hardly worth living."
+  },
+  "L04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Graham's reconstruction: living out and enjoying one's own life intact is the whole aim."
+  },
+  "L05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Lüshi Chunqiu Yangist chapters: an oppressed life is ranked below death; bodily well-being is the good."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Only the late Liezi chapter suggests this."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Liezi Yang Zhu chapter: of a hundred years, infancy, age, sleep, pain and worry leave scarcely a carefree hour."
+  },
+  "L09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Liezi chapter is calm about death as the leveller, yet Yangism prizes life and avoids all danger."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the good is intact bodily life, not intellectual achievement."
+  },
+  "L11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Han Feizi's report: such men will not enter endangered cities or serve in armies; greatness is not worth risk."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Han Feizi: he despises things and values life; Huainanzi: not letting possessions entangle the body."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Huainanzi: keeping one's nature intact and protecting one's genuineness against the claims of office and reputation."
+  },
+  "L14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Huainanzi: do not let things tie down the body; but for the sake of one's own life, not release."
+  },
+  "L15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the priority of self; no source has him valuing ties to others."
+  },
+  "L16": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from refusing office and any toil that wears out life."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Mencius 3B9: his doctrine amounts to having no ruler."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; no theory of the limits of state power is reported."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a question of social arrangement."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in the Yangist material."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he would risk nothing of himself to set the world right."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Mencius 3B9 and the Liezi chapter: order comes from each minding his own life."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "S01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Mencius 7A26: he refused to lift a finger, or lose a hair, for the world's benefit."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "S04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not attested."
+  }
+ }
+}

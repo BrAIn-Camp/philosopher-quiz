@@ -1,0 +1,598 @@
+{
+ "id": "roger-scruton",
+ "profile": {
+  "displayName": "Roger Scruton",
+  "dates": "1944–2020",
+  "blurb": "We are persons, not just organisms, and we find meaning in beauty, the sacred, and attachment to home and inherited ways of life. Science explains the world but cannot capture what it is like to live in it together.",
+  "primaryWork": {
+   "title": "How to Be a Conservative",
+   "note": "A calm, personal statement of what he thinks is worth keeping."
+  },
+  "introBook": {
+   "title": "Roger Scruton: The Philosopher on Dover Beach",
+   "author": "Mark Dooley"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Soul of the World and On Human Nature: persons, meaning, and the sacred are real but not captured by physical science."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Soul of the World: the transcendent is glimpsed at the world's edge, but the human world of appearances is real."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a metaphysical thesis."
+  },
+  "R04": {
+   "score": -2,
+   "confidence": 1,
+   "basis": "Inferred from On Human Nature and The Soul of the World: distinct persons meeting as I and You are irreducible, not illusory."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never took a clear position on mathematical Platonism."
+  },
+  "R06": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "On Human Nature: accepts Darwinian explanation of organisms; purpose and meaning belong to the world as persons experience it."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Kantian sympathies, but not an idealist: science describes a real physical order (The Soul of the World)."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "On Human Nature: science may show causal order, yet freedom is real from the interpersonal standpoint; two compatible perspectives."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Modern Philosophy and The Soul of the World: science makes nature intelligible, though it does not exhaust what is real."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Kantian sympathies: nature exists without us, but the Lebenswelt of meanings exists only for subjects."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Face of God and The Soul of the World: a hesitant but real Anglican theism."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Face of God: God is a transcendent subject who addresses us, encountered in the sacred but not identical with nature."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Modern Philosophy and The Soul of the World: following Kant, the proofs fail; God is approached through the sacred."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Soul of the World: religious understanding reaches what explanation by science and argument cannot."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "On Human Nature: morality is grounded in personhood and accountability, though piety and the sacred sustain it."
+  },
+  "G06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Soul of the World: an afterlife following death in time is not coherent; eternity is not continued existence."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian and Kantian framework."
+  },
+  "G08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Face of God: suffering and sacrifice are where the sacred is met, not a refutation."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Our Church and The Soul of the World: religion sustains community, the sacred, and moral order."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His essay Effing the Ineffable and The Soul of the World: music and the sacred show what cannot be said."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Kantian by training: his books on Kant and Modern Philosophy defend a priori and interpretive understanding beyond empiricism."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed innateness as such."
+  },
+  "K03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Modern Philosophy: sceptical arguments are answered; logic, mathematics, and ordinary knowledge are secure."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Modern Philosophy and Fools, Frauds and Firebrands: attacks Rorty's pragmatism as abandoning truth."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Modern Philosophy: relativism about truth is self-refuting; truth is objective."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Soul of the World and On Human Nature attack scientism: understanding persons, art and the sacred is not science."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "He accepts science as the true explanation of nature, but it leaves out the human world."
+  },
+  "K08": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "The Soul of the World: a Kantian dualism in which concepts shape the lived human world, though science also describes the same reality."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Meaning of Conservatism: Burkean prejudice and educated feeling often hold more wisdom than abstract reasoning."
+  },
+  "K10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He defends the Lebenswelt and ordinary concepts of persons against revisionary scientific and ideological theories."
+  },
+  "K11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Fools, Frauds and Firebrands rejects Foucault's reduction of knowledge to power."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Modern Philosophy: Wittgenstein teaches much, but philosophy's questions about persons, freedom and God are real."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Inferred from his defence of faith and of inherited prejudice in Burke's sense."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "On Human Nature: rejects Cartesian dualism; persons are embodied, though personhood is emergent and irreducible."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Human Nature: the self is a unified first-person subject, accountable across time."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Human Nature: freedom is essential to personhood, understood from the first-person, Kantian standpoint."
+  },
+  "M04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "On Human Nature: responsibility belongs to interpersonal relations and survives any causal account."
+  },
+  "M05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from On Human Nature: personhood emerges in embodied beings in I-You relations; he doubted computational models of mind."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Soul of the World: the first-person perspective is not part of the world that science describes."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "How to Be a Conservative and The Meaning of Conservatism: we are formed by unchosen attachments; criticises Sartrean self-creation."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelian account of virtue: emotions should be educated and governed, not suppressed."
+  },
+  "M09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sexual Desire rejects Freudian explanation; conduct is understood through conscious intentionality."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed this case clearly."
+  },
+  "M11": {
+   "score": -2,
+   "confidence": 1,
+   "basis": "Inferred from his emphasis on the individual, accountable person, and on a God met as another subject rather than as oneself."
+  },
+  "H01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Uses of Pessimism: humans are flawed, and institutions and customs are needed to restrain them."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Human Nature: love, sacrifice, and duty are real; economic man is a caricature."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Uses of Pessimism and On Human Nature: there is a given human nature that planners cannot remake."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Animal Rights and Wrongs and On Human Nature: only persons are moral beings with rights and duties."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Meaning of Conservatism and How to Be a Conservative: the self arises from membership, home and inherited ties."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Modern Culture and other works: civilisation and high culture perfect us; rejects Rousseau."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Meaning of Conservatism: authority and law are necessary, though custom and allegiance do most of the work."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sexual Desire: the difference between men and women is rooted in nature and embodied in gender."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Meaning of Conservatism: defends hierarchy, establishment, and unequal authority."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Uses of Pessimism: human nature and its limits are permanent constraints."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "On Human Nature: moral obligations are objective, rooted in what persons are."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Modern Culture and Fools, Frauds and Firebrands attack cultural and moral relativism."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On Human Nature rejects consequentialism, including Singer and Parfit, as a caricature of moral thought."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Kantian respect for persons joined to virtue ethics, without Kant's rigorism."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Human Nature: virtue, piety and trained moral sentiment lie at the centre of the moral life."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Animal Rights and Wrongs: morality has four sources: law (reason), virtue, sympathy, and piety."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "How to Be a Conservative and Green Philosophy: oikophilia; duties begin with family, neighbours and nation."
+  },
+  "E08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Animal Rights and Wrongs: animals are not persons; we have duties of care, but they have no equal claim."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his defence of ordinary morality, manners and custom; he admired Nietzsche's art, not his ethics."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Soul of the World and How to Be a Conservative: sacrifice is at the heart of love and community."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Animal Rights and Wrongs: sympathy is one source among four; he warns against sentimentality."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Defended just war, national defence, and hunting in many writings."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his sense of sin and human imperfection in The Uses of Pessimism."
+  },
+  "E14": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "The Uses of Pessimism: goods such as liberty and equality conflict and cannot simply be added together, though he believes in objective moral norms."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Beauty and Sexual Desire: reducing value to pleasure destroys love, beauty, and the sacred."
+  },
+  "L02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Beauty and Modern Culture: high culture and aesthetic judgment are objectively worth more than appetite and kitsch."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Sexual Desire: desire, rightly ordered in love, is a human good."
+  },
+  "L04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Uses of Pessimism: meaning, duty and sacrifice matter more than happiness."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Uses of Pessimism: accept human limits and imperfection; gratitude over resentment."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Soul of the World: meaning is encountered in persons, beauty and the sacred, not invented."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Uses of Pessimism counsels sober hope; elsewhere he calls life a gift to be met with gratitude."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Soul of the World and late essays: a timely death can be accepted with gratitude."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never ranked contemplation above home, love and settled work."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that sacrifice and suffering give life weight."
+  },
+  "L12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He attacks consumerism yet defends property, home and settled prosperity."
+  },
+  "L13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Modern Culture: the cult of authenticity dissolves manners, convention and the bonds that form us."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Green Philosophy and How to Be a Conservative: attachment to home, place, and people (oikophilia) is the core good."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sexual Desire and How to Be a Conservative: love, family, and home are central goods."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from How to Be a Conservative on vocation and the dignity of settled work."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Meaning of Conservatism: authority, law and sovereignty are preconditions of social peace; he distrusts the bureaucratic state."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Meaning of Conservatism: rejects Mill's harm principle; law may uphold a shared moral order."
+  },
+  "P03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Meaning of Conservatism and Fools, Frauds and Firebrands: egalitarianism is a destructive resentment."
+  },
+  "P04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Criticises Rawls and social justice in How to Be a Conservative."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "How to Be a Conservative: property is essential, but moderate taxation and a safety net are legitimate."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Meaning of Conservatism: private property is the foundation of home and household."
+  },
+  "P07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Meaning of Conservatism: democracy is secondary to inherited institutions and law; later he backed national popular sovereignty."
+  },
+  "P08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "How to Be a Conservative, after Burke: tradition is the stored knowledge of many generations."
+  },
+  "P09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Gentle Regrets: 1968 made him a conservative; revolution destroys what cannot be rebuilt."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Meaning of Conservatism: the state is not morally neutral; later he looks mainly to civil society."
+  },
+  "P12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "How to Be a Conservative and England: An Elegy: national loyalty comes first; cosmopolitanism is rootless."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "How to Be a Conservative: accepts Hayek's case for markets, but rejects market fundamentalism."
+  },
+  "P14": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Fools, Frauds and Firebrands rejects the Marxist picture of history as domination and struggle."
+  },
+  "P15": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Meaning of Conservatism: allegiance and piety are unchosen obligations; criticises social contract theory."
+  },
+  "P16": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Kantian and Hegelian view that punishment answers desert and treats the wrongdoer as a person."
+  },
+  "P17": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Fools, Frauds and Firebrands: rejects structural-oppression theory as resentment-driven ideology."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Uses of Pessimism: belief in progress is a fallacy of optimists; he saw much cultural decline."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Uses of Pessimism: the idea of history's direction is a fallacy; rejects Hegelian and Marxist historicism."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His essay Hiding Behind the Screen and writings on architecture: technology breeds shallowness and ugliness."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Beauty and The Aesthetics of Music: art discloses meaning that science cannot state."
+  },
+  "C05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his Burkean view that societies grow by slow, unplanned accumulation."
+  },
+  "C06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He prized Western legal liberty, but thought 'liberation' from custom left people rootless."
+  },
+  "C07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Culture Counts: education exists to pass on knowledge and culture, not to engineer social outcomes."
+  },
+  "C08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Green Philosophy: nature deserves love, piety and stewardship, though the motive is human attachment to home."
+  },
+  "S01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "How to Be a Conservative: the task is to understand and conserve; he rejects Marx's call to remake the world."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Modern Philosophy treats philosophy as the search for truth and meaning; he valued its consolation but not Wittgenstein's therapy."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his suspicion of total systems; his own work ranges widely without claiming one."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Meaning of Conservatism: Burkean prejudice; inherited beliefs are presumptively wise."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Soul of the World: the scientific and personal views of ourselves cannot be merged and must both be held."
+  },
+  "S06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Meaning of Conservatism: conservatism is instinct before doctrine; yet he prized the cultivated, reflective life."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "kautilya",
+ "profile": {
+  "displayName": "Kautilya",
+  "dates": "c. 4th century BCE (traditional); the Arthashastra reached its present form c. 1st–3rd century CE",
+  "blurb": "Kautilya sees the world as an arena of competing powers in which only a disciplined, well-informed king wielding punishment keeps order. Material prosperity comes first, because virtue and pleasure both depend on it.",
+  "primaryWork": {
+   "title": "Arthashastra",
+   "note": "His one work: a frank, detailed manual of kingship, economy, law, espionage and war."
+  },
+  "introBook": {
+   "title": "The First Great Political Realist: Kautilya and His Arthashastra",
+   "author": "Roger Boesche"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra: accepts Vedic ritual, heaven as reward for duty, and a royal chaplain; not a materialist despite listing Lokayata."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Arthashastra does not discuss metaphysics of appearance and reality."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No metaphysical position on change; nothing in the Arthashastra implies one."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the Arthashastra has no monist or pluralist metaphysics."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no natural teleology in the Arthashastra."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Arthashastra: outcomes depend on both fate and human effort; he mocks those who consult the stars instead of acting."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Praises reasoned inquiry (anvikshiki) as lamp of all sciences, but makes no claim about cosmic rational order."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as metaphysics."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra: upholds Vedic religion, gods, temples and rites, though he also exploits belief for state purposes."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; treats the Vedas as authoritative for duty without discussing faith versus reason."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Dharma rests on the Vedas, custom and royal edict; he never ties right and wrong to a God's existence."
+  },
+  "G06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Arthashastra book 1: observing one's own duty leads to heaven and endless bliss."
+  },
+  "G07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra's talk of heaven and merit for duty; rebirth is assumed background, not stressed."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Arthashastra: the Vedic order of classes and life-stages, upheld by the king, keeps society from ruin."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his concerns are practical."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Mentions perception, report, and inference as sources of a king's knowledge but offers no theory of knowledge."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Judges policies by results but has no theory of truth."
+  },
+  "K05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His four sciences (philosophy, Vedas, economics, politics) do not map onto modern science."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Arthashastra: decisions should come from deliberation with counsellors, verified intelligence and inference, never impulse or omens."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He recommends propaganda about the king's powers, but states no general view about knowledge and power."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wants the king to verify reports through several spies, but states no ethics of belief."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra's stress on human effort and energy over fate."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra's detailed penal law, which holds wrongdoers accountable whatever their motives or temptations."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra: duties are fixed by birth into a class, though training shapes the prince."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Arthashastra book 1: conquest of the senses, casting out lust, anger, greed and pride, is the foundation of the king's training."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Assumes hidden motives that spies must uncover, but offers no theory of an unconscious."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Arthashastra: officials will embezzle as fish drink water; ministers must be tested with temptations; people are fickle."
+  },
+  "H02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Arthashastra analyses subjects, officials and rival kings by their greed, fear, anger and ambition, with loyalty secured by interest."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Arthashastra book 1: training disciplines only those with the right native capacity, not the unfit."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Protects some animals by law but states no view of human uniqueness."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about selfhood."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Arthashastra: wealth, settled agriculture, trade and a strong state are the basis of human well-being."
+  },
+  "H07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Arthashastra book 1: without the rod of punishment the strong swallow the weak, as big fish eat small."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra's acceptance of distinct duties for women under dharma, despite employing women as spies and guards."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Arthashastra: hereditary kingship, the four classes with fixed duties, and a list of qualities marking the ideal ruler."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra's treatment of greed, fear, anger and pride as constant levers of all politics."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Arthashastra book 1 lists duties common to all (non-injury, truthfulness, forbearance), though statecraft freely overrides them."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Arthashastra respects regional and caste customs and tells conquerors to adopt local ways, yet treats Vedic dharma as the true order."
+  },
+  "E03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Arthashastra judges policy by its results for the state's power and the subjects' welfare; Boesche reads him as consequentialist realist."
+  },
+  "E04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Arthashastra prescribes spies in disguise, false rumours, staged omens and deceitful diplomacy as normal tools."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Arthashastra makes the king's self-discipline basic but governs through rules, penalties and calculated advantage."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E07": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Arthashastra's circle-of-states theory: the king's duty is to his own subjects; neighbours are natural enemies."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Arthashastra protects certain animals and fines cruelty, but treats animals chiefly as state resources."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he exempts rulers from ordinary morality for the state's sake, not for individual greatness."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Arthashastra: the king's happiness lies in his subjects' happiness, yet pursuing gain is legitimate and central."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Arthashastra lists compassion among common duties but builds statecraft on punishment, interest and force."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Arthashastra treats war, assassination and capital punishment as legitimate instruments."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra: people err from greed, lust and anger and need deterrence, not just instruction."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Arthashastra book 1: virtue, wealth and pleasure should be balanced, but wealth is chief since the others depend on it."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Arthashastra: pleasure is one of three aims and ranks below wealth and duty."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Arthashastra book 1: the king should not deprive himself of pleasure, only pursue it without harming duty and wealth."
+  },
+  "L04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Arthashastra: life has three aims, duty, wealth, and pleasure, to be pursued in balance, with wealth as the basis of the others."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra's claim that wealth is the root of virtue and pleasure; poverty is a calamity."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra's scorn for fatalism: energetic activity is the root of prosperity."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra: life's aims and each person's duties are given by dharma and class."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Arthashastra exalts the active life of rule and restricts renunciation by those with dependants."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra's gruelling royal timetable and training: energy and discipline make a successful king."
+  },
+  "L12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Arthashastra book 1: wealth is the chief aim, since duty and pleasure depend on it."
+  },
+  "L13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Arthashastra: each must keep to the duty of his class and life-stage; mixing duties destroys the world."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Arthashastra puts wealth first and penalises renouncing the world without providing for one's family."
+  },
+  "L15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra: the king must guard against his own queens and sons and trust no one fully."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra: activity is the root of wealth, and each class has its proper productive occupation."
+  },
+  "P01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Arthashastra book 1: the king's rod alone prevents the law of the fishes."
+  },
+  "P02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Arthashastra regulates occupations, prices, morals, movement and private life in detail for the state's good."
+  },
+  "P03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Arthashastra sets vastly unequal salaries and class privileges, while requiring the king to maintain the destitute."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Arthashastra requires care for orphans, the aged and helpless, but the system aims at the state's power and treasury."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Arthashastra: the treasury, filled by extensive taxation, is the basis of the state."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Arthashastra protects property by law and treats wealth as the foundation of the good life."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Arthashastra: monarchy advised by expert ministers; subjects are to be protected and watched, not consulted."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Arthashastra honours the Vedas and earlier teachers yet often overrules them, and lets royal edict override custom."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Arthashastra warns that oppressed subjects revolt and tells kings to suppress sedition; tradition has him toppling the Nandas."
+  },
+  "P10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Arthashastra openly recommends deception, treaty-breaking, secret killing and harsh measures for the state's security."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Arthashastra: the king must keep each class and life-stage to its duty and act as a father to subjects."
+  },
+  "P12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Arthashastra's whole outlook is the interest of one's own kingdom against rival states."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Arthashastra: state superintendents control mines, trade, prices, weights, liquor and agriculture."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Sees politics as rivalry among rulers and the strong devouring the weak without a king; no theory of history."
+  },
+  "P15": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Arthashastra grounds authority in the king's rod and dharma, not the consent of the governed."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Arthashastra: punishment exists to keep people to their duties; justly measured it deters, too harsh it terrifies."
+  },
+  "P17": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra, which prescribes rank by class and gender as the proper order, not as hidden oppression."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Arthashastra: the king is the root of the state; an energetic would-be conqueror drives events."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Arthashastra makes the prince's education the foundation of rule, but relies on punishment to order society."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Arthashastra sets up animal sanctuaries yet treats forests, elephants and land mainly as resources of the state."
+  },
+  "S01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Arthashastra defines its science as the means of acquiring and protecting the earth; knowledge serves action."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Arthashastra book 1: philosophy steadies the mind in good and bad fortune, but mainly sharpens thought, speech and action."
+  },
+  "S03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Arthashastra's comprehensive, methodically ordered treatise covering every branch of statecraft."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Arthashastra trains the prince under teachers and Veda, though Kautilya freely contradicts earlier authorities."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Arthashastra: all undertakings must be preceded by deliberation in counsel."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "pyrrho",
+ "profile": {
+  "displayName": "Pyrrho",
+  "dates": "c. 360–c. 270 BCE",
+  "blurb": "Things in themselves are undecidable, so neither our senses nor our opinions tell us the truth. Give up opinions about how things really are, and what follows is speechlessness and then an untroubled calm.",
+  "primaryWork": {
+   "title": "Outlines of Pyrrhonism (Sextus Empiricus)",
+   "note": "Pyrrho wrote nothing; this later handbook sets out the skepticism named after him."
+  },
+  "introBook": {
+   "title": "Ancient Scepticism",
+   "author": "Harald Thorsrud"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Aristocles' report via Timon: things are undecidable, so say of each that it no more is than is not; judgment suspended."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage: no access to how things are, so no knowledge of a truer reality behind appearances either."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage on Bett's metaphysical reading: things are unstable and indeterminate by nature."
+  },
+  "R04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from the 'no more this than that' formula: he would neither affirm nor deny monism."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no report connects him with questions about mathematical objects."
+  },
+  "R06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage: things are indifferent and indeterminate, which leaves no room for knowable natural purposes."
+  },
+  "R07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from the 'no more' formula: suspends judgment between mind and matter as accounts of reality."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the fate debate arose after him and suspension gives no lean."
+  },
+  "R09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Aristocles passage: things are unmeasurable and undecidable; neither sensations nor opinions tell the truth."
+  },
+  "R10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage (Bett's reading): things lack determinate natures; the relational half is not his."
+  },
+  "R11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage: how things are apart from appearances is exactly what cannot be decided."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: served as high priest at Elis (Diogenes Laertius) yet held no opinions; follows custom without affirming."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no report gives him a view about what deserves to be called divine."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Clear implication of the Aristocles passage: opinions cannot be established as true, so nothing is proven by reasoning."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage: no faculty reaches truths; we should be without opinions, religious ones included."
+  },
+  "G05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: nothing is just or unjust by nature at all, with or without gods; rejects the framing."
+  },
+  "G06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from universal suspension; Stobaeus reports he said there is no difference between living and being dead."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Met Indian sages on Alexander's campaign, but no report gives him any view on rebirth."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the problem of evil is not raised in any report about him."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: he accepted a high priesthood at Elis and lived by custom and convention."
+  },
+  "G10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage: the outcome is speechlessness, then tranquillity; but no 'truths' are claimed."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Aristocles passage: our sensations neither tell the truth nor lie, so experience yields no knowledge."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage: no opinions are trustworthy, so none are inborn knowledge."
+  },
+  "K03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Aristocles passage: things are undecidable and we must remain without opinions; the standard reading of Pyrrho."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he acts on appearances and custom (Diogenes Laertius citing Aenesidemus) without calling useful beliefs true."
+  },
+  "K05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage: he denies we can determine truth rather than making it relative to viewpoint."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Clear implication of the Aristocles passage; Timon praises him for not inquiring into nature."
+  },
+  "K07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Clear implication of the Aristocles passage; Timon praises Pyrrho for abandoning speculation about nature."
+  },
+  "K08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage: neither sensations nor opinions reveal how things are in themselves."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage: neither sensations nor opinions get at truth; feeling has no advantage over reasoning."
+  },
+  "K10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: lives by appearances and custom and distrusts theory, yet credits neither with truth."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart in the reports."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his target is opinion as such, not language."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Aristocles' report of Timon: we should be without opinions, uninclined and unwavering; holding beliefs at all is the error."
+  },
+  "M01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from universal suspension of judgment; no report gives him a doctrine of soul."
+  },
+  "M02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from suspension; Buddhist-influence readings (Beckwith, Kuzminski) attribute non-self to him, but this is disputed."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the free will debate postdates him."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius' dog anecdote: one must struggle against circumstances by deeds, or failing that by reason."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any score would be a guess."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: nothing is good or bad by nature, so people are not good by nature."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius via Posidonius: in a storm he pointed to a calmly eating pig as the model of the wise man's tranquillity."
+  },
+  "H05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: he withdrew into solitude and prized indifference, though he lived with his sister."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his plain rural life and admiration for the Indian naked sages; yet he also followed custom."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed, though he indifferently did household work (Diogenes Laertius)."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: he held nothing is honourable or base, just or unjust in truth; custom and convention govern action."
+  },
+  "E02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: people act by custom and convention, since each thing is no more this than that."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: nothing is right by nature, so no criterion of right action holds."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: nothing is base or unjust by nature, so no act is always wrong."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Timon's praise of Pyrrho's steady disposition: his ethics is a state of character, not rules."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: conduct rests on custom and convention, neither feeling nor reason."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anecdotes conflict (ignoring Anaxarchus in a ditch; defending his sister); no clear view."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: he lived by custom and convention rather than against them."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his ideal of freedom from feeling and the story of passing Anaxarchus by (Diogenes Laertius)."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he denied there was a knowable right to be ignorant of."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: nothing is good by nature, so there is no natural ranking of values."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Things are indifferent and nothing is good by nature (Aristocles; Diogenes Laertius); Cicero reports him counting pleasure as indifferent."
+  },
+  "L02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage and Cicero's reports: all things are equally indifferent."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from a Timon fragment calling desire the first of all evils; for Pyrrho opinion is the deeper root."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Aristocles passage: the question is framed as what anyone must consider who is to be happy."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Stories of his calm under surgery and in storms (Diogenes Laertius); Cicero reports total indifference to circumstances."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage: peace follows from giving up opinions, and with it indifference to what happens."
+  },
+  "L07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: nothing has value by nature; but he does not speak of creating meaning."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Stobaeus reports he said living and dying do not differ; Diogenes Laertius shows him calm in a storm at sea."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Timon, who praises Pyrrho for escaping servitude to opinions and the empty theorizing of sophists."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: he lived simply and withdrawn, doing humble chores with indifference."
+  },
+  "L13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: eccentric in his indifference, yet living by custom and convention."
+  },
+  "L14": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Aristocles and Cicero: the goal is tranquillity and freedom from feeling through indifference to all things."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ideal of indifference; Diogenes Laertius records he regretted even anger on his sister's behalf."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: he follows custom and convention, but not because they contain wisdom."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: with nothing just or unjust by nature, there is no standard for moral progress."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed, though he began as a painter (Diogenes Laertius)."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: nothing has value by nature."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage: the aim of reflection is one's own tranquillity, not altering the world."
+  },
+  "S02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Aristocles passage: the whole inquiry is aimed at happiness and ends in freedom from disturbance."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Aristocles passage: we should hold no opinions at all about the nature of things; Timon mocks the system-builders."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Aristocles passage: trust no opinion; but he holds proof to be unavailable too."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Aristocles passage: things are undecidable; tranquillity comes from ceasing to decide, not from resolving the question."
+  },
+  "S06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Timon's praise of Pyrrho for abandoning inquiry and living without the burden of opinions."
+  }
+ }
+}

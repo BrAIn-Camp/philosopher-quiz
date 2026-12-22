@@ -1,0 +1,598 @@
+{
+ "id": "enrique-dussel",
+ "profile": {
+  "displayName": "Enrique Dussel",
+  "dates": "1934–2023",
+  "blurb": "Philosophy must begin from the poor and excluded, the people every system leaves outside itself. An order is judged by whether its victims can live, and thought exists to help free them.",
+  "primaryWork": {
+   "title": "Philosophy of Liberation",
+   "note": "Short and programmatic; it lays out all his main ideas in one place."
+  },
+  "introBook": {
+   "title": "Ethical Hermeneutics: Rationality in Enrique Dussel's Philosophy of Liberation",
+   "author": "Michael D. Barber"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Philosophy of Liberation: creation metaphysics and an absolute Other; his \"material\" ethics means living corporeality, not physicalism."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "El humanismo semita: rejects Greek dualism that devalues the sensible world; reality is concrete, carnal and historical."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general metaphysics of flux."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Philosophy of Liberation: the ontology of Totality, which absorbs the Other into the Same, is the root of domination."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his ethics or politics implies a view on mathematical objects."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Holds that human life tends toward its own preservation and growth, but gives no general teleology of nature."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on carnal, living corporeality and his rejection of idealist philosophies of consciousness."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Liberation: the Other is free and unconditioned, and liberation breaks what the system presents as necessary."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of totalizing modern reason: the Other exceeds what the system's reason can comprehend."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Philosophy of Liberation: meaning depends on the world's horizon, but the Other is real outside any system of relations."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Philosophy of Liberation, following Zubiri: the cosmos of real things is prior to the human world of meaning."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Catholic thinker close to liberation theology; Philosophy of Liberation affirms an absolute Other beyond every fetishized system."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Liberation: divinizing the totality is fetishism; the absolute Other is exterior to the created cosmos."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his antifetishism: access to the absolute Other comes through justice to the poor, not demonstrative proof."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Liberation: the Other's word is revelation and must be trusted in faith before the system's reason can verify it."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics of Liberation, which grounds obligation philosophically in human life itself, without theological premises."
+  },
+  "G06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Rejects the Greek immortal soul in favor of the Semitic unity of the flesh, though as a Christian he affirms resurrection."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Semitic-Christian anthropology of the unrepeatable person and a single open history."
+  },
+  "G08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his liberation theology: suffering is traced to historical systems of domination, and God sides with the victims."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Las metáforas teológicas de Marx and his church histories: religion can be fetishist, but prophetic religion liberates."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Philosophy of Liberation: truth arrives in the spoken word of the Other and in praxis, not in wordless contemplation."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his method: knowledge begins from living praxis and the Other's revelation; he is not an empiricist."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed innate knowledge; nothing in his work implies a view."
+  },
+  "K03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Ethics of Liberation: all claims and acts are fallible, yet he answers the skeptic with Apel-style ultimate grounding."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Ethics of Liberation separates practical truth, validity and feasibility; he engages pragmatism without reducing truth to success."
+  },
+  "K05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Defends universal principles against relativism, yet insists all thought has a geopolitical location and that Europe's universality was false."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Liberation: philosophy, popular wisdom and the Other's revelation give knowledge that science cannot."
+  },
+  "K07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Ethics of Liberation's reliance on neurobiology and critical social science as real knowledge."
+  },
+  "K08": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Philosophy of Liberation: our world is a horizon of meaning, but real things precede it and the Other can reveal what lies beyond."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Starts from bodily sensibility to the victim's pain but argues it through reason; no clear ranking."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that everyday consciousness inside a dominating system is ideological and needs critical rupture."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Critique of Eurocentrism: the centre imposes its philosophy as universal and silences the periphery's thought."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics of Liberation: faults the linguistic turn for ignoring material life; the real problems are hunger and exclusion."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim that trusting the Other's word, before any proof, is ethically required."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "El dualismo en la antropología de la cristiandad: rejects soul-body dualism for the Semitic unity of living flesh."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Liberation: the Other is free, the center of their own world, never fully determined by the system."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Affirms responsibility strongly but never addresses whether it is compatible with causal determination."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; grounding consciousness in living corporeality suggests doubt, but any score would be a guess."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of the self-founding ego: community, history and the Other's call constitute us before any choice."
+  },
+  "M08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Ethics of Liberation: drives and the will to live give ethics its content; formal reason alone is empty."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his use of Freud on drives in Ethics of Liberation and in his erotics."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity and memory."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Liberation: identity of self and whole is the logic of Totality; persons remain distinct and exterior."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on innate goodness."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Follows Levinas: responsibility for the Other precedes self-interest; egoism belongs to the totalized system, not to human nature."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Culture and history shape us, but life has given needs; no clear answer."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethics, where self-conscious, responsible human life is the criterion, though he adds ecological concern."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Philosophy of Liberation and Ethics of Liberation: proximity and the community of life come first; the solitary modern ego is a fiction."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his transmodernity: he criticizes modernity's violence but does not propose a return to a simpler past."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Twenty Theses on Politics: institutions are necessary, but their coercion is legitimate only through consensus."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his erotics of liberation, which treats machismo as cultural and political domination; his early versions were conservative."
+  },
+  "H09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Twenty Theses on Politics: power belongs to the people; those who command must command by obeying."
+  },
+  "H10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his historicism: the needs of living bodies are universal, but human beings are thoroughly historical."
+  },
+  "E01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Ethics of Liberation: the duty to produce, reproduce and develop human life in community is a universal material principle."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ethics of Liberation: cultures differ, but every ethical system is judged by its victims and the universal life principle."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ethics of Liberation: utilitarianism rightly sees material happiness but is one-sided; feasibility is only one principle among several."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the absolute wrongness of lying."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Ethics of Liberation is an ethics of principles; it treats virtue and communitarian ethics as partial moments."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Ethics of Liberation: morality needs both material content (life, drives) and practical-discursive reason; neither suffices alone."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his starting point in the excluded Other, the poor and the stranger, on a world scale; no explicit ranking."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his material principle: human life is the criterion; nature matters mainly as the condition of life."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Agrees prevailing morality legitimates the system, but its victims are the poor, not exceptional individuals; rejects Nietzsche's framing."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Philosophy of Liberation: service to the Other, even at the risk of one's life, is the core ethical act."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Ethics of Liberation: responsibility for the suffering victim grounds critique, but he stresses justice over compassion."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Distinguishes violence from legitimate coercion and defends the armed defence of the oppressed."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of evil as the totalization of a system and the will to dominate, not mere ignorance."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his architectonic: the several principles co-determine one another and are meant to fit together, not conflict tragically."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics of Liberation: the good is the fulfilled life of the community; pleasure is only one aspect of it."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed ranking kinds of pleasure."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Levinasian account of desire for the Other as positive; suffering comes from domination and unmet needs."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Ethics of Liberation: the reproduction and growth of life in community is the point; happiness is one moment."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Poverty and hunger negate life; material conditions are ethically decisive."
+  },
+  "L06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Philosophy of Liberation calls for transforming what oppresses; acceptance is the stance the system asks of its victims."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim that life itself carries obligation, together with his creationist theism."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Stresses that most of humanity are victims, but never weighs suffering against joy as such."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Liberation: theory serves the praxis of liberation; contemplation is not the highest life."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Criticizes consumerism but also treats poverty as a negation of life; no clear ideal of simplicity."
+  },
+  "L13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Praises the prophet who breaks with the system, but the fidelity that matters is to the Other, not to oneself."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Philosophy of Liberation: liberation is historical, bodily and communal; flight from the world is rejected as Greek dualism."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his account of proximity: the face-to-face of mother and child or lovers is original, though justice extends beyond it."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His Marx commentaries: living labor is the creative source of all value, and unalienated work fulfils life."
+  },
+  "P01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Twenty Theses on Politics: rejects the Hobbesian picture; power is the community's will to live, delegated to institutions."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his politics: liberal harm limits are too thin; politics must positively secure everyone's life and participation."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Ethics of Liberation and Twenty Theses on Politics: a system that produces poverty and exclusion is unjust and must be transformed."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The victims and excluded are the standard for judging any system, though he criticises Rawls's formalism."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His Marx commentaries: capital's wealth is unpaid living labor, so redistribution answers a prior expropriation."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His Marx commentaries: capital is a fetish feeding on living labor, yet domination is wider than property."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Twenty Theses on Politics: the people are the sole seat of power; representatives exercise obediential power."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Values the denied traditions of the periphery as resources for transmodernity, but subjects every tradition to critique."
+  },
+  "P09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics of Liberation: victims may legitimately transform an unjust order, using proportionate coercion when necessary."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Twenty Theses on Politics: power exercised against the people's will is fetishized and corrupt."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "P12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Defends the national-popular sovereignty of dominated peoples and also a pluriversal world humanity."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ethics of Liberation and his Marx commentaries: the globalized market excludes the majority of humanity."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Liberation reads history as the center's domination of the periphery and the oppressed's struggle for liberation."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Twenty Theses on Politics: legitimacy requires the symmetrical participation and consensus of all those affected."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the theory of punishment."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Domination by class, race, sex and coloniality is naturalised by the system's ideology."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Invention of the Americas: progress is modernity's sacrificial myth; liberation movements win real but reversible gains."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Rejects Hegel's Eurocentric world history; utopia is a regulative horizon, not a guaranteed end."
+  },
+  "C03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Filosofía de la producción: technology is human making; the problem is its subsumption by capital."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote on aesthetics of liberation late; no clear position on this claim."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Twenty Theses on Politics: the people as a collective actor make history; leaders serve them."
+  },
+  "C06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Invention of the Americas: modernity's emancipation has an underside of conquest, slavery and exclusion."
+  },
+  "C07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his pedagogics: schooling can reproduce domination, and structural transformation is what is needed."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his later ecological concern, framed mostly through the survival of life on Earth."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Philosophy of Liberation: philosophy is thinking in service of the liberating praxis of the oppressed."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Philosophy of Liberation: philosophy addresses structural oppression, not the troubles of the individual mind."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Builds large architectonics of ethics and politics, while warning that every closed totality excludes."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of the Cartesian ego as starting point, though he demands critique of inherited Eurocentric teaching."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice: he treats rigorous theory as indispensable to effective praxis."
+  }
+ }
+}

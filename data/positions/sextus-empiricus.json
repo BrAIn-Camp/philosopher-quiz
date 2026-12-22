@@ -1,0 +1,598 @@
+{
+ "id": "sextus-empiricus",
+ "profile": {
+  "displayName": "Sextus Empiricus",
+  "dates": "fl. late 2nd–early 3rd century CE",
+  "blurb": "For every argument about how things really are, an equally strong counter-argument can be found, so he suspends judgment. Calm follows, and he lives by appearances, feelings, custom and practical skills without holding any doctrine.",
+  "primaryWork": {
+   "title": "Outlines of Pyrrhonism",
+   "note": "Book I lays out the whole skeptical way of life clearly and briefly."
+  },
+  "introBook": {
+   "title": "Ancient Scepticism",
+   "author": "Harald Thorsrud"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Outlines III sets arguments for and against body and the incorporeal in balance; he suspends judgment."
+  },
+  "R02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Outlines I: he reports only how things appear and suspends on any underlying reality, Platonic or otherwise."
+  },
+  "R03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Outlines I distinguishes skepticism from Heraclitus's school; Outlines III argues both for and against change and motion."
+  },
+  "R04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "A dogmatic claim about what is non-evident; Outlines III opposes arguments on wholes, parts and number, and suspends."
+  },
+  "R05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Outlines III and Against the Arithmeticians raise puzzles against number; the result is suspension, not denial."
+  },
+  "R06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Outlines III opposes arguments for and against providence and causes; he suspends."
+  },
+  "R07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "A dogmatic thesis about the non-evident nature of things; equally weighty opposing accounts lead to suspension."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Outlines III finds arguments for and against causation equally balanced; fate would be treated the same way."
+  },
+  "R09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Outlines II: no agreed criterion of truth has been found so far; he suspends rather than denies outright."
+  },
+  "R10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Outlines I, mode of relativity: everything appears relative, so we cannot say what anything is in its own nature."
+  },
+  "R11": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "He grants appearances and suspends on what underlies them, neither affirming nor denying a mind-independent world."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Outlines III: following ordinary life he says gods exist and reveres them, but philosophically he suspends judgment."
+  },
+  "G02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Outlines III lists the dogmatists' conflicting views of god's nature, in the world or outside it, and suspends."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Outlines III and Against the Physicists: god's existence is not evident and the proofs offered fail or are contested."
+  },
+  "G04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: assenting to the non-evident without warrant is the dogmatists' rashness; he has no notion of faith as knowledge."
+  },
+  "G05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects the framing: he suspends both on gods and on anything being right or wrong by nature (Outlines III)."
+  },
+  "G06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The soul's existence and nature are disputed among dogmatists (Outlines II); he would suspend."
+  },
+  "G07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: a non-evident doctrine like any other; his method yields suspension."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Outlines III presses exactly this: if god provided for all there would be no evil, yet evil abounds."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Outlines I and III: the skeptic keeps traditional piety as part of ordinary life, without dogma."
+  },
+  "G10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Skeptical non-assertion is not a claim to wordless truth; he would suspend on whether any such truth exists."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "As a physician he relies on observation and recollective signs (Outlines II), while declining to claim knowledge of real natures."
+  },
+  "K02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: a disputed thesis among dogmatists; he would oppose arguments on each side and suspend."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Outlines I: he has found nothing certain and suspends, but calls flat denial of knowledge the Academics' dogma."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Outlines I: appearances are a criterion for action only; he expressly denies this makes them a criterion of truth."
+  },
+  "K05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The ten modes show appearances vary by person, custom and position; on truth itself he suspends."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Against the Professors attacks the theoretical sciences; he keeps only practical crafts that follow appearances."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Outlines II–III: theories of hidden natures remain in undecided dispute; signs revealing the non-evident are rejected."
+  },
+  "K08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Outlines I, ten modes: how things appear depends on the perceiver's constitution and state; what they are in nature is undetermined."
+  },
+  "K09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Outlines I: reason is a deceiver and feelings guide daily life, but he claims truth for neither."
+  },
+  "K10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Outlines I–II: he sides with ordinary life and its observances against the dogmatists' theories, though without affirming it as true."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; the tenth mode notes differing customs and beliefs but does not explain them by power."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he treats the disputes as real conflicts of equally weighty accounts, not as muddles of language."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Outlines: rash assent is the dogmatists' ailment; the Skeptic withholds assent where the matter is unclear."
+  },
+  "M01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Outlines II–III and Against the Logicians: whether soul exists and is bodily or not is undecided; he suspends."
+  },
+  "M02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Outlines II argues the human being is not securely conceivable or apprehended; he suspends rather than asserts no self."
+  },
+  "M03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: fate versus what depends on us was a standing dispute among dogmatists; he would suspend."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; in practice he would follow the laws and customs that hold people to account."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Outlines I: life is guided by feelings, appearances, custom and craft; dogmatic reason is given no command."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; any such identity claim would be one more non-evident doctrine."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Outlines III: he suspends on whether anything is good or bad by nature, human beings included."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Outlines I, first mode: argues at length that the dog is not inferior to humans in reasoning or virtue."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed beyond noting that customs differ between peoples."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Outlines III and Against the Ethicists argue nothing is good or bad by nature; officially he suspends."
+  },
+  "E02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Outlines I, tenth mode: customs and laws conflict and we cannot say which is right by nature. He suspends rather than affirms equality."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he offers no theory of right action."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as his own view."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of goodness; in practice he follows laws and customs."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he offers no account of the source of morality."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; the first mode concerns animals' cognition, not the weight of their suffering."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he lives by conventional laws and customs and finds calm in doing so."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed, though he describes the skeptic as moved by love of humanity."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E13": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "Inferred from Outlines III: he suspends judgment on whether anything is right by nature, and so on whether knowing it would guide action."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Outlines III: disagreement over what is good is undecided; he reports the conflict without asserting no ranking exists."
+  },
+  "L01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Outlines III and Against the Ethicists set Epicurean and rival views on pleasure against each other and suspend."
+  },
+  "L02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: a ranking of goods by nature is exactly what he suspends on."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Outlines I and III: intense pursuit and avoidance, driven by belief in natural goods and evils, causes disturbance."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Outlines I: the end, for whose sake all is done, is tranquillity in belief and moderate feeling in what is unavoidable."
+  },
+  "L05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Outlines I: the skeptic is still troubled by cold, thirst and pain; he only suffers them more moderately."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Outlines I: calm follows suspending judgment; unavoidable feelings are borne better without the belief that they are evil."
+  },
+  "L07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: whether life has a natural end is a dogmatic question; he states the skeptic's aim only as it appears."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Outlines III: without the belief that death is bad by nature, the added fear falls away."
+  },
+  "L10": {
+   "score": -2,
+   "confidence": 1,
+   "basis": "Inferred from Outlines I and III: the skeptic's goal is tranquility in ordinary life; ranking any life as best by nature brings disturbance."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Outlines I: the skeptic lives by the laws and customs handed down to him, without opinions of his own."
+  },
+  "L14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Outlines I: he lives an ordinary engaged life; what is given up is dogmatic belief, not the world."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Practising a craft is one of his four guides to life, but he says nothing on its value."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he has no political theory."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Outlines I: handed-down laws and customs are one of his guides to life, followed without claiming they are wise."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice of following established laws and customs; he gives no ground for revolution."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Against the Musicians disputes claims made for music, but he states no view on art and truth."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; Against the Professors questions whether the liberal studies can be taught at all."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: inquiry aims at the inquirer's own tranquillity, and he lives by existing customs."
+  },
+  "S02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Outlines III, closing chapter: the skeptic, from love of humanity, cures dogmatists' conceit and rashness by argument, like a doctor."
+  },
+  "S03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Outlines I: Skeptics have no school in the sense of a system of doctrines about non-evident things."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He suspends on every doctrine, but doubts proof itself (Outlines II) and keeps the customs and skills he was taught."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Outlines I: opposed accounts are equally weighty; calm comes from leaving them undecided, though inquiry stays open."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Outlines I, the painter Apelles: calm arrived when the anxious effort to settle the truth was given up."
+  }
+ }
+}

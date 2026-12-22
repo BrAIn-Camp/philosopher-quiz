@@ -1,0 +1,598 @@
+{
+ "id": "baron-d-holbach",
+ "profile": {
+  "displayName": "Baron d'Holbach",
+  "dates": "1723–1789",
+  "blurb": "Nothing exists but matter in motion, governed by necessary laws; there is no God, no soul and no free will. Human misery comes from ignorance and superstition, and the cure is knowledge of nature and a morality built on enlightened self-interest.",
+  "primaryWork": {
+   "title": "Good Sense",
+   "note": "A short, punchy digest of the arguments of his System of Nature."
+  },
+  "introBook": {
+   "title": "A Wicked Company: The Forgotten Radicalism of the European Enlightenment",
+   "author": "Philipp Blom"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "System of Nature: the universe is nothing but matter and motion."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "System of Nature: the supposed world beyond nature is a chimera of the imagination."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "System of Nature: motion is essential to matter and every being forms and dissolves; only nature's laws stay constant."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "System of Nature: nature is one great whole, but made of really distinct and diverse kinds of matter."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his materialism and his derivation of all ideas from sensation."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "System of Nature: nature has no ends or intentions; order is only necessary sequence as seen by us."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "System of Nature: spirit and immaterial substance are words without ideas."
+  },
+  "R08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "System of Nature: all that happens is necessary, an unbroken chain of causes and effects."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Nature acts by invariable laws discoverable by experience, but order is relative to us and essences stay unknown."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "System of Nature: each being acts according to its own essence and properties, though all are linked causally."
+  },
+  "R11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "System of Nature: nature is eternal and self-existent; minds are late products of organised matter."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "System of Nature, part 2, and Good Sense: open atheism."
+  },
+  "G02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "System of Nature puts nature in God's place and ends by addressing her, but he opposes keeping the vocabulary of divinity."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "System of Nature, part 2, examines and rejects the proofs of Clarke, Descartes and Newton."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Good Sense and Christianity Unveiled: faith is the surrender of reason and experience."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "System of Nature and Universal Morality: morals rest on human nature and interest; religion corrupts them."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "System of Nature: the soul is the body and perishes with it."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "No soul survives death, so nothing can pass to another life."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Good Sense: the evils of the world refute a good and omnipotent God."
+  },
+  "G09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Christianity Unveiled, The Sacred Contagion and System of Nature: religion is the chief source of human misery."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "System of Nature treats mystical experience as disordered imagination; truth comes from experience stated plainly."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "System of Nature: all ideas come through the senses; experience is the only guide."
+  },
+  "K02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "System of Nature argues at length against innate ideas, including any innate moral sense."
+  },
+  "K03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Confident that experience and reason give secure knowledge of nature, while admitting ignorance of ultimate essences."
+  },
+  "K04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Truth is conformity of ideas with nature, known by experience; he adds that truth is always useful."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nature's laws and the principles of Universal Morality hold for all peoples and times."
+  },
+  "K06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "System of Nature: physics and experience must replace theology and metaphysics in every field, morals included."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "System of Nature: study of nature progressively dispels error, though first principles of matter remain unknown."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his sensationalist realism: the senses, corrected by experience, show bodies as they act on us."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "System of Nature: imagination and enthusiasm are the sources of religious error; reason and experience must rule."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Good Sense appeals to plain natural reason against theology, but he treats received opinion as mostly prejudice."
+  },
+  "K11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "System of Nature and Essay on Prejudices: priests and tyrants foster error to keep peoples in chains."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Theological and metaphysical terms such as God, spirit and immaterial are words without ideas."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essay on Prejudices and Good Sense: credulity is the root of human misery; opinions must be examined."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "System of Nature: the soul is the body viewed in some of its functions."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the soul is just the body's continually modified states; he states no bundle theory."
+  },
+  "M03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "System of Nature, chapter on free agency: man is not free for a single instant."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "System of Nature: necessity does not excuse; society justly restrains and punishes to protect itself."
+  },
+  "M05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: thought is a property of suitably organised matter, and man is a natural machine."
+  },
+  "M06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "System of Nature: feeling and thought are modes of organised matter, to be explained by physics and physiology."
+  },
+  "M07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "System of Nature: temperament, education and circumstances make us; we choose nothing of what we are."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Passions are necessary springs of action; reason, meaning experience, should direct them to true interest."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "System of Nature: we think ourselves free because we do not see the causes that move us."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not discuss personal identity and memory."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: humans are small parts of nature, but he has no notion of a true self identical with it."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "System of Nature and Social System: man is born neither good nor wicked; education and government decide."
+  },
+  "H02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "System of Nature: interest is the sole motive of human actions; virtue is enlightened interest."
+  },
+  "H03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "No innate ideas; education, habit and government form character, on a native temperament that differs."
+  },
+  "H04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "System of Nature: man is a part of nature with no privileged place; his superiority is vanity."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "System of Nature and Universal Morality: man is the being most necessary to man; happiness requires society."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Social System rejects Rousseau: savage life is wretched; the ills come from bad government and are cured by enlightenment."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ethocracy: laws, rewards and penalties must tie interest to virtue; vice springs from bad government, not nature."
+  },
+  "H08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Social System, on women: their faults stem from frivolous education and unjust treatment."
+  },
+  "H09": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Natural Politics: people are naturally unequal in talents and strength, which makes them useful to each other; but authority rests on consent and public benefit."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Universal Morality: the desire for happiness and basic needs are constant, though education modifies people greatly."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Universal Morality: morals are a science founded on the invariable nature of man, independent of opinion."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Universal Morality: one morality for all inhabitants of the globe; customs opposed to it are errors."
+  },
+  "E03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "System of Nature and Social System: virtue is whatever is truly and lastingly useful to human beings in society."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he prizes truthfulness highly, but his standard is utility, which admits no exceptionless rule."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Speaks of virtue as a habitual disposition, but defines and measures it by usefulness."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "System of Nature rejects a moral sense; morality is reasoning from experience about interest."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Universal Morality, which grades duties by relation: family, friends, country, humankind."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Denies human privilege in nature but builds morality on reciprocity among humans; no clear view."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Religious morality harms everyone alike; true morality serves the general happiness."
+  },
+  "E10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Interest is our only motive and ascetic self-denial no virtue; but virtue consists in being useful to others."
+  },
+  "E11": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Universal Morality: compassion is a virtue formed by experience and habit; morality rests on enlightened interest, with justice as the basic virtue."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Condemns wars of conquest but accepts defence and society's right to restrain."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "System of Nature, preface: man is unhappy and wicked because ignorant of nature and his true interests."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Universal Morality: a single standard, the lasting happiness of social beings, settles all moral questions."
+  },
+  "L01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "System of Nature: happiness is continued pleasure; good and evil are what pleases or pains us lastingly."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he prefers durable, reasonable pleasures for their consequences, not for intrinsic rank."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "System of Nature: desires and passions are necessary to life; suffering comes from error."
+  },
+  "L04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "System of Nature: man's end is to preserve himself and make his existence happy."
+  },
+  "L05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "System of Nature: virtue brings self-esteem under persecution, yet in corrupt societies the virtuous are often miserable."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "System of Nature, chapter on fatalism: seeing necessity teaches calm submission to what cannot be changed."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The universe has no purpose, but human nature fixes our aim, happiness; it is not invented."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he rejects both theological gloom and optimism; most evils are remediable products of error."
+  },
+  "L09": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "System of Nature: death is the end of sensation and so nothing to dread; priests created the terror."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: knowledge is valued for its usefulness to society, and the best life is the socially useful one."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No view on hardship and greatness."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Social System and Ethocracy condemn luxury and praise moderation; he does not preach austerity."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Attacked prejudice but published anonymously and gave no ethic of authenticity."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "System of Nature: renunciation of the world is a religious delusion contrary to nature."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Universal Morality counts friendship and family among the chief sources of happiness."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Ethocracy and Universal Morality: idleness breeds vice and boredom; useful occupation is needed for happiness."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Natural Politics: government exists to restrain harmful passions by law, but must itself be bound by law."
+  },
+  "P02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Defends freedom of thought and press, yet Ethocracy has law regulate luxury, gambling and morals."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Social System and Ethocracy attack extreme wealth and misery, while accepting natural inequality as useful."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his aim of the greatest happiness and his calls to give the poor work."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Property is a sacred right from labour, but taxes consented to for public utility are legitimate."
+  },
+  "P06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Natural Politics: property, founded on labour, is the basis of society and justice."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural Politics and Social System distrust the populace and pure democracy; favour representation by enlightened property-holders."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Essay on Prejudices and System of Nature: the age of an opinion proves nothing; tradition preserves error."
+  },
+  "P09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Natural Politics grants a nation's right to depose tyrants; Social System warns revolutions are worse than gradual enlightenment."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Natural Politics and Ethocracy: politics is morality applied to states; deceit and cruelty always harm."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ethocracy: government founded on morality, using law and education to make citizens virtuous."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: one universal morality binds all nations, though he also values a rational patriotism."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Favours freedom of trade, but distrusts luxury commerce and finance and would have law curb them."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Presents history as peoples deceived and oppressed by kings and priests; no class theory."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Natural Politics and Social System: authority is legitimate only by society's consent and its usefulness to the governed."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "System of Nature, chapter on fatalism: punishment is justified only as deterrence and protection."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: prejudices instilled from childhood habituate peoples to their chains; he lacks the modern categories."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Hopes enlightenment will slowly improve morals, while judging his own age corrupt and progress uncertain."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "System of Nature: nature has no plan or goal; events follow by blind necessity."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Champions science and the useful arts as remedies for human ills, while criticising luxury."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: imagination is the main source of error; truth comes from experience and reason."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Hopes for enlightened legislators but explains events by necessity; no settled view."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Describes the peoples of his time as enslaved by despots and priests."
+  },
+  "C07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "System of Nature and Ethocracy: ignorance causes our ills; education and legislation are the cure."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: good and order are relative to sentient beings' well-being; nature itself has no value."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "System of Nature, preface: the aim of truth is human happiness, by destroying harmful errors."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Like Lucretius, he wants philosophy to free minds from fear of gods and death, but also to reform society."
+  },
+  "S03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "System of Nature and Social System derive morals and politics from one account of nature."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essay on Prejudices: re-examine every opinion received in childhood by reason and experience."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Treats contradiction as the mark of error, as in his critique of theology's attributes of God."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Holds that ignorance, not thought, makes us unhappy; reflection is the remedy."
+  }
+ }
+}

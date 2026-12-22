@@ -1,0 +1,598 @@
+{
+ "id": "thomas-hobbes",
+ "profile": {
+  "displayName": "Thomas Hobbes",
+  "dates": "1588–1679",
+  "blurb": "Everything, including the mind, is matter in motion, and humans are driven by desire and fear. Without a common power to keep them in awe they fall into a war of all against all, so peace requires an absolute sovereign.",
+  "primaryWork": {
+   "title": "Leviathan",
+   "note": "His complete argument from human nature to the absolute state, in vivid English."
+  },
+  "introBook": {
+   "title": "Hobbes: A Very Short Introduction",
+   "author": "Richard Tuck"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Leviathan: the universe is corporeal, and what is not body is no part of the universe."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Leviathan and De Corpore: only bodies in motion exist; talk of separated essences is Aristotelian nonsense."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "De Corpore and Leviathan: all change is motion, and life itself is but motion."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nominalism: only individual bodies exist; universals are merely names (Leviathan, ch. 4)."
+  },
+  "R05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Leviathan and De Corpore: nothing is universal but names; mathematical truths follow from definitions and constructions we make."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "De Corpore: only efficient and material causes; final causes apply only to creatures with sense and will, and reduce to efficient ones."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Thoroughgoing materialism; even spirits and God are corporeal (Leviathan; answer to Bramhall)."
+  },
+  "R08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Of Liberty and Necessity: every event, including every act of will, has a necessary cause."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The world is a mechanism reason can model, but only geometry and civil science are certain; physics is hypothetical (De Corpore)."
+  },
+  "R10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "De Corpore: bodies really have magnitude and motion; only sensible qualities depend on a perceiver."
+  },
+  "R11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 1: bodies and their motions exist without us; colour and sound are only phantasms in the perceiver."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Leviathan ch. 12 and 31: reasoning from causes leads to a first mover, called God; his sincerity is disputed."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 31: to say the world is God is to say there is no God, since God is its cause."
+  },
+  "G03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 11–12: inquiry into causes leads to one first eternal cause, though nothing of God's nature can be known."
+  },
+  "G04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Leviathan ch. 32: some mysteries lie above reason and are to be accepted, but not known; revelation claims are doubtful."
+  },
+  "G05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Leviathan: justice and injustice arise only with covenant and a sovereign; laws of nature are theorems of reason about peace."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 38 and 44: the soul is not naturally immortal and dies with the body; only future bodily resurrection."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 44–46 dismisses separable souls and their wanderings as pagan demonology."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 31: God's right to afflict comes from irresistible power, as the answer to Job shows."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Behemoth and Leviathan Part IV blame clergy for civil war, yet a religion controlled by the sovereign supports peace."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Leviathan ridicules insignificant speech and claims of private inspiration; knowledge requires definitions and reckoning."
+  },
+  "K01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 1: every conception begins in sense; but science proper is reasoning from definitions, not mere experience."
+  },
+  "K02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Leviathan ch. 1 and Objections to Descartes: nothing is in the mind that sense did not first beget."
+  },
+  "K03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Geometry and civil philosophy are demonstrable because we make their objects; only natural science stays conjectural (Six Lessons)."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 4: truth is the right ordering of names in affirmations; knowledge aims at power but truth is not defined by success."
+  },
+  "K05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Leviathan ch. 4-5: truths follow from definitions for all who reason rightly; but naming is conventional."
+  },
+  "K06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 5 and 9: science, reasoning from settled definitions, is the only sure knowledge; experience yields mere prudence."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "De Corpore: physics offers possible causes of appearances, not certain ones, though mechanical philosophy is the right approach."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 1: sensible qualities are seemings in us, not in objects; reason can still infer the real motions."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Leviathan: reason is reckoning with names; passion and private inspiration are sources of error."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Overturns common opinions about free will, spirits, and natural sociability by geometrical method."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 11 and Part IV: doctrines are upheld or suppressed as interest dictates; clergy and universities teach what serves their power."
+  },
+  "K12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 4–5 and 46: philosophers' absurdities, like incorporeal substance, come from abuse of words."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his scorn for credulity, qualified by the duty to profess publicly what the sovereign commands."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Leviathan and Third Objections: thinking is motion in a body; incorporeal substance is a contradiction in terms."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his materialism: no soul-substance exists, only a living body whose thoughts and passions succeed one another."
+  },
+  "M03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Of Liberty and Necessity: the will is necessitated; liberty is only absence of external impediment."
+  },
+  "M04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Of Liberty and Necessity: necessity does not make punishment unjust; liberty and necessity are consistent."
+  },
+  "M05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Leviathan: reason is nothing but reckoning, and automata have an artificial life."
+  },
+  "M06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Leviathan and De Corpore explain sense as motion in the organs and brain."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his determinism: character follows from bodily constitution, passions, custom, and education."
+  },
+  "M08": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "Leviathan: unguided passions are mostly madness and reason dictates the laws of nature; yet thoughts serve desires as scouts and spies."
+  },
+  "M09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Leviathan's introduction: by reading himself a man can know the passions of all others."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from De Corpore on identity: a man stays the same through one continuous motion begun at generation, not through memory."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Humans are finite bodies; God is incomprehensible and wholly other (Leviathan)."
+  },
+  "H01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "De Cive, preface: men are not wicked by nature, but their passions make the natural condition a war."
+  },
+  "H02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 14: the object of every voluntary act is some good to oneself; some scholars dispute strict egoism."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Leviathan ch. 30: common people's minds are like clean paper; but bodily constitution and basic passions are inborn."
+  },
+  "H04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Leviathan ch. 3-6: speech and science set humans apart, but beasts share sense, deliberation and will."
+  },
+  "H05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "De Cive: man is made fit for society by education, not nature; consider men as if sprung up like mushrooms."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Leviathan, ch. 13: life without civil society is solitary, poor, nasty, brutish, and short."
+  },
+  "H07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Leviathan, ch. 17: covenants without the sword are but words."
+  },
+  "H08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 20: dominion is not naturally male; fathers rule because commonwealths were founded by them."
+  },
+  "H09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Leviathan, ch. 15: the ninth law of nature requires acknowledging equality, against Aristotle's natural masters and slaves."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Leviathan, introduction: the passions are alike in all men; his translation of Thucydides shows the same lesson."
+  },
+  "E01": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Leviathan, ch. 15: the laws of nature are immutable and eternal, though good and evil otherwise name our appetites and aversions."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Leviathan ch. 6 and 26: civil law sets justice locally, but the laws of nature hold everywhere."
+  },
+  "E03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Leviathan: moral rules are justified as means to each person's preservation and peace, not to aggregate welfare."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Leviathan: force and fraud are virtues in war; one may outwardly profess what the sovereign commands."
+  },
+  "E05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 15: the virtues are dispositions that conduce to peace, but his moral science is a set of laws."
+  },
+  "E06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Leviathan: the laws of nature are dictates of reason, though fear of death and desire for comfort motivate them."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Obligation arises from covenant and common sovereign; outside them is the state of nature."
+  },
+  "E08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 14: no covenant is possible with beasts, so nothing is owed them."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Leviathan condemns vainglory; the moral laws protect all equally and bind the would-be exceptional."
+  },
+  "E10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Leviathan ch. 14: each may preserve himself, and no one gives except for his own good; peace restrains this pursuit."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 6: pity is imagining the like calamity befalling oneself; morality centres on covenant-keeping and peace."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Leviathan, ch. 14: the right to defend oneself by any means can never be laid down."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 27: crimes spring from defective understanding, erroneous reasoning, or sudden force of the passions."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Leviathan ch. 6 and 11: goods are relative to desires and people clash; yet peace is good for all."
+  },
+  "L01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Leviathan ch. 6: good is whatever is desired, and pleasure is its appearance; but he does not urge hedonism."
+  },
+  "L02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his subjectivism about good; he does call curiosity a more lasting delight than carnal pleasure."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Leviathan: to have no desire is to be dead; felicity is continual progress of desire."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 11: there is no final end or greatest good; felicity is only continual success in desire."
+  },
+  "L05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 6: felicity is continual prospering; there is no tranquil contentment in this life."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 6: perpetual tranquillity of mind is impossible while we live, since life is motion."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his denial of any final end or greatest good in a mechanical world; he does not speak of creating meaning."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Misery belongs to the state of nature; no general verdict on life."
+  },
+  "L09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Leviathan and De Cive: fear of violent death is the passion that most reasonably moves men to peace."
+  },
+  "L10": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Leviathan denies any highest good or final end; De Corpore says knowledge is for the sake of power."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he distrusts the pursuit of glory."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 11: a restless desire of power after power; commodious living is a proper aim."
+  },
+  "L13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 29: that private conscience may override law is a seditious doctrine."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Life is desire and motion; worldly security and commodious living are the goods."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a theme of his philosophy."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Industry appears only as a fruit of security."
+  },
+  "P01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Leviathan: without a common power to keep all in awe, life is war of every man against every man."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Leviathan: the sovereign's right is unlimited; subjects' liberty lies only where law is silent."
+  },
+  "P03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Leviathan, ch. 30: equity and public provision for the helpless, but no objection to inequality as such."
+  },
+  "P04": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "Inferred from Leviathan, ch. 30: the state should support those unable to work, but its aim is everyone's safety, not priority for the poorest."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Leviathan, ch. 29: absolute property against the sovereign is a seditious doctrine; property exists by his law."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Leviathan: without mine and thine there is war; property is a benefit of the commonwealth."
+  },
+  "P07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 19: sovereignty may be democratic, but monarchy is best and the sovereign's judgment final."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects the authority of Aristotle, precedent, and custom; claims civil science is no older than his De Cive."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Leviathan and Behemoth: rebellion returns us to the state of war and is never justified."
+  },
+  "P10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Leviathan: the sovereign cannot do injustice to subjects and answers only to God, though cruelty breaks natural law."
+  },
+  "P11": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 30: the sovereign must teach subjects their duties, but for the sake of peace and safety."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Leviathan: commonwealths face one another in the state of nature; duty is to one's own sovereign."
+  },
+  "P13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Leviathan ch. 21 and 24 leave buying and selling free by default but give the sovereign control of trade."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of conflict as each against each for gain, safety, and glory, not between classes."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 21: no obligation without one's own act, but consent given from fear counts and binds."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Leviathan, ch. 15: seventh law of nature, in revenge look not at past evil but the good to follow."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his constant human passions; only the new civil science might secure lasting peace."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his mechanical world without final causes and his cyclical account of rebellion in Behemoth."
+  },
+  "C03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "De Corpore: navigation, building, and the arts are the benefits philosophy brings."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Answer to Davenant: fancy adorns what judgment and philosophy supply."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic; nothing implies an answer."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 30, and Behemoth: sedition comes from false doctrine in universities; right teaching secures peace."
+  },
+  "C08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 6: nothing is good simply; value is relative to the person desiring."
+  },
+  "S01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "De Corpore ch. 1: the end of knowledge is power, and philosophy is for the benefit of human life."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his model of philosophy as demonstrative science yielding power."
+  },
+  "S03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Elements of Philosophy: one deductive system running from body to man to citizen."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 4: those who trust books without reckoning are worse off than the ignorant; yet public doctrine must be obeyed."
+  },
+  "S05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Leviathan, ch. 5: contradiction is absurdity, the mark of failed reasoning."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that the miseries of civil war come from lack of true moral science."
+  }
+ }
+}

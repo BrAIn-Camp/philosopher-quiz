@@ -1,0 +1,598 @@
+{
+ "id": "martin-buber",
+ "profile": {
+  "displayName": "Martin Buber",
+  "dates": "1878–1965",
+  "blurb": "We become persons only by meeting others as a Thou rather than using them as an It. Every true meeting, with a person, a tree, or a work of art, opens onto God, the eternal Thou who can be addressed but never described.",
+  "primaryWork": {
+   "title": "I and Thou",
+   "note": "Short, poetic, and the source of everything else he wrote."
+  },
+  "introBook": {
+   "title": "Martin Buber: The Life of Dialogue",
+   "author": "Maurice S. Friedman"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "I and Thou: the physical world of things is only the It-world; relation and the eternal Thou are real beyond it."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "I and Thou and Hasidism writings: this world is to be hallowed, not seen through; he rejects doctrines of a world of appearance."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a theme; he speaks of moments of meeting, not of flux as the basic fact."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "I and Thou, part three: explicitly rejects doctrines of absorption into unity; relation needs two who remain distinct."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the status of mathematics."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No doctrine of natural teleology; the Hasidic idea of sparks awaiting redemption does not settle it."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from I and Thou: spirit is not in the I but between I and Thou; reality is relational, not mental."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "I and Thou, part two: belief in inevitable fate is the sickness of the age; the free person decides and meets destiny."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from I and Thou: the ordered, graspable world is the It-world; what matters most is met, not comprehended."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "I and Thou: in the beginning is relation, and the I arises through the Thou; yet the other keeps its own otherness."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The ordered It-world is ours, the met Thou independent; no clear answer follows."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "I and Thou, part three, and Eclipse of God: God is the eternal Thou, met in every true relation."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "I and Thou: God is wholly Other as well as wholly present; the world is not God, though God is met in it."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "I and Thou and Eclipse of God: God can only be addressed, never inferred, proven, or expressed as an object."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Two Types of Faith: faith as emunah, lived trust in relation, reaches what conceptual knowledge of the It-world cannot."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Eclipse of God, Religion and Ethics: ethical absoluteness is grounded in relation to the Absolute; values are discovered, not invented."
+  },
+  "G06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He declined to speculate about survival, saying death ends all we can imagine while trusting God's eternity."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "I and Thou, on the Buddha: we do not know whether there is a return, and should not live toward escape from it."
+  },
+  "G08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Asked how life with God is possible after Auschwitz and spoke of God's eclipse, yet kept faith, like Job."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "He attacked institutional religion as a danger to living faith, but saw genuine religiosity as humanity's deepest relation."
+  },
+  "G10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "I and Thou: the meeting yields presence, not sayable content; but he rejects withdrawal into stillness in favour of lived dialogue."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "I and Thou: experience is the mode of I-It; experience alone does not bring the world to us, relation does."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "I and Thou speaks of the inborn Thou, an a priori of relation shown in the child."
+  },
+  "K03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "His narrow ridge and holy insecurity: no sureness of expressible knowledge, but certainty of meeting what remains undisclosed."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Truth must be proven true by living it, but this is existential verification, not usefulness; inferred from Between Man and Man."
+  },
+  "K05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his attacks on collectivist, politicised truth: truth is one, though each person reaches it only through their own relation."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "I and Thou: scientific knowledge belongs to the It-world; the Thou is known only in relation."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from I and Thou: science orders the It-world usefully, but presence and wholeness escape it."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Kant shaped him early, but in I-Thou relation the other is met directly in its own being, not as my construct."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "I and Thou: relation involves the whole being; feelings merely accompany it. He also criticised Bergson's intuition."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed common sense as a test of theories."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his whole work: the problems of human existence are real crises of relation, not linguistic muddles."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Two Types of Faith: emunah is trust that does not rest on reasons or evidence."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his stress on the whole person, body and spirit together, entering relation; he resists dualism and materialism alike."
+  },
+  "M02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "I and Thou: the person who says Thou is real and must not be dissolved; he rejects Buddhist-style doctrines of no self."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "I and Thou and Good and Evil: decision and freedom are the core of personal life."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Guilt and Guilt Feelings: existential guilt is real whatever psychological causes lie behind an act."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from I and Thou: spirit arises between persons in mutual relation; a mechanism belongs wholly to the It-world."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from I and Thou: the person as Thou cannot be captured by the objectifying knowledge of the It-world."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Way of Man: each person has a unique task given in creation, but fulfils it only through decision."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Good and Evil and Hasidic writings: the passions are to be given direction and united with the whole soul, not ruled over."
+  },
+  "M09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He criticised Freud's and Jung's psychologism, though he discussed the unconscious in his 1957 Washington seminars."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity and memory."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "I and Thou, part three: explicitly rejects the Upanishadic identification of the self with the All."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Good and Evil: man is neither good nor evil by nature but polar, capable of both."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "I and Thou: people can and do turn to another as Thou, beyond use and self-seeking."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "I and Thou: the child brings an inborn Thou; essays on education stress the educator's influence too."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Distance and Relation: only humans set the world at a distance and enter relation; yet he describes I-Thou moments with animals."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "I and Thou: through the Thou a person becomes I. What Is Man rejects individualism."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "I and Thou sees the It-world growing through history, but he seeks renewal of community, not return to nature."
+  },
+  "H07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Paths in Utopia: trusts voluntary community over coercive order."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not take a clear position on the sources of gender differences."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Praises the Hasidic zaddik as helper, but states no doctrine of natural rank."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The twofold attitude is perennial, but What Is Man describes changing epochs of human self-understanding; no clear answer."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Eclipse of God: values are found, not invented, though each is grasped only in the concrete situation, not as a code."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Eclipse of God: rejects relativising of values; the ethical has an absolute ground."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Paths in Utopia: the means must be of the same kind as the end; no calculating of outcomes."
+  },
+  "E04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Good and Evil treats the lie as a specifically human evil, but he rejects exceptionless rules in favour of situational responsibility."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Education of Character: the great character answers each situation with the whole being rather than by maxims."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "I and Thou: love is not a feeling but the responsibility of an I for a Thou; morality is response, neither sentiment nor reason."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his dialogical ethics: responsibility is to the one who actually meets and addresses me."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He describes relation with animals but never compared the weight of animal and human suffering."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is Man: criticises Nietzsche's will to power and his picture of the higher man."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Self-enclosed individuality is the opposite of personhood; life is fulfilled in turning to the other."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "I and Thou: love as responsibility for the other is central, though he distinguishes it from feelings such as pity."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Letter to Gandhi, 1939: he does not want force, but would use it if nothing else stopped evil from destroying good."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Good and Evil: evil is indecision and then the affirmation of it, a failure of direction, not ignorance."
+  },
+  "E14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Claims conflict and must be weighed anew each day without a formula, yet there is one direction, toward God."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "I and Thou: life's worth lies in relation; enjoyment and use belong to the It-world."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed a ranking of pleasures."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "I and Thou rejects the Buddha's path of extinguishing craving; Hasidism directs the urges rather than suppressing them."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Meaning is found in relation and in answering what addresses us, not in happiness; I and Thou."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Eclipse of God: against Sartre, meaning and values are discovered in meeting, not invented by us."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote little on death beyond trust in God."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Between Man and Man: the life of dialogue with others, not detached contemplation, is the fulfilled life."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Greatness through hardship is not a theme of his."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Admired the kibbutz but stated no ideal of few wants."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Way of Man and The Question to the Single One: each has a particular way and must not hand decisions to the collective."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "I and Thou: whoever truly goes out to the world goes out to God; he rejects detachment and world-denial."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "I and Thou: relation with particular persons, marriage above all, is where life is real and the eternal Thou is glimpsed."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his labour Zionism and Paths in Utopia: shared, hallowed work builds community."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Paths in Utopia and Society and the State: the state holds surplus power that should shrink before free community."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed Mill's harm principle or its terms."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Paths in Utopia: a religious socialist who backed cooperative settlements with common ownership."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never stated a principle of this kind."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his communitarian socialism in Paths in Utopia."
+  },
+  "P06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Paths in Utopia favours common ownership in communities, but he locates social evil in lost relation and centralised power."
+  },
+  "P07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Paths in Utopia: society should be a federation of small self-governing communities."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "He drew deeply on Bible and Hasidism yet rejected fixed law and authority; tradition must be renewed in each generation."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Paths in Utopia, following Landauer: violent revolution cannot create community; society is rebuilt from cells within."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Paths in Utopia: means must match ends; he allows only the least wrong a situation strictly demands."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Education of character matters greatly to him, but as the work of teachers and communities, not of state power."
+  },
+  "P12": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "His Hebrew humanism: a people has its own task, but nationalism as an end in itself is idolatry."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Paths in Utopia rejects both capitalism and centralised state planning in favour of cooperatives."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He rejects the Marxist reading; history for him is a dialogue between God and humanity."
+  },
+  "P15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Paths in Utopia and Kingship of God: voluntary association is the ideal, and human rule over humans is suspect."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never set out a theory of punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never analysed society in these terms."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "I and Thou: the It-world grows with each age; he calls his era sick and sees no steady moral advance."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His prophetic messianism: history aims at redemption, but that depends on human turning and is never guaranteed."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "What Is Man: modern humans lag behind their own works; technology swells the It-world at the expense of relation."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "I and Thou: art arises when a form meets a person and wants to become a work through them."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He honours prophets and zaddikim but offers no view on what drives history forward."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is Man: modern people are homeless, caught between individualism and collectivism."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Essays on education and his adult education work in Israel; he prized education without treating it as a cure-all."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "I and Thou: one can meet a tree or an animal as Thou, not merely as a thing for use."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Thought must be realised in lived life and community; inferred from Daniel and Paths in Utopia, without Marx's programme."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He was interested in healing through meeting, but philosophy for him points to reality rather than treating the mind."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "He said he had no teaching or system, only pointed to something and led the listener to the window."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Hope for This Hour: trust is basic; universal suspicion is the modern sickness."
+  },
+  "S05": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "I and Thou, part three: the antinomy of freedom and necessity cannot be resolved in thought, only lived."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his warning that abstraction and reflection displace real meeting, though he never disparaged thought as such."
+  }
+ }
+}

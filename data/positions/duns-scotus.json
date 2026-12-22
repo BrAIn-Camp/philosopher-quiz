@@ -1,0 +1,598 @@
+{
+ "id": "duns-scotus",
+ "profile": {
+  "displayName": "John Duns Scotus",
+  "dates": "c. 1266–1308",
+  "blurb": "The world is the contingent creation of a free and loving God, and every individual thing has its own irreducible 'thisness'. The will, not the intellect, is our noblest power: it is free to love what is good for its own sake.",
+  "primaryWork": {
+   "title": "Philosophical Writings: A Selection (trans. Allan Wolter)",
+   "note": "Short, well-chosen extracts on being, God, knowledge and the soul."
+  },
+  "introBook": {
+   "title": "Duns Scotus",
+   "author": "Richard Cross"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ordinatio and De Primo Principio: God, angels and the intellective soul are immaterial beings."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Univocity of being (Ordinatio I): creatures truly have being in the same sense as God; they imitate divine ideas but are fully real."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Aristotelian metaphysics of stable common natures and an immutable God."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ordinatio II d.3: haecceity makes each individual positively and irreducibly distinct; individuality is a perfection, not an illusion."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: necessary truths hold independently of any will, even God's; but intelligibles have being only as objects of divine intellect."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Primo Principio: an essential order of final causes runs through all things, up to a first final cause."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his hylomorphism: matter is a real, positive entity in its own right (Ordinatio II)."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Lectura I d.39: contingency is real; the will can choose opposites at the very same instant."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Metaphysics is a real science of being; De Primo Principio reasons from the world's order to God. Some truths still need revelation."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ordinatio II d.3: things have real common natures plus an intrinsic haecceity, prior to any relations."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism: creatures and their natures exist independently of any created mind, though they depend on God's knowing and willing."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Primo Principio: an infinite first being exists."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God is infinite being, really distinct from and freely creating the finite world."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Primo Principio and Ordinatio I d.2 give an elaborate metaphysical proof of a first efficient, final and most eminent being."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ordinatio Prologue: revealed doctrine is necessary because natural reason cannot reach our supernatural end, the Trinity, or certainty of immortality."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ordinatio III d.37: only love of God is strictly necessary natural law; the second-table precepts depend on God's will."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ordinatio IV d.43: the soul's immortality is certain by faith, though reason gives only probable arguments."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his Christian doctrine of one life followed by resurrection and judgment."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: evil arises from the free will of creatures; he never treats it as evidence against God."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A Franciscan theologian for whom revealed religion directs humans to their ultimate end."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Univocity of being exists precisely so that our concepts and words can truly apply to God; theology is a science."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ordinatio I d.3: knowledge in this life begins from the senses, but first principles are certain from their terms; revelation adds more."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ordinatio I d.3: he follows Aristotle against innate ideas and rejects Henry of Ghent's special divine illumination."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ordinatio I d.3 q.4: against scepticism, certainty of first principles, of things known by experience, and of our own acts."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Truth is conformity of intellect to what is; even practical theology rests on truth about God."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Inferred from his account of necessary truths and of theology and metaphysics as sciences valid for any intellect."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ordinatio Prologue: theology founded on revelation gives knowledge philosophy cannot reach."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: induction grounded in the principle that natural causes act uniformly yields certain knowledge of real natures."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Intuitive cognition grasps an existing thing as present and existing; the intellect knows real common natures."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the will is nobler than the intellect, but truth is reached by rigorous argument, his constant method."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He defends everyday certainties against sceptics yet builds highly technical theories; no stated view on common sense as a guide."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he treats metaphysical questions as real and answers them with real distinctions in things, such as the formal distinction."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ordinatio Prologue and III: faith assents on divine authority beyond evidence, and such assent is meritorious."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ordinatio IV d.43: the intellective soul is an immaterial form; it is the body's form but distinct from the form of corporeity."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Each person is an individual substance with its own haecceity and an immortal soul."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Lectura I d.39; Questions on the Metaphysics IX q.15: the will is a self-determining power for opposites."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Questions on the Metaphysics IX q.15: a naturally determined power is not free; imputability requires the will's power for opposites."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: understanding requires an immaterial intellective soul created by God."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: nature and haecceity are given by God; choices shape moral character but not what we are."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ordinatio III: right reason must guide, but the will is the higher power and is not bound to follow reason's judgment."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: personal identity rests on haecceity and the soul, not on memory."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Creatures are finite and really distinct from the infinite God."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ordinatio II: original sin is the lack of original justice, not a corruption of nature; the will keeps an innate affection for justice."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ordinatio II d.6 and III d.26: the affection for justice lets the will love goods for their own sake, beyond advantage."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the intellect starts without innate ideas, but human nature and the will's two affections are innate."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Inferred from his doctrine of the immaterial intellective soul and free will, which only humans among animals possess."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; family is natural for him but political community arises by agreement."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He contrasts the state of innocence with fallen life, but blames the Fall, not civilisation."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ordinatio IV d.15: after the Fall, property divisions, laws and rulers are needed because the greedy would otherwise seize more."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ordinatio IV d.15 and d.36: political authority comes from consent, and slavery is contrary to natural law save in narrow cases."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The common nature of humanity is a fixed essence, though its state differs before and after the Fall."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Ordinatio III d.37: natural law in the strict sense is necessarily true, and no human belief or will can change it."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his natural law, binding on all peoples."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ordinatio II and Quodlibet 18: an act's goodness depends on object, end and circumstances as judged by right reason, not on results."
+  },
+  "E04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Ordinatio III d.38: lying is always sinful, though not always gravely so."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He locates moral goodness in the act's conformity to right reason and law; virtues are not required for a good act."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Moral goodness requires the judgment of right reason (Quodlibet 18)."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the scholastic order of charity, which he accepts: God first, then self, then those nearer to us."
+  },
+  "E08": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Only rational creatures bear God's image and are ordered to beatitude."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred: the moral law binds all equally as God's command."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The affection for justice exists to moderate the affection for advantage; loving God for his own sake is the highest act."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: love, above all love of God and then neighbour, is the centre of morality, rather than compassion as a feeling."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ordinatio IV d.15: rulers may justly punish, including capital punishment in cases divine law allows."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The will can choose against the intellect's judgment; sin is an act of free will, not a mistake."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: goods are ordered under love of God; the two affections of the will can conflict but are ranked."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The will can love the just good for its own sake, apart from pleasure or advantage."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: spiritual goods outrank bodily ones, though not framed as pleasures."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: suffering stems from sin and the Fall; rightly ordered desire is good."
+  },
+  "L04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ordinatio II d.6: the will can will justice above its own happiness; God is to be loved for himself."
+  },
+  "L05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: true beatitude belongs to the next life; virtue does not guarantee happiness here."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethic of conforming one's will to God's will."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God created humans for an end: to love and enjoy him."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No distinctive position."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ordinatio IV d.49: beatitude lies chiefly in the will's act of love, not in the intellect's vision, against Aquinas."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Franciscan vowed to poverty; he treats evangelical poverty as the more perfect state."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the highest good is loving God; Franciscan detachment from goods serves that end."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Love of God for his own sake is deepest; others are loved in that love (Ordinatio III d.28)."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ordinatio IV d.15: after the Fall, political authority is needed to keep peace, but it rests on common consent."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He holds rulers may enforce religious and moral law, even defending forced baptism of Jewish children (Ordinatio IV d.4)."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on inequality as such."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ordinatio IV d.15: private property rests on positive law made by legitimate authority, not on natural right."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ordinatio IV d.15: property was instituted after the Fall to keep peace; it is a remedy, not the root of evil."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ordinatio IV d.15: political authority arises from the community's common consent and election; no developed theory of popular rule."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his deference to the Church and the saints' authority in theology."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: lying is always sinful (Ordinatio III d.38) and law must be just."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: just law serves the common good and peaceful living; moral formation is chiefly the Church's task."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He discusses just price and merchants' usefulness (Ordinatio IV d.15) but takes no stance on markets versus planning."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ordinatio IV d.15: political authority is legitimate by common consent and election; paternal and ecclesial authority are not."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position on the aims of punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Ordinatio III d.7: Christ's incarnation was willed before any foreseen sin; creation is ordered toward it."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: every creature is good and individually willed by God, independent of human use."
+  },
+  "S01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Ordinatio Prologue: theology is a practical science aimed at right loving, not speculation; but not at changing the world."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy and theology are sciences seeking truth and right love, not remedies for distress."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "His works aim at one ordered science of being and God, built on essential orders (De Primo Principio)."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He argues from Scripture, the Church and earlier authorities, criticising particular opinions rather than doubting wholesale."
+  },
+  "S05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "His characteristic move is to dissolve apparent contradictions with a distinction, notably the formal distinction."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from a life of intensely subtle argument put in the service of loving God rightly."
+  }
+ }
+}

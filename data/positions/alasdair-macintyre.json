@@ -1,0 +1,598 @@
+{
+ "id": "alasdair-macintyre",
+ "profile": {
+  "displayName": "Alasdair MacIntyre",
+  "dates": "1929–2025",
+  "blurb": "MacIntyre holds that modern moral talk is the wreckage of an older, coherent ethics of virtue. We can only reason well about the good from inside a living tradition and a community that shares practices.",
+  "primaryWork": {
+   "title": "After Virtue",
+   "note": "His landmark diagnosis of modern morality and case for returning to the virtues."
+  },
+  "introBook": {
+   "title": "Reading Alasdair MacIntyre's After Virtue",
+   "author": "Christopher Stephen Lutz"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Mature Thomist and Catholic; God, Philosophy, Universities affirms God and a created, non-material order."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelian Thomism, which locates form in things themselves, not in a separate Platonic realm."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Aristotelian essentialism: natures and ends persist through change, though traditions develop historically."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Thomist metaphysics: a real plurality of substances, distinct from each other and from God."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address the ontology of mathematics."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dependent Rational Animals restores the natural teleology After Virtue had set aside; Thomist final causes."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Thomistic realism: mind conforms to things that exist independently of it (Three Rival Versions of Moral Enquiry)."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His early paper Determinism and After Virtue's chapter on unpredictability both deny that human action is determined."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "First Principles, Final Ends and Contemporary Philosophical Issues: Thomist enquiry aims at an intelligible order of things."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Aristotelian essentialism: things, humans included, have natures that fix what their good is (After Virtue; Dependent Rational Animals)."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Thomistic realism: truth is the adequacy of mind to a reality that does not depend on human thought (Whose Justice? Which Rationality?)."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Catholic convert and Thomist; God, Philosophy, Universities states and defends theism."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Thomist theism in God, Philosophy, Universities: God is the transcendent creator, not nature."
+  },
+  "G03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "God, Philosophy, Universities follows Aquinas and Catholic teaching that reason can establish God's existence."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God, Philosophy, Universities: revealed truths exceed reason while remaining consistent with it."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Thomism: natural law is knowable by plain persons through reason but is ultimately God's law."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Standard implication of his Catholic Thomism, which he professed from the 1980s."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Clear implication of Catholic doctrine and of the single narrative unity of a human life in After Virtue."
+  },
+  "G08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "God, Philosophy, Universities admits evil is a standing difficulty for theism but holds it does not defeat belief."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "After Virtue ends hoping for a new St Benedict; religious traditions carry the virtues."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on rational, articulate enquiry within traditions, though Thomism allows that God exceeds our concepts."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "After Virtue's chapter on fact and explanation criticises empiricism; Aristotelian knowledge grasps natures and ends, not bare observations."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Aristotelian Thomism, which denies innate ideas; knowledge begins from the senses."
+  },
+  "K03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Whose Justice? Which Rationality?: every tradition's claims stay open to defeat, yet aim at final truth."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Whose Justice? Which Rationality? defends truth as adequacy of mind to reality against warranted assertibility."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Whose Justice? Which Rationality?: rationality is tradition-bound, but truth claims are timeless; rejects relativism and perspectivism."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "After Virtue denies that the social sciences yield law-like knowledge; theology and philosophy are genuine knowledge."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Epistemological Crises, Dramatic Narrative and the Philosophy of Science reads science realistically as rational progress through traditions."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "As a Thomist realist he rejects the Kantian picture; the mind can become adequate to its objects."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "After Virtue attacks emotivism and Moorean intuitionism; moral knowledge needs practical reasoning and trained judgment."
+  },
+  "K10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his trust in plain persons' practical knowledge alongside his claim that modern common sense is corrupted."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "After Virtue: managerial expertise is a moral fiction masking power; he retains Marxist ideology critique."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "After Virtue treats moral problems as historical and social, and criticises ahistorical analytic philosophy."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Three Rival Versions: enquiry must begin with trust in teachers and tradition, believing in order to understand."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Dependent Rational Animals stresses our animal bodies; Thomist hylomorphism rejects Cartesian dualism yet keeps the soul."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "After Virtue, on the unity of a human life: the self is a narrative unity from birth to death."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His anti-determinist papers and his Thomist account of practical reasoning and accountability."
+  },
+  "M04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his early argument that rational, accountable action cannot be causally determined."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address machine consciousness."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss the explanatory gap for consciousness."
+  },
+  "M07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "After Virtue rejects the emotivist, criterionless choosing self; roles, tradition, and nature give us our identity."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "After Virtue and Ethics in the Conflicts of Modernity: desires must be educated by practical reason."
+  },
+  "M09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Unconscious: A Conceptual Analysis, critical of Freud's theory, and later stress on self-deception."
+  },
+  "M10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "After Virtue rejects psychological-continuity accounts; I remain the subject of one narrative, and Dependent Rational Animals grounds identity in the animal body."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Catholic theism: creatures are distinct from God."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Thomist-Aristotelian: humans are naturally directed to the good but become good only through habituation into the virtues."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dependent Rational Animals rejects the egoism and altruism contrast; virtuous people pursue common goods."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Dependent Rational Animals grounds ethics in our biological nature, while insisting community forms us."
+  },
+  "H04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Dependent Rational Animals stresses kinship with dolphins and other animals while keeping humans as distinctively rational."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "After Virtue and Dependent Rational Animals: we flourish only through networks of giving and receiving."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "After Virtue condemns liberal modernity, not civilisation; he praises small communities but is no primitivist."
+  },
+  "H07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his Thomist view that law educates and that virtues need communal rules."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not take a clear position on the origins of gender differences."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "After Virtue rejects Aristotle's natural slavery and denies managers have real expertise to rule."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "After Virtue is strongly historicist about the self, yet Dependent Rational Animals affirms a constant human nature and end."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Intractable Disputes about the Natural Law: its precepts bind all, whatever is believed; After Virtue opposes emotivism."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Whose Justice? Which Rationality? argues against relativism: one tradition can prove rationally superior to another."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "After Virtue treats utilitarianism as a failed Enlightenment project resting on a fictitious notion of utility."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Truthfulness, Lies, and Moral Philosophers: truthfulness is near-exceptionless, but lying to protect the innocent can be required."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "After Virtue: the virtues, not rules or utility, are primary in the moral life."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "After Virtue is a sustained attack on emotivism and on Hume's grounding of morals in passion."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Is Patriotism a Virtue?: morality is learned and sustained in particular communities, which have special claims."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Thomism; Dependent Rational Animals respects animals but does not equalise claims."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "After Virtue, 'Nietzsche or Aristotle?': he chooses Aristotle and treats the Nietzschean great man as a moral dead end."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Dependent Rational Animals: just generosity and the virtues of acknowledged dependence are central."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Dependent Rational Animals makes misericordia a key virtue, alongside justice and practical wisdom."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He accepted the Thomist just war tradition while opposing particular wars."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Aristotelian account in After Virtue and Dependent Rational Animals: wrongdoing stems from defective character and desire, not just ignorance."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "After Virtue criticises Weber's and Berlin's pluralism; goods are ordered within the unity of a life."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "After Virtue: goods internal to practices cannot be reduced to pleasure; critique of Bentham and Mill."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from After Virtue's ranking of goods internal to practices above external goods; he would not call them pleasures."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ethics in the Conflicts of Modernity: desires must be educated and redirected toward real goods, not extinguished."
+  },
+  "L04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Ethics in the Conflicts of Modernity attacks happiness as a feeling; the true end is flourishing and ultimately God."
+  },
+  "L05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelian view that flourishing needs external goods and community."
+  },
+  "L06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Dependent Rational Animals: acknowledging vulnerability matters, but he resists Stoic withdrawal."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "After Virtue: human life has a telos; the self that invents its own values is the modern error."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no overall tally of suffering against joy."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not write directly on the fear of death."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Thomism, where contemplation of God is the final end, balanced by his stress on practices."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from After Virtue: virtues are won through the harms and dangers met in a quest."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "After Virtue condemns acquisitiveness; he praises fishing and farming communities with modest material aims."
+  },
+  "L13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "After Virtue rejects expressive individualism; the self finds its good through roles and community, though communities may resist the dominant order."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethics of engaged practices, family, and local community."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Dependent Rational Animals: family and friendship sustain flourishing, but within a common good and a final end beyond them."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "After Virtue on practices and Ethics in the Conflicts of Modernity on good work against alienated labour."
+  },
+  "P01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "He distrusts the modern nation-state and looks to local communities, in Dependent Rational Animals."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "After Virtue and Whose Justice? Which Rationality? reject liberal neutrality; politics must aim at shared goods."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dependent Rational Animals argues that communities of the common good must limit economic inequality."
+  },
+  "P04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Dependent Rational Animals: just generosity gives according to need, especially to the disabled; but he rejects Rawls's framework."
+  },
+  "P05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "After Virtue treats Nozick's entitlement theory as rootless as Rawls's; both ignore desert and community."
+  },
+  "P06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his lasting critique of capitalism alongside the Thomist acceptance of property ordered to common use."
+  },
+  "P07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Dependent Rational Animals favours small-scale shared deliberation by plain persons over managerial expertise."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Whose Justice? Which Rationality?: reasoning needs tradition, though as a living argument, not Burkean deference."
+  },
+  "P09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from After Virtue's turn from revolutionary politics to building local communities."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His natural law essays defend exceptionless negative precepts binding rulers too."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Aristotelian politics aims at virtue; but he trusts local communities, not the nation-state, with this task."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Is Patriotism a Virtue? defends particular loyalty as a ground of morality against liberal universalism."
+  },
+  "P13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "After Virtue and Ethics in the Conflicts of Modernity attack market capitalism as corrosive of practices and virtue."
+  },
+  "P14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from the class analysis he retains from Marx in Ethics in the Conflicts of Modernity."
+  },
+  "P15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Authority of traditions, teachers and practices does not rest on individual consent; he rejects contractarian liberalism."
+  },
+  "P16": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from After Virtue's insistence that desert is central to justice."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Marxist-derived view that class domination is masked by liberal ideology; less on race or gender."
+  },
+  "C01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "After Virtue's opening thesis: modern moral culture is a fragmented ruin of an older order."
+  },
+  "C02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of Marxist and Hegelian historical laws together with Christian belief in providence."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of bureaucratic and instrumental rationality in After Virtue; technology itself is not his theme."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from After Virtue's reliance on narrative, Homer, and Jane Austen to convey moral understanding."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from After Virtue: traditions, practices, and communities carry history, and it is unpredictable."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "After Virtue: modern freedom is the emptiness of the emotivist self under bureaucratic control."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from God, Philosophy, Universities and his stress on moral education, which he ties to community."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Thomist doctrine that creation is good in itself."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Theses on Feuerbach: A Road Not Taken; philosophy must be embodied in social practice."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "After Virtue treats the therapist as a character of emotivist culture; philosophy is enquiry into truth and the good."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "God, Philosophy, Universities seeks an integrated understanding; Thomism is systematic yet always unfinished and open to revision."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Whose Justice? Which Rationality?: there is no tradition-free standpoint; enquiry starts from inherited authority."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "After Virtue grants tragic conflict; later, in Moral Dilemmas, he follows Aquinas that real dilemmas stem from prior wrongdoing."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that plain persons are already engaged in practical philosophical reasoning."
+  }
+ }
+}

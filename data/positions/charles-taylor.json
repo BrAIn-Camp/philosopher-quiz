@@ -1,0 +1,598 @@
+{
+ "id": "charles-taylor",
+ "profile": {
+  "displayName": "Charles Taylor",
+  "dates": "b. 1931",
+  "blurb": "Taylor sees humans as self-interpreting beings who find their identity against shared horizons of meaning, never alone. He thinks modern life holds real moral gains and real losses, and that science cannot capture what matters most.",
+  "primaryWork": {
+   "title": "The Ethics of Authenticity",
+   "note": "Short, clear lectures on what is right and wrong with modern individualism."
+  },
+  "introBook": {
+   "title": "Charles Taylor",
+   "author": "Ruth Abbey"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His lifelong target is reductive naturalism, from The Explanation of Behaviour to Sources of the Self; he is a theist."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Sources of the Self affirms ordinary life; Retrieving Realism defends direct contact with the everyday world."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has no metaphysics of flux; his historicism concerns culture and identity."
+  },
+  "R04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Christian theism and stress on dialogue between distinct persons; Hegel rejects Hegel's monist synthesis."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not addressed the ontology of mathematics."
+  },
+  "R06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Explanation of Behaviour defends teleological explanation for living agents, not a purpose for everything in nature."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Retrieving Realism (with Dreyfus) defends realism about an independent universe, against idealism."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Explanation of Behaviour and his essays on agency reject mechanistic determinism of human action."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Retrieving Realism: we can grasp nature as it is, though no single order is guaranteed."
+  },
+  "R10": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Retrieving Realism, with Hubert Dreyfus, defends science's access to things' own natures; his relational view concerns selves and meanings, not everything."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Retrieving Realism, with Dreyfus: science describes a universe independent of us; human meanings are not so."
+  },
+  "G01": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "A practising Catholic; A Catholic Modernity? and A Secular Age are written from avowed faith."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Secular Age defends transcendence beyond the immanent frame against purely immanent spiritualities."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Secular Age: neither belief nor unbelief can be proven; both rest on an overall take."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Secular Age: faith opens to a fullness that the closed immanent frame cannot register."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Sources of the Self: secular moral sources are real, though he suspects theism sustains high standards best."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Catholic faith and A Secular Age's discussion of death and eternity."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Christian commitments; reincarnation is no part of his outlook."
+  },
+  "G08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "A Secular Age takes the problem of evil seriously and rejects tidy theodicy, yet keeps faith."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "A Secular Age grants religious violence but argues religion is a deep source of human fullness."
+  },
+  "G10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Sources of the Self and The Language Animal prize articulation, including poetry's 'subtler languages', over silence."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Overcoming Epistemology and Interpretation and the Sciences of Man reject empiricism; understanding is interpretive."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He speaks of a pre-reflective background, not of innate knowledge."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Validity of Transcendental Arguments: some features of embodied agency are indubitable."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His exchanges with Rorty, including Rorty in the Epistemological Tradition, reject pragmatist accounts of truth."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Rejects relativism in The Ethics of Authenticity, but holds human truths are reached through fusion of horizons."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Interpretation and the Sciences of Man: the natural science model fails for human affairs."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Retrieving Realism defends a pluralistic robust realism about natural science."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Retrieving Realism rejects the mediational picture: we are in direct contact with reality."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Self-Interpreting Animals: emotions disclose what matters; moral intuitions anchor reasoning in Sources of the Self."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the best account principle in Sources of the Self: lived experience outranks reductive theory."
+  },
+  "K11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Foucault on Freedom and Truth criticises reducing truth to regimes of power, while granting partial insight."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Language Animal: language constitutes human meaning; philosophical problems are substantive, not mere confusions."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Secular Age and Varieties of Religion Today side with William James against Clifford's ethics of belief."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Following Merleau-Ponty he stresses embodied agency, rejecting both Cartesian dualism and reduction to the brain."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sources of the Self rejects Parfit and the punctual self; identity is a narrative orientation to the good."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "What Is Human Agency? and Responsibility for Self: agents evaluate and can reshape their own desires."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejects mechanistic determinism and has not taken a stand on compatibilism."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cognitive Psychology and related essays, close to Dreyfus: computers lack the significance things have for embodied agents."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophical Papers: experienced meaning is subject-related and escapes the absolute terms of natural science."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Ethics of Authenticity and 'What Is Human Agency?': choice presupposes unchosen horizons of significance; against Sartre's radical choice."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Sources of the Self criticises disengaged reason's mastery of desire and values Romantic expressive integration."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His notions of the background and social imaginaries: much that shapes us is inarticulate, though partly articulable."
+  },
+  "M10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Sources of the Self: identity is knowing where I stand, within a remembered narrative."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian theism and dialogical view of the self."
+  },
+  "H01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "A Secular Age rejects both natural innocence and misanthropy; humans are capable of agape and violence."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Atomism' and Sources of the Self reject egoist and utilitarian pictures of motivation."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Sources of the Self criticises Locke's punctual self; he also rejected behaviourism in The Explanation of Behaviour."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Self-Interpreting Animals and The Language Animal: only humans are strong evaluators constituted by language."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Atomism and The Politics of Recognition: the self is dialogical and formed in community."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Authenticity rejects the knockers of modernity as firmly as its boosters."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "A Secular Age criticises 'code fetishism'; rules cannot replace moral motivation and sources."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He supports feminist recognition claims but states no thesis on the origins of gender differences."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his commitment to equal dignity and participatory self-rule."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sources of the Self: the modern identity is a historical creation; selfhood changes across eras."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sources of the Self, Part I: goods make real claims on us that our best account cannot explain away."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Ethics of Authenticity attacks soft relativism; The Politics of Recognition allows only a presumption of equal worth."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Diversity of Goods: utilitarianism flattens qualitatively different goods into one measure."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "A Secular Age criticises code fetishism: no rule can be exceptionless."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sources of the Self: ethics concerns what it is good to be, not only what it is right to do."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Self-Interpreting Animals rejects the split: moral feelings are articulate perceptions of real goods, open to reasoning."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his affirming universal benevolence as a modern good while defending particular communities and patriotism."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his grounding of dignity in distinctively human capacities."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sources of the Self takes Nietzsche's challenge seriously but sides with benevolence and equal dignity."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Authenticity condemns narcissistic self-fulfilment; A Catholic Modernity? holds up agape."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sources of the Self and A Secular Age put agape and benevolence at the centre, among plural goods."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his mainstream social democratic politics; he is not a pacifist."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Christian and Augustinian sense of a divided will in Sources of the Self."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Diversity of Goods: goods are plural and conflict, though he hopes some conflicts can be reconciled."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Diversity of Goods and What Is Human Agency?: goods differ in kind and are not reducible to pleasure."
+  },
+  "L02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Strong evaluation in What Is Human Agency?: some ends are higher and worthier than others."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his affirmation of ordinary life and desire in Sources of the Self."
+  },
+  "L04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "A Secular Age: fullness may lie beyond human flourishing; exclusive humanism narrows our aims."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss whether virtue suffices for happiness."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has no stated view on Stoic acceptance."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Ethics of Authenticity: self-chosen meaning is empty without horizons of significance that we do not choose."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offers no overall tally of suffering against joy."
+  },
+  "L09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from A Secular Age: death is a real loss, and love calls for eternity."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Sources of the Self: the affirmation of ordinary life rightly displaced the supposed higher contemplative life."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on hardship as a condition of greatness."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He criticises consumerism but does not advocate a life of few wants."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "The Ethics of Authenticity defends authenticity as a real ideal, tied to others and to shared horizons."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sources of the Self affirms ordinary life; A Secular Age criticises excarnation and flight from the world."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Sources of the Self: family and love are central modern goods, among others including God."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sources of the Self: the affirmation of ordinary life dignifies work and production."
+  },
+  "P01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his support for an active democratic state, justified by common goods, not Hobbesian fear."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "What's Wrong with Negative Liberty and The Politics of Recognition: collective goals like cultural survival can justify limits."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Long-time democratic socialist and New Democratic Party candidate; The Pattern of Politics argues for equality."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "'The Nature and Scope of Distributive Justice': egalitarian, but against Rawls's procedural framing."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Atomism argues against Nozick: rights presuppose obligations to sustain the society that makes freedom possible."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his non-Marxist social democracy."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Authenticity warns against soft despotism and urges participatory self-government, following Tocqueville."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sources of the Self retrieves buried traditions as moral sources, but he also affirms modernity's gains."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "A reforming democratic socialist; Hegel and Modern Society criticises revolutionary absolute freedom."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not addressed political dirty hands."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Cross-Purposes: The Liberal-Communitarian Debate: a polity may pursue shared goods, within firm basic rights."
+  },
+  "P12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "'Why Democracy Needs Patriotism', his reply to Nussbaum: we must be cosmopolitans and patriots together."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Authenticity treats unchecked markets as an instance of runaway instrumental reason."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He rejects Marxist and Foucauldian reductions; Sources of the Self stresses moral ideals in history."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Atomism: we have unchosen obligations to belong to and sustain our society."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not written on the aims of punishment."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Politics of Recognition: misrecognition imprints demeaning self-images on women and colonised peoples."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Sources of the Self: universal rights and concern for suffering are real moral gains, with accompanying losses."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Hegel and A Secular Age reject Hegel's necessary progress and linear subtraction stories."
+  },
+  "C03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Ethics of Authenticity: instrumental reason is a malaise, but technology can be reframed and is not simply loss."
+  },
+  "C04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Sources of the Self on epiphanic art and 'subtler languages'; Cosmic Connections on Romantic poetry."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Modern Social Imaginaries: broad shifts in shared understanding drive historical change."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Ethics of Authenticity: modern freedom is a real achievement, threatened by fragmentation and soft despotism."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He makes no general claim about education as a social cure."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Authenticity and Sources of the Self: nature makes claims on us beyond human use."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his combining political activism with philosophy understood as articulation and retrieval."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Overcoming Epistemology: he frees us from a captivating picture, but mainly offers positive articulation."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Diversity of Goods rejects single-principle theories, though he writes large unifying narratives."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Overcoming Epistemology' and Sources of the Self reject Cartesian self-grounding reason; we always reason from a background."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Sources of the Self closes on unresolved conflicts among modern goods, while hoping for reconciliation."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of disengaged reason, not of reflection; articulacy enriches life."
+  }
+ }
+}

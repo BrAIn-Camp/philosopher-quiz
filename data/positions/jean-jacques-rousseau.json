@@ -1,0 +1,598 @@
+{
+ "id": "jean-jacques-rousseau",
+ "profile": {
+  "displayName": "Jean-Jacques Rousseau",
+  "dates": "1712–1778",
+  "blurb": "Human beings are good by nature, and it is society, with its inequality, vanity and dependence, that corrupts them. Freedom survives only where equal citizens obey laws they give themselves, and where the heart's conscience is trusted over clever reasoning.",
+  "primaryWork": {
+   "title": "Discourse on the Origin of Inequality",
+   "note": "Short and vivid: his story of how society corrupted naturally good humans."
+  },
+  "introBook": {
+   "title": "Rousseau: A Very Short Introduction",
+   "author": "Robert Wokler"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Emile, Profession of Faith of the Savoyard Vicar: matter cannot think or move itself; God and an immaterial soul exist."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the Vicar accepts the sensible world as real; Rousseau's deeper truth is the heart and nature, not a Platonic realm."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reveries, Fifth Walk: everything on earth is in continual flux; said of human affairs, not as metaphysics."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Vicar's dualism of matter and spirit and a God distinct from his creation."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the status of mathematical objects."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Savoyard Vicar: the order and harmony of the universe show an intelligent will, though its final end is unknown to us."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Savoyard Vicar: matter is real but passive, moved by will; two substances, not mind alone."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Discourse on Inequality and the Vicar: free agency distinguishes man from the animal machine."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Savoyard Vicar: the world is wisely ordered, but impenetrable mysteries surround us and reason grasps little."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No metaphysical view on whether natures are relational."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Savoyard Vicar: objects exist outside me and cause my sensations."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Savoyard Vicar; Letter to Voltaire on Providence; Social Contract's civil religion."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Savoyard Vicar: God is an intelligent will distinct from nature, though known through nature rather than churches."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Vicar argues from motion and order but rests belief on inner sentiment, distrusting the philosophers' abstract proofs."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Taking faith as the heart's inner assent: the Vicar and Letter to Voltaire believe where reasoning cannot decide. He rejects dogma."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Savoyard Vicar: without God the just man is a fool; Social Contract 4.8 holds atheists cannot be good citizens."
+  },
+  "G06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Savoyard Vicar: the soul is immaterial and survives the body; the life to come is a dogma of the civil religion."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Vicar's view of one life followed by a state where the soul remembers it."
+  },
+  "G08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Letter to Voltaire on Providence: evil is man's own work; providence is justified."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Attacks priests and intolerance but holds religion necessary to virtue and the state (Social Contract 4.8)."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reveries, Fifth Walk: the wordless feeling of existence in reverie gives a self-sufficient happiness."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Emile: learning starts from the senses and things, not books; but conscience is an innate sentiment."
+  },
+  "K02": {
+   "score": -2,
+   "confidence": 3,
+   "basis": "Emile, book 1: we are born able to learn but knowing nothing. Conscience is innate, but as feeling rather than knowledge."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Savoyard Vicar: doubts the systems of philosophers but is certain of his own existence and of conscience."
+  },
+  "K04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Limits inquiry to what matters for conduct and believes what consoles, yet his motto pledged his life to truth."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Savoyard Vicar: the same ideas of justice and goodness are found among all nations."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Discourse on the Sciences and Arts; the Vicar ranks conscience above learning."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "First Discourse: the sciences are born of vices and breed error; the Vicar finds philosophers' systems contradictory."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No worked-out view on whether the mind structures experience."
+  },
+  "K09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Savoyard Vicar: conscience never deceives us, while reason often does."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Trusts the simple person's heart over philosophers, but attacks public opinion and embraces paradox over prejudice."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "First Discourse: arts and sciences garland the chains of the powerful; Second Discourse: law disguises the usurpation of the rich."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote on the origin of languages but never treated philosophical problems as linguistic confusions."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Letter to Voltaire and the Vicar: he believes on the testimony of the heart where proof fails."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Savoyard Vicar: two substances; the soul is immaterial and active."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Savoyard Vicar: the soul is a simple, lasting substance, though Rousseau's autobiographies show a shifting self."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourse on Inequality: man is a free agent; the Vicar: I am free in my actions."
+  },
+  "M04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Vicar: man is accountable, and providence blameless, precisely because the will is free."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Second Discourse: animals are ingenious machines; willing and choosing are spiritual acts that mechanics cannot explain."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourse on Inequality: the power of willing is purely spiritual and inexplicable by the laws of mechanics."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Freedom and perfectibility let humans remake themselves, but it is history and society, more than choice, that shape us."
+  },
+  "M08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Conscience and natural feeling should guide; reflection corrupts. Yet Emile says virtue means the will mastering the passions."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Amour-propre works on us unseen and the Confessions probe hidden motives, though he claims to know his own heart."
+  },
+  "M10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Savoyard Vicar: the identity of the self is prolonged only by memory."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Vicar's God, who is distinct from the created soul."
+  },
+  "H01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Emile and Letter to Beaumont: man is naturally good, with no original perversity in the heart."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Discourse on Inequality: pity is natural alongside self-love; though Emile derives all passions from amour de soi."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Society and education make us what we are, but we are born with self-love, pity and a natural course of development."
+  },
+  "H04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Freedom and perfectibility set humans apart and the Vicar calls man king of the earth, though animals feel and deserve consideration."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Social Contract 1.8: only the civil state makes man intelligent and moral; yet natural man was whole alone."
+  },
+  "H06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "First and Second Discourses, though he denies that we can go back."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Vice comes from bad institutions, not nature; but corrupted peoples need laws, and the Social Contract keeps penalties."
+  },
+  "H08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Emile, book 5: the different roles and education of Sophie and Emile follow from nature."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Rejects natural slavery and natural authority; yet favours elective aristocracy and an extraordinary Legislator."
+  },
+  "H10": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Discourse on Inequality: the human soul has been altered by history beyond recognition."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Savoyard Vicar: conscience is an innate, universal principle of justice."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Vicar answers Montaigne's relativism: beneath differing customs all peoples share the same sense of justice."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: goodness lies in intention, conscience and purity of heart, not calculation of results."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reveries, Fourth Walk: harmless fictions are not lies; truth is owed where it matters to someone."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Emile and Julie: morality is a matter of a good heart and virtue, not maxims or reckoning."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Savoyard Vicar: acts of conscience are sentiments, not judgments; reason shows the good, conscience makes us love it."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Emile and Discourse on Political Economy: humanity's sentiment weakens when stretched worldwide; distrust cosmopolitans who neglect neighbours."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Discourse on Inequality, preface: animals are sentient and must not be needlessly mistreated, but they are not our equals."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Criticises conventional morality as hypocrisy and vanity, not as a brake on superior individuals."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Self-love is natural and good, but virtue is the sacrifice of private will to the general will."
+  },
+  "E11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Discourse on Inequality: pity is the source of all the social virtues."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Social Contract accepts self-preservation, citizen soldiers and the death penalty."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Vicar sees the good, loves it, and still does evil; the First Discourse denies that knowledge makes people virtuous."
+  },
+  "E14": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Emile says one must choose between making a man and making a citizen, yet trusts nature and conscience to show the right order."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Virtue, freedom and conscience are goods beyond pleasure (Emile, Social Contract)."
+  },
+  "L02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "First Discourse and Letter to d'Alembert rank simple, rustic pleasures above refined arts and learning."
+  },
+  "L03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Emile, book 2: unhappiness lies in desires exceeding our powers; the wise reduce their desires."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Emile: happiness is every sentient being's end, yet virtue and freedom are valued even at its cost."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Vicar finds contentment in virtue, yet needs an afterlife because the just suffer here."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Emile: submit to necessity and stay within nature's bounds; Reveries: resignation brings calm."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Savoyard Vicar: humans have a place in a providential order."
+  },
+  "L08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Emile, book 2, says we suffer more than we enjoy; Letter to Voltaire insists life is on balance good."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Emile and Discourse on Inequality: fear of death is unnatural, bred by doctors, philosophers and priests."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourse on Inequality: the state of reflection is contrary to nature."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Emile: hardening by hardship; virtue belongs to a being weak by nature and strong by will."
+  },
+  "L12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Both Discourses, Emile and his plans for Corsica praise frugal, rustic simplicity over luxury."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Confessions and Reveries: living sincerely by one's own nature against opinion; amour-propre makes us live outside ourselves."
+  },
+  "L14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Emile is taught to bear loss and the Reveries withdraw, but Rousseau prizes love, friendship and country."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Julie and Emile, where intimate love, friendship and family are the centre of happiness."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Emile learns a manual trade; working is a duty of social man, and idleness is theft."
+  },
+  "P01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Discourse on Inequality rejects Hobbes: natural man is not harmful; yet the Social Contract's sovereign is absolute."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Social Contract: censorship, civil religion, and forcing citizens to be free."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Social Contract 2.11: no citizen rich enough to buy another, none poor enough to have to sell himself."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his concern that laws favour the rich and from his aim of rough equality."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourse on Political Economy supports taxing luxury and wealth; property is subordinate to the community."
+  },
+  "P06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Second Discourse, Part II: the first enclosure founded civil society and its crimes, wars and miseries; yet he would regulate, not abolish, property."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Social Contract: sovereignty belongs inalienably to the people and cannot be represented."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Social Contract 2.12 and Government of Poland prize ancient customs and morals; yet he condemns existing institutions."
+  },
+  "P09": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Discourse on Inequality: force may overthrow a despot; yet he feared revolutions and advised gradual change for Poland."
+  },
+  "P10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reads Machiavelli as a republican satirist; yet his Legislator must invoke the gods to persuade (Social Contract 2.7)."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discourse on Political Economy and Government of Poland: the state must form citizens and make virtue reign."
+  },
+  "P12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Emile, Discourse on Political Economy and Considerations on the Government of Poland: patriotism over cosmopolitanism; the citizen loves his own country first."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Plans for Corsica and Poland favour agrarian self-sufficiency and distrust commerce, money and finance."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourse on Inequality: civil society was a ruse of the rich; inequality hardens into master and slave."
+  },
+  "P15": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Social Contract, book 1: no one has natural authority over another, and force creates no right."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Emile's rejection of punishment as such and Social Contract 2.5 on protecting society and reclaiming wrongdoers."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: people take their chains for freedom (Social Contract, First Discourse); but he defends women's subordination."
+  },
+  "C01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "First Discourse: morals have declined as the arts and sciences advanced."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourse on Inequality tells of decline through contingent accidents, with no destined goal."
+  },
+  "C03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Reading technology as arts, sciences and conveniences: both Discourses say they soften and corrupt us."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letter to d'Alembert: theatre flatters passions and does not teach; yet he valued music as expressing feeling."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Social Contract 2.7 and Government of Poland: great Legislators like Lycurgus and Moses form peoples."
+  },
+  "C06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Social Contract 1.1 and 3.15: man is everywhere in chains; modern peoples are slaves compared with ancient citizens."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Emile; Government of Poland: education gives souls their national form. Yet good education needs a good society."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Reveries, Seventh Walk, which rejects viewing plants merely as remedies and loves nature for itself."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Scorns idle speculation and wants truths useful to conduct, but denied wishing to overturn existing states."
+  },
+  "S02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: philosophy unsettles more than it heals; the Vicar finds peace in the heart's simple faith."
+  },
+  "S03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He claimed his works form one system built on natural goodness; yet the Vicar distrusts metaphysical systems and abstractions."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Emile must discover rather than accept on authority; the Vicar starts in doubt but ends by trusting inner assent."
+  },
+  "S05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Emile: prefers being a man of paradoxes to a man of prejudices; leaves man and citizen unreconciled."
+  },
+  "S06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Discourse on Inequality: the man who meditates is a depraved animal; First Discourse on learning versus virtue."
+  }
+ }
+}

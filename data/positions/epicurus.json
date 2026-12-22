@@ -1,0 +1,598 @@
+{
+ "id": "epicurus",
+ "profile": {
+  "displayName": "Epicurus",
+  "dates": "341–270 BCE",
+  "blurb": "The world is atoms moving in empty space, the gods take no interest in us, and death is simply the end. So the good life is modest pleasure, freedom from fear and pain, and the company of friends.",
+  "primaryWork": {
+   "title": "Letter to Menoeceus",
+   "note": "A few clear pages giving his whole recipe for a happy life."
+  },
+  "introBook": {
+   "title": "Epicureanism: A Very Short Introduction",
+   "author": "Catherine Wilson"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letter to Herodotus: the totality consists of bodies and void; nothing else exists in its own right."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Letter to Herodotus and the canonic: the senses report reality truly; there is no higher realm behind it."
+  },
+  "R03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Letter to Herodotus: atoms move ceaselessly and compounds dissolve, but atoms themselves and the totality never change."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Letter to Herodotus: reality is an infinite plurality of distinct atoms in void."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Letter to Herodotus: only bodies and void exist per se; all else is property or accident of them."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Letters to Herodotus and Pythocles: worlds and living things arise from atomic motion without design or purpose."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Letter to Herodotus: soul itself is a body of fine atoms; atoms and void are fundamental."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Letter to Menoeceus: better to believe the myths about gods than be enslaved to the physicists' fate."
+  },
+  "R09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Letter to Herodotus: nature is fully knowable by the mind, yet it has no reason or design at its core."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letter to Herodotus: atoms have intrinsic, unchanging shape, size and weight."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letter to Herodotus: atoms and void exist eternally, whether or not any perceiver exists."
+  },
+  "G01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letter to Menoeceus: gods exist, for knowledge of them is evident; but they are no creators or rulers."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letters to Menoeceus and Pythocles: gods are blessed living beings; the heavens and nature are not divine."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letter to Menoeceus: the gods are known through a clear common preconception, not through demonstration."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The canonic (Diogenes Laertius 10): sensations, preconceptions and feelings are the only criteria of truth."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Principal Doctrines: gods have no concern with us, and justice is a human compact about mutual harm."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Letter to Herodotus; Principal Doctrine 2: the soul disperses at death and what is dispersed has no sensation."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Letter to Herodotus: the soul's atoms scatter at death; nothing remains to be reborn."
+  },
+  "G08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Denies providence throughout; the 'Epicurean' argument from evil is attributed to him by Lactantius, though authorship is disputed."
+  },
+  "G09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Letter to Menoeceus: the many's beliefs about gods are false and the greatest source of harm; yet he practised traditional piety."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Letter to Herodotus: insists on plain words with clear meanings; truth is stated, memorized and taught."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The canonic (Diogenes Laertius 10): all concepts derive from sensation; sensations are the criterion of truth."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius 10: preconceptions are built up from repeated experience, not inborn."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Principal Doctrines 23–24: rejecting the senses leaves no standard; the wise man holds firm doctrines."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Truth is what the senses attest; yet physics is studied only for tranquillity (Principal Doctrine 11)."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from the canonic: nature and the senses supply one standard for all; only justice varies with circumstances."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the canonic and Letter to Pythocles: only evidence-based study of nature is reliable; myth, divination and dialectic are rejected."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Letter to Herodotus: the study of nature reveals what the world really is, atoms and void."
+  },
+  "K08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Diogenes Laertius 10 and Letter to Herodotus: all perceptions are true; error comes only from added opinion."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Feelings are a criterion of truth and choice in the canonic, but Letter to Menoeceus demands sober reasoning to measure them."
+  },
+  "K10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: theories must never contradict the senses, yet the opinions of the many about gods and death are false."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the surviving texts implies an answer."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Letter to Herodotus: clear word-meanings come first and dialectic is idle, but the real problems are solved by physics."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principal Doctrines and Letter to Herodotus: opinion must await confirmation by evidence; empty opinions cause our troubles."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Letter to Herodotus: the soul is a fine-textured body spread through the organism; calling it incorporeal is nonsense."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Letter to Herodotus: the self is a temporary atomic compound that disperses, though it is a unified agent while alive."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Letter to Menoeceus: what is up to us has no master; the swerve secures this against necessity."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Nature 25 and Letter to Menoeceus: praise and blame require that our actions not be necessitated."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought; any score would be a guess."
+  },
+  "M06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Letter to Herodotus: sensation is explained by the soul atoms and their containment in the body."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from On Nature 25: our development is up to us beyond our atomic make-up, though nature sets our goal."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letter to Menoeceus: sober reasoning and prudence sort desires and choose among pleasures; prudence is the greatest good."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Principal Doctrines: unexamined fears of death and the gods drive limitless desire for wealth and fame."
+  },
+  "M10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Epicurean argument preserved in Lucretius: a reassembled person without continuous memory would not concern us."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Clear implication of atomism: the self is a perishable compound of atoms, not a cosmic principle."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from the Principal Doctrines: people naturally seek pleasure, neither good nor wicked; justice comes by agreement."
+  },
+  "H02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letter to Menoeceus and Diogenes Laertius 10: every creature pursues its own pleasure from birth; friendship begins from need."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: no inborn ideas, but natural constitutions differ and our own agency shapes us (On Nature 25)."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: humans reason and make compacts as animals cannot, but nature gives us no special rank or purpose."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Friendship is indispensable (Principal Doctrine 27), yet he prizes self-sufficiency and treats society as a compact."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Empty desires for wealth and fame come from society; 'live unnoticed'. Yet law and community give needed security."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principal Doctrines 34–35: injustice is bad only through fear of detection and punishment."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice: the Garden admitted women as fellow philosophers (Diogenes Laertius 10)."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he advised avoiding rule and politics altogether."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Letter to Menoeceus: the natural goal and the classes of desire are the same for everyone."
+  },
+  "E01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Letter to Menoeceus: pleasure's goodness is fixed by nature; Principal Doctrines: justice is nothing in itself, only a compact."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Principal Doctrines 36–38: justice varies by place, yet a law that fails mutual advantage is not just."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Letter to Menoeceus: choices are judged by resulting pleasure and pain, though for the agent, not overall."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Principal Doctrine 34: no act is bad in itself, only through its consequences."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letter to Menoeceus: virtues are valued for the pleasure they bring; choice is by measuring pleasures against pains."
+  },
+  "E06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Feeling (pleasure and pain) is the standard of good, but prudence reasons about it; sympathy plays no founding role."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principal Doctrines: justice holds only among parties to a compact; friends come first."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principal Doctrine 32: there is no justice toward animals that cannot make agreements."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Principal Doctrines: justice benefits everyone and the wise most; living justly is needed for living pleasantly."
+  },
+  "E10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "One's own pleasure is the goal (Letter to Menoeceus), yet the wise man will sometimes die for a friend (Diogenes Laertius 10)."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the heart of ethics is one's own tranquillity; kindness and friendship matter but derive from it."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Principal Doctrines: security from others is a natural good; he shunned conflict but states no absolute ban."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Letter to Menoeceus and Principal Doctrines: bad choices come from empty beliefs about what happiness requires."
+  },
+  "E14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Letter to Menoeceus: pleasure is the single standard by which every good is judged."
+  },
+  "L01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letter to Menoeceus: pleasure is the beginning and end of the blessed life, our first and native good."
+  },
+  "L02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Mental pleasures are greater than bodily ones (Diogenes Laertius 10), but only in amount; he scorned culture and 'the noble'."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letter to Menoeceus and Principal Doctrines: empty, unlimited desires cause most distress; natural desires are harmless."
+  },
+  "L04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letter to Menoeceus: we do everything for the sake of being free from pain and fear."
+  },
+  "L05": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Diogenes Laertius 10: the wise man is happy even on the rack; his own deathbed letter claims the same."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Letter to Menoeceus: some things happen by necessity or chance, some depend on us; death is nothing to us."
+  },
+  "L07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: the universe has no purpose, but our goal, pleasure, is given by nature rather than created by us."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letter to Menoeceus rejects 'better never to have been born'; Principal Doctrine 4: pain is brief or mild."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letter to Menoeceus; Principal Doctrine 2: death is nothing to us."
+  },
+  "L10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: philosophy is needed for happiness and pleasant in itself, but Principal Doctrine 11 makes inquiry serve tranquillity."
+  },
+  "L11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Principal Doctrines: the natural good is easy to get; striving for greatness is an empty desire."
+  },
+  "L12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letter to Menoeceus: self-sufficiency, plain food and limited desires give the greatest pleasure."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he withdrew from politics and conventional education ('live unnoticed') while outwardly obeying law and custom."
+  },
+  "L14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: the goal is freedom from disturbance by limiting desire, yet not withdrawal from pleasure and friends."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principal Doctrine 27: friendship is by far the greatest thing wisdom provides; he was wary of erotic love."
+  },
+  "L16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Vatican Sayings: free yourself from the prison of business and politics; leisure with friends is the ideal."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Principal Doctrines: security from other people is a natural good, and law and rule can supply it."
+  },
+  "P02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Principal Doctrines 31–33: justice is a pledge neither to harm nor be harmed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a political question; he held only that natural wealth is limited."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Diogenes Laertius 10: he rejected common ownership among friends as implying mistrust."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he advised staying out of politics."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He rejects traditional education, myth and popular beliefs about the gods (Letter to Menoeceus; Diogenes Laertius 10)."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Clear implication of 'live unnoticed' and the Principal Doctrines on security through quiet withdrawal."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Principal Doctrines: law exists to secure mutual non-harm, not to perfect citizens."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: he rejects political identity as such; the community that matters is a circle of friends."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Principal Doctrines 31–33: justice originates in a compact among those involved."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Principal Doctrines 34–35: punishment matters as a deterrent; justice rests on utility, not desert."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in the surviving texts."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Clear implication of Letters to Herodotus and Pythocles: worlds arise and perish by atomic motion, without design."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his surviving texts."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He told Pythocles to flee all culture; poetry and myth are not sources of truth (Diogenes Laertius 10)."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: right philosophical teaching cures individual troubles, yet he despised conventional education and offered no social programme."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Letter to Menoeceus: pleasure alone is good in itself; all else is valued for it."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: philosophy must be practical and heal suffering, but it changes the person, not the world."
+  },
+  "S02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Fragment preserved by Porphyry: empty is the philosopher's argument that heals no human suffering; Letter to Menoeceus on the soul's health."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letter to Herodotus: an epitome linking canonic, physics and ethics into one memorizable whole."
+  },
+  "S04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: he claimed to be self-taught and rejected received education, but never doubted the senses."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Clear implication of his dogmatism: the wise man holds settled doctrines and is not at a loss (Diogenes Laertius 10)."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letter to Menoeceus: no one is too young or too old to philosophize; it is the health of the soul."
+  }
+ }
+}

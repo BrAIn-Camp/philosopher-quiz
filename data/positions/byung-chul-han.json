@@ -1,0 +1,598 @@
+{
+ "id": "byung-chul-han",
+ "profile": {
+  "displayName": "Byung-Chul Han",
+  "dates": "b. 1959",
+  "blurb": "We exhaust ourselves by treating life as a project of endless performance, and we call that freedom. Recovering depth means stillness, ritual, beauty and attention to what is other than ourselves.",
+  "primaryWork": {
+   "title": "The Burnout Society",
+   "note": "Very short essay stating his best-known diagnosis: we now exploit ourselves."
+  },
+  "introBook": {
+   "title": "Byung-Chul Han: A Critical Introduction",
+   "author": "Steven Knepper, Ethan Stoneman and Robert Wyllie"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Vita Contemplativa and Sprechen über Gott defend transcendence and a romantic, animate view of nature against reductive materialism."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Philosophy of Zen Buddhism and Shanzhai: he favours immanence and denies a truer original behind appearances."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Absence and Shanzhai present Far Eastern thought of process without fixed essence sympathetically; he also mourns lost duration."
+  },
+  "R04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Absence and Zen Buddhism favour in-difference and interpenetration without a monistic One; The Expulsion of the Other insists on otherness."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the status of mathematical objects; nothing in his essays implies an answer."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a metaphysical claim."
+  },
+  "R10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Philosophy of Zen Buddhism and Absence: things are empty of substance and reflect each other in relation."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sprechen über Gott, his dialogue with Simone Weil: God is not dead; we have lost the attention needed to perceive him."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Unclear; the Zen book favours immanence, while the Weil book speaks of God in Christian terms."
+  },
+  "G03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Sprechen über Gott, where God is approached through attention, silence and beauty, not argument."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Sprechen über Gott and The Spirit of Hope: attention, prayer and hope open what calculating reason cannot reach."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as his own belief."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; The Palliative Society finds meaning in pain without discussing theodicy."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Disappearance of Rituals and Sprechen über Gott: religion's decline costs us community, attention and duration."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Vita Contemplativa and Non-things value stillness and silence over communication; Zen distrusts conceptual speech."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Psychopolitics and The Agony of Eros: data and observation without theory are blind; thinking needs more than positive facts."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed innate knowledge; his cultural criticism does not imply an answer."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Psychopolitics and Infocracy, which attack functional, operational thinking that replaces truth with efficacy."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Infocracy defends a shared truth against post-truth fragmentation, though Absence and Shanzhai show culturally different conceptions of truth."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Psychopolitics and The Agony of Eros: dataism and positive science cannot replace theory, narration and art."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Agony of Eros and Psychopolitics: data-driven science calculates correlations without comprehending the world."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Non-things and The Spirit of Hope: thinking begins in mood and being moved, before calculation, following Heidegger."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Psychopolitics and Infocracy: information regimes govern what is seen and known, updating Foucault."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Philosophy of Zen Buddhism and Absence favour a self without substance or inner core."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed metaphysically; Psychopolitics concerns freedom's social form."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed responsibility under causal determination; his writing gives no clear implication."
+  },
+  "M05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Non-things: artificial intelligence cannot think because it has no body, mood, pathos or world."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Non-things and The Palliative Society: mood, pain and spirit are missed by data and calculation."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Burnout Society and Psychopolitics attack the self as project, freely designing itself, as a form of self-exploitation."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He criticises both calculating rationality and manipulated affect, without ranking reason over emotion."
+  },
+  "M09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Burnout Society says Freud's repressed unconscious fits past disciplinary society; Psychopolitics fears data access to a digital unconscious."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not held as his own view."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Burnout Society and The Agony of Eros: narcissistic self-interest is a product of neoliberalism, not human nature."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about birth, though he holds that social regimes form subjects."
+  },
+  "H04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Burnout Society links multitasking to animals and contemplation to culture, yet Praise of the Earth and Zen humble the human."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Disappearance of Rituals and The Expulsion of the Other: the isolated achievement self withers without the Other and community."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Praise of the Earth, The Disappearance of Rituals: neoliberal modernity impoverishes us, but he denies nostalgia and values culture."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he holds that control now works through freedom, not prohibition."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "What is Power? and In the Swarm analyse power and representation but never natural leaders and followers."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Topology of Violence and The Burnout Society: psyche and illness change with each era's form of society."
+  },
+  "E01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his steady rejection of calculation, optimization and utility in Psychopolitics and Vita Contemplativa."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; The Transparency Society defends secrecy and distance, not lying."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Agony of Eros and The Burnout Society: narcissistic self-pursuit destroys love and self alike."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Philosophy of Zen Buddhism places selfless friendliness and compassion at the centre, though he distinguishes it from pity."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Topology of Violence analyses violence without stating when it is justified."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Palliative Society and Saving Beauty criticize the hedonism of 'like' and comfort without pain."
+  },
+  "L02": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Saving Beauty and Vita Contemplativa rank contemplative beauty far above smooth consumption and stimulation."
+  },
+  "L03": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "The Agony of Eros mourns the loss of desire for the Other; today's suffering comes from compulsive achievement and self-absorption."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Palliative Society: the happiness imperative depoliticizes and isolates; deep happiness includes pain."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Unclear; he admires Zen composure but attacks resilience training as depoliticising (The Palliative Society)."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Crisis of Narration and The Disappearance of Rituals: meaning comes from shared narrative and ritual, not individual production."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Death and Alterity and The Palliative Society criticize the frantic flight from death and mere survival; Zen accepts transience."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Burnout Society and Vita Contemplativa: contemplation, not action or work, is humanity's highest possibility."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Palliative Society: pain and negativity are necessary for spirit, art and truth, though he distrusts achievement and greatness."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Praise of the Earth, Non-things: values few, dear things, gardening and quiet over consumption."
+  },
+  "L13": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Disappearance of Rituals attacks the cult of authenticity as narcissistic self-production; prefers shared forms."
+  },
+  "L14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: The Philosophy of Zen Buddhism teaches non-clinging, but as return to the everyday world and closeness to things."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Agony of Eros and Non-things: love of the singular Other and lasting ties give life depth."
+  },
+  "L16": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Vita Contemplativa and The Disappearance of Rituals: work's rule destroys festivity; inactivity is what makes life shine."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Capitalism and the Death Drive criticizes neoliberal inequality and competition, though distribution is not his main theme."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his target is neoliberal psychopolitics, not property."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "In the Swarm and Infocracy defend public deliberation and representation against direct digital plebiscites."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Disappearance of Rituals values inherited ritual and form as home, but denies wanting to return to the past."
+  },
+  "P09": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Why Revolution Is Impossible Today: power now has no clear opponent to overthrow, and he looks to contemplation and community."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Psychopolitics and The Burnout Society: neoliberalism exploits freedom and produces depression and exhaustion."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Psychopolitics: under neoliberalism class struggle becomes an inner struggle with oneself, as each is master and slave."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Psychopolitics: consent is precisely how smart power now dominates, so free agreement does not prove legitimacy."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the justification of legal punishment; his essays imply no clear answer."
+  },
+  "P17": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Psychopolitics: domination hides itself as freedom, but he rarely discusses race or gender and downplays class oppression."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Topology of Violence: violence changes form, not amount, becoming invisible and internal, so no simple progress."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Scent of Time: time has lost direction and narrative; he does not claim an objective historical goal."
+  },
+  "C03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "In the Swarm, Non-things, The Crisis of Narration: digital media destroy attention, community and depth."
+  },
+  "C04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Saving Beauty: beauty is bound to truth and opens an otherness that calculation and data cannot."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Psychopolitics and The Burnout Society: supposed freedom has become self-exploitation and compulsion."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Praise of the Earth: the earth is a beautiful, sacred gift demanding reverence and care, not a resource."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Vita Contemplativa: the imperative to act has caused catastrophe; contemplation and inactivity must come first."
+  },
+  "S02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from The Palliative Society and The Agony of Eros: he distrusts healing as optimization and sees thinking as driven by eros."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his short essay form and praise of fragment, narration and negativity over totality."
+  },
+  "S04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Expulsion of the Other and The Palliative Society: life needs negativity and contradiction that should not be smoothed away."
+  },
+  "S06": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "The Burnout Society and Vita Contemplativa: the trouble is hyperactivity; deep, lingering contemplation is what a good life lacks."
+  }
+ }
+}

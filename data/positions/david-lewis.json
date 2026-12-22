@@ -1,0 +1,598 @@
+{
+ "id": "david-lewis",
+ "profile": {
+  "displayName": "David Lewis",
+  "dates": "1941–2001",
+  "blurb": "Our world is a vast mosaic of small physical facts, and minds, laws and causes all rest on that pattern. Every way a world could have been is a way some other, equally real world is.",
+  "primaryWork": {
+   "title": "On the Plurality of Worlds",
+   "note": "His boldest idea argued in full, in famously clear and witty prose."
+  },
+  "introBook": {
+   "title": "David Lewis",
+   "author": "Daniel Nolan"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Materialism about the actual world via Humean supervenience; scored below 3 because he also accepts classes and non-physical possible worlds."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Humean supervenience: the world just is the mosaic of local matters of fact; nothing deeper stands behind it."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his perdurantism: change is only variation among the temporal parts of a four-dimensional world, not a basic fact."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Humean supervenience: the world is a vast mosaic of separate local matters of fact, 'one little thing and then another'."
+  },
+  "R05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Parts of Classes: mathematics is true and classes exist; philosophy has no standing to reject mathematics."
+  },
+  "R06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from Humean supervenience and his materialism: nature contains no purposes beyond the arrangement of qualities."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "An Argument for the Identity Theory and later papers: mental states are physical states; mind is not fundamental."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "A Subjectivist's Guide to Objective Chance: he took genuine chance seriously and thought our world is probably indeterministic."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his best-system account of laws: the world has a systematisable pattern science can capture, though nothing rational underlies it."
+  },
+  "R10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Perfectly natural intrinsic properties of points are fundamental; relations and everything else supervene on them ('New Work for a Theory of Universals')."
+  },
+  "R11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Thoroughgoing realist: the mosaic of physical fact, and other worlds too, exist independently of any minds."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "An atheist; 'Evil for Freedom's Sake?' and the posthumous 'Divine Evil' argue against theism."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed pantheism or what would deserve the name divine."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his atheism and his critical paper Anselm and Actuality, which finds the ontological argument unsound."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his naturalism and atheism; he gave faith no cognitive role."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Dispositional Theories of Value grounds value in human dispositions to value; God plays no part."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his materialist identity theory of mind; no immaterial part exists to survive."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his materialism; nothing in his work allows rebirth."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Evil for Freedom's Sake? and Divine Evil press the problem of evil as a serious case against theism."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "'Divine Evil' criticizes worship of a damning God, but he gives no overall verdict on religion."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his practice: everything he held true he stated in explicit, argued prose; no ineffable truths appear."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Accepts mathematical and modal knowledge not derived from observation, and philosophical theorizing judged by systematic virtues."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed innate knowledge."
+  },
+  "K03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Elusive Knowledge: in ordinary contexts we know a great deal; sceptical doubts arise only when far-fetched possibilities are attended to."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Realist about truth; statements are true by how the world is, not by their usefulness."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Realism throughout; context fixes what is said in Scorekeeping in a Language Game, but not whether it is true."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Defers to physics on what is fundamental, but treats mathematics, common sense and metaphysics as sources of knowledge too."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Scientific realist; Ramseyan Humility adds that science reveals structure, not the intrinsic natures behind it."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Inferred from his realism: we know the mind-independent world; Ramseyan Humility concedes only ignorance of fundamental intrinsic natures."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Philosophical 'intuitions' are simply opinions to be systematized by argument (Philosophical Papers, introduction)."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Philosophical Papers I introduction: respect pre-philosophical opinion; yet On the Plurality of Worlds accepts the incredulous stare as a cost."
+  },
+  "K11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism about truth and knowledge; he had no sociology of knowledge."
+  },
+  "K12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "He practised substantive metaphysics; problems about modality, causation and mind are real questions needing theories."
+  },
+  "K13": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Counterfactuals, where we rightly start from opinions we already hold, and Elusive Knowledge, which allows knowledge without supporting arguments."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "An Argument for the Identity Theory: mental states are identical with neural states."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "'Survival and Identity': a person is an aggregate of stages united by psychological continuity and connectedness; no soul, but persons exist."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Are We Free to Break the Laws?: even under determinism I am able to do otherwise, in the relevant sense."
+  },
+  "M04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Are We Free to Break the Laws?: soft determinism, freedom and responsibility are compatible with determinism."
+  },
+  "M05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Mad Pain and Martian Pain: mental states are defined by causal role, so non-human realisers can have them."
+  },
+  "M06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'What Experience Teaches': knowing what it is like is an ability, not a fact beyond physical science."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed self-creation against nature."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Humean about motivation: desire is not reducible to belief or reason ('Desire as Belief'); reason serves desires."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed unconscious motivation."
+  },
+  "M10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Survival and Identity: what matters in survival is mental continuity and connectedness, which total memory loss would largely destroy."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from materialism and Humean supervenience; a person is a small physical part of one world."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed whether people are inherently good."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis about human nature."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; Convention shows only that some regularities sustain themselves without enforcement."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Dispositional Theories of Value: values are what we are disposed to value; contingent on us, though not on mere belief."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Dispositional Theories of Value admits possible relativity to populations, but hopes for shared dispositions and never endorses cultural parity."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Daniel Nolan's David Lewis: he rejected utilitarianism and its single-minded maximising in favour of plural values."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his pluralist, non-absolutist ethics."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Nolan reads his scattered ethical remarks as closest to a virtue-centred, pluralist outlook."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Dispositional Theories of Value: valuing is desiring to desire; a Humean, sentiment-based account, with idealised reflection."
+  },
+  "E07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "On the Plurality of Worlds: our moral concern is properly centred on those close to us, not impartially spread."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his pluralism about value; nothing in him supports ethical egoism."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His nuclear deterrence papers, such as Finite Counterforce, accept that military force can be justified."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Desire as Belief: belief alone does not motivate; knowing the good need not bring wanting it."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Dispositional Theories of Value and Nolan's account: values are plural and can conflict without a master ranking."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his value pluralism; we are disposed to value many things besides pleasure."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed directly; his dispositional theory of value does not settle it."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in a way that implies an answer."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Mill and Milquetoast defends toleration, though by a tacit treaty of mutual forbearance, not by Mill's own arguments."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed politically; his conservatism was about philosophical method only."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in general; Devil's Bargains and the Real World treats only nuclear threats."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Punishment that Leaves Something to Chance and Do We Believe in Penal Substitution? weigh deterrent and retributive ideas without choosing."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; 'Truth in Fiction' is about semantics, not art's cognitive power."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His work is theoretical: the aim is a true and systematic account of what there is."
+  },
+  "S02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "He built positive theories; philosophy for him was systematic metaphysics, not cure."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His papers form one system built on Humean supervenience and modal realism, though he said he wished to be piecemeal."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Counterfactuals: philosophy's business is neither to undermine nor to justify our existing opinions, but to systematize them."
+  },
+  "S05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Logic for Equivocators: he refused to take true contradictions seriously; apparent contradictions signal equivocation or error."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  }
+ }
+}

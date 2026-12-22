@@ -1,0 +1,598 @@
+{
+ "id": "edmund-burke",
+ "profile": {
+  "displayName": "Edmund Burke",
+  "dates": "1729–1797",
+  "blurb": "Society is an inherited partnership between the dead, the living and the unborn, wiser than any one person's reasoning. Change should be gradual and respectful of custom, religion and the attachments that make us who we are.",
+  "primaryWork": {
+   "title": "Reflections on the Revolution in France",
+   "note": "His fullest, most eloquent defence of tradition against abstract revolutionary theory."
+  },
+  "introBook": {
+   "title": "Edmund Burke: The First Conservative",
+   "author": "Jesse Norman"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A committed Anglican Christian; Reflections treats religion and a divine order as the basis of civil society."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No metaphysics of appearance and reality; he distrusted such speculation."
+  },
+  "R03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Reflections: change is a law of nature and a means of conservation, yet society keeps an unchanging constancy through it."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no monist or anti-monist argument in his works."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his providentialism; the Enquiry into the Sublime and Beautiful explains passions by the ends the Creator designed."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed determinism as a philosophical thesis."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Reflections: a divine moral order exists, but each person's private stock of reason is small and cannot master it."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as metaphysics; his stress on circumstances concerns political judgment."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Reflections: man is by constitution a religious animal; religion is the basis of civil society."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Orthodox Anglican theism with a transcendent Creator; Reflections treats atheism and deism as threats."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from A Vindication of Natural Society, which satirises Bolingbroke's rationalist natural religion, and his distrust of abstract reasoning."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Defends revealed, established Christianity against deist rationalism in the Vindication and Reflections."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hastings impeachment speeches: all law derives from the eternal law of the Creator; Reflections fears atheism dissolves morals."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Orthodox Christian belief; Reflections speaks of consolation in the final proportions of eternal justice."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his orthodox Christianity."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his providentialism and counsel of resignation in Thoughts and Details on Scarcity."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Reflections: religion is the source of all good and comfort and the foundation of civil society."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Enquiry links the sublime to obscurity and awe, but he has no doctrine of wordless mystical truth."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Enquiry follows Lockean empirical method and his politics prizes experience over theory; revelation remains a further source."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reflections appeals to native, untaught feelings and inbred sentiments as trustworthy guides; these are instincts more than knowledge."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Reflections: no discoveries are to be made in morality; political judgment is only probable."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Appeal from the New to the Old Whigs: in politics what produces evil is false and what produces good is true."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Hastings speeches deny any geographical morality; yet political truth depends on circumstances."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reflections ranks religion, prejudice and inherited experience above the speculations of philosophers and calculators."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on scientific realism."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reflections: untaught feelings and prejudice carry latent wisdom that naked reason lacks."
+  },
+  "K10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reflections trusts the common feelings and prejudices of mankind over metaphysical theories of rights."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Reflections blames a literary cabal and monied interest for shaping French opinion, but offers no general claim."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Enquiry discusses words and passions, but he never diagnosed philosophy this way."
+  },
+  "K13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Reflections: we cherish our prejudices because they are prejudices, and the longer they have lasted the more."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian belief in the soul; the Enquiry stresses close union of mind and body."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Christian view of moral accountability and duty."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Appeal from the New to the Old Whigs: our deepest duties come from birth, parentage and country, not choice."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Reflections: passions must be restrained, but by habit, religion and authority; feeling often guides better than naked reason."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Reflections: prejudice and habit work in us as latent wisdom without conscious reasoning."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his orthodox Christian distinction between Creator and creature."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reflections: human passions need restraint from outside; history shows pride, ambition and avarice, though natural feelings are sound."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reflections prizes natural affection, honour and public spirit against the age of economists and calculators."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reflections affirms native moral feelings; yet he holds that art is man's nature and habit shapes us."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Reflections: man is a religious animal with a God-given place above brute nature."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Reflections: society is a partnership across generations, and affection begins in the little platoon we belong to."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A Vindication of Natural Society satirises this view; Appeal: 'art is man's nature'."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reflections: a sufficient restraint upon men's passions is among their real rights and wants."
+  },
+  "H08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Enquiry, which treats feminine delicacy as natural, and his praise of chivalry in Reflections."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Appeal from the New to the Old Whigs: a true natural aristocracy is essential to any rightly constituted people."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Reflections: the same vices cause history's miseries in every age; only the pretexts change."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Hastings impeachment: eternal laws of justice bind all rulers everywhere; Reflections: no discoveries in morality."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Hastings impeachment speeches explicitly reject geographical morality."
+  },
+  "E03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Prudence weighs consequences, but Reflections scorns 'sophisters, economists and calculators' and upholds a binding moral law."
+  },
+  "E04": {
+   "score": 2,
+   "confidence": 2,
+   "basis": "First Letter on a Regicide Peace: falsehood is allowed in no case whatever, though one may be economical in telling the truth."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prudence is first of the virtues; Letters on a Regicide Peace: manners matter more than laws."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Reflections trusts natural moral sentiments; but morality also rests on divine law and practical reason."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Reflections: love of the little platoon is the germ of all public affections; duties follow relations."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Reflections: inherited morals and manners are the safeguard of civilisation, binding great and small."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his ethic of duty, trusteeship and public service in the Bristol speeches and Reflections."
+  },
+  "E11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Enquiry makes sympathy a basic social passion; justice, duty and reverence weigh as much for him."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Letters on a Regicide Peace urge war against revolutionary France."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reflections traces evils to pride, ambition, avarice and ungoverned passion, not to ignorance."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reflections: rights in government are balances between differing goods and compromises between good and evil."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his ethic of duty, virtue and religion in Reflections."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Enquiry's ranking of taste, the sublime and refined feeling above mere sense pleasure."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says intemperate passions forge fetters, but offers no general doctrine of desire."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: government serves the people's happiness, but duty, virtue and religion come first for individuals."
+  },
+  "L05": {
+   "score": 2,
+   "confidence": 2,
+   "basis": "Reflections on the Revolution in France: virtue can find happiness in all conditions, and this is the true moral equality of mankind."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Thoughts and Details on Scarcity and Reflections: resignation to Providence consoles the poor."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Reflections: human life is set within a divine order that assigns each his place and duties."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Enquiry says pain is the stronger feeling, but he gives no overall tally."
+  },
+  "L09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Enquiry calls death the king of terrors and treats its fear as natural."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reflections scorns metaphysicians and professors; the practical statesman's prudence ranks highest."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reflections: difficulty is a severe instructor; he that wrestles with us strengthens our nerves."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Reflections: defends refinement, property and the decent drapery of life against levelling simplicity."
+  },
+  "L13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reflections: individuals should defer to inherited manners and prejudice, not their private judgment."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Reflections: attachment to family, locality and inherited institutions is the root of virtue."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reflections: public affections begin in family and the little platoon."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as part of the good life."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reflections: government is a contrivance to provide for human wants, including restraint on passions."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reflections: the state rightly upholds religion and morals; liberty must be joined with order and virtue."
+  },
+  "P03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Reflections: levellers pervert the natural order; property is characteristically unequal and must be."
+  },
+  "P04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Thoughts and Details on Scarcity: government cannot provide for the poor; that belongs to charity."
+  },
+  "P05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Thoughts and Details on Scarcity opposes redistribution; Reflections condemns confiscation, but taxation itself is legitimate."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Reflections: property and its hereditary transmission are the ballast of society."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Speech to the Electors of Bristol: a representative owes judgment, not obedience; Reflections fears pure democracy."
+  },
+  "P08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Reflections: the individual is foolish, the species wise; prescription and prejudice hold the bank and capital of ages."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Reflections: revolution is the very last resource of the thinking and the good; he defended 1688."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Hastings impeachment rejects arbitrary power and state necessity as excuses for cruelty and bad faith."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reflections: the state is a partnership in every virtue and all perfection, with an established church."
+  },
+  "P12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Reflections attacks cosmopolitan philosophers; affections rise from family and country outward."
+  },
+  "P13": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Thoughts and Details on Scarcity: the laws of commerce are laws of nature; government should not meddle with provisions."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reflections pictures society as a partnership of ranks and generations, not a contest."
+  },
+  "P15": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Appeal from the New to the Old Whigs: duties are not voluntary; Reflections grounds authority in prescription."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his letters on the Gordon rioters' executions, urging few exemplary punishments and mercy."
+  },
+  "P17": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Reflections defends the pleasing illusions that made power gentle and obedience liberal."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Reflections: no discoveries in morality; mourns the passing of chivalry; hopes only for slow improvement."
+  },
+  "C02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Providence governs history, but he claims no knowledge of its goal and rejects progressive schemes."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed technology; his target was calculators and theorists."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Enquiry: poetry and the sublime move us beyond clear ideas, though by passion."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reflections: institutions are the slow work of many generations; the species is wise, the individual foolish."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Ambiguous: he praised inherited English liberty but denied the Revolution's new freedom."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; he relied on religion, manners and habit more than schooling."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: political thought serves practice and prudence, but its task is to conserve and repair, not remake."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Reflections attacks abstract systems and 'metaphysical' politics; circumstances, not theory, give principles their colour."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Reflections: instead of casting away old prejudices we cherish them and distrust private reason."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Speech on Conciliation with America: all government is founded on compromise and barter."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Reflections: prejudice spares a man hesitating, sceptical and unresolved at the moment of decision."
+  }
+ }
+}

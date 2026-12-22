@@ -1,0 +1,598 @@
+{
+ "id": "pythagoras",
+ "profile": {
+  "displayName": "Pythagoras",
+  "dates": "c. 570–c. 495 BCE",
+  "blurb": "The cosmos is a harmony ordered by number, and the soul is immortal, passing through many lives in a world where all living things are kin. A disciplined, purifying way of life brings the soul into tune with that order.",
+  "primaryWork": {
+   "title": "On the Pythagorean Life (Iamblichus)",
+   "note": "Pythagoras wrote nothing; this later ancient portrait gathers the traditions about his teaching."
+  },
+  "introBook": {
+   "title": "Pythagoras and the Pythagoreans: A Brief History",
+   "author": "Charles H. Kahn"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Early testimony (Xenophanes, Dicaearchus) gives him an immortal transmigrating soul; number, not matter, is the principle of things."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Aristotle's Metaphysics reports Pythagoreans saying things imitate numbers; yet they did not separate numbers from the sensible world."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the stress on fixed numerical ratios, harmony and recurring cycles as the basic facts of the cosmos."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Pythagorean principles are dual (limit and unlimited, table of opposites); kinship of living things is not monism."
+  },
+  "R05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Aristotle's Metaphysics: Pythagoreans made numbers the principles of all things; standard reading of the tradition."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the cosmos as ordered harmony; no explicit doctrine of natural purposes survives."
+  },
+  "R07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: the principle is number and harmony, not mind; souls exist but the cosmos is not said to be mental."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Eudemus reports a Pythagorean doctrine of exact recurrence, but the way of life presupposes choice; no clear position."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The world as kosmos structured by number and musical ratio, open to mathematical study; Aristotle's reports and SEP entry."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: things have definite numerical natures, though harmony itself is a matter of ratio between terms."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from number structuring the cosmos independently of human thought."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Religious founder devoted to Apollo; the acusmata prescribe worship and following the god."
+  },
+  "G02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The harmonious cosmos is revered, yet traditional personal gods, especially Apollo, remain objects of cult."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No argument for the gods is attested; the question was not posed in his circle."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Acusmata were accepted on the master's authority ('he himself said it'), as revealed wisdom rather than argued conclusions."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from a way of life grounded in divine order and the precept to follow the god."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Metempsychosis is the best-attested doctrine: Xenophanes' puppy story, Dicaearchus in Porphyry; SEP entry on Pythagoras."
+  },
+  "G07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Transmigration through successive lives with purification affecting the soul's fate; standard reconstruction (Burkert, Huffman)."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The problem of evil for an all-powerful God is not a question his tradition raises."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His whole enterprise was a religious way of life with rites, taboos and cult."
+  },
+  "G10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Disciples practised long silence and secrecy, but the teachings were verbal sayings and mathematical ratios, not ineffable."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from reliance on number, revealed sayings and memory of earlier lives rather than observation alone."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He was said to recall his previous lives; souls bring something with them from earlier existences."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from confidence in mathematical truths and authoritative teaching."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No view on the nature of truth of this kind is attested."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from number and harmony as a single order holding everywhere."
+  },
+  "K06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: wisdom came through the master's authority, ritual and revelation as much as through inquiry."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Pythagorean discovery of musical ratios as revealing the real structure of the world."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of the mind shaping experience is attested."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear evidence on feeling versus reasoning as routes to truth."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Esoteric teaching set apart from the many; the acusma to avoid the highways is read as shunning common opinion."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The acusmatic tradition accepted doctrines on the founder's word without proof."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The soul leaves one body and enters another, human or animal; it is distinct from any body."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The same soul persists across many lives; Pythagoras claimed to have been Euphorbus."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from a demanding way of life and purification that presuppose choice; no explicit doctrine."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The compatibility question is not addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Reports do not bear on self-creation versus given nature in this sense."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Aristoxenus' Pythagorean Precepts and later Lives stress self-control, ordering of desires and a harmonised soul."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from metempsychosis: souls carry on through lives without remembering them; Pythagoras' recall was exceptional."
+  },
+  "M11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The soul is immortal and akin to the divine order, but not identified with ultimate reality."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Aristoxenus' Pythagorean Precepts: humans are by nature prone to excess and need supervision; the soul itself is divine."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the ideal of friendship in which friends hold all things in common."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Souls arrive from earlier lives; they are not blank at birth."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Kinship of all ensouled beings; human souls are reborn as animals (Xenophanes' puppy story)."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "He founded a close community sharing goods and discipline; 'friends have all things in common'."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Simple living was practised, but no report condemns civilization as corrupting."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Aristoxenus' Pythagorean Precepts: anarchy is the greatest evil and people need authority over them."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Women joined the community, yet the table of opposites ranks female lower; cause of differences unaddressed."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Ranked community of disciples and aristocratic Pythagorean rule in Croton imply natural hierarchy."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from ethics grounded in cosmic and divine order rather than opinion."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from a single binding way of life tied to the order of the cosmos."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from an ethic of fixed precepts and taboos rather than weighing outcomes."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Truthfulness was praised in the tradition, but no absolute rule about lying is securely attested."
+  },
+  "E05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Pythagorean life aims at a purified soul, yet proceeds largely through detailed rules (acusmata)."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from morality as attunement to an order grasped through teaching and number."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Pythagorean friendship was especially intense among members of the society, despite the kinship of all living things."
+  },
+  "E08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Kinship of living things, the puppy story and dietary abstentions; extent of vegetarianism disputed in ancient sources."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from strict communal discipline and reverence for law."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from communal property, friendship and a life aimed at purification."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The puppy story shows pity for a kindred soul; purity and order are more central."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Kinship of living things limits killing, but Pythagorean Croton fought and destroyed Sybaris."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from harmony as a single order fitting all things together."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Acusma reported by Iamblichus: labours are good, pleasures of every kind bad."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Music, mathematics and contemplation are prized; bodily indulgence is restrained by rule."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Desire was to be disciplined, but no report makes it the root of all suffering."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the aim is purification and likeness to the divine, not happiness as such."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in reliable reports."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in reliable reports."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Life has a given place in a divine cosmic order and cycle of rebirth."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Acusma that we are here for punishment; body as the soul's tomb in Pythagorean tradition (Philolaus)."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The soul survives death, though tradition also speaks of judgment and punishment for the impure."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Heraclides (in Cicero's Tusculans) has Pythagoras rank the spectator's contemplative life highest; the anecdote's authenticity is disputed."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Acusma that labours are good; long probation, silence and discipline for disciples."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ascetic regimen, restricted diet and shared property in the Pythagorean way of life."
+  },
+  "L13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The society lived apart from common ways, but demanded obedience to the master's rule."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Purification aims at release of the soul from the round of bodily rebirth; standard reconstruction."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Friendship was highly prized, but the soul's purification and harmony rank higher."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Aristoxenus' Pythagorean Precepts: nothing is worse than anarchy; humans need rule."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from minute regulation of diet, dress and conduct for the soul's good."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from community of goods among members; no programme for society at large."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from common ownership within the society."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Goods were shared within the community, but no report blames property for social evils."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pythagorean societies governed Croton and other cities as a ruling elite and were overthrown in popular revolts."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Aristoxenus' Pythagorean Precepts: keep to ancestral customs and laws even if slightly worse than others."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He left Samos under Polycrates rather than resist; the Precepts condemn disorder."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Pythagorean politics aimed at ordering citizens' lives and education; reports of his speeches at Croton."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from hierarchical authority of master and elders in the society."
+  },
+  "P16": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Aristotle's Nicomachean Ethics: the Pythagoreans defined justice as reciprocity, suffering in return what one did."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the reported doctrine of cyclical recurrence rather than a goal of history."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Music discloses cosmic harmony, but precisely as numerical ratio, so beauty and reason coincide."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Training and education of the young are central in reports of his teaching at Croton and the Precepts."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the kinship of all living things and the cosmos as a divine harmony."
+  },
+  "S01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Philosophy is a way of life that reforms souls and cities, yet contemplation is its model."
+  },
+  "S02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Purification of the soul, with music used to heal passions; Aristoxenus' reports."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from number and harmony as one explanation for music, the heavens and the soul."
+  },
+  "S04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Disciples accepted doctrines on authority: 'he himself said it'."
+  },
+  "S05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Harmony fits opposites together; the table of opposites is resolved in attunement."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from devotion to mathematics, contemplation and study as purifying."
+  }
+ }
+}

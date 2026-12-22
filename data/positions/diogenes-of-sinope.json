@@ -1,0 +1,598 @@
+{
+ "id": "diogenes-of-sinope",
+ "profile": {
+  "displayName": "Diogenes of Sinope",
+  "dates": "c. 412–323 BCE",
+  "blurb": "Diogenes held that happiness lies in living according to nature, needing almost nothing and fearing no one. Wealth, status, and custom are false coin, and a person becomes free and good through hard training, plain speech, and shameless honesty.",
+  "primaryWork": {
+   "title": "Diogenes the Cynic: Sayings and Anecdotes, with Other Popular Moralists (trans. Robin Hard)",
+   "note": "He left no surviving writings; the anecdotes told about him carry his philosophy."
+  },
+  "introBook": {
+   "title": "Diogenes the Cynic: The War Against the World",
+   "author": "Luis E. Navia"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He scorned physical theory; no reliable doctrine about what exists is reported."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: he mocked Plato's Forms, saying he could see a table and a cup but not tablehood or cuphood."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He scorned mathematicians as neglecting life, but gave no view on whether numbers exist."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Nature is his standard for living, but no teleological doctrine is reported."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He appeals to reason and nature as guides for life, but offers no view of cosmic order."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "G01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Diogenes Laertius: he says all things belong to the gods and the wise are their friends; his tone is often mocking."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius: he ridiculed the Mysteries, diviners and dream interpreters, and trusted reason and nature."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: his standard of right living is nature, set against convention; the gods serve as a model of needing nothing."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: he mocked initiates' hopes for the afterlife and was indifferent to his corpse's fate."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Anecdotes in Diogenes Laertius mock rites, votive offerings and superstition, yet he speaks respectfully of the gods themselves."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Cynic truth is shown in action, but no doctrine of ineffable contemplative insight is reported."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: he answered the argument against motion by getting up and walking."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of truth is reported."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his contrast of nature with convention: customs vary and deceive, nature's standard holds for everyone."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius: he dismissed astronomy, geometry, music, and such studies as useless and unnecessary."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: he thought theoretical studies a distraction from virtue; he called them useless rather than false."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He prized reason over passion but scorned subtle argument; no clear answer follows."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "\"Deface the currency\": prevailing opinions and customs are counterfeit; most people are nearly mad."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view about knowledge; his target is custom and value."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He mocked dialectical puzzles, but no such general thesis is reported."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: nature sets the pattern of the good life, but only one's own training achieves it."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: one needs reason or a noose; he set reason against passion and courage against fortune."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "H01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: nature equips us for virtue and happiness, though his lantern search shows he found people as they are corrupted."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He stresses training heavily, but no view on innate endowment is reported."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius and Dio Chrysostom: he took a mouse and dogs as models and thought animals live better than humans."
+  },
+  "H05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Self-sufficiency is his ideal; Diogenes Laertius has him describe himself as cityless, homeless, and without a country."
+  },
+  "H06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Dio Chrysostom's Diogenes says Prometheus deserved punishment for bringing fire; civilised comforts and customs made humans soft and miserable."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He thought most people fools, but rules were convention to him; no clear implication."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Cynic teaching that virtue is the same for women and men, and his Republic's abolition of conventional marriage."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius: at his sale as a slave he said his skill was ruling men; the wise are fit to rule."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His contrast of nature with convention: virtue according to nature holds whatever custom and opinion say."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He cited varying customs to show convention is arbitrary, but nature's standard judges them all."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view on judging acts by overall results."
+  },
+  "E04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius: he called freedom of speech the finest thing among men; no absolute rule is reported."
+  },
+  "E05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: virtue comes by training of body and soul and is shown in deeds, not in rules or learning."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his appeal to reason against passion and his contempt for softness."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of family ties and city loyalty and his claim to be a citizen of the world."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He admired animals as models but no view on their suffering is reported."
+  },
+  "E09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: convention is false coin that enslaves everyone, not only the exceptional, though only the sage breaks free."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His self-sufficiency is not egoism in this sense; any score would be a guess."
+  },
+  "E11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: his ethic is toughness, self-mastery and harsh frankness; some scholars credit Cynics with a rough philanthropy."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reliable reported view."
+  },
+  "E13": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Diogenes Laertius, book 6: nothing in life succeeds without training, and bad people serve their desires; so knowledge alone is not enough."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: living by nature and virtue is the single measure of a good life."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: he trained to despise pleasure, calling that contempt itself most pleasant; pleasure-seeking enslaves."
+  },
+  "L02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: he called music, geometry and the like useless; plain natural satisfactions are enough."
+  },
+  "L03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Reported saying: gods need nothing, the godlike little; wants enslave us."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius: those who choose nature's labours live happily; unhappiness comes from folly, and virtue is the route."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "His whole life as beggar, exile and slave was offered as proof; philosophy prepared him for every fortune."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: asked what philosophy gave him, he said readiness for every turn of fortune."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: nature itself fixes how humans should live; the task is to follow it, not invent meaning."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "L09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: death cannot be an evil since we are unaware of it when present; he cared nothing for burial."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: he scorned Plato's lectures and theoretical studies; philosophy is practised in deeds."
+  },
+  "L11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: he rolled in hot sand, embraced snowy statues, and took Heracles' toils as his model."
+  },
+  "L12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The tub, single cloak, and discarded cup: the defining theme of all sources."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "'Deface the currency': he lived by nature in open defiance of every social expectation."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: his highest goods are freedom and self-sufficiency, won by needing nothing fortune can take away."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: he rejected marriage and household and praised those who decide to marry and then do not."
+  },
+  "L16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he valued toil as training for virtue but begged rather than worked at a trade."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He scorned rulers and civic institutions; the wise man needs no city."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported principle about limits on freedom."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his contempt for wealth and reports that his Republic abolished ordinary money."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "P06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius: he called love of money the mother-city of all evils."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius: he called demagogues lackeys of the mob and regarded the crowd as mad."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Deface the currency': inherited customs and values are false coin to be restamped by nature's standard."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He attacked custom by mockery and example; no view on forcible overthrow is reported."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view beyond contempt for kings and tyrants."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reliable view; he placed no hope in cities or their laws."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: asked where he was from, he answered \"I am a citizen of the world.\""
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his refusal to defer to Alexander, masters or magistrates; he states no theory of legitimacy."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He thought people enslaved by custom unawares, but not in these terms."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Dio Chrysostom's Diogenes: human life has declined from natural simplicity into softness and vice."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Translating to his day: Dio Chrysostom's Diogenes blames fire and the arts for making humans soft and discontented."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Diogenes Laertius: he dismissed music and similar pursuits as useless for virtue."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He belittled Alexander's greatness; no view of what moves history is reported."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Translating to his own society: he held civilised people slaves to wants, wealth and opinion."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius: he praised education and trained Xeniades' sons, but meant personal discipline, not a social remedy."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Nature is a norm for living, not something whose intrinsic value he discussed."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy for him is transforming how one lives and restamping society's values, never theory for its own sake."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Later Cynic sources portray him as a physician of souls curing folly, vanity and passion."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "He rejected theory, lectures and learned studies; Cynicism is a practice, not a doctrine."
+  },
+  "S04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "'Deface the currency': received customs and beliefs are to be rejected unless nature and reason vindicate them."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view."
+  },
+  "S06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Diogenes Laertius: he mocked scholars who study everything except how to live; virtue is deeds, not arguments."
+  }
+ }
+}

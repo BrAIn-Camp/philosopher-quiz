@@ -1,0 +1,598 @@
+{
+ "id": "emil-cioran",
+ "profile": {
+  "displayName": "Emil Cioran",
+  "dates": "1911–1995",
+  "blurb": "Existence is an accident without purpose, and consciousness is the wound that lets us know it. The honest response is lucid doubt, withdrawal from action and its fanaticisms, and a dark humour about having been born.",
+  "primaryWork": {
+   "title": "The Trouble with Being Born",
+   "note": "Aphorisms that give his mature outlook in small, sharp doses."
+  },
+  "introBook": {
+   "title": "Searching for Cioran",
+   "author": "Ilinca Zarifopol-Johnston"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offers no metaphysics of what exists; his talk of void and decay does not settle it."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The New Gods: Gnostic sympathy for the view that this world is a botched creation and unreal; no truer realm affirmed."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "A Short History of Decay and The Fall into Time: everything decomposes; time is our element and our fall."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Flirts with Vedanta and Buddhism but never commits to monism or rejects it; any score would be a guess."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "A Short History of Decay: existence is purposeless; nature and life aim at nothing."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Trouble with Being Born and The Fall into Time: consciousness is an accident and a sickness, not the world's substance."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his fatalism: birth, temperament, and physiology doom us; he gives no argued determinism."
+  },
+  "R09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "A Short History of Decay: the universe is senseless and reason fabricates comforting orders."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The New Gods, The Undelivered: sympathy for Buddhist emptiness and the unreality of things."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Fall into Time: nature is indifferent and man an aberration it could do without."
+  },
+  "G01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Tears and Saints and The Trouble with Being Born: an unbeliever who nevertheless cannot stop quarrelling with God."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The New Gods: creation is tainted and the work of an evil demiurge, hardly divine."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A sceptic about all proof; he treats belief as temperament, and jokes that only Bach argues for God."
+  },
+  "G04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Tears and Saints: he envies the mystics' ecstasies as real insight, yet finds faith impossible for himself."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He thinks morality groundless with or without God; no clear rating follows."
+  },
+  "G06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Trouble with Being Born: death is extinction; he entertains no survival."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Uses Buddhist imagery of deliverance only as metaphor; one life, already one too many."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The New Gods: creation is too flawed to come from a good God; it is the work of an evil demiurge."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The New Gods blames monotheism for intolerance, yet he finds mystics and religion deeper than philosophy."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Tears and Saints and On the Heights of Despair: ecstasy, music and silence reach what discourse cannot."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He trusts only what is lived in the flesh, such as insomnia and illness; not an empiricist about observation."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Fall into Time and The Temptation to Exist: thoroughgoing scepticism in the line of Pyrrho; only suffering is sure."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "A Short History of Decay: useful beliefs are illusions that sustain life; lucidity is true and harmful."
+  },
+  "K05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The aphorisms: ideas are products of temperament, physiology and mood; each truth is someone's humour."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "He dismisses science and progress as modern illusions; insight comes from suffering."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Fall into Time: knowledge and science deepen our exile rather than disclose reality."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his constant theme that illusion pervades experience and makes life possible."
+  },
+  "K09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "On the Heights of Despair: lyrical, organic thinking born of suffering is truer than abstract philosophy."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that ordinary convictions are life-serving illusions that lucidity dissolves."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from History and Utopia and Genealogy of Fanaticism: doctrines serve the will to dominate."
+  },
+  "K12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Farewell to Philosophy mocks philosophers' verbal constructions, but the real problems are lived: death, time, birth."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Genealogy of Fanaticism: belief breeds massacre and only the doubter is harmless; he does not moralise about evidence."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his insistence that thoughts spring from organs, illness, and moods."
+  },
+  "M02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The New Gods: sympathy with the Buddhist denial of self, though he confesses he cannot shed his own."
+  },
+  "M03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his fatalism; yet the idea of suicide gives him a sense of freedom."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his contempt for scientific explanation of inner states."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Trouble with Being Born: birth, heredity, and temperament fix us before any choice."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "On the Heights of Despair exalts passion against reason; later work finds lucid reason corrosive of life."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that physiology and mood secretly dictate our ideas."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Toys with Vedantic identity without assenting or rejecting; any score would be a guess."
+  },
+  "H01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "History and Utopia and The Fall into Time: man is rancorous, envious, and cruel by nature."
+  },
+  "H02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "History and Utopia: pride, envy, and the urge to dominate underlie human conduct."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on temperament, heredity, and physiology."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Fall into Time: man is a sick animal that strayed from nature; different, not higher."
+  },
+  "H05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Solitude is the condition of lucidity; a stateless outsider by choice."
+  },
+  "H06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Fall into Time, Portrait of Civilized Man: civilisation is a fall; he envies the illiterate and unhistorical."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from History and Utopia's view of human malice and the craving for tyrants."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His youthful authoritarianism was renounced; the mature work gives no view."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "History and Utopia: man is incurable; no era or regime alters him."
+  },
+  "E01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Short History of Decay: all values are fabrications; nothing grounds them."
+  },
+  "E02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his nihilism about values: none is better founded than another."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that illusion and falsehood are necessary to life."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Offers no account of morality's source; any score would be a guess."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any score would be a guess."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He envies animals but states no view on their moral weight."
+  },
+  "E09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Nietzschean in youth; later called Nietzsche naive and dropped the cult of the exceptional."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: life has no proper purpose at all, self-interested or otherwise."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his sympathy with Buddhism and the pity that accompanies his lucidity."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Counsels abstention from action but never states a moral rule about violence."
+  },
+  "E13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Knowledge does not improve us; lucidity coexists with malice throughout his portraits of man."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The New Gods praises polytheism's plurality of values against monotheism's single truth."
+  },
+  "L01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: nothing is good in itself for him; pleasure is brief distraction."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "He sets music, above all Bach, far over ordinary satisfactions."
+  },
+  "L03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Trouble with Being Born and The New Gods: Buddhist diagnosis of desire, though birth itself is the deeper root."
+  },
+  "L04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Life has no point; happiness is a delusion of the unlucid."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he doubts both goodness and durable happiness."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He admired Marcus Aurelius and resignation, while doubting that anyone, himself included, attains it."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "He strongly denies any built-in meaning but mocks self-made meanings as further illusion."
+  },
+  "L08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Trouble with Being Born: existence is a misfortune; the whole work rests on this."
+  },
+  "L09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The real catastrophe is birth, and suicide is a consoling thought; yet On the Heights of Despair dwells on death's terror."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Lucidity is a curse rather than a crown, though he chose idleness and reflection over action."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "He holds that suffering and illness alone give depth to a mind."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He lived frugally in Paris, refused prizes and careers, and praised idleness."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Refused career, honours and belonging; the aphorisms praise the outsider and the failure."
+  },
+  "L14": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The New Gods, The Undelivered: longs for Buddhist detachment yet admits he cannot achieve it and distrusts deliverance."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his solitude and his view of attachments as illusions."
+  },
+  "L16": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "He despised work and praised idleness as the only state compatible with lucidity."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "History and Utopia: people crave masters and freedom is fragile; he describes rather than prescribes."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "History and Utopia admits bourgeois injustice but rejects utopian remedies; no clear view."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any score would be a guess."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejects progress without endorsing tradition."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "History and Utopia: revolutions and utopias end in new tyranny; he renounced his youthful extremism."
+  },
+  "P10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "History and Utopia, Learning from the Tyrants: power is inherently cruel and deceitful; descriptive rather than approving."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "A Short History of Decay and History and Utopia: projects to perfect people breed fanaticism and terror."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Stateless by choice; he held that one inhabits a language, not a country."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "History and Utopia: history is driven by the will to dominate, resentment, and envy."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Fall into Time and History and Utopia: progress is an illusion; man does not improve."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "History and Utopia: history has no meaning or goal; utopian ends are delusions."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Fall into Time, Portrait of Civilized Man: technical civilisation feeds restlessness and empties life."
+  },
+  "C04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Tears and Saints and All Gall Is Divided: music, above all Bach, reaches what thought cannot."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a theory of history."
+  },
+  "C06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "History and Utopia: the liberal West is free but hollow and exhausted."
+  },
+  "C07": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that knowledge worsens our condition and humanity is incurable."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his envy of plants and animals and his view that nature was better before man."
+  },
+  "S01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A Short History of Decay: the urge to change the world is the source of fanaticism; he counsels abstention."
+  },
+  "S02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "He called writing a relief that kept him from suicide, though lucidity itself does not heal."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "He wrote fragments and aphorisms on principle and despised systems."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Doubts everything, in the sceptic tradition, but expects no proof to arrive afterwards."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "He openly contradicts himself and treats unresolved contradiction as the mark of honest thought."
+  },
+  "S06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Fall into Time and The Trouble with Being Born: consciousness and lucidity are incompatible with living."
+  }
+ }
+}

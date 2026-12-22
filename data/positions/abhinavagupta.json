@@ -1,0 +1,598 @@
+{
+ "id": "abhinavagupta",
+ "profile": {
+  "displayName": "Abhinavagupta",
+  "dates": "c. 950–1016 CE",
+  "blurb": "Everything is the free, joyful self-expression of one universal consciousness, Shiva, and the world is real as its play. Freedom comes from recognising that you already are that consciousness, a recognition art and ordinary experience can awaken.",
+  "primaryWork": {
+   "title": "Paramārthasāra (Essence of the Supreme Truth)",
+   "note": "A short verse summary of his whole non-dual Shaiva vision."
+  },
+  "introBook": {
+   "title": "The Triadic Heart of Śiva",
+   "author": "Paul Eduardo Muller-Ortega"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Tantraloka and Pratyabhijna commentaries: all that exists is a manifestation of consciousness (Shiva)."
+  },
+  "R02": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Tantraloka: the world appears like a reflection within consciousness, but it is Shiva's real self-manifestation, not a faint copy of something else."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Pratyabhijna commentaries argue against Buddhist momentariness for an abiding knower; yet consciousness is inherently dynamic (spanda)."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "One consciousness is all; the sense of separateness is self-concealment, but diversity is its real expression, not sheer illusion."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the status of mathematical objects."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: manifestation is Shiva's spontaneous play, an overflow of freedom and bliss, not aimed at goals."
+  },
+  "R07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Pratyabhijna doctrine: reality is consciousness as light (prakasha) and self-awareness (vimarsha)."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Absolute freedom (svatantrya) is the essence of consciousness; necessity (niyati) is only a limiting sheath on bound souls."
+  },
+  "R09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Tantraloka orders reality into thirty-six tattvas and ranks good reasoning (sattarka) as the highest limb of yoga."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: objects lack independent nature but depend on consciousness, whose own nature is fixed; not Madhyamaka relationalism."
+  },
+  "R11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Pratyabhijna commentaries: nothing can exist or appear outside the light of consciousness."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Shiva, the supreme Lord, is the one reality in all his works."
+  },
+  "G02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Shiva is both wholly immanent as the universe and transcendent of it; he affirms both sides."
+  },
+  "G03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Commentary on Utpaladeva: the Lord, being the very Self, can be neither proved nor refuted, only recognised; argument removes delusion."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Revealed scripture (agama) and grace are foundational, but he gives reasoning and own experience great weight."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never grounds morality in divine command; treats pure/impure distinctions as constructs. No clear answer."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Paramarthasara: the Self as consciousness is unborn and deathless; bound souls transmigrate after the body's death."
+  },
+  "G07": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Tantraloka accepts karma and rebirth for bound souls, ended by recognition and grace."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from: bondage and suffering are Shiva's own free self-concealment in play, not a counterexample."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his life as a Shaiva tantric master and exegete of scripture and ritual."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Direct recognition is essential, but it occurs amid activity too, and reality is itself of the nature of the Word."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Scripture and self-luminous awareness are sources beyond sense observation."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Recognition (pratyabhijna): liberation is re-cognising the Self we always already know but have overlooked."
+  },
+  "K03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Self-awareness is self-luminous and indubitable; it grounds every other cognition."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: practical efficacy marks empirical reality in Pratyabhijna, but truth is self-revealing consciousness."
+  },
+  "K05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Tantraloka's ranking of other systems as partial truths under one highest truth."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his reliance on scripture, yogic insight and self-awareness as sources of knowledge."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: the world is real appearance, but its deepest nature as consciousness is beyond objective inquiry."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Consciousness manifests and constructs the experienced world, but there is no hidden thing-in-itself; reality can be fully recognised."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Intuitive insight (pratibha) and aesthetic relish are highest; reasoning serves and culminates in them (Tantraloka, Abhinavabharati)."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from: appeals to everyday self-experience, yet the ordinary sense of separateness is ignorance."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Language is central to his metaphysics, but he never treats philosophical problems as verbal confusions."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of scripture as deep-rooted conviction (prasiddhi) underlying even perception and inference."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Consciousness is not produced by the body, but body and mind are its contractions, not separate substances."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Pratyabhijna commentaries argue at length against Buddhist no-self for a permanent conscious subject."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The self is a real agent and freedom is consciousness's essence; individual agency is that freedom contracted."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from acceptance of karma for limited agents."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic; his view that everything is contracted consciousness gives no clear answer."
+  },
+  "M06": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Inferred from: consciousness is the illuminating subject and can never be made an object."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from: our nature as Shiva is given, though that nature is itself free self-fashioning."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tantraloka rejects suppression: emotions, senses and desire are energies to be used and savoured, not ruled."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the doctrine of impurities (mala) and latent impressions that contract awareness unnoticed."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The self is pure I-consciousness underlying all states, not its particular contents."
+  },
+  "M11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Core Pratyabhijna teaching: one's own self is Shiva, the supreme Lord."
+  },
+  "H01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from: every being is Shiva, full and perfect, merely veiled by self-contraction."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed psychological egoism."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Karma, latent impressions and innate Shiva-nature precede any upbringing."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: all beings are the one consciousness at differing degrees of contraction."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Guru and initiatory lineage matter, but he does not address the social constitution of persons."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his celebration of poetry, drama, music and refined culture."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed social control."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed nature versus custom in gender roles."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He speaks of differing spiritual fitness, not of natural rulers and followers."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss human nature across historical eras."
+  },
+  "E01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tantraloka: pure/impure and prescribed/forbidden are conceptual constructs, not properties of things."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his ranking of paths and scriptures, with Trika highest."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: inner awareness, not external rule-observance, is what matters on the path."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the source of morality in these terms."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his ritual texts neither affirm nor deny it clearly."
+  },
+  "E09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Kaula teaching: conventional inhibitions are fetters the adept transcends, though outward convention is kept."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from: the limited ego is to expand into universal I-ness; yet he rejects ascetic self-denial."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pratyabhijna texts: the realised person's remaining aim is to benefit others."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His Gita commentary accepts Arjuna's fighting, and Tantraloka accepts sacrificial killing."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from: all bondage and limitation stem from ignorance, the failure to recognise one's nature."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on value pluralism."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: bliss is consciousness's nature and pleasures are gateways, but recognition, not pleasure, is the good."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Abhinavabharati: aesthetic relish (rasa) is extraordinary, akin to tasting Brahman, unlike ordinary pleasures."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Will or desire (iccha) is a divine power; ignorance, not desire, binds, and desire serves the path."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: the goal is recognition, whose nature is bliss, joined with worldly enjoyment."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Paramarthasara: the one liberated while living abides in fullness whatever befalls the body."
+  },
+  "L06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from: freedom lies in recognising one's own sovereignty, not in resignation to the uncontrollable."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The universe is consciousness expressing and recognising itself; meaning is intrinsic."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: the world is Shiva's blissful play, though bound existence involves suffering."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Consciousness is deathless; fear arises only from identifying with the limited body."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Tantraloka ranks knowledge above ritual and yogic technique as the direct means."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear view; he stresses grace and effortless recognition as much as practice."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects renunciation as necessary; enjoyment and liberation go together for the householder."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from: recognising one's true Self outranks convention, though outward conformity is maintained."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Liberation is recognising the world as one's own Self, not withdrawing from it."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: deepest value lies in recognising universal consciousness, not particular attachments."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed work in this sense."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political theory."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political theory."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He reveres revealed tradition, but does not discuss social traditions versus innovation."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed collective moral progress."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: cosmic emission and reabsorption are cyclical play, not a march to a goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic."
+  },
+  "C04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Abhinavabharati and Locana: rasa is a unique mode of experience, not inference, giving a taste of the Self's bliss."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from: the whole world is Shiva's body and self-expression, so nothing is mere resource."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from: the aim is recognition of what already is, not altering the world."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Pratyabhijna texts aim to remove delusion for people's benefit, but as true knowledge of reality."
+  },
+  "S03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Tantraloka is a comprehensive synthesis ordering all Shaiva scripture, ritual and philosophy into one system."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from: scripture and guru are needed alongside one's own experience and reasoning."
+  },
+  "S05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from: unity and diversity are reconciled within one consciousness."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from: thought is refined and purified toward insight, not abandoned, though the highest state is thought-free."
+  }
+ }
+}

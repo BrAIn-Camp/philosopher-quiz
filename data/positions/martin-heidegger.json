@@ -1,0 +1,598 @@
+{
+ "id": "martin-heidegger",
+ "profile": {
+  "displayName": "Martin Heidegger",
+  "dates": "1889–1976",
+  "blurb": "We are not detached minds observing a world but beings already involved in it, finite and facing death, for whom being itself is a question. Modern thought and technology have forgotten that question, treating everything, ourselves included, as a resource to be managed.",
+  "primaryWork": {
+   "title": "Basic Writings",
+   "note": "Collects his most readable essays, on art, technology, and humanism, plus Being and Time's opening."
+  },
+  "introBook": {
+   "title": "Heidegger: A Very Short Introduction",
+   "author": "Michael Inwood"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Being and Time: being is not itself a being; treating all that is as present-at-hand matter is derivative metaphysics."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "He treats Plato's two-world doctrine as the start of metaphysics' forgetting of being; Plato's Doctrine of Truth."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Being is understood through time and as event, but he does not put this as a doctrine of constant change."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: being gathers all beings, but he is no monist and does not call individual beings illusory."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Being and Time section on truth: there are no eternal truths; Newton's laws were not true before Dasein."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Principle of Reason: the rose is without why. He treats purposive causation as a metaphysical overlay."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Being and Time and Letter on Humanism: rejects the philosophy of consciousness and subject, idealism included."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "On the Essence of Human Freedom: causal thinking presupposes freedom; the sending of being is not compulsion."
+  },
+  "R09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Principle of Reason: being is without ground, an abyss; calculating reason is the stubborn adversary of thinking."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Being and Time: a tool is what it is only within a whole web of references; later, the thing gathers a world."
+  },
+  "R11": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Being and Time, section 43: entities are independent of us, but being and world are only where Dasein is."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Identity and Difference rejects God as supreme being as onto-theology, yet he awaits a god; philosophy itself must leave the question open."
+  },
+  "G02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "His Hölderlin readings call nature the holy, older than the gods, but he rejects pantheism as another metaphysics."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Identity and Difference: before the philosophers' God, the cause of itself, one can neither pray nor dance."
+  },
+  "G04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Phenomenology and Theology: faith is its own way of existing and the mortal enemy of philosophy; thinking cannot judge it."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Letter on Humanism: he rejects value-thinking and grounds his original ethics in dwelling, not divine command."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Being and Time's analysis of death declares itself neutral on an afterlife while treating Dasein as radically finite."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Being and Time: Dasein is finite, stretched once between birth and death."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the problem of evil in these terms."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Criticised Christian philosophy as a confusion but made no overall judgement of religion's effects."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Discourse on Thinking and What Is Metaphysics?: releasement, silence, and anxiety disclose; yet poetry and thinking must still say it."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Being and Time: all observation rests on a prior understanding of being that is not gained by observing."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Being and Time: Dasein always already understands being in advance; this is prior understanding, not inborn items of knowledge."
+  },
+  "K03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He rejects certainty as a Cartesian ideal altogether; truth is unconcealment, not secured correctness."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On the Essence of Truth: truth is unconcealment; he dismissed pragmatism as part of the technological outlook."
+  },
+  "K05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth as unconcealment is historical: being discloses itself differently in each epoch; truth exists only with Dasein."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "What Is Called Thinking?: science does not think; it works within an understanding of being it cannot examine."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Age of the World Picture and The Question Concerning Technology: modern science is one historical projection of nature."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Being and Time: phenomena show themselves as they are; the Kantian gap between subject and thing in itself is a false problem."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Being and Time on attunement: moods disclose the world more primordially than cognition."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Being and Time: the everyday understanding of the 'they' covers things over; philosophy must go against it."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The They governs public understanding, but he does not analyse this as power; no clear answer."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Language is the house of being; he rejected Carnap's charge that metaphysical questions are linguistic confusions."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Principle of Reason, which questions the demand that everything supply its grounds."
+  },
+  "M01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Being and Time rejects Descartes's thinking substance; Dasein is being-in-the-world, though not reducible to a brain either."
+  },
+  "M02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Being and Time denies a soul-substance or subject, but Dasein is always mine and can win constancy of self."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Freedom is central in Being and Time and On the Essence of Truth, but not as a faculty of will choosing among options."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The compatibilist question is foreign to him; being-guilty in Being and Time is not about causes."
+  },
+  "M05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Discourse on Thinking: calculating is not thinking; his remarks on cybernetics deny that it reaches human existence."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Zollikon Seminars and Being and Time: natural science cannot reach human existence, though he avoids the word consciousness."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Being and Time: Dasein is its possibilities, but thrown ones; Letter on Humanism rejects Sartre's version."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letter on Humanism rejects the rational animal; Being and Time makes mood a primary disclosure, not something to be ruled."
+  },
+  "M09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Being and Time: everyday Dasein is hidden from itself; but the Zollikon Seminars reject Freud's unconscious drives."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of personal identity over time."
+  },
+  "M11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letter on Humanism: man is the shepherd of being and belongs to it, but is not identical with it."
+  },
+  "H01": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Being and Time: fallenness is not a moral verdict, and the analysis leaves open whether human beings are corrupt or innocent."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: Dasein exists for the sake of itself ontologically, but being-with and care for others are equally basic."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Being and Time: we are thrown into a tradition that shapes us, yet care's structure is prior to any upbringing."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "The Fundamental Concepts of Metaphysics and Letter on Humanism: the animal is poor in world; an abyss separates it from us."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Being and Time: being-with and a people's heritage are constitutive, yet authenticity is won alone, against the They."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Why Do I Stay in the Provinces? and his technology essays prize rooted rural life over modern uprootedness."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the question."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the question."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His 1933 rectoral address and Introduction to Metaphysics speak of leaders, followers, and rare creators."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letter on Humanism: there is no fixed human nature; what man is changes with the history of being."
+  },
+  "E01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Letter on Humanism: calling anything a value, even an objective one, degrades it to an object of human estimation."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he rejects the terms of the debate and gave Greeks and Germans a privileged place."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourse on Thinking: calculative thinking that reckons outcomes is the mark of the technological age."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the ethics of lying."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Being and Time: resolute, situated insight, modelled on Aristotle's practical wisdom, replaces rules; but he offers no ethics."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejects both sides of this contrast and offers no moral psychology."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the question."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his abyss between humans and animals; animals perish but do not die."
+  },
+  "E09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Being and Time, section 27: the They levels down every exception; but this concerns averageness, not morality."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: authenticity is not egoism, and the later work puts man in service of being."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Being and Time has solicitude for others, but compassion plays no central role."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Introduction to Metaphysics reads Heraclitus's strife as originating; in the 1930s he backed a regime of struggle."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not his framing; no clear answer."
+  },
+  "E14": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Letter on Humanism rejects the framing: treating things as 'values' reduces them to objects of human valuation."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Nothing in his thought treats pleasure as the good; authentic existence faces anxiety."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never ranked pleasures, though he gave art the highest standing."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the claim."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Being and Time aims at authenticity and the question of being; he scorned the pursuit of comfort."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the Stoic claim."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Discourse on Thinking: releasement, letting things be and giving up willing; Being and Time: resolute acceptance of finitude."
+  },
+  "L07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Letter on Humanism: against Sartre, meaning is granted by being, not made by the subject; though no fixed purpose is built in."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never weighed suffering against joy."
+  },
+  "L09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Being and Time: anxiety in the face of death is authentic; tranquillised indifference to death is flight."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letter on Humanism: thinking is the highest action; he ranks thinkers and poets as guardians of being."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The rectoral address ends: everything great stands in the storm. Being and Time: authenticity requires facing anxiety and death."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Why Do I Stay in the Provinces? and Discourse on Thinking praise the simple, rooted life of the countryside."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Being and Time: authenticity means taking over one's own existence instead of living as the They prescribes."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Being-in-the-world is what we are; releasement loosens our grip on things without leaving the world."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Love is all but absent from his analysis of existence."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He praised craft and peasant labour and likened thinking to handiwork; What Is Called Thinking?"
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political theory of the state's purpose."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his anti-liberalism and his 1930s politics."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed distributive justice."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed distributive justice."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the question."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the question."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Der Spiegel interview: he was not convinced democracy suits the technological age; Being and Time distrusts the public."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Being and Time: authentic existence repeats possibilities handed down in heritage; yet tradition must be dismantled to reach its sources."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He backed the 1933 upheaval, but not on grounds of injustice; no clear position."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the question."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No worked-out view of the state's ends."
+  },
+  "P12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rootedness in homeland and people runs through his work; he saw cosmopolitan uprootedness as the modern danger."
+  },
+  "P13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Introduction to Metaphysics: America and Russia are metaphysically the same technological frenzy; he rejects both options."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "History is the history of being and its epochs, not a social struggle; Letter on Humanism."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his anti-liberalism and his 1933 endorsement of the leader principle."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never analysed society in these terms."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He tells Western history as a growing forgetting of being, not as advance."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Being is sent in epochs with no goal or progress, though metaphysics reaches completion and another beginning may come."
+  },
+  "C03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Question Concerning Technology: enframing turns everything, humans included, into standing reserve."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Origin of the Work of Art: art is truth setting itself to work."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Introduction to Metaphysics credits poets, thinkers, and founders; later he says being itself, not humans, sends the epochs."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Modern people are ruled by the They and by enframing; The Question Concerning Technology."
+  },
+  "C07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Der Spiegel interview: only a god can save us; no human programme can fix the age."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "He opposes treating nature as mere resource and urges letting beings be, though he refuses the word value."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "He explicitly criticised Marx's eleventh thesis: changing the world presupposes a changed interpretation of it."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Philosophy is questioning that unsettles; What Is Metaphysics? leads into anxiety, not out of it."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He called his writings ways, not works, and thought the age of systems was over."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Being and Time: we always begin inside inherited understanding; he questions tradition by retrieval, not Cartesian doubt."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Origin of the Work of Art: the strife of world and earth is never settled; concealment belongs to truth."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is Called Thinking?: the most thought-provoking thing is that we are still not thinking."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "mozi",
+ "profile": {
+  "displayName": "Mozi",
+  "dates": "c. 470–c. 391 BCE",
+  "blurb": "Right action is whatever benefits everyone, judged by clear public standards and backed by a Heaven that cares for all people alike. Favouring one's own family or state over others is the root of war, waste and disorder.",
+  "primaryWork": {
+   "title": "Mozi: Basic Writings (trans. Burton Watson)",
+   "note": "The core essays on impartial care, war, Heaven and frugality, plainly argued."
+  },
+  "introBook": {
+   "title": "The Philosophy of the Mòzǐ: The First Consequentialists",
+   "author": "Chris Fraser"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Explaining Ghosts and Heaven's Will: spirits exist and act; Heaven has intentions and rewards and punishes."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Against Fatalism and Explaining Ghosts: what people's eyes and ears report is a standard of what exists."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in the core chapters."
+  },
+  "R06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Heaven's Will: Heaven set out sun, moon, seasons, rain and grain for the benefit of the people."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Against Fatalism: the doctrine that outcomes are fixed is false and ruinous; effort decides order and wealth."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Heaven's Will: Heaven's intent is a clear standard, like a wheelwright's compass, by which anyone can measure."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Reading God as Tian: Heaven's Will presents Heaven as supreme, all-seeing, caring for everyone, rewarding and punishing."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Heaven's Will: Heaven is an agent with desires and aversions, not simply nature's workings."
+  },
+  "G03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Explaining Ghosts argues for spirits confidently, but from testimony, ancient records and usefulness rather than pure reasoning."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Against Fatalism: every doctrine must pass the three tests of precedent, observation and benefit."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Heaven's Will: rightness issues from Heaven, the noblest and wisest; scholars dispute whether benefit is the deeper ground."
+  },
+  "G06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Explaining Ghosts: the dead persist as ghosts who see and requite deeds; one of his ten doctrines."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Heaven's Will and Gongmeng dialogue: Heaven reliably rewards good; his own illness had other causes."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Explaining Ghosts: belief in spirits keeps people orderly; yet lavish funerals and ceremonial music are waste."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He demands that doctrines be stated and tested by explicit standards; the three tests in \"Against Fatalism\" leave no room for ineffable truth."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Against Fatalism: claims are tested by what people have seen and heard, plus sage-king precedent and results."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the three tests and Heaven's standard: with the right gauge, right and wrong are plainly known."
+  },
+  "K04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Against Fatalism: the third test of a doctrine is whether applying it benefits state and people."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Moderation in Funerals: customs differ but habit is not rightness; Heaven's standard applies to all."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Valuing Rightness: set aside joy, anger, pleasure, sorrow, love and hate; judge by explicit standards and argument."
+  },
+  "K10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Common people's eyes and ears are a test, yet he attacks customary views on family partiality, funerals and music."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a descriptive claim."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Against Fatalism: doctrines need tests, though usefulness counts as a test alongside evidence."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Explaining Ghosts: the dead continue as conscious ghosts, so the person outlasts the body."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Against Fatalism: order, wealth and safety depend on exertion, not fate; people could do otherwise."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "On Dyeing and Against Fatalism: people take the colour of their influences and effort; more environment than choice."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Valuing Rightness: eliminate the six emotional biases and let humaneness and rightness direct every action."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "\"Identifying Upward\": before rulers existed people lived in conflict like beasts; goodness comes from standards, not from inborn nature."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "\"Impartial Care\": partiality causes disorder, but people can and will practise impartial care when rulers favour it."
+  },
+  "H03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "\"On Dyeing\": like silk taking the colour of the dye, people become what their surroundings make them."
+  },
+  "H04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Against Music and Heaven's Will: unlike animals, humans must labour to live; Heaven provides nature for human use."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Identifying Upward: without shared norms and leaders human life is bestial chaos."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Moderation in Use: sage-kings' houses, clothing, boats and carts improved life; only luxury beyond use is condemned."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "\"Identifying Upward\": without rulers, unified standards, rewards and punishments, the world falls into disorder."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Exalting the Worthy: the able should rule, but ability is found among farmers and artisans; rank is not fixed."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Heaven's Will: Heaven's intent is an objective measure of right, independent of custom or opinion."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Moderation in Funerals: tribes that eat firstborn sons show custom is mere habit, not rightness."
+  },
+  "E03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Throughout the core chapters: the benevolent seek to promote the benefit of the world and remove harm to it."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his benefit standard; trustworthiness is prized but nothing makes any rule exceptionless."
+  },
+  "E05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Models and Standards: conduct needs explicit models, like the carpenter's square; actions are measured by benefit."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Valuing Rightness and Heaven's Will: emotions bias; morality rests on Heaven's standard and reasoning about benefit."
+  },
+  "E07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Impartial Caring: regard others' families and states as your own; scholars dispute whether duties are strictly equal."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Heaven's Will: animals and grain are provided for human use; concern covers all people."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he attacks conventional practice as wasteful and partial, not as a brake on the exceptional."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Impartial Caring: self-love at others' expense is the source of disorder; he praises toil for the world."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Impartial Caring: care (ai) for all is central, but as impartial reasoned concern paired with benefit, not feeling."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Against Offensive War: aggression is condemned, but defence and the sage-kings' punitive campaigns are right."
+  },
+  "E13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Against Offensive War: gentlemen do not know aggression is wrong; yet rewards and punishments are also needed."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Identifying Upward: many conflicting norms mean chaos; there must be one standard, benefit to all."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Against Music: the goods are food, clothing, rest, wealth, population and order, not enjoyment."
+  },
+  "L02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Against Music: music and ornament are pleasant but useless; they take food and clothing from the people."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Impartial Caring: the source of harm is partiality and lack of mutual care, not desire as such."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the aim is material benefit and order for all, not felt happiness."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Against Fatalism: resignation makes rulers and workers idle; hardship is to be fixed by effort."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Heaven's Will: Heaven wants people to care for and benefit one another; our task is given."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Geng Zhu and Valuing Rightness: talk that cannot guide conduct is empty; worth lies in useful work."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of Yu's exhausting labours: worth is shown in toil for others."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Moderation in Use: stop at what suffices for warmth, food and shelter; anything beyond is waste."
+  },
+  "L13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Identifying Upward: conform to what superiors affirm; the standard is rightness, never personal authenticity."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His aims are this-worldly throughout: wealth, population and good order for the people."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Impartial Caring: partial attachment to one's own is what must be replaced by inclusive care."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Against Music: humans live by labour, and each rank has its allotted task to perform diligently."
+  },
+  "P01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Identifying Upward: without rulers people injured one another like beasts; a hierarchy of leaders ends that."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Against Music, Moderation in Funerals, Identifying Upward: the state bans wasteful customs and unifies moral judgments."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Feed the hungry and curb elite luxury; yet Exalting the Worthy gives the able high rank and salary."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Impartial Caring: the old without family and orphans must be provided for; overall benefit, not priority to the worst-off."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Against Music: taxes are legitimate when spent usefully; only levies for luxury are wrong."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "\"Impartial Care\" traces social evils to partiality and counts theft among them; property itself is not blamed."
+  },
+  "P07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Identifying Upward and Exalting the Worthy: the worthy rule and everyone below conforms to superiors' judgments."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Moderation in Funerals and Geng Zhu: custom is not rightness; create what is good as well as transmit."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Against Offensive War: Tang and Wu rightly overthrew tyrants as Heaven's punishment; otherwise order is prized."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Heaven's Will: rulers must follow Heaven in caring and benefiting, though firm punishments are accepted."
+  },
+  "P11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Identifying Upward: rulers unify the people's norms, rewarding the good and punishing the bad."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Models and Standards, Impartial Caring: all states are Heaven's towns; regard another's state as your own."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Impartial Caring names the strong oppressing the weak as chief harm, but history is sage-kings versus tyrants."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Authority rests on Heaven's mandate and merit (\"Identifying Upward\"), not on the consent of those ruled."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Exalting the Worthy and Identifying Upward: rewards and punishments are tools to encourage good."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; the oppression he names is overt."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He measures the present against the order of the ancient sage-kings and finds decline and disorder."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Moderation in Use and the Gongshu stories: useful inventions benefit people and are praised."
+  },
+  "C04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Against Music: music and fine arts contribute nothing to knowing or doing what is right."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Moderation in Use, Identifying Upward: sage-kings invented houses, boats and government; history is their legacy."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Exalting the Worthy urges those with the Way to teach others, but incentives and unified norms do more."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Heaven's Will and Moderation in Use: nature is provided for human benefit."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Against Fatalism and Geng Zhu: doctrines are judged by use; teachings that cannot change conduct are empty."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy serves social order and material welfare, not inner peace."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Fraser's SEP account: the ten doctrines are unified under one standard, without aiming at system."
+  },
+  "S04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Against Fatalism: test all doctrines, including custom; but the first test is the sage-kings' authority."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Against Offensive War: calling a small killing wrong and a great one right is plain confusion to be corrected."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he prizes disputation and clear standards, provided they issue in action."
+  }
+ }
+}

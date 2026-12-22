@@ -1,0 +1,598 @@
+{
+ "id": "patricia-churchland",
+ "profile": {
+  "displayName": "Patricia Churchland",
+  "dates": "b. 1943",
+  "blurb": "The mind is what the brain does, so questions about knowledge, the self and free will must be answered with neuroscience. Morality grows out of the mammalian brain's wiring for attachment and care, not from pure reason or divine command.",
+  "primaryWork": {
+   "title": "Touching a Nerve",
+   "note": "A personal, readable account of what brain science means for the self."
+  },
+  "introBook": {
+   "title": "On the Churchlands",
+   "author": "William Hirstein"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Neurophilosophy and Touching a Nerve: there is only the physical brain and world; no nonphysical soul or mind."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from her naturalism: reality is what the sciences describe; no higher realm."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a metaphysical thesis."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Quinean naturalism and distrust of a priori realms; she has not argued the point."
+  },
+  "R06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from her evolutionary naturalism: brains have functions shaped by selection, but nature has no aims."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Neurophilosophy: consciousness is a brain function that arrived late in evolution."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Touching a Nerve: brains are causal machines; decisions have neural causes whether or not physics is strictly deterministic."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: science does uncover order, but brains evolved for survival and grasp it fallibly."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Scientific realist: the world exists apart from the brain's models of it."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Touching a Nerve: she sees no evidence for God or the supernatural."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from her empiricism: no factual claim is established by pure reasoning."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Touching a Nerve: beliefs should follow evidence; faith is not a route to knowledge."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Braintrust: morality arises from the neurobiology of social mammals and needs no divine lawgiver."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Touching a Nerve: when the brain dies the self ends; there is no soul."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Touching a Nerve's denial of any soul."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her atheism; she accepts the standard argument but does not dwell on it."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Braintrust and Touching a Nerve: religion is not morality's source, but she grants its communal value and avoids hostility."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from her view that introspection is fallible and understanding comes from public science."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Neurophilosophy: epistemology is naturalised; knowledge is empirical and revisable, built by learning brains."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Braintrust: we have innate dispositions and circuitry, but she criticises claims of innate moral grammar and stresses learning."
+  },
+  "K03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Neurophilosophy: Quinean fallibilism; any belief, including folk psychology, may be revised."
+  },
+  "K04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Epistemology in the Age of Neuroscience: brains evolved for survival, not truth, yet science still aims at truth."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from her scientific realism and rejection of relativism about facts."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Neurophilosophy: questions about mind and knowledge are empirical; philosophy must be continuous with science."
+  },
+  "K07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Neurophilosophy: science, including neuroscience, progressively replaces folk theory with a truer account."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Touching a Nerve: the brain constructs its model of the world, but science can correct and go beyond it."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Neurophilosophy: intuitions and introspection are unreliable evidence about the mind."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Neurophilosophy: folk psychology is a fallible theory that science may revise or replace."
+  },
+  "K11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her scientific realism."
+  },
+  "K12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Neurophilosophy: problems of mind are empirical, and conceptual analysis of ordinary language cannot settle them."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her insistence that belief track evidence, in Touching a Nerve."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Neurophilosophy and Touching a Nerve: the mind is the brain's activity."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Touching a Nerve: the self is a construct of the brain's self-representing activity, with no soul behind it."
+  },
+  "M03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects contra-causal free will; what matters is self-control, a brain capacity."
+  },
+  "M04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Braintrust and Touching a Nerve: caused choices still differ in self-control, and holding people responsible is necessary."
+  },
+  "M05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Could a Machine Think?, with Paul Churchland: yes in principle, given brain-like architecture; later she stresses biology."
+  },
+  "M06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Hornswoggle Problem: the 'hard problem' is an argument from ignorance; neuroscience can explain consciousness."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Touching a Nerve: genes, hormones and neural wiring shape temperament and character."
+  },
+  "M08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Braintrust: decision-making is emotion-laden through and through; she sides with Hume against rationalism."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Touching a Nerve: most brain processing guiding behavior is nonconscious."
+  },
+  "M10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Touching a Nerve: self-representation has many layers, of which autobiographical memory is one."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from her materialism."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Braintrust: mammals are wired to care for kin and kith, alongside capacities for aggression."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Braintrust: oxytocin-based attachment extends caring from self to others; other-care is real."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Braintrust and Touching a Nerve: brains come with evolved circuitry, though much is learned."
+  },
+  "H04": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Braintrust: human sociality and morality are continuous with those of other mammals."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Braintrust: human brains are organised for attachment and social life from the start."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Braintrust's account of institutions extending trust and reducing violence."
+  },
+  "H07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Braintrust: punishment and social disapproval help sustain cooperation, though caring is the foundation."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Touching a Nerve: hormones and brain biology contribute to sex differences, with wide individual variation."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Braintrust: the mammalian platform for sociality is ancient and shared, while norms vary by culture."
+  },
+  "E01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Braintrust: morality is a natural phenomenon rooted in brains and cultures; there are no mind-independent moral laws."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Braintrust: norms vary, but practices can be judged by how well they serve well-being; not anything goes."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Braintrust criticizes utilitarian maximizing, including Singer's impartialism, as unworkable."
+  },
+  "E04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Braintrust: exceptionless rules of Kant's sort fail; good judgment handles cases."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Braintrust favors Aristotle and Hume: morality is skill, habit and practical wisdom, not rule-following."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Braintrust: moral values are rooted in attachment and social emotions; reasoning serves problem-solving."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Braintrust: caring radiates from offspring to kin and friends; equal concern for strangers ignores our nature."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Braintrust: she takes animal sociality seriously but declines Singer's equal consideration."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Braintrust: moral norms solve shared social problems."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Braintrust: caring for others is a basic value of mammalian brains."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Braintrust: attachment and caring are the neurobiological platform of morality."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her rejection of exceptionless moral rules."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her account of self-control and psychopathy as matters of brain function, not knowledge."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Braintrust: moral decisions are constraint satisfaction among competing values, with no algorithm."
+  },
+  "L01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Braintrust: brains value attachment, kin and belonging, not pleasure alone."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Touching a Nerve: no cosmic purpose; meaning comes from family, community, work and nature."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Touching a Nerve: with no afterlife, death is an ending to be faced plainly."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Braintrust: attachment is the root of what we value."
+  },
+  "L15": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Braintrust: bonds to offspring, mates and friends are the brain's deepest values."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Touching a Nerve's remarks on finding meaning in work."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Braintrust: institutions and enforcement let trust extend beyond small groups."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Braintrust and Conscience: norms hold learned solutions to social problems, yet some are bad and need revising."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Touching a Nerve: criminal justice should serve public safety pragmatically, though retributive feeling has a social function."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Braintrust: institutions have widened trust and reduced violence, without guarantee."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her evolutionary naturalism: no direction or goal in history."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her pro-science outlook."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that knowledge comes through empirical inquiry."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Neurophilosophy: philosophy is theory-building continuous with science, not therapy."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Neurophilosophy: aims at a unified science of mind and brain through co-evolving theories."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she urges revising folk beliefs by evidence, but Quinean inquiry starts from where we are."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  }
+ }
+}

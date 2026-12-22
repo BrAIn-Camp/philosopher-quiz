@@ -1,0 +1,598 @@
+{
+ "id": "parmenides",
+ "profile": {
+  "displayName": "Parmenides",
+  "dates": "c. 515–c. 450 BCE",
+  "blurb": "What truly exists is one, whole, ungenerated and unchanging; birth, death, motion and plurality are appearances that mortals mistake for reality. Only strict reasoning, never the senses, shows what is.",
+  "primaryWork": {
+   "title": "On Nature",
+   "note": "His one poem, surviving in fragments; short, strange, and the start of Western metaphysics."
+  },
+  "introBook": {
+   "title": "Presocratic Philosophy: A Very Short Introduction",
+   "author": "Catherine Osborne"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "What-is is compared to a well-rounded sphere, yet the changing physical world belongs to deceptive opinion; materialist reading disputed."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Way of Truth versus Way of Opinion: the sensible world of change is mortal seeming, though not exactly a 'copy'."
+  },
+  "R03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Way of Truth: what-is is ungenerated, imperishable, motionless; coming-to-be and perishing are ruled out."
+  },
+  "R04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Way of Truth: what-is is one, continuous, indivisible; standard monist reading, though some scholars (Curd) dispute numerical monism."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; a plurality of numbers sits badly with the one what-is, but nothing is said."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from what-is being complete, lacking nothing and unmoving, so aiming at nothing."
+  },
+  "R07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Fragment: the same thing is there for thinking and for being; idealist readings are disputed."
+  },
+  "R08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Necessity holds what-is in its bonds, but on the Way of Truth nothing happens at all."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Reason alone tracks what-is: judge by argument, not the senses; reality has a strict logical structure."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "What-is is whole, of one kind, remaining the same in the same place by itself."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "What-is is ungenerated and independent of mortal opinion, though thinking and being are said to be the same."
+  },
+  "G01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A goddess reveals the truth and, in the cosmology, a goddess steers all things; what-is is not itself called god."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; what-is has divine-sounding attributes but he draws no such conclusion."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He proves what-is by reasoning, but offers no argument about a god."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Although the truth is revealed by a goddess, she commands him to judge her refutation by reason."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethical teaching survives."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not clearly addressed in the surviving fragments."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not clearly addressed in the surviving fragments."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Truth is reached by argument and stated in words; what can be spoken and thought must be."
+  },
+  "K01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Fragment: do not let habit and much experience guide eye, ear and tongue; judge by reason."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Knowledge is independent of the senses, but he gives no account of innate knowledge."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The goddess promises the unshaken heart of well-rounded truth, established by proof."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: mortal opinions serve daily life yet contain no true trust; truth is what-is, regardless of usefulness."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "There is one truth about what-is; differing mortal opinions are simply error."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inquiry through the senses yields only opinion; reason alone reaches truth."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His own cosmology is presented as a deceptive ordering of words, without true trust."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Mortals constitute the apparent world by naming light and night, yet reason grasps what-is exactly as it is."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The goddess demands judgment by reason and argument alone."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mortals who trust appearances are called two-headed, deaf and blind, knowing nothing."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "B8 blames mortal naming for the illusion of plurality, but this is not a general view about philosophy."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the demand to accept only what survives rational testing; sensory evidence itself is rejected."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "B16, in the Way of Opinion, ties thought to the bodily mixture, but his own view cannot be recovered."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; both a plurality of selves and change are denied in the Way of Truth."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Reason must overrule the senses, but he says nothing on emotions and desires."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from thinking and being as the same and all being one; he never states it of the self."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No teaching on human nature survives beyond mortals' ignorance."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Reported to have given Elea laws, but their content and rationale are unknown."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Justice appears as a cosmic and logical constraint in the poem, not as moral doctrine."
+  },
+  "E02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethical teaching survives."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethical teaching survives."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethical teaching survives."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethical teaching survives."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethical teaching survives."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethical teaching survives."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethical teaching survives."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethical teaching survives."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethical teaching survives."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethical teaching survives."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethical teaching survives."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Mortals err through ignorance about what-is, but nothing is said about wrongdoing."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ethical teaching survives."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "B8 denies perishing, but he draws no conclusion about fearing death."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the proem: the 'man who knows' travels far from the beaten track of men to learn truth."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The path lies away from the common track, but this is about knowledge, not life choices."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The sensible world is deceptive, but he teaches no path of detachment."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in the poem."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from rejecting habit born of much experience and the customary names mortals lay down."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Ancient reports make him Elea's lawgiver, but no political doctrine survives."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the denial of all coming-to-be and change: nothing real is heading anywhere."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He writes in verse, but the goddess makes rational argument the only test of truth."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the goal is to know unchanging truth; change itself is unreal."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Truth is 'well-rounded': one connected deduction from a single starting point to all the marks of what-is."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reject habit and mortal opinion; accept only what the argument establishes when judged by reason."
+  },
+  "S05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "B6 and B8: the decision is simply is or is not; mortals who combine being and not-being are two-headed and lost."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from reasoning as the only route to truth and the knower's journey as the highest calling."
+  }
+ }
+}

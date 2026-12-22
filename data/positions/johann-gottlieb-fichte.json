@@ -1,0 +1,598 @@
+{
+ "id": "johann-gottlieb-fichte",
+ "profile": {
+  "displayName": "Johann Gottlieb Fichte",
+  "dates": "1762–1814",
+  "blurb": "The world is not a thing we passively find but the field the free, active self sets before itself in order to do its duty. We are what we make ourselves, and our vocation is endless moral striving together with others.",
+  "primaryWork": {
+   "title": "The Vocation of Man",
+   "note": "Written for the general public; moves from doubt through knowledge to moral faith."
+  },
+  "introBook": {
+   "title": "German Philosophy 1760–1860: The Legacy of Idealism",
+   "author": "Terry Pinkard"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "First Introduction to the Wissenschaftslehre: materialism is dogmatism, which cannot explain consciousness or freedom."
+  },
+  "R02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Vocation of Man, book three: the sensible world is appearance; the supersensible moral order is the true reality."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Wissenschaftslehre: activity and striving, not static being, are fundamental."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Vocation of Man and later works: one infinite will or life underlies finite selves; Jena writings keep plurality."
+  },
+  "R05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Wissenschaftslehre: nothing exists except for the I; mathematical objects are constructed by the mind's acts."
+  },
+  "R06": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "System of Ethics: organisms have inner purposes, and every natural object has a final end, though only as a means to reason's moral aims."
+  },
+  "R07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Foundations of the Entire Wissenschaftslehre: the I posits itself and the not-I; all reality is grounded in the I's activity."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Vocation of Man, book one, and the Introductions: determinism is the dogmatism his whole system opposes."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reason is the ground of the world's order; the Wissenschaftslehre claims to deduce experience's necessary structure."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Wissenschaftslehre: I and not-I determine each other reciprocally; objects have no being in themselves."
+  },
+  "R11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Wissenschaftslehre: the thing-in-itself independent of the I is a contradiction; no object without a positing subject."
+  },
+  "G01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "On the Ground of Our Belief in a Divine World-Governance: God is the living moral order, not a personal substance."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The divine is the moral world-order, neither nature, which is mere material, nor a separate being."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Divine World-Governance essay: belief in God arises from moral consciousness, not from theoretical proof."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Vocation of Man, book three, Faith: practical faith gives the reality that theoretical knowledge cannot."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "System of Ethics: the moral law is reason's own self-legislation; belief in God follows from morality."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Vocation of Man, book three: the rational will is eternal and death is no end for it."
+  },
+  "G07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Vocation of Man speaks of future lives in which the fruits of present willing appear; not a developed doctrine."
+  },
+  "G08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that resistance and evil are the occasion for moral striving within a moral world-order."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Attempt at a Critique of All Revelation and Way towards the Blessed Life: true religion completes moral life; only superstition harms."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Intellectual intuition must be enacted by each person, but truth lies in activity and systematic science, not stillness."
+  },
+  "K01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Wissenschaftslehre: philosophy deduces the conditions of experience a priori from the I."
+  },
+  "K02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He rejects innate ideas as given facts but holds the mind acts by necessary laws prior to experience."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Concerning the Concept of the Wissenschaftslehre: philosophy rests on an absolutely certain first principle, the self-positing I."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Practical reason has primacy and conviction rests on moral interest, but truth is not defined by usefulness."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reason is one and the same in all rational beings; the Wissenschaftslehre claims universal validity."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Wissenschaftslehre, not empirical science, grounds all knowledge; conscience gives moral certainty."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his idealism: natural science orders appearances and there is no mind-independent world to uncover."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "He agrees the I's activity shapes experience but rejects things in themselves altogether."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Vocation of Man lets conscience and faith ground reality, yet he demands rigorous systematic deduction."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Sun-Clear Report: speculation contradicts common sense's realism, yet philosophy ends by vindicating the standpoint of life."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed knowledge as a product of power relations."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that philosophical problems are real and solved by deduction from the I."
+  },
+  "K13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Vocation of Man: first convictions rest on practical faith, not on evidence or proof."
+  },
+  "M01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The I is activity, not a thing, and irreducible to matter; the body is its sensible appearance."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Wissenschaftslehre: the I is not a substance, but its self-positing unity grounds all consciousness."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "System of Ethics and Vocation of Man: absolute freedom of self-determination is the system's foundation."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Vocation of Man, book one: if every act is fixed by prior causes, responsibility and guilt vanish."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from First Introduction: no mechanism of things can ever yield a self-conscious I."
+  },
+  "M06": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "First Introduction: from being and causal series one can never derive representation; dogmatism cannot explain consciousness."
+  },
+  "M07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Foundations of Natural Right: man is originally nothing and must become what he is by his own activity."
+  },
+  "M08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Some Lectures concerning the Scholar's Vocation: everything non-rational in us must be subordinated to reason for full self-harmony."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Wissenschaftslehre: the I's original acts of positing and its drives operate before conscious reflection."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity through memory loss."
+  },
+  "M11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Jena works ground reality in the absolute I; Way towards the Blessed Life says our true life is God's own."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "System of Ethics: an original inertia is humanity's radical evil, yet our vocation and capacity are moral."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "System of Ethics: the moral drive aims at reason's self-sufficiency, not at one's own advantage."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Foundations of Natural Right: humans are unfinished by nature and formed through others; Addresses to the German Nation relies on education."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Rational, free beings stand wholly above nature, which exists as the material of their duty."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Foundations of Natural Right: the human being becomes human only among human beings, through another's summons."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Lectures on the Scholar's Vocation, fifth lecture: against Rousseau, the golden age lies ahead of us."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Foundations of Natural Right: a law of coercion is needed because good will cannot be relied on."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Foundations of Natural Right, appendix on family law: women's subordination in marriage is derived from their nature."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "All rational beings are equal; the scholar guides, but society's aim is that none be subordinate."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Scholar's Vocation: humanity's destiny is endless perfecting of itself."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "System of Ethics: the moral law is absolute and binds every rational being unconditionally."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "System of Ethics: one moral law of reason binds all; cultures stand at different stages toward it."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "System of Ethics: act from conviction of duty regardless of consequences, which belong to the moral order."
+  },
+  "E04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "System of Ethics forbids every lie, including lies of necessity; he was notorious for this rigorism."
+  },
+  "E05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Morality is acting from conscientious conviction of duty: neither rule-following nor calculation, but not virtue ethics either."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "System of Ethics: morality is reason's self-legislation, though conscience announces itself as a feeling of certainty."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Every rational being is an end, yet System of Ethics assigns particular duties by family and estate."
+  },
+  "E08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Only rational beings have rights; nature, animals included, is material for human ends."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "System of Ethics: the moral law binds everyone equally; the gifted owe more service, not less."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "System of Ethics: the individual is a tool of the moral law and should forget himself for reason's ends."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "System of Ethics: duty from reason is the basis; sympathy is a natural drive without moral authority."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Foundations of Natural Right: right includes coercion and self-defence; he also defended revolution and wars of liberation."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "System of Ethics: no one acts against clear consciousness of duty; evil is culpably letting that consciousness be obscured."
+  },
+  "E14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "A single final end, reason's self-sufficiency, orders all duties."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "System of Ethics: enjoyment is the aim of the merely natural drive, which morality must overcome."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his elevation of spiritual activity over sensuous enjoyment, though pleasure is never his measure."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Wissenschaftslehre: striving and drive are the condition of all activity and worth."
+  },
+  "L04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Scholar's Vocation and System of Ethics: our end is moral perfection, not happiness."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Vocation of Man and Way to the Blessed Life: blessedness lies in the good will, untouched by outward fate."
+  },
+  "L06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "His ethic is to remake the world by action, though Vocation of Man accepts outcomes as providence's."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Vocation of Man: humanity has a determinate vocation set by reason, not invented at will."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence in humanity's advance toward a rational order."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Vocation of Man, book three: death is the birth of a new life and cannot touch the will."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Vocation of Man: not mere knowing but acting according to your knowledge is your vocation."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Wissenschaftslehre and ethics: the I realises itself only by striving against resistance."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Scholar's Vocation, against Rousseau: culture should develop needs and the power to meet them, not shrink wants."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "System of Ethics: act only on your own conviction; acting on authority is unconscientious."
+  },
+  "L14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He seeks independence from sensuous nature, but through tireless action in the world, not withdrawal."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his placing moral vocation and the species above personal ties, though he honours marital love."
+  },
+  "L16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Scholar's Vocation and Closed Commercial State: we exist to act; everyone needs a calling and can live by labour."
+  },
+  "P01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Natural Right requires a coercive state now; Scholar's Vocation says government aims to make itself superfluous."
+  },
+  "P02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Foundations of Natural Right: law limits freedom only for others' freedom; but Closed Commercial State adds heavy economic control."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Closed Commercial State: all should be able to live about equally agreeably from their labour."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Closed Commercial State: everyone must first be fed and housed before anyone enjoys luxury."
+  },
+  "P05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Natural Right and Closed Commercial State: property is a sphere of activity allotted by the state, conditional on all subsisting."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He redefines and regulates property rather than abolishing it or blaming it for social evils."
+  },
+  "P07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Natural Right: the people are sovereign through the ephorate, but democracy as a form of government is rejected."
+  },
+  "P08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "His 1793 Contribution on the French Revolution: constitutions answer to reason, not to prescription."
+  },
+  "P09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His 1793 Contribution defends the right of revolution; Natural Right lets the people rise against unjust rulers."
+  },
+  "P10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Strict moral rigorist, yet his 1807 essay on Machiavelli endorses hard realism between states."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Addresses to the German Nation: the state should provide a national education that forms moral character."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Patriotism and Its Opposite: cosmopolitan in aim, patriotic in means; Addresses stresses the nation."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Closed Commercial State: a state-planned economy with regulated trades and closed borders."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Characteristics of the Present Age: history is reason's development through epochs, not a power struggle."
+  },
+  "P15": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "His 1793 Contribution and Natural Right: the state binds only through contract; one may leave it."
+  },
+  "P16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Foundations of Natural Right: punishment is not an end in itself but a means to public security and reform."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms; no clear implication."
+  },
+  "C01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Scholar's Vocation: humanity advances endlessly toward moral perfection."
+  },
+  "C02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Characteristics of the Present Age: a world-plan leads humanity to order its life freely by reason."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Vocation of Man, Book Three: science and invention will subdue nature and lighten human toil."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "System of Ethics: art makes the transcendental viewpoint common, but philosophy grasps the truth."
+  },
+  "C05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Characteristics of the Present Age: all that is great comes from individuals who sacrificed themselves for ideas."
+  },
+  "C06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Characteristics of the Present Age: the present has thrown off authority but sunk into empty selfishness."
+  },
+  "C07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Addresses to the German Nation: a new national education is the sole means of renewal."
+  },
+  "C08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nature is only the material of our duty, with no worth apart from rational ends."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Primacy of practical reason; Scholar's Vocation: knowledge exists for the sake of humanity's improvement."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his conception of philosophy as rigorous science of knowledge, not consolation."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Concerning the Concept of the Wissenschaftslehre: philosophy must be a system derived from a single first principle."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He demands thinking for oneself and reproducing every proof in one's own mind, never trusting authority."
+  },
+  "S05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Wissenschaftslehre proceeds by resolving contradictions in syntheses, though the I and not-I opposition is never finally overcome."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Vocation of Man: bare speculation dissolves reality and life is not philosophising, yet thought must guide action."
+  }
+ }
+}

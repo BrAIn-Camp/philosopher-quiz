@@ -1,0 +1,598 @@
+{
+ "id": "g-e-moore",
+ "profile": {
+  "displayName": "G. E. Moore",
+  "dates": "1873–1958",
+  "blurb": "We plainly know that there are hands, tables, and other people, and no clever argument should make us doubt it. Goodness is real but cannot be defined, and the best things in life are personal affection and the enjoyment of beauty.",
+  "primaryWork": {
+   "title": "Principia Ethica",
+   "note": "His most influential book; its last chapter describes the greatest goods."
+  },
+  "introBook": {
+   "title": "G. E. Moore",
+   "author": "Thomas Baldwin"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Refutation of Idealism and Principia Ethica: acts of consciousness and non-natural properties exist or are real besides material things."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'A Defence of Common Sense' and 'The Refutation of Idealism': material things are just as real as they seem."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis; he only insists against idealists that time and persisting things are real."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "External and Internal Relations and Refutation of Idealism: rejects monism in favour of many independent things."
+  },
+  "R05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principia Ethica: numbers and truths about them have being though they do not exist in time."
+  },
+  "R06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Principia Ethica, on evolution and nature: nature sets no end that defines what is good."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Refutation of Idealism: being is not being perceived, and the arguments for spiritual reality fail."
+  },
+  "R08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Ethics, chapter 6: he leaves open whether everything is caused and thinks free will may survive either way."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He avoided such cosmic claims, and defending common sense knowledge does not settle whether reality is rational."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "External and Internal Relations: many relations are external, so things would be themselves without them."
+  },
+  "R11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Defence of Common Sense and Refutation of Idealism: physical facts are not dependent on mental facts."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Defence of Common Sense: sees no good reason to suppose there is a God; Value of Religion finds no evidence either way."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies an answer."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Value of Religion: arguments for God, including design, fail to give any probability to the conclusion."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Value of Religion: an appeal to faith without evidence gives no ground for thinking the belief true."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Principia Ethica: goodness is simple and independent, not definable by God's will or any supersensible reality."
+  },
+  "G06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Defence of Common Sense: sees no good reason to believe that we continue to exist after bodily death."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Defence of Common Sense, which finds no good reason for any survival after death."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never argued; his unbelief rests on lack of evidence, not on the problem of evil."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "'The Value of Religion' doubts that belief is needed for goodness but gives no overall verdict."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His whole method is exact statement and analysis; even indefinable good is asserted in clear propositions."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Principia Ethica: self-evident ethical truths are not known by observation, though most knowledge of things is empirical."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies an answer."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Defence of Common Sense, Proof of an External World and Certainty: many ordinary things are known with certainty."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophical Studies, on James's pragmatism: false beliefs can be useful and true ones useless."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Truth is objective correspondence to fact; Ethics argues the same act cannot be both right and wrong."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Defence of Common Sense and Principia Ethica: everyday and ethical knowledge do not depend on science."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism in Defence of Common Sense, which treats the physical world as knowable."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Refutation of Idealism: awareness reaches objects distinct from itself, although he long puzzled over sense-data."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Principia Ethica: uses intuition only for propositions incapable of proof and denies that it is an infallible faculty."
+  },
+  "K10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Defence of Common Sense: ordinary beliefs are known to be true, so conflicting philosophical theories must be wrong."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never discussed social power and knowledge, and his realism does not settle the sociological claim."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Principia Ethica, preface: many difficulties come from unclear questions, though philosophy also asks real questions about the universe."
+  },
+  "K13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Proof of an External World: we can know things that we cannot prove, though he rejects groundless religious belief."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Defence of Common Sense and Refutation of Idealism: acts of consciousness differ from material things but are attached to bodies."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He left the analysis of the self undecided."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ethics: we often could have acted otherwise had we chosen, which may be all that free will requires."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics: right, wrong and moral judgement can stand even if every choice has a cause."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed, and his views on consciousness do not imply an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies an answer."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss self-creation, and his account of free will does not settle it."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no general view about reason governing emotion; his ideal gives fitting emotions a large place."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not take a position on unconscious motives."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not develop a memory-based or rival view of personal identity that answers this."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of Absolute Idealism and monism in every form."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not state a view about natural human goodness."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principia Ethica and Ethics: criticizes the claim that people desire only their own pleasure."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss whether character comes from nature or upbringing."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not take up human superiority over animals as a philosophical question."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He valued friendship but did not claim that personhood itself depends on community."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies an answer."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Principia Ethica mentions legal sanctions but gives no view about how most people would behave without them."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address the sources of differences between men and women."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss natural leaders and followers."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not defend a general view on the constancy of human nature."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Principia Ethica: propositions about intrinsic good are objectively true or false, whatever anyone thinks or feels."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ethics: argues that right and wrong do not depend on the feelings of a person or society."
+  },
+  "E03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Principia Ethica and Ethics: an act is right when no alternative would produce more intrinsic good."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Principia Ethica: rightness depends on results, though generally useful rules should almost never be broken."
+  },
+  "E05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principia Ethica: virtues are valuable mainly as means, and outcomes determine what is right."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics: moral judgements are not reports of feeling; intrinsic good is grasped by reflective intuition."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Principia Ethica, chapter 5: in practice we do best attending to those near us, though value is impartial."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies a clear answer."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Principia Ethica, chapter 5: individuals should always conform to generally practised useful rules."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Principia Ethica: egoism is self-contradictory, because what is good is good absolutely, not just for me."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Principia Ethica: compassion belongs to mixed goods, while love and beauty are the greatest unmixed ones."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his consequentialism in Ethics: no kind of act is wrong whatever the results."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies an answer."
+  },
+  "E14": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Principia Ethica: intrinsic goods are many and follow no single formula, yet their comparative worth is objective."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Principia Ethica: chapter-long refutation of hedonism; pleasure alone has little value."
+  },
+  "L02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Principia Ethica and Ethics: enjoying beauty and affection is far better than an equal amount of lower pleasure."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no theory tracing suffering to desire."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principia Ethica: the ideal includes love, beauty and knowledge as parts of wholes, not happiness alone."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies an answer."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss acceptance as a path to peace of mind."
+  },
+  "L07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Principia Ethica: intrinsic value is there to be recognized and is not created by our choosing."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not claim a balance of suffering over joy."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He denied evidence for survival but did not discuss whether death should be feared."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Principia Ethica: knowledge has little value alone; affection and aesthetic enjoyment are the greatest goods."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies an answer."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not recommend simplicity or few wants as a general ideal."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Principia Ethica, on conduct: advises keeping generally accepted useful rules even when one suspects an exception."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Principia Ethica: the best things are attachments to persons and beautiful objects, including their material qualities."
+  },
+  "L15": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Principia Ethica, The Ideal: personal affection is one of the two greatest goods we can know."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies an answer."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wrote almost nothing on politics."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wrote no theory of the limits of liberty."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address economic equality."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address distribution to the worst-off; maximizing good leaves the question open."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss taxation or a right to earnings."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Principia Ethica mentions respect for property as a useful rule but gives no social theory of it."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wrote no theory of democratic authority."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Principia Ethica, chapter 5: given our ignorance of consequences, we should generally follow established rules and customs."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss revolution, and his consequentialism leaves the matter to circumstances."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss political necessity; his consequentialism and his strict rule-following pull different ways."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss whether the state should promote virtue or the good."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss cosmopolitan citizenship."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He took no philosophical position on markets and planning."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no theory of history as struggle."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no theory of political legitimacy."
+  },
+  "P16": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Principia Ethica: suffering added to wickedness may make the whole less bad, which gives some support to retribution."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address structural oppression."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies an answer."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He denies that evolution's direction is a standard of good but takes no view on history."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss modern technology."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Principia Ethica: beauty has great value in contemplation, not as a rival source of truth."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss what moves history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss freedom in modern society."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss education as a social remedy."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Principia Ethica: a beautiful world unseen is better than an ugly one, though Ethics later doubts value without consciousness."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Some Main Problems of Philosophy and Principia Ethica: philosophy's direct aim is knowledge, not practice."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Some Main Problems of Philosophy: the main task is a general description of the universe and analysis, not healing."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Principia Ethica: warns that seeking unity and system at the expense of truth is not philosophy's business."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Defence of Common Sense and Proof of an External World: we know many things without being able to prove them."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His method assumes each question, once clearly stated, has a consistent true answer."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies an answer."
+  }
+ }
+}

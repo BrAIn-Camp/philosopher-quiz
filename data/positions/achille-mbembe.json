@@ -1,0 +1,595 @@
+{
+ "id": "achille-mbembe",
+ "profile": {
+  "displayName": "Achille Mbembe",
+  "dates": "b. 1957",
+  "blurb": "Modern power has ruled by deciding who may live and who is disposable, and race was its tool for sorting them. Humanity shares a single world with all living things, and the task now is to repair it and hold it in common.",
+  "primaryWork": {
+   "title": "Critique of Black Reason",
+   "note": "His central account of race, slavery and capitalism, written for a wide readership."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Earthly Community, which draws on African animist thought about vital forces and the living."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his emphasis on circulation, metamorphosis and becoming in Out of the Dark Night and The Earthly Community."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Critique of Black Reason ends by insisting there is only one world, shared by all; an ethical claim more than a metaphysical one."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on an open future and on the possibility of beginning anew."
+  },
+  "R09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Critique of Black Reason: Western reason has a nocturnal side of fantasy and delirium; it is no mirror of a rational order."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Following Glissant and African relational thought, he holds identity is made in relation, not in fixed essence."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Writes on Christianity and power but takes no philosophical position on God's existence."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Treats religion as an imaginative resource but never rules on faith against reason."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as his own view."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Afriques indociles and Critique of Black Reason: Christianity served conquest, yet African religious creativity nourished resistance and hope."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Critique of Black Reason exposes Europe's false universalism but still defends a shared human horizon against nativism."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Out of the Dark Night and his essays on decolonizing the university: literature, art and African archives are sources of knowledge."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Brutalism, where techno-science is bound up with extraction and computation, though he is not anti-science."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his analysis of everyday racial common sense as a kind of delirium."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On the Postcolony and Critique of Black Reason: knowledge of Africa and of race was produced by, and for, colonial power."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of the subject as divided, plural and always in the making."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Fanonian stress on freedom and self-creation."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Brutalism discusses computation absorbing human life, but takes no view on machine consciousness."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Critique of Black Reason, following Fanon: no one is fixed by race or origin, though history and relation shape every self."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his attention to desire, fantasy and passion in politics and his suspicion of sovereign reason."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On the Postcolony and Necropolitics use psychoanalysis throughout: fantasy, desire and enmity drive power and racism."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethics of care, sharing and openness to the stranger."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his anti-essentialism about race: differences among peoples are historical products."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Earthly Community and Brutalism: humans are one species among the living and must give up their claimed exception."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Out of the Dark Night and The Earthly Community: the self exists through relation and the in-common."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "\"African Modes of Self-Writing\" and Out of the Dark Night reject nativist nostalgia for a pure precolonial past."
+  },
+  "H07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from On the Postcolony and Necropolitics, where rule by punishment is the disease, not the remedy."
+  },
+  "H08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his constructionism and his analysis of phallic power in On the Postcolony."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Critique of Black Reason: ranking kinds of humans by nature is the founding fiction of racism."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He treats the human as historically made and remade, not a constant."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his appeals to human dignity, justice and a universal right to breathe; he does no metaethics."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "\"African Modes of Self-Writing\" and Critique of Black Reason: rejects the cult of difference; humanity shares one world."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Necropolitics' ethics of the passer-by and his case for a borderless world."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Earthly Community, which extends care and the right to breathe to all the living."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarianism and critique of every hierarchy of human worth."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethics of sharing, repair and the in-common."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Necropolitics and The Earthly Community, where care and repair are the core ethical tasks."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Necropolitics and his readings of Fanon: anticolonial violence had its reasons, though it wounds those who use it."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of cruelty as rooted in desire, enmity and power."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his call to struggle, repair and reopen the future."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general claim."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Analyzes the politics of death at length but offers no personal ethic of facing it."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Criticizes extraction and consumption, but states no ideal of simplicity."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Fanonian call to refuse assigned identities and write oneself."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Earthly Community: the task is to care for and repair the world we share."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "\"Necropolitics\": sovereignty's core is the power to decide who may live and who must die."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Critique of Black Reason and Out of the Dark Night call for restitution, reparation and sharing of the world's wealth."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his focus on those made superfluous and disposable."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his case for reparation: present wealth rests on slavery, colonial plunder and extraction."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Critique of Black Reason: capitalism began by turning people into property on the plantation."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "On the Postcolony criticises postcolonial ruling elites; he champions democracy from below."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "\"African Modes of Self-Writing\" rejects the cult of custom, though he mines African archives for ideas."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Fanonian defense of decolonization; his own emphasis is on repair."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "On the Postcolony: the commandement's arbitrary cruelty and lying are the pathology of postcolonial power."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Afropolitanism, the borderless world and The Earthly Community: belonging to the planet precedes nationality."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Critique of Black Reason: neoliberal capitalism spreads the disposable condition once reserved for Black slaves to all humanity."
+  },
+  "P14": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "On the Postcolony centers on domination but rejects the neat binary of resistance and oppression for mutual entanglement."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of colonial and postcolonial rule imposed without consent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Critique of Black Reason; Necropolitics on everyday 'nanoracism'."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Necropolitics: democracy has a nocturnal body in colony and plantation, and enmity is returning."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On the Postcolony: against Hegelian teleology, time is entangled and multiple."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Brutalism: digital computation and extraction turn humans into matter and data, though he notes African technical creativity."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his writing on African music, literature and art as forms of thought and repair."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his attention to structures, multitudes and ordinary people, not heroes."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Necropolitics: modern democracy's freedom always had a nocturnal body in the plantation and the colony."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Writes on decolonizing the university but makes no general claim for education."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Earthly Community: the Earth and living things have claims beyond their use to humans."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "His work is critical theory aimed at decolonisation, repair and a different future."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Necropolitics reads Fanon's thought as a practice of care and healing; Mbembe adopts the idea without making it the whole of philosophy."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His essayistic, fragmentary method in On the Postcolony refuses any single system."
+  },
+  "S04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his themes of entanglement and ambivalence."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  }
+ }
+}

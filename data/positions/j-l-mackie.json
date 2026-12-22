@@ -1,0 +1,595 @@
+{
+ "id": "j-l-mackie",
+ "profile": {
+  "displayName": "J.L. Mackie",
+  "dates": "1917–1981",
+  "blurb": "The world contains no God and no moral facts; our sense that right and wrong are built into things is a mistake. We still need morality, so we should shape it sensibly to help limited, partly selfish people cooperate.",
+  "primaryWork": {
+   "title": "Ethics: Inventing Right and Wrong",
+   "note": "Clear, provocative and brief; its first chapter launched moral error theory."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Miracle of Theism finds materialism far more plausible than theism, but admits consciousness is not easily reduced."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Problems from Locke defends a realist picture in which science describes the real qualities of ordinary things."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offers no thesis about change being basic."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Cement of the Universe, which assumes distinct objects and events linked by causation."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ethics, chapter 1: number and similar notions need an empiricist account, or are further companions in queerness."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Miracle of Theism rejects design and purpose in nature; Ethics rejects built-in human ends."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Miracle of Theism has a chapter criticising Berkeley's idealism and defending material objects."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Ethics and The Cement of the Universe leave determinism an open empirical question, not a necessary truth."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Miracle of Theism rejects the principle of sufficient reason; some facts may simply be brute."
+  },
+  "R10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Problems from Locke, which gives things real internal constitutions and intrinsic primary qualities."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Problems from Locke defends realism about an external world with primary qualities; causation too exists in the objects."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Miracle of Theism concludes that the balance of probabilities strongly favours there being no God."
+  },
+  "G02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his criticism in The Miracle of Theism of replacements for God that keep religious language."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Miracle of Theism refutes ontological and cosmological arguments in detail."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Miracle of Theism rejects belief without reason, criticizing Pascal, James and Kierkegaard."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ethics discusses the Euthyphro dilemma; morality is a human creation needing no God."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from The Miracle of Theism, which treats survival as poorly supported and mind as brain-dependent."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism; no place for rebirth or karma."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Evil and Omnipotence: evil is logically incompatible with a wholly good, omnipotent God."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Miracle of Theism's last chapter weighs religion's moral consequences and leans against it, citing fanaticism and intolerance."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Miracle of Theism explains mystical experience naturally and denies it evidential authority."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A self-described empiricist in Problems from Locke and Ethics, though allowing inference to best explanation."
+  },
+  "K02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Problems from Locke discusses innate ideas, granting inborn dispositions but siding broadly with empiricism."
+  },
+  "K03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Miracle of Theism works with probability and reasonable belief, not certainty, while rejecting scepticism."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth, Probability and Paradox defends a simple correspondence-like account: things are as stated."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from Truth, Probability and Paradox; factual truth is objective even though values are not."
+  },
+  "K06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from naturalism in The Miracle of Theism: scientific, empirical explanation is the measure of what exists."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from Problems from Locke and The Cement of the Universe, which take scientific accounts of hidden structure realistically."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Problems from Locke: colours as we see them are not in things, but primary qualities can be known."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ethics dismisses moral intuition as a faculty; he consistently prefers explicit argument."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ethics: ordinary moral thought embodies a systematic error, so common belief is no final authority."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss power and knowledge."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics: factual questions such as the status of values cannot be settled by linguistic analysis."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Miracle of Theism sides largely with evidential standards while carefully discussing Clifford and James."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Miracle of Theism rejects immaterial souls and minds independent of brains."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Problems from Locke: our idea of a simple unified self goes beyond what experience contains."
+  },
+  "M03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ethics, chapter 9: doubts contra-causal freedom exists and thinks morality does not need it."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics, chapter 9: intentional action suffices for responsibility and is compatible with causal determination."
+  },
+  "M05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalistic view of mind as dependent on physical structure."
+  },
+  "M06": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "The Miracle of Theism concedes that consciousness remains puzzling for materialism, while denying that theism explains it any better."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "A Humean on practical reason: reasons depend on desires, and there are no categorical imperatives of reason (Ethics)."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Problems from Locke moves towards locating personal identity in the underlying brain basis rather than memory itself."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his naturalism, which gives no place to a mystical absolute."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ethics, chapter 5: limited sympathies are a permanent part of the human predicament."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ethics: people show egoism plus self-referential altruism, caring for family and friends too."
+  },
+  "H03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Law of the Jungle and Hume's Moral Theory: evolved tendencies combine with culture."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his evolutionary view of morality; humans differ mainly in culture and convention."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ethics, following Protagoras and Hobbes, treats morality and law as devices rescuing us from conflict."
+  },
+  "H07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics, chapter 5: with limited sympathies and resources, moral and legal constraints are needed to stop mutual harm."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss the source of gender differences."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Ethics: limited sympathy is persistent, but moral dispositions can shift as conditions change."
+  },
+  "E01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ethics opens by stating that there are no objective values."
+  },
+  "E02": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Ethics: diversity supports scepticism, but error theory is second-order and does not bar judging moralities."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Ethics, chapter 6: act utilitarianism is an impractical ethics of fantasy."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics discusses truthfulness as a valuable convention that allows exceptions."
+  },
+  "E05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Ethics, chapter 8 gives virtues and dispositions a central role alongside rules and rights."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hume's Moral Theory: broadly accepts that morality rests on sentiment and social artifice, not reason."
+  },
+  "E07": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Ethics: equal concern for all is unrealistic; self-referential altruism is legitimate."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ethics extends humane concern to animals but does not put them on a level with humans."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Ethics: morality benefits nearly everyone by limiting conflict."
+  },
+  "E10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Ethics accepts a large place for self-interest in the good life, but rejects pure egoism as morality."
+  },
+  "E11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Ethics values a humane disposition, yet bases morality in the narrow sense on mutual constraint."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ethics treats self-defence and some use of force as justifiable, and discusses war without pacifism."
+  },
+  "E13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from Ethics: moral judgement lacks built-in motivating truth, so knowledge cannot guarantee right action."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics: people hold irreducibly different ideals of the good life, with no objective ranking."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics criticises hedonistic utilitarianism; people value diverse activities, not pleasure alone."
+  },
+  "L02": {
+   "score": -2,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: Inventing Right and Wrong: nothing is objectively worth more, and people's ideals of the good life legitimately differ."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ethics, chapter 8: the good is active pursuit of varied purposes, not one end called happiness."
+  },
+  "L05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ethics denies that virtue and the agent's own well-being fully coincide."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not address peace of mind through acceptance."
+  },
+  "L07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Miracle of Theism: life's purposes are our own and none is objectively given."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He uses the existence of evil against theism but offers no overall balance."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ethics rejects Aristotle's single highest contemplative end in favour of diverse good lives."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He discusses soul-making defences of evil critically but not hardship as a route to greatness."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics, which favours varied activity and gives property a legitimate place."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics, where the good consists in worldly activities, aims and relationships."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Ethics makes affection for particular people, self-referential altruism, central to any realistic good life."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics, which locates the good in effective and valued activity."
+  },
+  "P01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics draws on Hobbes: political authority is needed to enforce cooperation among partly selfish people."
+  },
+  "P02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Ethics values liberty highly but doubts that a simple harm principle can settle its limits."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his pluralist, rights-based view, which sets no absolute priority on the worst-off."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ethics: property rights are important but conventional and qualified, not absolute natural entitlements."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ethics defends some system of private property as serving human purposes."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Ethics respects evolved conventions, yet urges deliberate revision when circumstances change."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics, which allows people to follow diverse ideals, though morality needs social support."
+  },
+  "P12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: loyalties are naturally partial, though he wanted wider international cooperation."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He states no developed view on markets against planning."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Ethics follows Hume in doubting that political obligation depends on actual consent."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Morality and the Retributive Emotions: desert has no objective basis, though retributive feelings are natural and hard to abandon."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss structural oppression."
+  },
+  "C01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: morality can be improved, but there is no objective standard or assured advance."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of cosmic purpose in Ethics and The Miracle of Theism."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ethics extends its scepticism to aesthetic values, denying them objective truth."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offers no theory of what moves history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not assess modern freedom historically."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss education as a social remedy."
+  },
+  "C08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from Ethics: nothing has objective or intrinsic value independent of valuers."
+  },
+  "S01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "His theoretical work seeks truth, but Ethics aims also to reshape morality for human purposes."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his practice: philosophy settles substantive questions by argument, not by curing confusion."
+  },
+  "S03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his piecemeal method, though he sought one coherent naturalistic outlook."
+  },
+  "S04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his method of testing received beliefs by argument without demanding Cartesian proof."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Evil and Omnipotence and Truth, Probability and Paradox: contradictions must be resolved, not embraced."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his commitment to careful reasoning about how to live."
+  }
+ }
+}

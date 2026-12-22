@@ -1,0 +1,598 @@
+{
+ "id": "francis-bacon",
+ "profile": {
+  "displayName": "Francis Bacon",
+  "dates": "1561–1626",
+  "blurb": "Nature can be understood only by patient, methodical observation and experiment, once the mind is cleared of its inborn biases and inherited dogmas. Knowledge is power, and its purpose is to relieve the human condition.",
+  "primaryWork": {
+   "title": "Novum Organum",
+   "note": "Book One's short aphorisms set out the idols of the mind and his method."
+  },
+  "introBook": {
+   "title": "Francis Bacon",
+   "author": "Perez Zagorin"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Augmentis: nature is material, but God and the divinely inbreathed rational soul lie beyond matter."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Novum Organum criticises Plato for corrupting natural philosophy with theology and abstract forms; truth lies in things themselves."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Of Vicissitude of Things, where matter is in perpetual flux, balanced by his search for fixed forms and laws."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his natural philosophy of many particular bodies and distinct simple natures, with God apart from creation."
+  },
+  "R05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Advancement of Learning: mathematics is an appendix and handmaid to physics; he distrusts Pythagorean number mysticism."
+  },
+  "R06": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Novum Organum says final causes reflect human nature more than the universe and corrupt physics; the Advancement still allows them in metaphysics, under providence."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Nature is body and motion, studied through its material and efficient causes (Novum Organum)."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Nature follows fixed laws, but he takes no stand on whether everything, human choice included, is necessitated."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Novum Organum: nature has lawful forms, but the unaided mind is a distorting mirror; only method lets us grasp them."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Novum Organum, Book Two: simple natures have true forms, fixed laws that make each what it is."
+  },
+  "R11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Novum Organum: the mind must submit to things as they are instead of imposing its idols on nature."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Of Atheism: he would rather believe every fable than that this universal frame is without a mind."
+  },
+  "G02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "God is creator and nature his work, a second book alongside Scripture (Advancement of Learning)."
+  },
+  "G03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Advancement: natural theology suffices to refute atheism from God's works, though not to reveal his nature or will."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Advancement and De Augmentis: sacred theology rests on revelation alone, and its mysteries stand above reason."
+  },
+  "G05": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "'Of Superstition' says atheism still leaves sense, philosophy, natural piety and laws as guides to moral virtue, though he traces moral law to God."
+  },
+  "G06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "De Augmentis: the rational soul is of divine origin and immortal, a matter mainly for religion."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Orthodox Christian eschatology throughout; no place for transmigration."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Confession of Faith and essays, which accept providence and explain ills by the Fall."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Of Unity in Religion: religion is the chief bond of human society; he attacks superstition and zeal, not religion."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Knowledge comes by active, methodical inquiry, not passive contemplation (Novum Organum)."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Novum Organum: all knowledge of nature must rise from sense and experiment, digested by reason like the bee; divinity comes by revelation."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The mind brings inborn distortions, the Idols of the Tribe, rather than inborn knowledge; grants conscience a faint natural light."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Novum Organum rejects the sceptics' doctrine of acatalepsia and aims at progressive stages of certainty."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Novum Organum: truth and utility are the very same things, and works are pledges of truth; fruits are signs, not the definition."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The idols distort individuals and ages, but truth lies in nature itself and is the same for all (Novum Organum)."
+  },
+  "K06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "For knowledge of nature, only true induction from experiment is reliable; revelation covers divine matters (Novum Organum, Advancement)."
+  },
+  "K07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Great Instauration: properly conducted inquiry will progressively lay nature open as it really is."
+  },
+  "K08": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Novum Organum: the mind is an uneven mirror that distorts nature, but proper method can correct the Idols and reach things as they are."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Novum Organum: the mind left to itself is untrustworthy; affections and anticipations corrupt judgment."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Novum Organum: common notions are hastily abstracted, and Idols of the Marketplace embed vulgar errors in language."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Idols of the Theatre and his complaints that universities and authorities entrench received doctrine."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Novum Organum: Idols of the Marketplace are the most troublesome; words rule the understanding and breed empty controversies."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Demands suspension of judgment and proof in natural inquiry, but holds that faith rightly believes beyond evidence."
+  },
+  "M01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "De Augmentis: the rational soul is divine and incorporeal, distinct from the corporeal sensible soul shared with animals."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his doctrine of an immortal rational soul given by God."
+  },
+  "M03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Christian orthodoxy and from the Advancement's culture of the mind, which assumes we can train will."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed responsibility under causal determination."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from De Augmentis, which leaves the substance of the rational soul to religion, not natural philosophy."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Of Nature in Men: nature is seldom extinguished; Of Custom and Of Fortune: habit and one's own hands shape a life."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Advancement of Learning: reason should govern the affections, using rhetoric and setting affection against affection."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Novum Organum: affections colour and infect the understanding in countless, sometimes imperceptible, ways."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity and memory."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his Christian distinction between creator and created soul."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Of Goodness: an inclination to goodness is deeply imprinted in human nature, yet some have natural malignity; the Essays are wary."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Of Wisdom for a Man's Self condemns the self-lover as a depraved type, not the universal rule."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Of Custom and Education makes custom the chief magistrate of life, but the mind arrives with inborn idols and a nature."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Humans have a divinely given rational soul and rightful dominion over nature (De Augmentis, Novum Organum)."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Of Friendship: whoever delights in solitude is beast or god; Advancement ranks the good of communion above private good."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Novum Organum: arts and sciences are what raise civilised life above savagery; his whole project is their advance."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Orpheus in Wisdom of the Ancients: when laws fall silent, people return to their depraved natures."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his monarchism, views of nobility, and Salomon's House ruled by a select body of fathers."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Idols of the Tribe, rooted in human nature itself, though helps and method can correct them."
+  },
+  "E01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Advancement of Learning: moral duty rests on the law of nature and divine law."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Holds one divine and natural moral law; judges nations by civility and charity."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his test of knowledge by benefit to mankind and the priority of public good; duties still come from divine law."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 3,
+   "basis": "Of Simulation and Dissimulation: keep openness in reputation, secrecy in habit, and a power to feign if there is no remedy."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Advancement of Learning's \"Georgics of the mind\" concerns cultivating character, and goodness of nature is the greatest virtue."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Goodness is a natural inclination and charity central, but reason must govern affections under divine law."
+  },
+  "E07": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "'Of Goodness' praises courtesy to strangers as world citizenship, but makes self-love the pattern for love of neighbours and warns against ruinous giving."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Humans have dominion over creatures; New Atlantis uses animals for dissection and trials, though Of Goodness notes kindness to beasts."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his defence of duty, law, and public good above private ambition."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Of Wisdom for a Man's Self; Advancement: the public good outranks private good."
+  },
+  "E11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Of Goodness and Goodness of Nature: goodness, the Greek philanthropia, answering to charity, is the greatest of virtues."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Of the True Greatness of Kingdoms: a just and honourable war is the true exercise of a state."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Advancement: moral philosophers described the good but neglected the will and affections that keep us from it."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Ranks public over private and active over contemplative good, settling ancient disputes, though he notes practical trade-offs."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Advancement: the good is active and communal, grounded in duty and charity, not pleasure."
+  },
+  "L02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Advancement of Learning: the pleasure of knowledge far exceeds all pleasures of sense."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Advancement, which treats affections as forces to be directed, and from his ideal of active striving."
+  },
+  "L04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Advancement: faults the ancients for centring on private felicity; the aim is God's glory and relief of man's estate."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Of Adversity praises fortitude as the blessing of the New Testament, but he thinks fortune and goods matter too."
+  },
+  "L06": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Advancement criticises Epictetus for placing happiness only in what is within our power; Bacon's own project aims to extend human control."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Life has a given end: the glory of the Creator and the relief of man's estate (Advancement)."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his hopefulness: the human estate is afflicted but can be greatly improved."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Of Death: men fear death as children fear the dark; it is natural and the least of evils."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Advancement of Learning decides for active life: only God and angels may be lookers-on; contemplation must join action."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Of Adversity: prosperity discovers vice, adversity discovers virtue."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Of Riches calls wealth the baggage of virtue, useful if not loved; New Atlantis pictures abundance."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the worldly prudence of the Essays, which counsel accommodation and discretion."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "His aim is mastery of nature and active service in the world, not withdrawal from it."
+  },
+  "L15": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "'Of Friendship' calls life without true friends a wilderness, but he ranks knowledge and public good higher and treats love and family as impediments."
+  },
+  "L16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Advancement and the Essays: the active life of works for human benefit is the worthy one."
+  },
+  "P01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Defender of royal prerogative; Of Seditions and Troubles treats firm government as the remedy for disorder."
+  },
+  "P02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from support for royal prerogative, religious uniformity, censorship and paternal legislation."
+  },
+  "P03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Of Seditions and Troubles: money is like muck, good only if spread; wealth must not gather in few hands."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Of the True Greatness and Of Seditions discuss taxation as legitimate, best with consent; relief of want is prudent."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Of Riches accepts private wealth honestly gained; he locates evils in human nature, poverty and faction."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Monarchist; New Atlantis is guided by a learned elite, and the Essays distrust popular opinion."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Novum Organum: antiquity was the world's youth; Of Innovations urges reform in the state, but gently, as time does."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Of Seditions and Troubles treats rebellion as a disease of the state to be prevented."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Of Simulation and Dissimulation; Advancement thanks Machiavelli for describing what men do, not what they ought."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Augmentis on laws: their end is the citizens' happiness, including training in religion and good morals."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Of Goodness praises world citizenship, and benefits to all mankind rank above patriotism; yet he served national greatness zealously."
+  },
+  "P13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Of Seditions recommends regulating trade, prices, usury, waste and manufactures; favours state-organised research."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general theory of history as struggle."
+  },
+  "P15": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Upholds royal and ecclesiastical authority as established by law and God, not by consent."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Of Revenge: what is past is gone; wise men attend to things present and to come."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence in advancing knowledge and material relief, with the hope that charity will govern it."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reads Daniel's prophecy that knowledge shall be increased as providence pointing to the Instauration (Novum Organum)."
+  },
+  "C03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Novum Organum: printing, gunpowder, and the compass changed the world; inventions are humanity's greatest benefits."
+  },
+  "C04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Advancement: poesy is feigned history that pleases the mind; parables can veil wisdom, but truth comes by inquiry."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Novum Organum and New Atlantis honour inventors above statesmen, yet he calls his method a birth of time, not wit."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic; nothing implies an answer."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Advancement of Learning: learning improves morals and states, and reforming institutions of learning is the great task."
+  },
+  "C08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Nature is God's work but given for human use and dominion (Novum Organum)."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Great Instauration: knowledge is for the benefit and use of life; human knowledge and human power meet in one."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Clearing the idols is a kind of medicine for the mind, but only as preparation for works."
+  },
+  "S03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Attacks premature systems as Idols of the Theatre and prefers aphorisms, yet aims at a unified pyramid of knowledge."
+  },
+  "S04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Novum Organum: begin anew from the foundations and purge received notions, but by shared method, not universal doubt."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence that method will progressively settle disputed questions."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Of Studies: to spend too much time in studies is sloth; scholastic cobwebs are idle, but inquiry itself is vital."
+  }
+ }
+}

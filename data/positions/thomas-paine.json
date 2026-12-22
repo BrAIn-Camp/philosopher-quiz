@@ -1,0 +1,598 @@
+{
+ "id": "thomas-paine",
+ "profile": {
+  "displayName": "Thomas Paine",
+  "dates": "1737–1809",
+  "blurb": "Every person is born with equal natural rights, and no king, church or past generation may rule the living without their consent. Reason and the study of nature, not scripture or tradition, show us God and our duties.",
+  "primaryWork": {
+   "title": "Rights of Man",
+   "note": "His plain-spoken defence of revolution, democracy and welfare, written in reply to Burke."
+  },
+  "introBook": {
+   "title": "Thomas Paine's Rights of Man: A Biography",
+   "author": "Christopher Hitchens"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: believes in one God as first cause and hopes for happiness beyond this life."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Age of Reason: the visible creation is itself the true word of God, real and trustworthy."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a metaphysical thesis."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his deism distinguishes Creator and creation without discussing monism."
+  },
+  "R05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: man cannot make principles, only discover them; a triangle's properties exist independently of us."
+  },
+  "R06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Age of Reason's design argument: creation displays the Creator's wisdom and benevolence toward man."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed determinism; he rejects predestination only as a religious doctrine."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Age of Reason: the universe is governed by unchangeable principles that science discovers; this is the true theology."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Age of Reason: the principles of nature exist whether or not humans discover them."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Age of Reason opens with his creed: he believes in one God and no more."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Age of Reason: creation is the word of God, but God is its distinct first cause."
+  },
+  "G03": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "The Age of Reason: only by exercising reason on the creation can man discover God as first cause."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Age of Reason: revelation is hearsay to everyone but its first recipient; mystery and faith are priestly inventions."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Age of Reason: moral duty consists in imitating God's goodness shown in creation; he opposed atheism."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: he hopes for happiness beyond this life and thinks continued consciousness probable."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Age of Reason: one future state is hoped for, not a cycle of lives."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: the abundance of creation shows God's munificence; cruelty belongs to the Bible, not nature."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: national churches are human inventions to terrify and enslave mankind; pure deism is beneficial."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: mystery is a fog of human invention that obscures truth."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Age of Reason: knowledge comes from studying the creation through science, joined with reasoning."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed innate knowledge."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Common Sense and The Age of Reason proceed from plain, evident principles and demonstrative science."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Age of Reason: truths are discovered facts and principles, not whatever proves useful."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: creation is a universal language all nations can read; principles are eternal and uniform."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: natural philosophy is the true theology; revelation, tradition and mystery are rejected."
+  },
+  "K07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: science discovers the real principles on which the universe is built."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence that reason and science reach the actual structure of creation."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: reason is the most formidable weapon against error; though Common Sense appeals to natural feeling."
+  },
+  "K10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Common Sense: offers simple facts, plain arguments and common sense against mystified doctrines of monarchy."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Age of Reason and Rights of Man: priests and kings fabricate doctrines to monopolise power and profit."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: no one is obliged to believe a revelation on another's word; professing unfelt belief is infidelity."
+  },
+  "M01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Age of Reason: consciousness of existence does not depend on the same matter or form."
+  },
+  "M02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Age of Reason: continued consciousness of existence is what immortality means."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on moral accountability and rejection of predestination."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Common Sense and Rights of Man: birth fixes no one's station; we can begin the world again."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Age of Reason and Rights of Man appeal throughout to reason over passion, prejudice, and imagination."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Common Sense notes habit makes wrongs seem right, but he has no doctrine of hidden drives."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his deist distinction between Creator and creature."
+  },
+  "H01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Rights of Man: human nature is not of itself vicious; Common Sense still calls government the badge of lost innocence."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Rights of Man: social affections and mutual wants bind people, though interest is a legitimate motive."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Rights of Man: vice and poverty stem from bad government; talent is scattered through all ranks."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Age of Reason: reason is God's gift to man; yet cruelty to animals violates duty."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Agrarian Justice: personal property is the effect of society; Rights of Man: nature made man for social life."
+  },
+  "H06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Agrarian Justice: civilization leaves millions worse off than in a natural state, yet its benefits should be kept."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Rights of Man: most order arises from society itself; Common Sense: government is needed only for our vices."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No securely attributed statement on the question."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rights of Man: hereditary rule is absurd; wisdom appears unpredictably in all classes and must be elected."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Natural rights and reason are constant, but he holds governments corrupt people and reform improves them."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Rights of Man: natural rights belong to every person by existence, whatever governments or ages decree."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rights of Man: the rights of man are universal, the same in every nation and generation."
+  },
+  "E03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Argues from rights first; appeals to general happiness in support."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Age of Reason prizes mental honesty but never considers protective lies."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never framed ethics in these terms."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reason leads in The Age of Reason, though Common Sense appeals to the feelings of nature."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Rights of Man: his country is the world and his religion is to do good; family duties unaddressed."
+  },
+  "E08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Age of Reason: cruelty to animals violates moral duty; he does not equate it with human suffering."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his egalitarianism: rights and duties are equal for all."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: religious duty is doing justice, loving mercy and making fellow creatures happy."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: loving mercy and relieving misery are duties, alongside justice and rights."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Common Sense and The American Crisis defend revolutionary war; he rebukes Quaker pacifism."
+  },
+  "E13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Rights of Man: ignorance once dispelled cannot return; yet priests and kings deceive knowingly."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his faith in a few simple, harmonious principles of right."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Rights of Man and The Age of Reason: government and religion alike aim at human happiness."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Common Sense: we have it in our power to begin the world over again."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from The Age of Reason: the Creator designed man for knowledge, gratitude and beneficence."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Age of Reason and Agrarian Justice: creation is bountiful; misery comes from bad institutions."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Age of Reason, written expecting possible execution, faces death with calm trust in the Creator."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his life of activism; The Age of Reason does call scientific contemplation true devotion."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The American Crisis: the harder the conflict the more glorious the triumph; trials bring strength to light."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Praises simple government, but has no doctrine of simple living."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: happiness requires being mentally faithful to oneself; his own mind is his church."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His whole career was engagement with worldly reform."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Common Sense: government even in its best state is a necessary evil; Rights of Man: society does most by itself."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Man defends the French Declaration: liberty is the power to do whatever does not injure another."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Agrarian Justice: does not mind affluence if none are miserable in consequence; Rights of Man proposes progressive estate taxes."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Rights of Man Part Two and Agrarian Justice propose pensions, child support and endowments for the poor."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Agrarian Justice: owners owe society a ground-rent funding payments to all, as a right, not charity."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Agrarian Justice: landed monopoly dispossessed half of mankind and created poverty; he would compensate, not abolish."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Rights of Man: sovereignty belongs to the nation; representative democracy replaces hereditary rule."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Rights of Man: governing beyond the grave is the most ridiculous of tyrannies; each generation is free."
+  },
+  "P09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Common Sense and The American Crisis call for armed revolution against tyranny."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Rights of Man's attack on court craft and his plea against executing Louis XVI."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rights of Man: government exists to secure rights; though he would fund education."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Rights of Man: my country is the world, and my religion is to do good."
+  },
+  "P13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Rights of Man: commerce is a pacific system and society largely regulates itself; he adds public welfare provision."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Rights of Man: monarchy and aristocracy began in conquest and plunder by bands of robbers over the people."
+  },
+  "P15": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Rights of Man: legitimate government arises only from a compact of the people themselves."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Rights of Man: sanguinary punishments corrupt mankind; The Age of Reason condemns revenge."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Agrarian Justice: poverty is made by civilization yet accepted as natural; Common Sense: habit makes wrong seem right."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rights of Man: the age of revolutions and reason is improving the moral condition of nations."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Rights of Man expects republican government to spread everywhere; an expectation of reason, not a metaphysical law."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his enthusiasm for science and mechanics, including his iron bridge design."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Age of Reason: he checked his poetic bent as leading too far into imagination; science reveals truth."
+  },
+  "C05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Rights of Man: principles and peoples, not kings or heroes, drive improvement."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Rights of Man: America and France have recovered liberty, while most nations remain under despotism."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Rights of Man Part Two: public funding to educate poor children; ignorance sustains despotism."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; The Age of Reason treats nature as God's instruction for man."
+  },
+  "S01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Inferred from his whole career: every major work was written to bring about political or religious change."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Age of Reason: examine every creed for yourself; no generation or authority can bind your judgment."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence that plain reason settles disputes."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that free thinking and inquiry are the basis of liberty."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "herbert-marcuse",
+ "profile": {
+  "displayName": "Herbert Marcuse",
+  "dates": "1898–1979",
+  "blurb": "Affluent industrial society buys people off with comfort and manufactured needs until they can no longer imagine anything different. Real freedom would mean refusing that bargain and building a world organized around pleasure, beauty, and peace.",
+  "primaryWork": {
+   "title": "One-Dimensional Man",
+   "note": "His most influential book, on how wealthy societies absorb and defuse dissent."
+  },
+  "introBook": {
+   "title": "Herbert Marcuse and the Crisis of Marxism",
+   "author": "Douglas Kellner"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from One-Dimensional Man: his materialism is historical and social, and he rejects reducing reality to what physical science describes."
+  },
+  "R02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Reason and Revolution and One-Dimensional Man: the given conceals its essence, understood as unrealised historical potential, not a transcendent realm."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reason and Revolution: with Hegel, being is process and negativity; every given form is transitory."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his dialectics: reality is antagonistic and contradictory, not an undivided One."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a metaphysical question; he criticizes only the social use of formalized thought."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Counterrevolution and Revolt: nature has potentialities to be freed, but he denies any plan or intention in the universe."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reason and Revolution: takes Hegel's dialectic in its materialist, Marxian form."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "One-Dimensional Man and An Essay on Liberation: liberation is a real possibility, never guaranteed; rejects economic determinism."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Reason and Revolution: reason can grasp reality's essence, but the existing order is irrational; rationality must be realized."
+  },
+  "R10": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "'The Concept of Essence': essence is historical, but things have real potentialities that their existing relations can suppress."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; any score would be a guess."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Secular Marxist and Freudian throughout; religion is treated as ideology with a utopian residue."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he does not use the vocabulary of the divine."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his atheism and his treatment of theology as ideology."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rationalism: religion preserves images of happiness, but truth belongs to critical reason and art."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "An Essay on Liberation: morality is grounded in human needs and the life instincts."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Eros and Civilization: accepts finitude; liberation is this-worldly."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular materialism."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his atheism and his insistence that past suffering cannot be justified or redeemed."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'The Affirmative Character of Culture': otherworldly consolation reconciles people to misery, though religion keeps utopian hopes."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his commitment to conceptual, critical thought and to art as articulate form."
+  },
+  "K01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "One-Dimensional Man and Reason and Revolution: sustained attack on positivism and empiricism for accepting the given."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a theory of knowledge."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "One-Dimensional Man: operationalism reduces truth to what functions within the existing system."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "'Repressive Tolerance': objective truth exists and relativism is rejected, though truth is historical."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "One-Dimensional Man: scientism is one-dimensional thought; philosophy and art hold truths it excludes."
+  },
+  "K07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "One-Dimensional Man: modern science projects nature as stuff for control; a different science is conceivable."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his Hegelianism: rejects the unknowable thing-in-itself, though society shapes perception."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Eros and Civilization: phantasy and sensibility have truth value, but he seeks their union with reason, not its demotion."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Reason and Revolution, A Note on Dialectic: dialectical thought begins by refusing common sense and the authority of facts."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "One-Dimensional Man: technological rationality and the media define what counts as rational and true."
+  },
+  "K12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "One-Dimensional Man, chapter on one-dimensional philosophy: attacks Wittgenstein and Austin for dissolving real problems."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of utopian thinking that goes beyond the available facts."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Eros and Civilization: reason and instinct, mind and body, belong to one organism."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Holds that the ego is socially formed, but never frames a bundle view."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from One-Dimensional Man: freedom is real but a historical achievement; present choices are largely preconditioned."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a philosophical question."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "His 1948 critique of Sartre rejects freedom as pure choice; Eros and Civilization affirms instinctual nature."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Eros and Civilization: criticizes repressive reason ruling the instincts; seeks a libidinal rationality."
+  },
+  "M09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Eros and Civilization and One-Dimensional Man: unconscious instinct, introjected domination, false needs."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular materialism."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Eros and Civilization: the life instincts could sustain a non-repressive order, though the death instinct is real."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Eros and Civilization: competitive egoism is produced by the performance principle, not by human nature."
+  },
+  "H03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Eros and Civilization, critique of neo-Freudian revisionism: keeps the biological instinct theory against culturalism."
+  },
+  "H04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his view of reason and freedom as distinctively human, against his attack on domination of nature."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Marxist view of social individuals; but One-Dimensional Man defends private inner space against total socialisation."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Eros and Civilization: civilization rests on surplus repression, but liberation lies ahead through technology, not behind."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Eros and Civilization: a non-repressive civilization with self-sublimating instincts is possible."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'Marxism and Feminism' (1974): beyond physiology, differences between the sexes are historically conditioned second nature."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of domination; he raises educational dictatorship as a dilemma, not a natural hierarchy."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "An Essay on Liberation: needs and instincts are historical; calls for a new sensibility and new type of human."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "One-Dimensional Man and 'Repressive Tolerance': true and false needs can be told apart objectively, though historically."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Repressive Tolerance': rejects relativism and pure tolerance; some causes are objectively regressive."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "'Ethics and Revolution': a historical calculus of freedom and suffering justifies action, but some means are barred."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a moral theory."
+  },
+  "E06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "An Essay on Liberation: morality has an instinctual foundation in solidarity, yet reason remains its critical judge."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his internationalism and solidarity with Third World liberation struggles."
+  },
+  "E08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Counterrevolution and Revolt: a free society must reduce animal suffering, but human liberation comes first."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Eros and Civilization: conventional morality is repressive, but of everyone, in the service of domination."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from 'On Hedonism': defends individual happiness against sacrifice ideology, but within general freedom and solidarity."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his goals of pacified existence and abolishing needless suffering; he speaks of solidarity."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "'Repressive Tolerance': oppressed minorities have a natural right of resistance, including extralegal means."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his theory of false consciousness alongside real interests in maintaining domination."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "One-Dimensional Man and 'Repressive Tolerance': pluralism is ideology; true needs are objectively identifiable."
+  },
+  "L01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "'On Hedonism' (1938): hedonism rightly demands happiness, but takes wants as given and lacks a standard of truth."
+  },
+  "L02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from 'On Hedonism' and true versus false needs; yet he also defends the sensuous against 'higher' culture."
+  },
+  "L03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Eros and Civilization: suffering comes from the repression of desire, not from desire."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'Philosophy and Critical Theory' (1937): concern for human happiness, joined to freedom, drives critical theory."
+  },
+  "L05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'The Affirmative Character of Culture' and 'On Hedonism': inner freedom amid misery is ideology."
+  },
+  "L06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "One-Dimensional Man: the Great Refusal; acceptance is resignation to domination."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his historical view of human self-creation, qualified by objective potentialities and instinct."
+  },
+  "L08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Eros and Civilization: suffering prevails now, but most of it is historically unnecessary surplus repression."
+  },
+  "L09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "'The Ideology of Death' and Eros and Civilization: accepting death serves domination; it should be resisted, then freely met."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Philosophy and Critical Theory': theory must aim at practice; contemplative idealism is criticized."
+  },
+  "L11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Eros and Civilization: rejects the performance principle and the glorification of toil and sacrifice."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "One-Dimensional Man attacks false needs, but the goal is rich gratification and abundance, not asceticism."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "One-Dimensional Man and An Essay on Liberation: the Great Refusal; non-conformity and autonomy."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Eros and Civilization: liberation means sensuous fulfilment in this world."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Eros and Civilization: Eros matters most, but it should spread beyond the couple and family."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Eros and Civilization: alienated labour should shrink and become free play; activity fulfils only when unalienated."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Eros and Civilization: domination is historically surplus; a non-repressive order is possible."
+  },
+  "P02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "'Repressive Tolerance': argues against Mill's neutral tolerance; regressive movements may be suppressed."
+  },
+  "P03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Marxist socialist throughout: abolition of class society."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his socialism; but he aims at abolishing domination, not at a distributive rule."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Clear implication of his Marxism."
+  },
+  "P06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Marxist, but Soviet Marxism and One-Dimensional Man locate domination in technological rationality as well as property."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "'Repressive Tolerance' and One-Dimensional Man: self-determination is the goal, but today's majority is manipulated."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Throughout: tradition carries established domination; the new sensibility breaks with it."
+  },
+  "P09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "'Repressive Tolerance' and An Essay on Liberation: right of resistance and revolution."
+  },
+  "P10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ethics and Revolution: cruelty and arbitrary terror cannot be justified by any end."
+  },
+  "P11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from 'Repressive Tolerance': liberating tolerance and re-education toward autonomy, despite distrust of the state."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his internationalism."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "One-Dimensional Man: capitalism produces waste, false needs and unfreedom."
+  },
+  "P14": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Eros and Civilization: history as the history of domination; Marxist class struggle."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "One-Dimensional Man: free election of masters abolishes neither masters nor slaves; consent is manufactured."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "One-Dimensional Man: comfortable, smooth unfreedom; later essays add race and women's oppression."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Eros and Civilization: progress has been progress in domination; technical advance coexists with barbarism."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "One-Dimensional Man: no guarantee and no bridge from present to future, though liberation is a rational goal."
+  },
+  "C03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "One-Dimensional Man: technological rationality flattens life, yet the same technology could free people from toil."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Aesthetic Dimension: art's truth breaks the established reality's monopoly on defining what is real."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Marxist focus on social forces and movements."
+  },
+  "C06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "One-Dimensional Man: 'a comfortable, smooth, reasonable, democratic unfreedom prevails'."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Later lectures and Counterrevolution and Revolt: political education matters, but structures must change."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Counterrevolution and Revolt, 'Nature and Revolution': nature is a subject in its own right."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Reason and Revolution and all critical theory: philosophy aims at realization."
+  },
+  "S02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "One-Dimensional Man: attacks the therapeutic self-understanding of linguistic philosophy."
+  },
+  "S03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his Hegelian aim at the whole, held within an open, critical theory."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from negative thinking: refuse what is given as fact; but not Cartesian solitary proof."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reason and Revolution: contradictions are historical and call for resolution in practice."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He defended theory against anti-intellectualism in the student movement."
+  }
+ }
+}

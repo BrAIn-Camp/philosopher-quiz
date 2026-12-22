@@ -1,0 +1,8 @@
+# full downloads; tools/get_portraits.py fetches them again
+data/portraits/raw/
+
+# working notes
+research/
+draft-for-review.md
+.claude/
+__pycache__/

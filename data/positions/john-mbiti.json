@@ -1,0 +1,595 @@
+{
+ "id": "john-mbiti",
+ "profile": {
+  "displayName": "John S. Mbiti",
+  "dates": "1931–2019",
+  "blurb": "Religion runs through every part of African life, binding God, spirits, the living, the dead and the unborn into one community. A person exists only through that community: I am because we are.",
+  "primaryWork": {
+   "title": "African Religions and Philosophy",
+   "note": "His landmark survey of African ideas of God, time, community and death."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "African Religions and Philosophy: the universe includes God, spirits and the living-dead alongside the physical."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "African Religions and Philosophy: the hereafter is described as a copy of this life, not the reverse; this world is fully real."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of time as recurring rhythms that settle into a stable past (Zamani)."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The universe is a religious unity, but God, spirits, humans and things are distinct kinds of being."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: God creates and sustains an ordered world, which Africans read in relation to human life."
+  },
+  "R07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: spiritual and physical are two sides of one created universe, not mind alone."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Introduction to African Religion describes natural, moral, religious and mystical order in the universe, partly known to people."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Holds persons are constituted by community, but states no general view about things."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; the world depends on God, which the statement does not settle."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Concepts of God in Africa: belief in a supreme God is found among African peoples generally; himself an Anglican priest."
+  },
+  "G02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Concepts of God in Africa: God is transcendent creator as well as near; he denies African religion is pantheism."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: knowledge of God in Africa is lived and inherited, expressed in proverb and prayer, not argued."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Christian theologian for whom revelation in Christ completes what African religion knew."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "African Religions and Philosophy: God is the ultimate guardian of the moral order, upheld by ancestors and elders."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "African Religions and Philosophy: the dead continue as the living-dead, remembered and present to their families."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "African Religions and Philosophy: only partial reincarnation of traits in descendants, and generally no reward or punishment hereafter."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reports that African peoples do not blame God for evil, which comes from spirits, sorcery and human wrongdoing."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Religion is the fabric of African life; without it a person is cut off from existence itself."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "African religion is acted out in ritual, prayer and community; he says it does not seek mystical union."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his reliance on revelation and inherited religious tradition."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Cites the African saying that no one needs to show a child the Supreme Being."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: Christian truth is for all peoples, though he held that peoples conceive time differently."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Religion and tradition are sources of knowledge about the spiritual world."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general claim."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of Western scholars who labelled African religion primitive or animism."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his defence of religious faith."
+  },
+  "M01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "African Religions and Philosophy: at death the spirit separates from the body and continues."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The person survives death as a named living-dead as long as remembered."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "African Religions and Philosophy: the community makes the individual through birth, initiation and marriage."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Identity depends on being remembered by others, not on one's own memory; no clear answer."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "God remains wholly other; African religion has no absorption into God, and he was an orthodox Christian."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "African Religions and Philosophy: a person is not good or bad by nature but by what he does."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The individual lives for and through the corporate group."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the community creates and shapes the person, though life and spirit come from God."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "African Religions and Philosophy: African ontology is anthropocentric, with man at the centre below God and spirits."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "African Religions and Philosophy: I am because we are, and since we are, therefore I am."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Describes modern change as uprooting and alienating, yet welcomes Christianity and education."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of taboos, sanctions and the fear of ancestral or divine punishment in keeping order."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Describes customary roles without saying whether they come from nature or custom."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He describes elders, chiefs and sacred kings without a view on natural fitness to rule."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The moral order is given by God and guarded by the ancestors."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Morals are held by each society, but he measures them against God's order and Christian teaching."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He reports that acts are judged by their effect on communal relations but offers no consequentialist principle."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "African Religions and Philosophy: African morality is one of conduct rather than of being; a person is what he does."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "African Religions and Philosophy: kinship governs duties and conduct; obligations run first through family, clan and people."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "In the anthropocentric ontology animals and plants exist as part of man's environment."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Morality protects the community, on which every individual depends."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The individual exists for the group; a self-seeking life is a kind of death."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Christian love and African hospitality, though kinship harmony is the centre."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The good is life in community with God, kin and ancestors."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the desire for children, health and long life is honoured in African religion."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The aim is fullness of life in community and its continuation; unclear whether that counts as happiness."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Life's meaning is given by God and by one's place in the chain of generations."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his picture of African religion as life-affirming."
+  },
+  "L09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Death is a passage into the company of the living-dead, though still a painful parting."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: life is fulfilled in marriage, children and community."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The individual has no identity apart from the corporate group."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "African religion is world-affirming and seeks no escape from the world."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "African Religions and Philosophy: marriage, children and kinship are the focus of existence."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: custom and taboo rightly govern conduct for the community's sake."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from kinship duties to share with relatives."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His life's work defends the worth of inherited African religious tradition."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a claim about government."
+  },
+  "P12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: identity is rooted in kin and people, though the church is universal."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: authority comes from God, ancestors, age and tradition."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He describes both restitution and retribution in traditional justice without choosing between them."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Says traditional Africa has no distant future or goal, but as a Christian theologian he affirms God's end for history."
+  },
+  "C03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Modern change brings rootlessness and loss of solidarity, but also real benefits."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he describes the modern individual as uprooted and alienated rather than free."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Nature is sacred as God's creation but is viewed in terms of its relation to man."
+  },
+  "S01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his presentation of African thought as a unified religious ontology."
+  },
+  "S04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Knowledge is handed down by elders and tradition."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  }
+ }
+}

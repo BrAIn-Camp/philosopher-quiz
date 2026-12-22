@@ -1,0 +1,598 @@
+{
+ "id": "theodor-adorno",
+ "profile": {
+  "displayName": "Theodor W. Adorno",
+  "dates": "1903–1969",
+  "blurb": "Modern society is a system of domination that reaches into our thinking, our pleasures and our sense of self. Philosophy and serious art must stay stubbornly critical, giving voice to suffering and refusing any false reconciliation.",
+  "primaryWork": {
+   "title": "Minima Moralia",
+   "note": "Short, sharp reflections on everyday life that show his thinking at work."
+  },
+  "introBook": {
+   "title": "Adorno: A Critical Introduction",
+   "author": "Simon Jarvis"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Negative Dialectics: a materialist 'priority of the object', but hostile to reductive scientific physicalism as identity thinking."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Negative Dialectics: essence is the hidden social process behind appearances, not a truer world beyond this one."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his attack on static ontology; yet he also stresses the 'ever-same' of capitalist society."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics defends the non-identical; Minima Moralia: 'the whole is the false'."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Against Epistemology: criticises Husserl's logical absolutism; logic and mathematics are not independent of their social genesis."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Dialectic of Enlightenment and Negative Dialectics reject affirmative teleology in nature and history alike."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Negative Dialectics: sustained critique of idealism; the object has priority over the subject."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics, freedom model: society compels individuals almost totally, but this is no natural necessity; catastrophe was avoidable."
+  },
+  "R09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Dialectic of Enlightenment and Negative Dialectics: the world is antagonistic, and concepts never capture their objects without remainder."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Negative Dialectics: everything is mediated and known through constellations, yet the particular resists dissolving into relations."
+  },
+  "R11": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics: the object has priority and outlasts the subject, yet nothing is given unmediated by thought."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Atheist; Negative Dialectics keeps only a negative, 'inverse' theological hope without affirming God."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Dialectic of Enlightenment: deifying nature is myth; nature is dominated and damaged, not divine."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics, 'Meditations on Metaphysics': traditional proofs are no longer possible, though their impulse deserves respect."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essay 'Reason and Revelation': rejects any return to revealed religion or sacrifice of the intellect."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics: the moral demand arises from bodily abhorrence of suffering, without theological grounding."
+  },
+  "G06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Negative Dialectics, 'Meditations on Metaphysics': sympathy for the hope, but no affirmation of an immortal soul."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "'Theses against Occultism' in Minima Moralia scorns such doctrines as regression of consciousness."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics, 'After Auschwitz': claiming positive meaning or providence in existence mocks the victims."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: religion holds real truth content (hope, the ban on images) but functions socially as ideology."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics: against irrationalist immediacy; philosophy must strive to say the unsayable through concepts."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Positivist Dispute in German Sociology: facts are mediated by the social totality; against empiricism."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Against Epistemology: supposedly a priori forms are sedimented history and society."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Against Epistemology and 'The Essay as Form': no first principle or absolute certainty is available."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Dialectic of Enlightenment: equating truth with usefulness is instrumental reason, the core of domination."
+  },
+  "K05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Truth has a 'temporal core' (preface to Dialectic of Enlightenment), yet Negative Dialectics attacks relativism."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Positivist Dispute and Dialectic of Enlightenment: scientism is reified thinking."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dialectic of Enlightenment: science classifies nature in order to control it, losing the qualitative and particular."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Negative Dialectics: concepts never exhaust objects, but Kant's fixed 'block' and constituting subject are rejected."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Against Epistemology criticises intuitionism; yet mimesis and bodily impulse are needed within rational thought."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Minima Moralia and the sociological writings: common sense is reified consciousness and ideology."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Dialectic of Enlightenment: knowledge is bound up with domination; ideology critique is central."
+  },
+  "K12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Positivist Dispute: hostile to linguistic and logical positivism; philosophical problems are objective and social."
+  },
+  "K13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: opposes superstition (The Stars Down to Earth) but rejects the positivist fetish of the given fact."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics: thought has a somatic moment; mind arises from nature and drive."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Dialectic of Enlightenment: the identical self is a hard-won historical product, not a substance; he still defends the strong ego."
+  },
+  "M03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics, freedom model: both free will and determinism are false as doctrines; freedom exists as resistance."
+  },
+  "M04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Negative Dialectics: criticises imputation and retributive morality, yet holds perpetrators accountable."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any answer would be a guess."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his critique of quantifying science, which loses qualitative experience."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Jargon of Authenticity attacks existentialist self-choice; individuals are socially formed to their core."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dialectic of Enlightenment: reason's mastery of inner nature is the pathology of civilisation; he hopes for reconciliation."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Freud is central to Minima Moralia and The Authoritarian Personality."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics: identity of subject and absolute is the idealist illusion he attacks."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Rejects any fixed philosophical anthropology; what humans are cannot be stated under present conditions."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Dialectic of Enlightenment: self-preservation rules bourgeois society, but as a historical compulsion, not timeless human nature."
+  },
+  "H03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Defends Freud's drive theory against neo-Freudian culturalism, yet sees character as socially formed."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dialectic of Enlightenment, 'Man and Animal', and Negative Dialectics attack the idealist elevation of humans over animals."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The individual is socially mediated throughout, but he distrusts 'community' and defends the individual against the collective."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Dialectic of Enlightenment: civilisation is domination, but there is no way back and primitivism is regressive."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Authoritarian Personality and 'Education after Auschwitz' treat faith in discipline and punishment as the authoritarian syndrome."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Minima Moralia: the feminine character is a product of masculine society."
+  },
+  "H09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Authoritarian Personality and his critique of the leader principle."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejects invariant human nature; needs and character are historical."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics: a new categorical imperative, that Auschwitz not be repeated; binding, yet not open to rational grounding."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics explicitly criticises relativism as shallow bourgeois scepticism."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Problems of Moral Philosophy and Dialectic of Enlightenment: calculating outcomes is instrumental reason applied to persons."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Problems of Moral Philosophy criticises Kantian rigorism as abstract and repressive."
+  },
+  "E05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Problems of Moral Philosophy and Minima Moralia: private virtue is obsolete; wrong life cannot be lived rightly."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics: morality lives in a bodily impulse against suffering, though he distrusts sentimental pity."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of bourgeois coldness and his solidarity with all who can be tormented."
+  },
+  "E08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Minima Moralia and Negative Dialectics: indifference to animal suffering is the model of indifference to human victims."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Criticises conventional morality as repressive, but rejects Nietzsche's master morality."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dialectic of Enlightenment: self-preservation as an end in itself is the logic of domination."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Solidarity with suffering drives his ethics, but Problems of Moral Philosophy faults pity for accepting the conditions that cause it."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Opposed the student movement's violence in 1968–69, but was no pacifist about resisting fascism."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "'Education after Auschwitz': coldness and social conditions, not ignorance, produce atrocity."
+  },
+  "E14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: conflicts of value express social antagonism, not a permanent plurality."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He defends sensual happiness against ascetic idealism, but not hedonism as a doctrine; pleasure in the wrong life is compromised."
+  },
+  "L02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He defends serious art against the culture industry, yet says the tenderest aim is the crudest: that no one go hungry."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Suffering is socially produced; rejects Schopenhauerian renunciation."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: happiness without domination is the utopian aim, though it cannot be positively described."
+  },
+  "L05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Minima Moralia: wrong life cannot be lived rightly; Stoic inwardness is ideology."
+  },
+  "L06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Essay 'Resignation' and Minima Moralia: reconciliation with the bad existing order is capitulation."
+  },
+  "L07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics: no affirmative meaning after Auschwitz, but self-made existentialist meaning is arbitrary too."
+  },
+  "L08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Minima Moralia's subtitle, 'Reflections from Damaged Life'; Negative Dialectics reads history as continuing catastrophe."
+  },
+  "L09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics and The Jargon of Authenticity: attacks Heidegger's ennobling of death; its horror should not be transfigured."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Essay 'Resignation': thinking is itself a form of resistance and happiness, though contemplation rests on privilege."
+  },
+  "L11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Education after Auschwitz': the ideal of hardness breeds cruelty."
+  },
+  "L12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Minima Moralia, 'Sur l'eau': against the fetish of production, but also against ascetic renunciation of abundance."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Prizes non-conformity and maturity, but Minima Moralia and The Jargon of Authenticity mock the cult of genuineness."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Materialist: the aim is to change the world's conditions, not withdraw from them."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Minima Moralia's reflections on love and fidelity as traces of happiness."
+  },
+  "L16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Essay 'Free Time' and Minima Moralia: critiques the work ethic and productivism."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of the authoritarian state and the administered world."
+  },
+  "P02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: liberal freedom is formal and incomplete, yet worth defending against total administration."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Marxian commitment to a classless society throughout his social theory."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Minima Moralia: the one tender demand is that no one go hungry any more."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Clear implication of his Marxian critique of exchange society and private appropriation."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Marxian, but Dialectic of Enlightenment traces domination to the mastery of nature, older than capitalism."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: post-war advocate of democratic maturity, yet deeply sceptical of opinion shaped by the culture industry."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Critical theory treats tradition as sedimented domination, though his essay 'On Tradition' is nuanced."
+  },
+  "P09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Marxian in theory, but 'Marginalia to Theory and Praxis' rejects actionism and revolutionary violence under present conditions."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of domination and reasons of state."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: backs public education for autonomy, but not state-imposed virtue."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "'Education after Auschwitz' and other essays treat nationalism as a chief source of barbarism."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Critique of exchange society; but he is equally wary of the planned, administered world."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics: history's unity is the unity of domination, from the slingshot to the megaton bomb."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his ideal of autonomy (Mündigkeit), though he thinks consent is manufactured."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of retributive morality in Negative Dialectics."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The culture industry chapter, The Authoritarian Personality and Minima Moralia find domination in everyday habits."
+  },
+  "C01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "'Progress' and Negative Dialectics: no history leads from savagery to humanity; progress has not yet begun."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics: Hegel's teleology is rejected; universal history must be 'construed and denied'."
+  },
+  "C03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Culture industry and technological rationality deform experience, but the fault lies in social relations, not technology itself."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Aesthetic Theory: artworks have truth content that discursive knowledge cannot reach alone."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He rejects the personalising of history; individuals are bearers of social forces."
+  },
+  "C06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Dialectic of Enlightenment and the 'administered world': modern society perfects unfreedom."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "'Education after Auschwitz' and Education for Maturity: education matters greatly but cannot override objective conditions."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dialectic of Enlightenment on the domination of nature; Aesthetic Theory on natural beauty."
+  },
+  "S01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Negative Dialectics opens by noting philosophy's realisation was missed; theory aims at change but must not serve praxis."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Minima Moralia: philosophy must not console or adjust people to the existing order."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Negative Dialectics is an anti-system; Minima Moralia: 'the whole is the false'."
+  },
+  "S04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "'The Essay as Form' rejects Descartes' rules and first philosophy, though his critique is radical."
+  },
+  "S05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Negative Dialectics: contradictions are real and must not be smoothed over, but they indict society rather than call for acceptance."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Essay 'Resignation': a defence of thinking against anti-intellectual activism."
+  }
+ }
+}

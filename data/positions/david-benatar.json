@@ -1,0 +1,595 @@
+{
+ "id": "david-benatar",
+ "profile": {
+  "displayName": "David Benatar",
+  "dates": "b. 1966",
+  "blurb": "Life contains far more bad than we admit, and coming into existence is always a harm, so it would be better not to create new people. The universe is indifferent, death is also bad, and comforting illusions should be refused.",
+  "primaryWork": {
+   "title": "Better Never to Have Been: The Harm of Coming into Existence",
+   "note": "The full, clearly argued case for his antinatalism."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Human Predicament assumes a naturalistic universe: evolved organisms, no souls, no afterlife; not argued as metaphysics."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Human Predicament: this world is all there is, and no deeper reality redeems it."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Human Predicament: there is no cosmic purpose; life arose from blind evolution."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his picture of consciousness as a late, fragile product of evolution in an indifferent universe."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Human Predicament: the cosmos existed before us and will continue, unaffected, after our extinction."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Human Predicament sets theism aside as unsupported and denies that it rescues life's meaning."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his atheism in The Human Predicament."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Human Predicament treats consoling religious beliefs as wishful thinking that evades the evidence."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "An atheist who argues for demanding moral conclusions on secular grounds throughout his work."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Human Predicament: death annihilates the person, which is part of why death is bad."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Human Predicament takes death to be the permanent end of the individual."
+  },
+  "G08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Better Never to Have Been and The Human Predicament catalogue the world's suffering and deny that any benevolent design fits it."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejects religious consolation as false but does not weigh religion's overall harms and benefits."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his method: explicit argument and evidence, with no appeal to wordless insight."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has no stated theory of the sources of knowledge."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Human Predicament: optimistic beliefs help people cope and are still false."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Better Never to Have Been: how good a life is differs from how good it seems to the one living it."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his reliance on evolutionary biology and empirical psychology as accurate accounts of us."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says biases distort self-assessment, which is not a view about things in themselves."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Better Never to Have Been: the feeling that life is good comes from evolved bias; argument should override it."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Better Never to Have Been: a conclusion's being counter-intuitive is no good reason to reject a sound argument."
+  },
+  "K11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he blames evolved bias and orthodoxy for false beliefs and treats truth as independent of power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he treats questions about meaning, death and procreation as real problems with real answers."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Human Predicament's insistence on facing the facts instead of adopting comforting beliefs."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Human Predicament: death of the organism ends the person."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He assumes moral responsibility in applied ethics but never addresses determinism."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his demand that argument override reproductive urges and optimistic feeling."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Better Never to Have Been: optimism bias, adaptation and biological drives shape our judgements without our noticing."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Human Predicament: we are insignificant, short-lived creatures in a vast indifferent universe."
+  },
+  "H01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "His misanthropic argument for antinatalism: humans are a deeply flawed and destructive species causing vast harm."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says procreation usually serves the parents' interests, but offers no general theory of motivation."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He explains optimism bias by evolution, and The Second Sexism accepts some biological contribution to sex differences."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Better Never to Have Been extends his argument to all sentient beings; humans stand out mainly for destructiveness."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: suffering belongs to sentient existence as such, including wild nature, not to civilisation."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his misanthropic account of human cruelty and negligence; he gives no theory of social control."
+  },
+  "H08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Second Sexism: sex differences probably have both biological and social causes; discrimination, not difference, is the wrong."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Human Predicament: the predicament and our evolved psychology are constant features of human life."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Better Never to Have Been holds procreation wrong although almost everyone believes otherwise."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He condemns nearly universal practices such as procreation and meat-eating; cultural acceptance settles nothing."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Better Never to Have Been separates his asymmetry from utilitarianism and appeals to rights against promoting extinction by killing."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position known to me on absolute truthfulness."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he reaches moral conclusions by argument against prevailing feeling."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position known to me on special obligations versus impartial ones."
+  },
+  "E08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A vegan who argues animal suffering is a grave moral matter and includes all sentient beings in Better Never to Have Been."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Better Never to Have Been: having children serves parents' interests at the child's expense, which is why it is wrong."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "He calls his main argument philanthropic, driven by concern for those who would suffer, though he also appeals to rights."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his conventional rights-based applied ethics, including a qualified defence of mild corporal punishment."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his misanthropy: people rationalise and persist in harm even when the facts are plain."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Better Never to Have Been argues life is bad on hedonist, desire and objective-list views alike, without choosing hedonism."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Better Never to Have Been: we live in near-constant unfulfilled desire, though pain, illness and death are separate evils."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Better Never to Have Been: contentment in bad conditions reflects adaptation and bias; the life is still objectively bad."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Human Predicament recommends 'pragmatic pessimism': coping and distraction, but not serene acceptance of what remains bad."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Human Predicament: no cosmic meaning exists; only limited, human-scale meaning is available, and it does not cure the lack."
+  },
+  "L08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Better Never to Have Been, on how bad life is: even the best lives contain far more bad than good."
+  },
+  "L09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Human Predicament argues against Epicurus that death is a serious harm and rightly dreaded."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he regards claims that suffering ennobles as optimistic rationalisation."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his readiness to hold and defend deeply unpopular conclusions against social pressure."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Human Predicament: meaning from family and friends is the most attainable kind, though it is limited."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Human Predicament: contributing to a community is one source of limited, human-scale meaning."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position known to me."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Better Never to Have Been defends a legal right to procreate despite its immorality; his liberalism is broadly Millian."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position known to me."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position known to me."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position known to me."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position known to me; he locates evils in existence and human nature."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position known to me."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Better Never to Have Been: pro-natal tradition reflects evolved bias, not wisdom."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position known to me."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He stresses that nobody consents to being born, but has no consent theory of political authority."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position known to me on the aims of punishment."
+  },
+  "P17": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Second Sexism: unnoticed discrimination exists, including against men, and the standard oppression narrative is one-sided."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his misanthropy and The Human Predicament: improvements are real but leave the basic situation unchanged."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Human Predicament: humanity serves no purpose and will eventually go extinct."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: his ethics centres on sentient beings' interests; he holds that a world without sentient life would not be bad."
+  },
+  "S01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Human Predicament: philosophy should state the truth about our condition even when it brings no comfort."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he works problem by problem."
+  },
+  "S04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Human Predicament: life is bad and so is death; the bind has no solution."
+  },
+  "S06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Human Predicament admits that dwelling on our condition hurts, but prefers clear sight to comfortable denial."
+  }
+ }
+}

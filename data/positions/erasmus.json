@@ -1,0 +1,598 @@
+{
+ "id": "erasmus",
+ "profile": {
+  "displayName": "Desiderius Erasmus",
+  "dates": "c. 1466–1536",
+  "blurb": "True religion is a simple, inward 'philosophy of Christ' lived in charity and peace, not ceremony or theological hair-splitting. Good learning and patient education can reform people and society, and humility about what we can know should keep us from fanaticism and war.",
+  "primaryWork": {
+   "title": "The Praise of Folly",
+   "note": "A short, witty satire that carries his deepest convictions lightly."
+  },
+  "introBook": {
+   "title": "Erasmus of Christendom",
+   "author": "Roland H. Bainton"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Enchiridion: the human being is spirit, soul and flesh; the visible world is the lesser part of reality."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enchiridion, fifth rule: rise from visible things, which are shadows, to the invisible; Folly's close invokes Plato's cave."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his orthodox Christian distinction between creator and distinct created souls."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his belief in a providential creation; he avoids natural philosophy."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "On Free Will (1524): he attacks the thesis Luther took from Wyclif that everything happens by sheer necessity."
+  },
+  "R09": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Praise of Folly mocks philosophers who claim to know nature's causes; God orders creation, but he thinks much of it lies beyond us."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Throughout; his life's work is the philosophia Christi."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his orthodox Christian belief in a personal God beyond creation."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he distrusts scholastic demonstrations and grounds belief in Scripture and the Church's consensus."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Paraclesis and Praise of Folly: Christ's teaching and the 'folly of the cross' surpass philosophers' wisdom."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: God is the source of all good, yet he honours pagan virtue (Godly Feast: 'Saint Socrates, pray for us')."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Enchiridion and Preparation for Death: the soul is immortal and bound for judgment."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Christian eschatology."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he blames human folly and sin, especially war, for suffering, never doubting providence."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "He attacks superstition, monks and ceremonies fiercely, but in order to restore true piety."
+  },
+  "G10": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Praise of Folly ends in wordless rapture, but Paraclesis finds the deepest truth in Scripture's plain words, open to every reader."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "De pueris instituendis: learning from books and precept is safer and quicker than experience; Scripture is the chief source."
+  },
+  "K02": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "On Free Will: a natural moral law is engraved in every mind; De pueris adds that these seeds need education to grow."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On Free Will, preface: he dislikes assertions and would side with the Sceptics wherever Scripture and Church allow."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He values doctrine by its fruit in piety, but offers no theory of truth."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: Christ's truth is for all peoples (Paraclesis), and pagan wisdom shares in it."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Scripture and good letters, not natural philosophy, are his sources of what matters."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to modern science in his thought."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Paraclesis: the philosophy of Christ lies in the affections more than in syllogisms, in life more than disputation."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He prefers plain sense and the common consent of Christians to scholastic subtlety, though Folly mocks common opinion too."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He satirises theologians and monks defending their interests, but states no general thesis."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he treats scholastic questions as empty word-quibbling and holds that restoring good language restores sound thought."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "On Free Will, preface: he submits his judgment to Scripture and the Church even where he does not see the reason."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enchiridion: the soul is of divine kind and the body brutish; he adopts Origen's spirit, soul and flesh."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his belief in the immortal individual soul."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On Free Will: the will, aided by grace, can turn toward or away from salvation."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Free Will: if all happens by necessity, praise, blame, reward and punishment make no sense."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "De pueris: humans are not born but fashioned; yet the fashioning is by education more than by one's own choices."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enchiridion: reason is the king in the soul and the passions its unruly commoners; he rejects Stoic passionlessness."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed, beyond Folly's remarks on self-deception."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from the Christian creator and creature distinction."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "On Free Will and De pueris: nature inclines to good and holds seeds of virtue; sin weakened but did not destroy it."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Praise of Folly makes self-love universal, yet he holds that genuine charity is possible and required."
+  },
+  "H03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "De pueris: the child's mind is like wax or soft clay; nature is strong but education is stronger."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De pueris: reason makes us human; yet Dulce bellum shows warring humans as worse than beasts."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Dulce bellum inexpertis: nature made humans naked and dependent, for friendship and mutual help."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He champions learning and civility; the golden-age simplicity praised in Praise of Folly is ironic."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "De pueris and Education of a Christian Prince: gentleness, example and love work better than fear and flogging."
+  },
+  "H08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Colloquy 'The Abbot and the Learned Lady' defends women's learning; Institution of Christian Matrimony keeps wives subordinate."
+  },
+  "H09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Education of a Christian Prince: a good ruler is made by education, and ideally chosen for merit."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Adages: ancient proverbs remain true of people in every age."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred: Christ's law and natural equity hold for all, and pagans shared in them."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his universal Christian ethic; he judges customs everywhere by the gospel."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He weighs consequences heavily, as in preferring an unjust peace to a just war, but the standard is Christ's teaching."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He sided with Jerome against Augustine that pious dissimulation is allowed, and held that not every truth should be said."
+  },
+  "E05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Enchiridion: piety is inward disposition, not ceremonies and observances."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reason is king in the Enchiridion, but charity and rightly ordered affections are the substance of piety."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Enchiridion: love all in Christ, not from ties of blood or country; he does not deny family duties."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he mocks hunters' cruelty in Praise of Folly but keeps humans above animals."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: Christ's law of humility and charity binds everyone."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Enchiridion: self-love is the root vice; the Christian lives for Christ and neighbour."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Paraclesis and Enchiridion: charity is the sum of Christ's teaching."
+  },
+  "E12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Dulce bellum inexpertis and Complaint of Peace condemn nearly all war; he reluctantly allows last-resort defence against the Turks."
+  },
+  "E13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Enchiridion's Platonism traces vice to false opinion and trusts education; yet he admits the flesh resists what we know."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: all goods are ordered under Christ, though he tolerates disagreement on many matters."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Colloquy 'The Epicurean': the pious live most pleasantly, but because of a good conscience and God, the true good."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Colloquy 'The Epicurean': pleasures of mind and conscience far outweigh bodily ones."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: disordered passions cause misery, but rightly directed desire and affection are good."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Colloquy 'The Epicurean': Christians are the true Epicureans, seeking real happiness, which is found in God."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Colloquy 'The Epicurean': a good conscience keeps the pious joyful amid poverty and hardship."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Stoic-Christian counsel in the Enchiridion and Preparation for Death."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Life's end is given: Christ is the only goal (Enchiridion, fourth rule)."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Folly's catalogue of life's miseries is satirical; no settled view."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Preparation for Death and the colloquy 'The Funeral': the faithful meet death calmly, trusting Christ."
+  },
+  "L10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He lived for study, yet holds learning must serve piety and that the unlearned devout rank as high."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear view; any score would be a guess."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He praises moderation and attacks luxury, but also rejects monastic austerity and liked modest comforts."
+  },
+  "L13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He left the monastery and refused to join either party in the Reformation, yet prized consensus and concord."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Enchiridion urges contempt for visible things, but he denies that monastic withdrawal is piety."
+  },
+  "L15": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "He treasured friendship, and the Adages open with it, but the Enchiridion makes Christ life's one goal and loves others for his sake."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his adage 'Labours of Hercules' and contempt for idle monks."
+  },
+  "P01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Education of a Christian Prince: rule by goodwill over free and willing subjects, with as little coercion as possible."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He urged leniency toward heretics, but expects rulers to foster morals and piety."
+  },
+  "P03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Education of a Christian Prince: the prince should prevent extreme inequality of wealth and tax luxuries, not necessities."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Education of a Christian Prince: burdens should fall least on the poor; no stronger principle."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Education of a Christian Prince: taxes should be as light as possible, and greedy exactions are robbery; taxation itself is legitimate."
+  },
+  "P06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Adages, 'Friends hold all things in common', praises community of goods as most Christian; he rejected Anabaptist communism in practice."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He favours a limited monarchy tempered by aristocracy and democracy, and distrusts the mob."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He returns to ancient sources and the Church's long consensus, while attacking later accretions and ceremonies."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "He abhorred tumult, opposed the Reformation's upheaval, and held unjust peace better than just war."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Education of a Christian Prince: a prince should lose his throne rather than do injustice."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Education of a Christian Prince: the ruler should educate citizens and make them better by law and example."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Letter to Zwingli, 1522: 'I wish to be a citizen of the world'; Complaint of Peace against national hatreds."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Education of a Christian Prince: consent of the people makes a prince; he does not extend this to the Church."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Education of a Christian Prince: prevent crime first; punish like a physician, to heal and deter, as a last resort."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He hoped for a golden age around 1517, then despaired; his ideal is restoring ancient purity, not progress."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Christian providence; he does not stress it."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; he praised printing and deplored its abuse."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: eloquence and good letters move the heart toward truth as dialectic cannot."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "De pueris instituendis, Education of a Christian Prince: education is the main hope of reforming church and commonwealth."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "In 'The Godly Feast' nature speaks of God and instructs us; no claim about value apart from that."
+  },
+  "S01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Paraclesis: the philosophy of Christ is a way of life, not disputation; learning exists to reform morals and church."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Enchiridion offers remedies for the soul's vices; healing is one aim, alongside piety and learning."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Praise of Folly and Ratio verae theologiae: he scorns scholastic systems and prefers Scripture and practical wisdom."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Free Will: sceptical in temper, but he defers to Scripture and the Church's consensus against private certainty."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "On Free Will: some things God willed to stay obscure; better to adore than define, and to tolerate differences."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Praise of Folly: the over-wise are wretched; subtle theological speculation distracts from Christian living."
+  }
+ }
+}

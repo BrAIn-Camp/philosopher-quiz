@@ -1,0 +1,598 @@
+{
+ "id": "protagoras",
+ "profile": {
+  "displayName": "Protagoras",
+  "dates": "c. 490–c. 420 BCE",
+  "blurb": "Things are for each person as they appear to that person; there is no view from nowhere, and whether gods exist cannot be known. Justice and virtue are human achievements, taught by communities and improved by skilful persuasion.",
+  "primaryWork": {
+   "title": "Protagoras (Plato's dialogue)",
+   "note": "His own books are lost; Plato's lively portrait preserves his Great Speech."
+  },
+  "introBook": {
+   "title": "The Sophists",
+   "author": "W. K. C. Guthrie"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Agnostic about gods, but no account of what exists survives; Sextus's report of 'matter in flux' is doubtful."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Man-measure fragment: things are as they appear to each; no truer reality behind appearances."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Plato's Theaetetus and Sextus link him to flux, but this may be Plato's construction, not his doctrine."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Porphyry reports that his work On Being argued against those who make being one."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Aristotle's Metaphysics: he refuted the geometers, since a real circle touches a ruler at more than a point."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Prometheus myth in Plato's Protagoras is a story, not a doctrine of natural purposes."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Man is the measure and the gods are unknowable; no access to an order beyond human appearances."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Theaetetus: the wind is cold for one, not for another; Sextus says he made everything relative."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Man-measure fragment: humans are the measure of what is, that it is, and what is not."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 3,
+   "basis": "Fragment from On the Gods: he cannot know whether they exist or not, nor what they are like."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On the Gods: the obscurity of the subject and the shortness of life prevent knowledge."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his agnosticism: he declines to affirm the gods where knowledge is unavailable."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Theaetetus: what a city judges just is just for it; the Zeus story in the Great Speech is mythic dress."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he suspends judgment on the gods for other reasons."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No testimony gives an assessment of religion's effects; the Great Speech treats worship neutrally as distinctively human."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from a career teaching argument and speech; what matters is what can be said and debated."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Plato's Theaetetus ties him to 'knowledge is perception'; what each perceives is so for them."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Great Speech: virtue comes by teaching and practice, not by nature or chance."
+  },
+  "K03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Each person's judgments are true for them, so error vanishes; yet the gods cannot be known. He rejects the framing."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Theaetetus defence of Protagoras: no judgement is truer than another, but some are better, meaning more beneficial; the wise bring those about."
+  },
+  "K05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Man-measure doctrine: truth is relative to the person or city judging; standard reading from Plato onward."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The modern notion of science as a privileged method has no counterpart in the testimony."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: there is no world as it 'really is' apart from how it appears."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "How things are depends on the perceiver, but he denies there is any hidden thing-in-itself we miss."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from defending appearances against Eleatic and geometrical theory and the competence of ordinary citizens."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Theaetetus: what a city collectively holds just is so while it holds it; convention rather than power."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He studied correct use of words, but offered no such diagnosis of philosophy."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He withheld judgement about the gods for lack of knowledge, yet the measure doctrine validates every belief; no clear answer."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Diogenes Laertius reports him saying the soul is nothing apart from the senses."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the soul as nothing beyond its sensations and the Theaetetus picture of changing perceivers."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Great Speech: blame and punishment are apt for what teaching and practice can change, and serve correction."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Virtue is acquired by teaching and effort, though a fragment says teaching also needs natural endowment."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "In Plato's Protagoras he agrees that knowledge is the strongest thing and should rule, not be dragged by passion."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Great Speech: all have a share of justice and shame, but it must be cultivated by teaching and punishment."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Great Speech: virtue is taught from infancy by everyone; yet natural aptitude differs, as with flute-playing."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "In his myth humans alone have fire, crafts and a share in justice, though animals are better equipped by nature."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Great Speech: humans cannot survive or be virtuous outside cities; the whole community teaches virtue like a language."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Great Speech: the worst person raised under laws is just compared with savages lacking education and courts."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Great Speech: laws, correction and punishment make people just; those incapable of shame are to be put to death."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Great Speech: all share in political virtue, so all may advise; some, like himself, are a little better at teaching."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Theaetetus: whatever each city judges just and honourable is so for that city, as long as it holds."
+  },
+  "E02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Justice is relative to cities, yet the 'Defence' says some customs are better (more beneficial), not truer."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: 'better' means more beneficial, and punishment looks only to future effects."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "He professes to teach excellence and good judgment in private and public affairs, not rules."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Great Speech grounds morality in shame and justice plus teaching; no clear stance on feeling versus reason."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No testimony addresses equal obligations to distant strangers."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Great Speech defends shared justice as the condition of society; the opposite of Callicles' view."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He teaches success in one's affairs, but insists justice and respect for others are indispensable."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; shame and justice, not compassion, are his basic moral terms."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Great Speech: the art of war is part of political skill; the incorrigible are to be killed."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He holds injustice curable by teaching and agrees knowledge rules, but resists Socrates' full intellectualism."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Plato's Protagoras: the good is varied and many-sided; he resists unifying the virtues; two arguments on every matter."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Plato's Protagoras: he resists Socrates' hedonism; living pleasantly is good only if the pleasures are honourable."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He distinguishes pleasures taken in honourable things from others."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A fragment praises Pericles' calm endurance when his sons died."
+  },
+  "L07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from agnosticism about gods and the man-measure: standards and values are human-made."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Plato's Protagoras: he teaches practical good judgment for household and city, dismissing abstract studies forced on students."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Fragments say education needs effort and depth, but nothing addresses hardship as necessary for greatness."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his fees, wealth and teaching aimed at worldly success."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Great Speech: everyone must share in, and at least profess, the city's justice."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from wholly this-worldly, civic aims."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Great Speech: before they had political skill people wronged one another and perished; law and justice make common life possible."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No testimony addresses the limits of legitimate interference with individual liberty."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Great Speech justifies Athenians hearing every citizen on politics; he drafted laws for democratic Thurii."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "A city's customs are valid for it, yet he questions the gods and argues both sides of everything."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No testimony addresses revolution."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Great Speech: parents, teachers, laws and the city all train citizens in virtue."
+  },
+  "P12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from justice being relative to each city, though he himself taught across Greece."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No testimony gives a theory of history as struggle between groups."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He roots justice in a city's shared judgement, but nothing reported addresses consent as the condition of legitimate authority."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Great Speech: no sensible person punishes for the past wrong, but to deter the offender and others."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Great Speech: humans advanced from helpless isolation to cities with justice; the civilized surpass savages."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No testimony gives history a goal or direction."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the myth: technical arts and fire are what let humans survive."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He taught interpretation of poets as part of education, but no claim that art reveals truths beyond reason is reported."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "He claims to teach virtue and argues at length that civic excellence comes through education."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The measure fragment concerns what is, not the worth of nature; no testimony addresses nature's intrinsic value."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He teaches good judgment for action; the wise make better things appear to people and cities."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Theaetetus 'Defence': the sophist changes souls for the better with words as a doctor does with drugs."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Diogenes Laertius: he first said there are two opposed arguments on every matter."
+  },
+  "S04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He doubts the gods and argues both sides, yet values the community's teaching; each is his own measure."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Opposed arguments exist on every matter and conflicting appearances are each true for their holders."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He preferred practical to abstract study, but no such claim is attested."
+  }
+ }
+}

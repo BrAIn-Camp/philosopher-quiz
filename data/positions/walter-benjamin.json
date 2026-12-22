@@ -1,0 +1,598 @@
+{
+ "id": "walter-benjamin",
+ "profile": {
+  "displayName": "Walter Benjamin",
+  "dates": "1892–1940",
+  "blurb": "What the winners call progress is a growing pile of wreckage, and the defeated of the past still wait to be redeemed. Truth shows itself in fragments: discarded objects, old shopping arcades, a single line of poetry.",
+  "primaryWork": {
+   "title": "Illuminations",
+   "note": "Hannah Arendt's selection gathers his best-known essays on art, storytelling, and history."
+  },
+  "introBook": {
+   "title": "The Cambridge Introduction to Walter Benjamin",
+   "author": "David S. Ferris"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his lasting theological motifs (language essay, theses on history); his materialism is historical, not physicalist."
+  },
+  "R02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Trauerspiel prologue: ideas are constellations of phenomena, not a world behind them; yet nature is fallen."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the 'Theologico-Political Fragment': nature is eternal transience; but he also thinks in arrested images, not flux."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his method: truth lies in the particular, the fragment and the monad, not in an undivided One."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about nature; he rejects a goal in history, not discussed for nature."
+  },
+  "R07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from 'On Language as Such': all things have a spiritual being expressed in language; later he professes materialism."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'On the Concept of History': rejects inevitability; every moment is a gate through which the Messiah might enter."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He rejects the Hegelian rational whole; truth appears in fragments and flashes, not as a graspable order."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his constellation method: phenomena gain meaning from their configuration with others, though each is also a monad."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "G01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Disputed: early language essay affirms a creating God; later theology stays hidden but active (Scholem's reading against Brecht's)."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "'Goethe's Elective Affinities' and 'Critique of Violence': the divine is opposed to mythic nature and its guilt."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that truth and the theological are not objects of demonstration or intention."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'On the Program of the Coming Philosophy': experience must include religion, beyond Kant's narrow rational knowledge."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Critique of Violence': justice belongs to the divine and stands opposed to mythic, merely human law."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as personal survival; he speaks of redeeming the dead through remembrance."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'On the Concept of History': history is one catastrophe and redemption is absent, though hoped for."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his lifelong use of theology as a resource, despite 'Capitalism as Religion' criticizing cultic religion."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the language essay and Trauerspiel prologue: truth is bound to naming and presentation in language, not wordless stillness."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "'On the Program of the Coming Philosophy': the Enlightenment's concept of experience is empty and too narrow."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in a way that settles it."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general thesis."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Trauerspiel prologue: truth is the death of intention; it is not measured by usefulness."
+  },
+  "K05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Arcades Project, Convolute N: refuses the concept of timeless truth; truth has a temporal core, a 'now of recognizability'."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Throughout: criticism, theology, art and memory are routes to truth; opposes positivist historiography."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of progress and of the scientistic concept of experience."
+  },
+  "K08": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from 'On the Program of the Coming Philosophy' and his early language essay: experience can exceed Kant's limits, and things communicate themselves."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Arcades Project: knowledge comes in lightning flashes; involuntary memory matters, but he distrusts irrationalism."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "History must be brushed against the grain; the commonplace is the dream from which to awaken."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "'On the Concept of History': history is written by victors; every document of civilization is also one of barbarism."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of language as revelation and medium of truth, not a source of pseudo-problems."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Berlin Childhood' and essays on modern experience: the self is dispersed in places, things and shocks."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Fate and Character opposes character to fate but gives no doctrine of free will."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms; any score would be a guess."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the 'Surrealism' essay: win the energies of intoxication for the revolution, though with discipline."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Arcades Project and 'Little History of Photography': collective dream, optical unconscious, involuntary memory."
+  },
+  "M10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from 'Berlin Childhood' and the Proust essay: remembrance is the fabric of the self."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Jewish theology of a transcendent God and creaturely life; no identity of self and absolute."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general thesis on human goodness."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as such."
+  },
+  "H04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from the language essay, where man alone names, against later sympathy for creaturely life and critique of mastery."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from 'The Storyteller': real experience is communal and handed down; the isolated individual of the novel is impoverished."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "'Experience and Poverty' and 'The Storyteller': mourns lost experience but refuses nostalgia and affirms a new beginning."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "'Critique of Violence': law-preserving violence is mythic and rotten; non-violent agreement between people is possible."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in a way that settles it."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the epilogue of the 'Work of Art' essay: attacks the fascist leader cult."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'The Work of Art in the Age of Its Technological Reproducibility': human perception changes with history."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Critique of Violence': justice and the commandment stand outside positive law and human convention."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his appeal to divine justice and the claims of the oppressed as binding."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Critique of Violence': rejects judging by means and ends; looks for pure means."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Critique of Violence mentions lying only to note it was once unpunished."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a moral theory; 'Fate and Character' treats character outside ethics."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his critique of bourgeois order as serving the rulers, and of the cult of genius."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his solidarity with the oppressed and the dead."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Goethe's Elective Affinities': hope is given for the sake of the hopeless; solidarity with the defeated."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "'Critique of Violence': prizes non-violent pure means, yet allows divine violence and exceptions to the commandment."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his linking of happiness to redemption rather than to pleasure."
+  },
+  "L02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his method: toys, rubbish, arcades and hashish get the same serious attention as high art."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Arcades Project and the theses: wish-images and the longing for happiness carry redemptive force."
+  },
+  "L04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "'Theologico-Political Fragment': the profane order should be built on the idea of happiness; but redemption exceeds it."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "L06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the 'Surrealism' essay: 'organize pessimism', meaning act rather than resign yourself."
+  },
+  "L07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his messianism: meaning comes through redemption, not from self-creation."
+  },
+  "L08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from 'On the Concept of History': the angel of history sees one single catastrophe piling up wreckage."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as an attitude toward one's own death."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'The Author as Producer': the intellectual must take a position in the struggle, though he lived as a scholar."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Unpacking My Library': a devoted collector who found meaning in owned things."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a principle."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rescue of worldly phenomena and his defence of profane happiness."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a philosophical claim."
+  },
+  "L16": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He admires craft in The Storyteller, but the theses attack the Social Democratic glorification of labour."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Critique of Violence': state violence, police above all, is mythic and to be deposed."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'On the Concept of History' and its drafts: classless society as the secularized messianic age."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the 'tradition of the oppressed'; but he seeks redemption and classlessness, not a distributive rule."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Marxist commitments from the mid-1920s onward."
+  },
+  "P06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Marxism; his own focus is commodity fetishism and phantasmagoria more than property."
+  },
+  "P07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from 'The Author as Producer' and the 'Work of Art' essay: readers and masses become producers and experts."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "'The Storyteller' honours handed-down wisdom; the theses say tradition must be wrested from conformism and the rulers."
+  },
+  "P09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "'On the Concept of History': bring about a real state of emergency; revolution as the emergency brake."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Trauerspiel book analyses sovereign and tyrant without endorsing reason of state."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his anti-nationalism, internationalist politics and life in exile."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Capitalism as Religion' and Arcades Project: capitalism is a guilt-producing cult and a dream to wake from."
+  },
+  "P14": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "'On the Concept of History': class struggle; the enemy has not ceased to be victorious."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the anarchist sympathies of 'Critique of Violence' and its use of Sorel."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He criticizes legal punishment as mythic but endorses neither deterrence nor desert."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Arcades Project: phantasmagoria of commodity culture hides domination; class is central, race and gender less so."
+  },
+  "C01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "'On the Concept of History', theses IX and XIII: the storm called progress; attacks faith in progress."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "'Theologico-Political Fragment': the Kingdom of God is not the goal of history but its end; rejects homogeneous empty time."
+  },
+  "C03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "'Work of Art' essay and 'The Storyteller': technology destroys aura and experience, yet opens emancipatory possibilities."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'Goethe's Elective Affinities': criticism seeks the truth content of artworks."
+  },
+  "C05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "'On the Concept of History', thesis VII: culture owes its existence also to the anonymous toil of contemporaries."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'On the Concept of History': the state of emergency is the rule; modernity as hell in the Arcades Project."
+  },
+  "C07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his turn from youthful school reform to revolutionary politics as the real remedy."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "'One-Way Street' ('To the Planetarium') and thesis XI: attacks the mastery and exploitation of nature."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'On the Concept of History' and 'The Author as Producer': thought serves the struggle of the oppressed."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his aim of collective awakening, which is political and redemptive, not individual healing."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Trauerspiel book, 'Epistemo-Critical Prologue': rejects system for treatise, mosaic and fragment."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his practice of citation and rescue of tradition, and his distance from the Cartesian subject."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'dialectics at a standstill': tensions are held in an image, not dissolved, though redemption is hoped for."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any score would be a guess."
+  }
+ }
+}

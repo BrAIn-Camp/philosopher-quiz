@@ -1,0 +1,43 @@
+{
+ "why": {
+  "R01": "God and the human soul have no bodies, he held, so matter cannot be all there is (Theologia; Ethics).",
+  "R04": "Everything that exists is a separate individual, and \"humanity\" is only a word we apply to many of them (Logica Ingredientibus).",
+  "R09": "God's Word is reason itself, he wrote, which is how pagan philosophers could work out truths about God (Theologia Christiana).",
+  "R10": "Socrates and Plato are both human because of what each of them is, and no relation between them makes it so (Logica Ingredientibus).",
+  "G01": "God was the subject of three of his books, though a church council made him burn the first (Theologia Summi Boni; Theologia Christiana; Theologia Scholarium).",
+  "G02": "God made the world and stands beyond it, and he read Plato's \"soul of the world\" only as a figure for the Holy Spirit (Theologia).",
+  "G03": "Ancient philosophers came to know God by reason alone, he argued, and even had hints of the Trinity (Theologia Christiana).",
+  "G05": "Sin means showing contempt for God by agreeing to what you believe offends him, so God is part of what makes an act wrong (Ethics).",
+  "G06": "Our highest good waits for us in the life to come, as the Christian in one of his dialogues argues (Collationes).",
+  "G07": "After this life come resurrection and judgment, and that leaves no room for another turn on earth (our reading of the Collationes).",
+  "G08": "God always does the best that can be done, so nothing could have been arranged better than it is (Theologia Scholarium).",
+  "G09": "A monk as well as a philosopher, he argued that Christian teaching completes what natural law and Jewish law began (Collationes).",
+  "G10": "Careful argument in exact words was his way to the truth, and the mystic Bernard of Clairvaux fought him over it.",
+  "K03": "By doubting we come to ask questions, he wrote, and by asking them we arrive at the truth (Sic et Non, prologue).",
+  "K05": "A philosopher, a Jew and a Christian debate in one of his books, and all three have to answer to the same reason (Collationes).",
+  "K09": "Logic was the art he prized above all the others, and he would hardly have let a feeling overrule it (our reading).",
+  "M01": "The soul has no body and goes on after death, so it has to be something distinct from the body (our reading).",
+  "M02": "One and the same soul gives its consent and is later judged for it, so it cannot be a changing bundle (our reading).",
+  "M03": "Sin lies in giving our consent, and refusing it is always in our power (Ethics).",
+  "M08": "Wanting what you should not want is no sin, but you must refuse to go along with it (Ethics).",
+  "M11": "The creator is one thing and each created soul is another, so your innermost self cannot be God (our reading).",
+  "H02": "Real love of God wants no reward for itself, so people must be able to love without looking for gain (Commentary on Romans).",
+  "H04": "Only beings who can reason are able to consent, so only they can sin or deserve praise (Ethics).",
+  "E01": "Natural law holds for all peoples, he thought, and an intention is good only if it aims at what really pleases God (Collationes; Ethics).",
+  "E02": "Laws can be compared and ranked, as he does with the Jewish and Christian ones, because one natural law lies under them all (Collationes).",
+  "E03": "Two men may hang the same criminal, one out of justice and the other out of hatred, and only the intention sets them apart (Ethics).",
+  "E10": "Christ gave himself up out of love, he wrote, and seeing it is meant to kindle the same kind of love in us (Commentary on Romans).",
+  "E13": "Someone who does wrong without knowing it has not strictly sinned, so every real sin is done with open eyes (Ethics).",
+  "L01": "God, and loving God, is the highest good there is, and pleasure does not come near it (Collationes).",
+  "L06": "After telling the story of all his disasters, he ends by accepting them with the words \"Thy will be done\" (Historia Calamitatum).",
+  "L07": "God made us for himself, so what life is for was settled before any of us was born (Collationes).",
+  "L10": "Born a knight's eldest son, he gave up his inheritance and his weapons to study philosophy (Historia Calamitatum; Theologia Christiana).",
+  "L13": "Going against your own conscience is a sin even if everyone else approves, and he defied teachers and councils himself (Ethics).",
+  "L15": "Years after their love affair he wrote to Heloise that it had been lust, and urged her to turn to Christ (Letters to Heloise).",
+  "S05": "He collected places where Church authorities contradict each other, and gave students rules for clearing the contradictions up (Sic et Non)."
+ },
+ "books": [
+  "A ruined love affair, argued by letter.",
+  "Teacher, lover, monk and accused heretic."
+ ]
+}

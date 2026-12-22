@@ -1,0 +1,595 @@
+{
+ "id": "david-chalmers",
+ "profile": {
+  "displayName": "David Chalmers",
+  "dates": "b. 1966",
+  "blurb": "Conscious experience is a basic feature of the world that physical science alone cannot explain, yet it follows natural laws we can study. Virtual worlds and digital minds would be fully real, and machines could be conscious.",
+  "primaryWork": {
+   "title": "Reality+: Virtual Worlds and the Problems of Philosophy",
+   "note": "His most accessible book; covers consciousness, simulation, knowledge and value."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Conscious Mind: the zombie argument shows consciousness does not follow from the physical facts, so materialism is false."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reality+: even if we live in a simulation, the things around us are real, not illusions or lesser copies."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies a view on flux."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he has examined cosmopsychism sympathetically as an option but does not endorse it."
+  },
+  "R05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Constructing the World: mathematical truths are objective and a priori; 'Ontological Anti-Realism' doubts deep facts about whether abstract objects exist."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Conscious Mind: his dualism is 'naturalistic', with laws but no purposes in nature."
+  },
+  "R07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Divides his credence between property dualism and panpsychism, and takes idealism seriously ('Idealism and the Mind-Body Problem') without endorsing it."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He leaves determinism to physics and the open interpretation of quantum mechanics."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Constructing the World: all truths could in principle be derived by ideal reasoning from a compact base."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reality+ is structuralist about the physical world, but consciousness has an intrinsic nature not exhausted by relations."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Conscious Mind: a world physically identical to ours without consciousness is possible; he is a realist about the external world."
+  },
+  "G01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Reality+: a long-time atheist who now grants a simulator would be a kind of creator, though not a God worth worshipping."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Reality+ reviews the classical arguments and finds none conclusive; the design argument at most supports a simulator."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "A rationalist: Constructing the World holds truths are reachable by reasoning from evidence; faith plays no role."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reality+ grounds value in conscious beings, not in a creator; a simulator's commands would not make things right."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Conscious Mind: consciousness depends lawfully on the brain; Reality+ allows survival only by uploading or a simulator's choice."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalistic dualism; he gives rebirth no support."
+  },
+  "G08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Reality+ treats the problem of evil as a serious objection to a perfectly good, all-powerful creator."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not assess religion's social effects."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he treats first-person experience as data to be described, systematised and argued about."
+  },
+  "K01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Constructing the World and his two-dimensional semantics defend substantial a priori knowledge."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He defends a priori knowledge, which is not a claim about what we are born knowing."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reality+ and The Conscious Mind: we can be certain that we are conscious."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He holds a correspondence view of truth; usefulness is no test of it."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Constructing the World assumes objective truths knowable by any ideal reasoner; 'Verbal Disputes' allows some disputes turn on wording."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Constructing the World and The Conscious Mind rely on a priori reasoning and first-person data beyond third-person science."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Reality+: structural realism, on which science correctly captures the structure of reality."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Reality+: we know the world's structure but perhaps not its intrinsic nature; 'Perception and the Fall from Eden' on colour."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he uses intuitions as evidence, but always inside explicit, careful argument."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He takes consciousness as an undeniable datum, yet defends panpsychism, the extended mind and the simulation hypothesis."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "'Verbal Disputes': many philosophical disputes are partly verbal, but substantive bedrock questions, like consciousness, remain."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Conscious Mind: consciousness is a non-physical property, though it depends lawfully on the brain."
+  },
+  "M02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "'The Singularity: A Philosophical Analysis' splits credence between a real continuing subject and Parfit's deflationary view."
+  },
+  "M03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He has said he leans compatibilist; Reality+ finds free will no more threatened in a simulation than outside one."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Leans compatibilist: in Reality+ simulated, law-governed beings can still act freely and responsibly."
+  },
+  "M05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Conscious Mind: organisational invariance and the fading-qualia argument imply the right silicon system would be conscious."
+  },
+  "M06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "'Facing Up to the Problem of Consciousness': reductive physical explanation must fail, but a science with new fundamental laws could succeed."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position on motivation."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He leans toward continuity views of survival but has not ruled on this case."
+  },
+  "M11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he has explored cosmopsychism as a live option, but does not identify the self with the cosmos."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reality+ ties moral status to consciousness, which animals and possibly machines share, not to being human."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His extended mind thesis concerns cognition and tools, not community making us human."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Reality+ argues that technologically built virtual lives can be as good as natural ones."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Constructing the World and Reality+ express doubt about mind-independent moral facts; he leans anti-realist."
+  },
+  "E02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Leans anti-realist but has stated no view on cultural relativism."
+  },
+  "E03": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Future of Life Institute interview, 2022: calls his view consistent with consequentialism, if broadened beyond pleasure; he does not declare himself a consequentialist."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his pluralist, non-absolutist approach to ethics in Reality+."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on whether morality rests on sentiment or reason."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Reality+: moral status comes from consciousness whatever the species, though perhaps in degrees."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the pluralism about value he adopts in Reality+."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reality+ discusses Nozick's experience machine and holds that knowledge, relationships and achievement matter besides pleasure."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reality+: a good life has several ingredients, and happiness is only one of them."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Future of Life Institute interview, 2022: meaning comes from within, from our consciousness and interactions, not from a creator."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position."
+  },
+  "L10": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the pluralism of Reality+: understanding is one good among several, alongside relationships and achievement, not the mark of the highest life."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Reality+, which affirms rich engagement with worlds, physical and virtual."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Reality+, which lists relationships among the things that make a life valuable, alongside others."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing clear in his work implies an answer."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has no developed political philosophy."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has no developed political philosophy."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Reality+ raises inequality in virtual worlds but states no settled view."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has no developed political philosophy."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has no developed political philosophy."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has no developed political philosophy."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Reality+ worries about corporate control of virtual worlds but offers no theory of who should rule."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He writes about progress in philosophy, not moral progress."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Singularity paper forecasts possible futures but claims no goal for history."
+  },
+  "C03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Reality+: virtual reality is genuine reality, and a life lived through technology can be fully meaningful."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Reality+ and interviews: consciousness grounds all value; without consciousness, no value."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice: he does philosophy to understand consciousness and reality; application comes second."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Why Isn't There More Progress in Philosophy?' treats philosophy as a search for true answers to real questions."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Constructing the World revives Carnap's project of deriving all truths from a small base."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reality+ takes Cartesian doubt seriously as a tool, but concludes we know most of what we ordinarily believe."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he admits persistent philosophical disagreement, but treats it as a problem to work on, not embrace."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his whole career and from Reality+, which presents philosophical thinking as enriching."
+  }
+ }
+}

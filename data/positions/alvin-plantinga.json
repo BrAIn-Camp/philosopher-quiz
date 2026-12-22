@@ -1,0 +1,598 @@
+{
+ "id": "alvin-plantinga",
+ "profile": {
+  "displayName": "Alvin Plantinga",
+  "dates": "b. 1932",
+  "blurb": "Plantinga holds that belief in God can be fully rational without arguments, much as belief in other minds or the past is. He sees the world as the creation of a personal God whose free creatures, not God, account for evil.",
+  "primaryWork": {
+   "title": "Knowledge and Christian Belief",
+   "note": "His own short, plain version of his major work on faith and knowledge."
+  },
+  "introBook": {
+   "title": "Alvin Plantinga",
+   "author": "Deane-Peter Baker (editor)"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Where the Conflict Really Lies and \"Against Materialism\": rejects naturalism and materialism; God and souls are immaterial."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian theism: creation is real and good, dependent on God, but not a faint copy of something truer."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Nature of Necessity: God, essences and abstract objects exist necessarily and do not change."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Christian theism in Warranted Christian Belief: creator and creatures are really distinct; he rejects monism and pantheism."
+  },
+  "R05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Does God Have a Nature? and later work: numbers exist necessarily, independent of human minds, though best seen as divine thoughts."
+  },
+  "R06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Warrant and Proper Function: organisms and faculties have a design plan; in theism creation as a whole is purposed by God."
+  },
+  "R07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Where the Conflict Really Lies: mind is fundamental since God, a person, is the ultimate reality; but created matter is real."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God, Freedom, and Evil: the Free Will Defense requires libertarian freedom; determinism is false."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Where the Conflict Really Lies: God made our minds to fit an ordered world; the image of God includes knowing it."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Nature of Necessity: things have essences and essential properties in themselves."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "\"How to Be an Anti-Realist\": rejects human-centred anti-realism, but holds truth depends on God's mind."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Central to all his work: God and Other Minds, Warranted Christian Belief."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Defends a personal, transcendent God of classical Christian theism against naturalism and pantheism."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "God and Other Minds, Warranted Christian Belief: good arguments exist, none is a compelling proof, and belief needs none."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Warranted Christian Belief: faith, through the Holy Spirit's testimony, gives knowledge of the gospel that reason alone does not."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "\"Two Dozen (or So) Theistic Arguments\" and his work on obligation: naturalism cannot ground genuine moral obligation."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Christian belief in resurrection, defended alongside substance dualism in \"Against Materialism\"."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from the orthodox Christian belief he defends: one life, then resurrection and judgment; no rebirth."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "God, Freedom, and Evil; Warranted Christian Belief: evil neither contradicts God's existence nor defeats warranted belief."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Warranted Christian Belief: Christian belief is true and good for us; rejects Freud's and Marx's critiques of religion."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Warranted Christian Belief opening chapters: argues against Kaufman and Hick that our concepts do apply to God."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Warrant and Proper Function: memory, a priori reason, testimony and the sensus divinitatis are sources alongside perception."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Warranted Christian Belief: the sensus divinitatis is an inborn disposition to form beliefs about God, though not inborn beliefs themselves."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Accepts self-evident and incorrigible beliefs as certain; rejects only the claim that all knowledge must rest on them."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Evolutionary argument against naturalism in Warrant and Proper Function: adaptive belief and true belief come apart."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "\"The Twin Pillars of Christian Scholarship\" and Warranted Christian Belief: rejects relativism and postmodern accounts of truth."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Where the Conflict Really Lies: scientism is false; faith, perception, memory and reason also give knowledge."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Where the Conflict Really Lies: deep concord between theism and science, which he reads realistically."
+  },
+  "K08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Warranted Christian Belief and \"Twin Pillars\": explicitly rejects Kantian creative anti-realism."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Most warranted beliefs are basic, not reasoned to; Edwards on affections. But he never ranks feeling above reasoning."
+  },
+  "K10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Warrant and Proper Function follows Thomas Reid: trust our faculties and common-sense beliefs unless given a defeater."
+  },
+  "K11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Warranted Christian Belief chapter on postmodernism rejects the reduction of truth and knowledge to power."
+  },
+  "K12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Nature of Necessity: does substantive metaphysics; rejects the positivist and linguistic dismissal of it."
+  },
+  "K13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "\"Reason and Belief in God\": Clifford's evidentialism is the main target; belief in God is properly basic."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "\"Against Materialism\" and The Nature of Necessity: modal argument that I am not my body."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "\"Against Materialism\": a person is a simple, enduring immaterial substance."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "God, Freedom, and Evil: significant freedom means being able to do otherwise, with no determining causes."
+  },
+  "M04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "God, Freedom, and Evil: an act determined by prior causes is not free, so compatibilism fails."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "\"Against Materialism\": follows Leibniz that no material thing or arrangement of parts can think."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "\"Against Materialism\": no physical account can show how matter gives rise to thought or experience."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his essentialism and Christian anthropology: we have a created nature, though choices shape character."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Warranted Christian Belief on sin: disordered affections need right ordering, though by grace more than by reason."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Mentions self-deception under sin but offers no view on unconscious motivation in general."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from substance dualism and essentialism: I am a soul, and memory is not essential to me."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Creator-creature distinction in his Christian theism rules out identity of self and ultimate reality."
+  },
+  "H01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Warranted Christian Belief: humans were created good but are fallen; sin damages will and intellect."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Where the Conflict Really Lies defends genuine altruism against Herbert Simon; yet Warranted Christian Belief says sin makes us self-centred."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Warrant and Proper Function: we come with a design plan and inborn faculties, including the sensus divinitatis."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Where the Conflict Really Lies: humans alone bear the image of God."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Stresses testimony and Christian community in knowledge, but gives no general view on individual and community."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of sin: the fall, not civilization, corrupted us."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Reformed view of sin; he does not discuss social control directly."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of a created human nature and a universal fallen condition."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Moral realism grounded in God, asserted throughout his work on theistic arguments."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejects relativism in \"Twin Pillars of Christian Scholarship\" and Warranted Christian Belief."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his treatment of moral obligation as binding divine command rather than outcome calculation."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote almost nothing on normative ethical theory."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Treats moral obligation as an objective fact requiring a divine ground, not a product of sentiment."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: takes animal pain seriously in discussing natural evil, but humans alone bear God's image."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his Christian ethics and realism about obligation; he treats Nietzschean debunking as mistaken."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "\"Supralapsarianism, or O Felix Culpa\": self-sacrificial love, shown in the atonement, is the greatest good."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Christian ethics: love of God and neighbour is central, wider than compassion alone."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Warranted Christian Belief: sin is a disorder of will and affection, not just ignorance."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from theism: God is the single source and standard of goodness."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "\"O Felix Culpa\": the greatest goods are God's existence, incarnation and atonement, not pleasure."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: knowing and loving God ranks above comfort, though he does not frame it as pleasures."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "God, Freedom, and Evil: suffering traces to the misuse of creaturely freedom, not desire as such."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Reformed belief: our end is to know and glorify God, with joy following from that."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Christian teaching on joy in suffering; Warranted Christian Belief on suffering and trust."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his remarks on trusting God amid evils we cannot understand."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Theism: God created us for a purpose; meaning is given, not invented."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "\"O Felix Culpa\": a world with incarnation and atonement is very good despite its evils."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Christian hope of resurrection, which he defends as warranted."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: the highest life is knowing and loving God, which is not mainly theoretical."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Warranted Christian Belief allows that suffering can deepen character and fellowship with Christ."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "\"Advice to Christian Philosophers\": urges independence and courage against the academic consensus, in fidelity to faith."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: creation is good and to be enjoyed, though God is to be loved above it."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: love of God comes first, with human loves real but secondary."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Reformed idea of vocation and his call to Christian scholarship."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on political philosophy."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on political philosophy."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on political philosophy."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on political philosophy."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on political philosophy."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on political philosophy."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on political philosophy."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Respects Christian tradition, but gives no general view on tradition against innovation."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on political philosophy."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on political philosophy."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on political philosophy."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on political philosophy."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on political philosophy."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of Marx's account of religion and of power-based readings of belief."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on political philosophy."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Christian story he defends: creation, fall, redemption and final consummation."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "\"Two Dozen (or So) Theistic Arguments\" includes arguments from beauty; beauty points beyond what science describes."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the doctrine of creation: the world is good because God made it so."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his practice: philosophy aims at truth, in service of faith seeking understanding."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Treats philosophical questions as real questions with true answers, not as troubles to dissolve."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "\"Advice to Christian Philosophers\": calls for an integral Christian view across all of philosophy."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "\"Reason and Belief in God\": rejects classical foundationalism; we rightly trust faculties and testimony without proof."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God, Freedom, and Evil: works to show apparent contradictions, such as God and evil, are not real."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from a life given to rigorous argument as part of Christian vocation."
+  }
+ }
+}

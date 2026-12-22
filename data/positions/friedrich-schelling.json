@@ -1,0 +1,598 @@
+{
+ "id": "friedrich-schelling",
+ "profile": {
+  "displayName": "Friedrich Schelling",
+  "dates": "1775–1854",
+  "blurb": "Nature is not dead mechanism but living, unconscious spirit striving toward the self-awareness it reaches in us. Beneath all rational order lies a dark, willing ground that makes freedom, evil, and creativity real and that reason can never fully dissolve.",
+  "primaryWork": {
+   "title": "Philosophical Investigations into the Essence of Human Freedom",
+   "note": "Short and bold; his deepest treatment of freedom, evil, and God."
+  },
+  "introBook": {
+   "title": "Schelling and Modern European Philosophy: An Introduction",
+   "author": "Andrew Bowie"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ideas for a Philosophy of Nature: nature is visible spirit; mechanistic materialism is rejected throughout."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Bruno and the identity philosophy: finite things are images of eternal ideas in the absolute, though nature is real."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "First Outline of a System of the Philosophy of Nature: nature is endless productivity; products are temporary arrests of becoming."
+  },
+  "R04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Presentation of My System (1801): absolute identity is all that truly is; the Freedom essay qualifies this."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled doctrine on the independent existence of numbers; any score would be a guess."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Naturphilosophie: nature is an organism whose stages strive upward toward life and consciousness."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Nature is unconscious spirit and, in the Freedom essay, will is primal being; yet the absolute is beyond subject and object."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Freedom essay: freedom is real, though a timeless intelligible deed makes each person's acts follow from their essence."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Naturphilosophie finds reason in nature; the Freedom essay adds an irrational ground that never resolves into understanding."
+  },
+  "R10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Naturphilosophie: natural products are equilibria of opposed forces, not self-standing substances."
+  },
+  "R11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Nature precedes finite consciousness, but it is slumbering spirit completed only in mind; real and ideal are inseparable."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Freedom essay, Ages of the World and Philosophy of Revelation: a living, personal God is the centre of his thought."
+  },
+  "G02": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Early work divinises nature; the Freedom essay holds all is in God, yet God is more than nature."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Late positive philosophy: pure reason reaches only the concept of God, not his existence; criticises the ontological argument."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Philosophy of Revelation: revelation discloses what reason cannot deduce, though it must then be understood philosophically."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Freedom essay: good and evil are possible only through the ground and existence in God."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Clara and the Stuttgart Seminars defend personal immortality and a spirit world."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No doctrine of rebirth; his afterlife speculation and pre-temporal deed do not imply repeated lives."
+  },
+  "G08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Freedom essay takes evil with full seriousness but explains it by the ground and human freedom, vindicating God."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophy of Mythology and Revelation treat religion as the necessary history of human consciousness."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Intellectual intuition grasps the absolute beyond concepts; yet he labours to articulate it in system and narrative."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Early work constructs nature a priori; late positive philosophy is a metaphysical empiricism that needs experience."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ages of the World: the soul has a co-knowledge of creation, to be recollected."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "System of Transcendental Idealism and identity philosophy claim absolute knowledge through intellectual intuition."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his idealism: truth is the identity of thought and being, not practical success."
+  },
+  "K05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Truth is one in the Absolute, but it unfolds historically through stages of consciousness, as in mythology."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy, art, mythology, and revelation each disclose what empirical science cannot."
+  },
+  "K07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Empirical science grasps nature as product; only philosophy of nature grasps its productivity. Science is true but partial."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Naturphilosophie: mind and nature are at root identical, so nature is knowable; Kant's thing-in-itself is rejected."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "System of Transcendental Idealism: intellectual and aesthetic intuition reach what discursive reflection cannot."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Speculative philosophy overturns the common-sense picture of dead, external things."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed knowledge as shaped by social power."
+  },
+  "K12": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his practice: the problems of freedom, evil and being are real and metaphysical."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed an ethics of belief; no clear implication."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ideas for a Philosophy of Nature: spirit and nature are one; mind is nature come to consciousness."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Freedom essay: each person has an eternal intelligible essence, constituted by a timeless deed."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Freedom essay: freedom is a real capacity for good and evil, exercised in an intelligible deed outside time."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Freedom essay: actions follow necessarily from one's essence, yet one is responsible because that essence is one's own deed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the question postdates him."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim that mechanistic science cannot derive consciousness, though speculative physics traces its emergence."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Freedom essay: the essence of man is fundamentally his own act."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Freedom essay: self-will must be subordinated to universal will, yet the dark ground is the indispensable basis of life."
+  },
+  "M09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "System of Transcendental Idealism: unconscious production underlies consciousness; the Freedom essay's dark ground. A founder of the idea."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity through memory loss."
+  },
+  "M11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Of the I as Principle of Philosophy and the identity philosophy; later works stress creaturely distinctness from God."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Freedom essay: a radical, universal propensity to evil arises with selfhood, though the good can prevail."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Freedom essay: self-will is evil's root, but it can be subordinated to love and the universal will."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Freedom essay: character is fixed by an intelligible deed before all experience, not by environment."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Freedom essay: only in man are both principles united and the divine word fully spoken; nature's summit."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a social philosopher; no clear position on community and selfhood."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He speaks of a fall from unity but offers no thesis about civilization versus simple life."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "System of Transcendental Idealism: a legal order must work like a mechanism since morality cannot be relied on."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in a way that implies a position."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position beyond late conservative politics."
+  },
+  "H10": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Philosophy of Mythology: human consciousness passes through real historical transformations, though all share one origin and freedom."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Freedom essay: good and evil are real and grounded in the nature of God and freedom."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Freedom essay's metaphysical account of good and evil as real principles."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Freedom essay: morality lies in the will's orientation, universal over particular, not in outcomes."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Freedom essay: true morality is conscientiousness, a character from which right action flows of necessity."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Freedom essay makes love, not abstract reason, the highest; but he offers no sentimentalist theory."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He ascribes melancholy to all living nature but never addresses the moral weight of animal suffering."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Freedom essay: evil is precisely self-will raising itself above the universal will."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Love is his highest principle, but he gives no account of compassion as morality's basis."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Freedom essay: evil is a positive perversion of will, not privation, weakness, or ignorance."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his aim to unite all oppositions in love and a single system."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from the Freedom essay and his idealism: the good is spirit and love, not pleasure."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from System of Transcendental Idealism, which sets art and philosophy at the summit."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ages of the World: craving is the torment of the ground; the will that wills nothing is bliss."
+  },
+  "L04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Freedom essay: the point is freedom, personality and love, not happiness."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from later writings on releasement and surrender of self-will."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Freedom essay: creation has an end, the full revelation of God as love."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Freedom essay: a veil of sadness lies over all nature; the deep, indestructible melancholy of all life."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Clara: death is a transition in which the person's essence passes into the spirit world."
+  },
+  "L10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his own vocation and On University Studies; art and religion rival pure thought."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Ages of the World and Freedom essay: without contradiction and struggle there is no life, personality or revelation."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "L14": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Philosophical Letters reject self-annihilation in the absolute; later he prizes giving up self-will."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Love is cosmically central for him, but he states no view on particular attachments."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Stuttgart Seminars: the state is a necessary consequence of humanity's lost unity, a curse yet needed."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Late Schelling was a conservative monarchist who opposed the 1848 revolutions."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his late conservatism and reverence for mythology and historical religion."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Youthful enthusiasm for the French Revolution gave way to firm opposition to revolution."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Stuttgart Seminars: the state is external and cannot create true inner unity; only religion can."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his history is one of consciousness and revelation."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed with any clarity."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "System of Transcendental Idealism: history gradually realises a universal rule of law, never complete."
+  },
+  "C02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "System of Transcendental Idealism and Philosophy of Revelation: history is the progressive self-revelation of God."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "System of Transcendental Idealism: art is the organon and document of philosophy, showing what thought cannot."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his doctrine of artistic genius; he has no great-man theory of history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "On University Studies values learning but makes no such social claim."
+  },
+  "C08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Naturphilosophie and his 1806 polemic against Fichte: nature is a living subject, not mere material for human ends."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His philosophy is speculative and contemplative, aimed at knowing the absolute."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his conception of philosophy as knowledge of the absolute, not a cure."
+  },
+  "S03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "He built systems all his life, yet the Freedom essay and late work deny reason can close the system."
+  },
+  "S04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed methodical doubt as a rule."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Contradiction drives life and is united in love, yet an irreducible remainder never resolves into understanding."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ideas for a Philosophy of Nature: mere reflection is a sickness of the spirit, but philosophy is the cure."
+  }
+ }
+}

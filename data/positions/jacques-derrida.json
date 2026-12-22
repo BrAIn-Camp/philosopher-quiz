@@ -1,0 +1,598 @@
+{
+ "id": "jacques-derrida",
+ "profile": {
+  "displayName": "Jacques Derrida",
+  "dates": "1930–2004",
+  "blurb": "Meaning is never fully present or settled: every text, concept and institution depends on what it excludes. Reading closely for those exclusions keeps us open to the other, and to a justice that no existing law ever achieves.",
+  "primaryWork": {
+   "title": "On Cosmopolitanism and Forgiveness",
+   "note": "Two short, clear late essays that show deconstruction at work on real ethical questions."
+  },
+  "introBook": {
+   "title": "Derrida: A Very Short Introduction",
+   "author": "Simon Glendinning"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Positions: wary of 'matter' becoming a new foundational principle; materialism can be as metaphysical as idealism."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Of Grammatology and Plato's Pharmacy deconstruct the hierarchy of original over copy; there is no truer presence behind the traces."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Différance (essay): identity is always deferred and differing, though he avoids making becoming a new metaphysical foundation."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Différance and Violence and Metaphysics: irreducible difference and alterity, never an underlying unity."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Introduction to Husserl's Origin of Geometry: ideal objects depend on writing and historical transmission for their very ideality."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Margins of Philosophy and Of Grammatology criticize teleology as part of the metaphysics of presence."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Voice and Phenomenon deconstructs consciousness as self-presence; it cannot be the ground of reality."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on chance, the event and the unforeseeable to-come in My Chances and Specters of Marx."
+  },
+  "R09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Of Grammatology: logocentrism, the faith in a founding logos present to the mind, is his chief target."
+  },
+  "R10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Différance, Positions: every element is constituted only by traces of other elements in a system of differences."
+  },
+  "R11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Of Grammatology and Limited Inc: he rejects naive realism and idealism alike; the trace is not mind-dependent."
+  },
+  "G01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Circumfession: he 'rightly passes for an atheist'; yet How to Avoid Speaking and later interviews keep the name of God undecided."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his linking of the sacred name with the wholly other, not with nature, in The Gift of Death and Sauf le nom."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his critique of ontotheology in Of Grammatology and How to Avoid Speaking: God is no demonstrable supreme being."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Faith and Knowledge: an elementary faith or trust underlies all address and even reason itself, though not a source of doctrine."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Gift of Death and Force of Law: responsibility to the other holds without determinate religion or a divine guarantor."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Learning to Live Finally: survival is structural to traces and works, not a personal afterlife; he disclaims belief in resurrection."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his treatment of death as absolute end of a world in Learning to Live Finally and The Work of Mourning."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not engage the classical problem of evil in these terms."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Faith and Knowledge: religion both protects and turns violently against itself; he refuses simple Enlightenment condemnation."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "How to Avoid Speaking: distinguishes deconstruction from negative theology's promise of silent, immediate presence beyond language."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Of Grammatology: 'experience' names a relation to presence and must be put under erasure; empiricism is philosophically naive."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The innateness debate is not one he engages."
+  },
+  "K03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Undecidability and the endless deferral of meaning in Dissemination and Limited Inc, though he denies being a sceptic or relativist."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Limited Inc and The University Without Condition: he resists reducing truth to performance or utility."
+  },
+  "K05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Origin of Geometry introduction and Limited Inc: truth depends on context and inscription, though he defends the value of truth and rejects relativism."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Of Grammatology: science rests on historical and metaphysical assumptions, such as phonetic writing, that it cannot itself examine."
+  },
+  "K07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Of Grammatology's critique of scientific objectivity as bound to the metaphysics of presence."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Of Grammatology: no access to things outside mediating traces, but he rejects both the shaping subject and a thing in itself."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Voice and Phenomenon: critique of intuition as immediate presence; his own work is painstaking textual argument."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Limited Inc and Of Grammatology: ordinary certainties carry unexamined metaphysical oppositions that need deconstructing."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Archive Fever: political power goes with control of the archive; Who's Afraid of Philosophy? examines institutional authority over knowledge."
+  },
+  "K12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Philosophy is bound up with language and metaphor (White Mythology), but its problems are unavoidable aporias, not dissolvable confusions."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Faith and Knowledge: all social bonds and knowledge rely on a prior act of trust that exceeds proof."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Freud and the Scene of Writing and Of Grammatology dismantle the mind/body, inside/outside opposition."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Voice and Phenomenon, 'Eating Well': the subject is an effect of différance without self-identity, though he says he does not abolish it."
+  },
+  "M03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Politics of Friendship: decision is necessary yet is the other's decision in me, not an act of a sovereign free subject."
+  },
+  "M04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Force of Law: a decision that merely unfolds a prior programme or cause is not a responsible decision."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He questions the human and machine opposition but takes no position on machine consciousness."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms; he distrusts both scientism and consciousness as pure presence."
+  },
+  "M07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Ends of Man: rejects Sartrean humanism's self-founding subject, as well as any fixed nature."
+  },
+  "M08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Deconstructs the hierarchy of reason over its others, as in Cogito and the History of Madness."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Freud and the Scene of Writing, Resistances of Psychoanalysis: takes up the unconscious as an alterity never made present, with reservations about Freud."
+  },
+  "M10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Archive Fever and Mémoires for Paul de Man: the self is constituted by memory, traces and mourning."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Rejects self-presence and unity with an absolute; the self is opened by an other it never absorbs."
+  },
+  "H01": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Of Grammatology rejects Rousseau's and Lévi-Strauss's myth of natural innocence: violence is there from the origin."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Given Time: a pure gift is impossible because of self-return, yet desire for the gift exceeds economy."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Of Grammatology: deconstructs the nature versus culture opposition in Rousseau and Lévi-Strauss."
+  },
+  "H04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Animal That Therefore I Am attacks the single line dividing humans from 'the animal' and the claimed superiority behind it."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Politics of Friendship and Adieu: the self is constituted in relation to the other, though he distrusts fusional community."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Of Grammatology: dismantles Rousseau's and Lévi-Strauss's nostalgia for an innocent natural origin."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He analyses law's founding force but makes no claim about how people would behave."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Choreographies and Geschlecht essays: sexual difference is not a fixed natural binary and could be multiplied."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of natural mastery and sovereignty in Rogues and The Beast and the Sovereign."
+  },
+  "H10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ends of Man and The Beast and the Sovereign question any stable essence or proper nature of man."
+  },
+  "E01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Force of Law: justice, if it exists, is undeconstructible and unconditional, though it is never a stateable set of moral truths."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Limited Inc afterword and later interviews reject relativism; he affirms universal demands of justice while criticizing ethnocentrism."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Force of Law and The Gift of Death: responsibility exceeds any calculation or programme."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "On Kant's supposed right to lie in Of Hospitality and Without Alibi: hospitality can demand lying, and lying is hard to define."
+  },
+  "E05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Force of Law: ethics exceeds rules and calculation, but he centres responsibility to the other, not character."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Gift of Death: obligation comes from the other's call, neither from sentiment nor from reason's law."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Gift of Death: every other is wholly other, so favouring my own can never be justified, yet some sacrifice is inescapable."
+  },
+  "E08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Animal That Therefore I Am: takes up Bentham's 'can they suffer?' and denounces industrial violence, without claiming strict equality."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his reading of Nietzsche in Otobiographies: he resists heroic elitism while questioning conventional morality."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Gift of Death, Given Time and Adieu centre ethics on giving and on the other before oneself."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Animal That Therefore I Am stresses a 'war over pity' and shared vulnerability; but infinite responsibility is his more basic term."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Violence and Metaphysics: pure non-violence is impossible and one seeks the lesser violence; he supported anti-apartheid struggle."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Force of Law: decision passes through the undecidable; knowledge never suffices to produce the just act."
+  },
+  "E14": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "The Gift of Death, Of Hospitality: responsible decision faces irreconcilable obligations with no rule to rank them."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his ethics of the other; his reading of Beyond the Pleasure Principle in The Post Card questions pleasure's mastery."
+  },
+  "L02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Truth in Painting and Economimesis, which deconstruct the ranking of pure taste over bodily enjoyment."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his work implies an answer."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he speaks of affirming life as survival, not of happiness as its point."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed this Stoic question; no reliable implication from his texts."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Learning to Live Finally: he says he has never learned to accept death; mourning remains rightly restless."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Structure, Sign and Play: affirms play without a centre or origin, but meaning is not made by a sovereign subject."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his work implies an answer."
+  },
+  "L09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Learning to Live Finally: he admits he cannot accept death and remains preoccupied with it."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Right to Philosophy: he prizes unconditional thinking but deconstructs philosophy's claim to supreme rank."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his work implies an answer."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never advocated or rejected simple living as an ideal; no clear implication."
+  },
+  "L13": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "Inferred from his deconstruction of authenticity: no self-identical self exists to be true to, though he prizes singularity and dissent."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Learning to Live Finally: survival is an intense affirmation of life; attachment and mourning are not to be escaped."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Politics of Friendship and The Work of Mourning honour singular loves, though he questions privileging brothers and kin."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his work implies an answer."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Force of Law and Rogues: state sovereignty is itself violent, yet he grants the state can protect against some forces."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the harm principle; his writing on law and justice does not settle it."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Specters of Marx denounces unprecedented economic inequality and exclusion under triumphant liberal capitalism."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Specters of Marx's appeal on behalf of victims of hunger, exclusion and oppression; he offers no distributive principle."
+  },
+  "P05": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Specters of Marx's attack on neoliberal market dogma and his lifelong left commitments."
+  },
+  "P06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Specters of Marx and Of Hospitality: criticizes ownership and capitalism without reducing evil to property."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Rogues and Politics of Friendship: committed to democracy to come, but he questions the sovereignty of the people as well."
+  },
+  "P08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Specters of Marx: we are heirs, but inheritance is an active, critical task, not deference to tradition."
+  },
+  "P09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Specters of Marx, Force of Law: keeps a revolutionary, messianic spirit and backs struggle, but distrusts founding violence and party revolution."
+  },
+  "P10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "History of the Lie and The Beast and the Sovereign analyse political lying and force of the sovereign critically, not as licence."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wrote on state education but never on whether government should cultivate virtue."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Cosmopolitanism and Rogues: supports cities of refuge and rights beyond nation states, though he also questions cosmopolitan citizenship."
+  },
+  "P13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Specters of Marx: extended critique of Fukuyama and the gospel of the free market."
+  },
+  "P14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Specters of Marx: retains struggle against domination but doubts class struggle as history's ultimate basis."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Force of Law: authority's foundation is an ungrounded performative violence; he opposes unquestioned authority but does not ground legitimacy in consent."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Death Penalty seminars oppose retributive logic and capital punishment, yet also question deterrence and utility arguments."
+  },
+  "P17": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Of Grammatology, Spurs and Racism's Last Word expose phallogocentrism, ethnocentrism and racism embedded in ordinary concepts and institutions."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Animal That Therefore I Am and Specters of Marx: affirms perfectible law, as with abolition, while noting unprecedented violence."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Specters of Marx: rejects the end of history and teleology in favour of a messianicity without messianism."
+  },
+  "C03": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Echographies of Television: technology brings dangers as well as openings, but human life was always technical, so nostalgia is misplaced."
+  },
+  "C04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Truth in Painting questions the claim that art delivers truth, but literature reaches what philosophy cannot master."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of the sovereign subject and author in Of Grammatology and Politics of Friendship."
+  },
+  "C06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Specters of Marx lists the plagues of the new world order against liberal triumphalism; he still defends emancipation."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Who's Afraid of Philosophy?: co-founded GREPH to extend philosophy teaching, but never treats education as a cure-all."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He writes on animals but questions the concept of nature; no stated view."
+  },
+  "S01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Force of Law and Specters of Marx: deconstruction intervenes and transforms, though thinking and acting are not simply opposed."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Resistances of Psychoanalysis: analysis has no final resolution, and deconstruction unsettles more than it heals."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Structure, Sign and Play, Glas: every system depends on an excluded element that prevents its closure."
+  },
+  "S04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He questions every inherited concept, but Cogito and the History of Madness and Of Grammatology deny proof from a clean start."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Aporias, Force of Law: undecidable contradictions cannot be dialectically resolved and are the condition of responsibility."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from The University Without Condition's defence of unconditional questioning and his lifelong practice."
+  }
+ }
+}

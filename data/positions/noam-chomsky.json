@@ -1,0 +1,598 @@
+{
+ "id": "noam-chomsky",
+ "profile": {
+  "displayName": "Noam Chomsky",
+  "dates": "b. 1928",
+  "blurb": "Humans are born with a rich nature, including an innate capacity for language and a need for free, creative activity. Any authority that cannot justify itself is illegitimate and should be dismantled.",
+  "primaryWork": {
+   "title": "What Kind of Creatures Are We?",
+   "note": "Four short lectures covering language, the limits of understanding, and the common good."
+  },
+  "introBook": {
+   "title": "Chomsky: Ideas and Ideals",
+   "author": "Neil Smith"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 0.0,
+   "confidence": 3,
+   "basis": "New Horizons in the Study of Language and Mind: since Newton, 'physical' has no fixed meaning, so the thesis cannot be clearly stated."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He is a naturalist; science explains hidden structure, but there is no higher realm of which the world is a copy."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his commitment to modern natural science, which abandoned final causes."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Kind of Creatures Are We?: follows Locke and Priestley in treating thought as a property of organised matter."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Language and Problems of Knowledge: human action seems neither determined nor random; free choice is real though unexplained."
+  },
+  "R09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "What Kind of Creatures Are We?: our science-forming capacity matches parts of nature, but much lies beyond human cognitive reach."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his scientific realism; yet New Horizons holds that everyday objects like cities are individuated by human perspectives."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Interviews: he does not believe, and says he cannot find a coherent concept to affirm or deny."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that the concept of God is too unclear for evidence or argument to bear on."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Interviews: tries to keep belief to what evidence and argument support, and avoids faith."
+  },
+  "G05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "What Kind of Creatures Are We?: morality springs from an innate human moral faculty, comparable to the language faculty."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism about mind as a property of the brain."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Interviews: distances himself from the New Atheists and praises liberation theology, while condemning religious fanaticism."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rationalism: what cannot be stated and tested is not knowledge, though some matters may be permanent mysteries."
+  },
+  "K01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Aspects of the Theory of Syntax and Cartesian Linguistics: experience underdetermines knowledge; he revives rationalism against empiricism."
+  },
+  "K02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Reflections on Language and Knowledge of Language: universal grammar is innate knowledge that unfolds in every child."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He repeatedly says empirical inquiry yields no proofs or certainty, only better explanations."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism about scientific and historical truth, and his scorn for convenient belief."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "His replies to postmodern critics and The Responsibility of Intellectuals: truth is not relative to culture or standpoint."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Language and Problems of Knowledge: science reaches only narrow domains; literature teaches more about human life than scientific psychology."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "What Kind of Creatures Are We?: science progresses, but since Newton it offers intelligible theories, not an intelligible world."
+  },
+  "K08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Reflections on Language: innate mental structures shape experience, a view he links to Kant and Cudworth; science partly transcends them."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Uses speakers' intuitions as data, but insists on rational inquiry and evidence in science and politics alike."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "New Horizons: science had to abandon common-sense concepts; in politics, though, ordinary common sense suffices."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Manufacturing Consent and The Responsibility of Intellectuals: accepted opinion on social matters serves power; natural science is largely exempt."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reflections on Language: divides questions into problems and mysteries; the hard ones are real, perhaps beyond our cognitive reach."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Interviews: endorses Russell's maxim of proportioning belief to evidence."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "New Horizons: mind is the brain viewed at an abstract level; no separate substance, though 'body' lacks clear definition."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Language and Problems of Knowledge: free will is evident from experience, though it may be a permanent mystery to science."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "New Horizons and Powers and Prospects: citing Turing, he calls the question a matter of word choice, too meaningless to discuss."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "What Kind of Creatures Are We?: some aspects of mind may be mysteries for human science, though consciousness is not uniquely hard."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Chomsky-Foucault debate: a fixed, biologically given human nature underlies and limits what we can become."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Enlightenment rationalism."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Rules and Representations: most mental computation, including knowledge of grammar, is inaccessible to consciousness."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Language and Freedom: follows Rousseau, Humboldt and Kropotkin on an instinct for freedom and solidarity; institutions bring out better or worse capacities."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Interviews and On Anarchism: cites mutual aid and sympathy against the picture of humans as self-seeking maximisers."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Reflections on Language: the blank-slate view is false and suits those who wish to mould people."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Language and Mind: language makes humans qualitatively unlike other animals; he does not claim they are morally higher."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Follows Humboldt: individuals flourish through free association with others; yet stresses each person's innate creative capacity."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He cites Rousseau on freedom but rejects primitivism and wants technology and institutions under democratic control."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Notes on Anarchism: coercive authority is not needed for social order, and usually corrupts it."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "H09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On Anarchism: all hierarchy must justify itself, and most cannot; rejects natural rulers."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Chomsky-Foucault debate: human nature is a fixed biological endowment, constant across societies and eras."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "What Kind of Creatures Are We?: innate universal moral principles; the principle of universality binds everyone."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Applies one moral standard to all states and cultures, one's own first; rejects relativism."
+  },
+  "E03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Stresses responsibility for foreseeable consequences, but also defends rights such as free speech on principle."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Responsibility of Intellectuals: truth-telling is a core duty, but he states no exceptionless rule."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Language and Problems of Knowledge: morality rests on an innate faculty akin to grammar, neither mere feeling nor reasoning."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Interviews: treats animal rights as a serious moral question, without claiming equal weight."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarian anarchism and scorn for self-described elites."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "He constantly condemns Smith's 'vile maxim of the masters', all for ourselves and nothing for others."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his appeals to sympathy and solidarity, citing Hume and Adam Smith."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He has said he is not an absolute pacifist; violence carries a heavy burden of proof."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Manufacturing Consent: elites often sincerely believe self-serving doctrines, but interest, not ignorance alone, explains wrongdoing."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Interviews: values often conflict and there is no formula for resolving them."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Language and Freedom and Government in the Future: the core human need is free creative activity, not pleasure."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Language and Freedom: free inquiry and creative work fulfil human nature more than consumption."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Language and Freedom: freedom and creative self-realisation, not happiness, are the central goods."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his lifelong activism: he urges resistance and distrusts counsels of acceptance."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Interviews: life has the meaning we give it."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Interviews: says he does not fear death."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Interviews and The Responsibility of Intellectuals: intellectuals hold no higher calling; skilled craft is equally creative."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Responsibility of Intellectuals and his own practice: dissent from received opinion is a duty."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on engagement, solidarity and action in the world."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Language and Freedom and Government in the Future: following Humboldt, free creative work is a basic human need; wage labour denies it."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Notes on Anarchism: the state is illegitimate coercion; yet he defends it for now against private tyranny."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His free-speech stance and debt to Humboldt and Mill: coercion requires justification, and offence or error gives none."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Profit over People and Requiem for the American Dream: concentrated wealth destroys democracy and is unjust."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his libertarian socialism and egalitarian judgments on policy."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "He rejects right-libertarianism; wealth is socially produced and corporate power is private tyranny."
+  },
+  "P06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Government in the Future: private ownership of productive resources creates illegitimate power; cites Rousseau on property."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On Anarchism and Government in the Future: workers and communities should directly control their institutions."
+  },
+  "P08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Every inherited structure of authority must justify itself; though he claims the classical liberal tradition."
+  },
+  "P09": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Unjust structures should be dismantled, but he prefers non-violent means and accepts force only in defence with mass support."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Responsibility of Intellectuals and his foreign policy writings: reasons of state never excuse deceit and atrocity."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Follows Humboldt's Limits of State Action: the state must not shape character; people develop through free activity."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Internationalism: solidarity crosses borders and one's own state deserves the sharpest scrutiny."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Profit over People: unregulated markets concentrate power and harm most people; real economies depend on public subsidy."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Often cites Adam Smith's vile maxim of the masters; reads politics as conflict between concentrated power and the population."
+  },
+  "P15": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "On Anarchism: any authority that cannot justify itself to those subject to it is illegitimate."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of mass incarceration and punitive policy."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Manufacturing Consent and Necessary Illusions: institutions keep domination invisible; credits civil-rights and feminist movements with exposing it."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Interviews: since the 1960s rights for women and minorities have widened; moral progress is real, won by struggle."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He rejects laws of history; gains come only through struggle and can be reversed."
+  },
+  "C03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Interviews: technology is neutral, like a hammer; its effects depend on who controls it."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Language and Problems of Knowledge: novels teach more about people than scientific psychology does."
+  },
+  "C05": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Interviews: change comes from popular movements and countless unknown people, not from famous leaders."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Interviews: freedoms have expanded through struggle, yet concentrated private power and wage labour still constrain."
+  },
+  "C07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Admires Dewey and Humboldt on education, but holds that institutions must change and schools often indoctrinate."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his environmental writing and praise for indigenous defence of the rights of nature."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Responsibility of Intellectuals: knowledge brings a duty to act, though he values understanding for itself."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He rejects the Wittgensteinian view; the study of mind and language is ordinary empirical inquiry."
+  },
+  "S03": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Values unification in science as a goal, but says inquiry is piecemeal, some mysteries may exceed us, and his politics and linguistics connect loosely."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Interviews: urges people to question authority and check claims themselves, in a Cartesian spirit."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies an answer."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his life and his call for more critical thought by everyone."
+  }
+ }
+}

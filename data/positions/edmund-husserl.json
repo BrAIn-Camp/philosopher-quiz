@@ -1,0 +1,598 @@
+{
+ "id": "edmund-husserl",
+ "profile": {
+  "displayName": "Edmund Husserl",
+  "dates": "1859–1938",
+  "blurb": "Husserl held that everything we know, science included, rests on how things show up in conscious experience. By setting aside our assumptions and describing that experience with care, he thought philosophy could become a rigorous science and recover the meaning of human life.",
+  "primaryWork": {
+   "title": "Cartesian Meditations",
+   "note": "A short late overview of his method, written as lectures for newcomers."
+  },
+  "introBook": {
+   "title": "Husserl's Phenomenology",
+   "author": "Dan Zahavi"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophy as Rigorous Science: naturalism, which treats consciousness and ideal norms as physical nature, is self-refuting."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Crisis: the perceived life-world is the primary reality; the mathematised world of physics is an abstraction built on it."
+  },
+  "R03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Ideas I and the time lectures: consciousness is a constant flux, yet its essential structures are invariant."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Cartesian Meditations: reality rests on a plurality of transcendental subjects, a community of monads."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Logical Investigations: ideal objects are valid independently of thinkers; later works see them as constituted in consciousness."
+  },
+  "R06": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from Ideas I, which notes a remarkable teleology in the natural order, and late manuscripts on a universal teleology."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ideas I: consciousness is absolute being and the world relative to it; but he denies Berkeley-style metaphysical idealism."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ideas II: spiritual life is governed by motivation, not natural causality; the ego freely takes positions."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Crisis and Vienna Lecture: faith in universal reason and in philosophy as rigorous science of what is."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ideas I: things have essences that eidetic intuition can grasp and describe."
+  },
+  "R11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ideas I and Cartesian Meditations: transcendental idealism; a world wholly apart from possible consciousness is nonsense."
+  },
+  "G01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from letters and late manuscripts where God is the goal of reason's teleology; his published method brackets God."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; his remarks on God do not settle immanence versus transcendence."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He brackets God's transcendence in Ideas I and offers no proof or refutation."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rationalism: every claim must be redeemed by evidence in intuition, though he respected religious life."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethics lectures: value and obligation follow a priori laws, as logic does."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from late manuscripts: transcendental subjectivity cannot begin or end, though the empirical person dies."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in any developed way."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his own Christian faith and respect for religious experience as a field of study."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ideas I: truth rests on direct intuition, but phenomenology exists to describe what is seen in rigorous language."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Logical Investigations and Ideas I: empiricism cannot account for logic or essences, which are known by eidetic insight."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his anti-psychologism: a priori truths are seen by insight, not carried as inborn mental furniture."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Cartesian Meditations: philosophy must start from apodictic evidence, which the reduction provides."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Logical Investigations, Prolegomena: truth is ideal and absolute; relativist and utility accounts refute themselves."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Logical Investigations, Prolegomena: what is true is true in itself, for humans, angels or gods alike."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Crisis: natural science presupposes the life-world and transcendental subjectivity, which only phenomenology can study."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Crisis: Galilean science lays a garb of ideas over the life-world and mistakes its method for true being."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Ideas I: consciousness constitutes the world, but he rejects a hidden thing-in-itself; things are given in person."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "His \"intuition\" means evident seeing within a rigorous method, not feeling or hunch opposed to reasoning."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Ideas I suspends the natural attitude; Crisis nonetheless makes the everyday life-world the ground of all science."
+  },
+  "K11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Prolegomena and Philosophy as Rigorous Science: against historicism and relativism; validity is independent of social fact."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Problems are resolved by returning to intuitive evidence, not by analysing words; the Logical Investigations oppose merely verbal analysis."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cartesian Meditations: accept only what is given with evidence; philosophy as radical self-responsibility."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ideas I: pure consciousness is not part of nature; yet Ideas II ties the empirical mind to the lived body."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ideas I and Cartesian Meditations: a pure ego persists as the identical pole of all its experiences."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Ideas II: the ego is free in its position-takings and in the bodily \"I can\"."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms; he treats action through motivation, not the compatibility debate."
+  },
+  "M05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his anti-naturalism about consciousness; some scholars read his theory of meaning as proto-computational."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy as Rigorous Science: natural science cannot grasp consciousness; only phenomenological description can."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Kaizo articles: a person shapes themselves through self-chosen rational renewal, within essential structures."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Kaizo articles and ethics lectures: the ethical life is one brought under the rule of reason."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: late work admits passive synthesis and instinct, but consciousness stays open to reflective inspection."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The pure ego would persist but the personal ego is its acquired habits; no clear answer."
+  },
+  "M11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: transcendental subjectivity is absolute being for him, but as a community of monads, not a cosmic One."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his later ethics of love and vocation, where persons answer to absolute values."
+  },
+  "H03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his critique of Lockean empiricism: consciousness has a priori structures not put there by experience."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Crisis: humanity is defined by reason and self-responsibility, which animals lack."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Cartesian Meditations, Fifth Meditation: objectivity and personhood arise intersubjectively, though analysis starts from the single ego."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Crisis: the cure for Europe's crisis is renewed reason, not a return to simpler life."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a political or anthropological thesis."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He holds both an essence of humanity and its historical unfolding; no clear answer."
+  },
+  "E01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Lectures on ethics and value theory: a formal axiology with a priori laws parallel to logic; ethical scepticism refuted."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Prolegomena and ethics lectures: relativism in ethics, as in logic, undermines itself."
+  },
+  "E03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Early lectures adopt Brentano's rule to do the best attainable; his later ethics of love and vocation overrides it."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Kaizo articles: ethics concerns the shaping of one's whole life and person."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Ethics lectures: values are given in acts of feeling, but those acts answer to rational a priori laws; against Hume."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his late ethics: love gives absolute personal obligations, such as a mother's to her child."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethics of universal rational norms binding on everyone."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his later ethics of love, vocation and sacrifice."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from late manuscripts on an ethics of love, held alongside his ethics of reason."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his wartime Fichte lectures, which treat Germany's war effort as a moral calling."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: formal axiology gives laws for ranking values, though late manuscripts admit tragic conflicts between absolute duties."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics lectures criticise hedonism; value is not reducible to pleasure."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his value theory: there is an objective order of values, spiritual above sensuous."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Kaizo articles: the aim is a life justified by reason, with blessedness as its fruit."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Crisis: humanity has an inborn telos toward a life of reason."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Late manuscripts discuss death phenomenologically but give no counsel about fearing it."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Vienna Lecture: the theoretical attitude born in Greece is humanity's highest achievement; each person still has their own vocation."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethics of vocation and self-responsibility: each must follow their own genuine calling."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the epoché is a method for understanding the world, not a withdrawal from it as life's goal."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from late manuscripts where personal love grounds absolute obligations."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Kaizo articles: vocation gives a life its unity and ethical form."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no developed political philosophy."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no developed political philosophy."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no developed political philosophy."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no developed political philosophy."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no developed political philosophy."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no developed political philosophy."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no developed political philosophy."
+  },
+  "P08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Vienna Lecture: the theoretical attitude breaks with tradition and submits every inherited conviction to critique."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no developed political philosophy."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no developed political philosophy."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Kaizo articles call for ethical renewal of culture but do not assign it to government."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He combined German patriotism with an ideal of universal rational humanity; no clear ranking."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no developed political philosophy."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Crisis: history is the unfolding of the idea of reason, not a power struggle."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no developed political philosophy."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he had no developed political philosophy."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the concept has no counterpart in his thought."
+  },
+  "C01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Crisis: reason's telos makes progress possible, but Europe has lost its way and renewal is not assured."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Crisis and Vienna Lecture: European history carries a teleology toward a humanity living by reason."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Crisis: science reduced to technique and fact has lost its meaning for human life."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He likened aesthetic and phenomenological attitudes in passing but never claimed art outdoes reason."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Crisis, which tells history through founding acts of thinkers such as Galileo and Descartes."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He looks to philosophy for cultural renewal, but says nothing specific about education solving social problems."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Vienna Lecture: philosophy is pure theory first, though philosophers serve humanity and theory grounds a new practice."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy as Rigorous Science: philosophy is a science of foundations, not a source of personal consolation or worldview."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Philosophy is a universal science with ultimate foundations, but an infinite cooperative task, not a finished speculative system."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cartesian Meditations: every philosopher must once put all inherited beliefs out of play and begin anew."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Prolegomena: the laws of logic hold absolutely; rational evidence cannot rest in contradiction."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Kaizo articles and the Crisis: the good life is one of rational self-examination and self-responsibility."
+  }
+ }
+}

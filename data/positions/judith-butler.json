@@ -1,0 +1,598 @@
+{
+ "id": "judith-butler",
+ "profile": {
+  "displayName": "Judith Butler",
+  "dates": "b. 1956",
+  "blurb": "What seems natural about us, gender above all, is produced by repeating social norms, and so can be done differently. We are vulnerable beings who depend on one another, and politics should make every life livable and grievable.",
+  "primaryWork": {
+   "title": "Gender Trouble",
+   "note": "Demanding, but the source of the idea that gender is something done."
+  },
+  "introBook": {
+   "title": "Judith Butler",
+   "author": "Sara Salih"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Bodies That Matter: matter is real but always materialised through norms and discourse; rejects the physical-versus-other framing."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Gender Trouble criticises the 'metaphysics of substance': there is no original or deeper essence behind appearances and acts."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Identities and bodies exist only through repeated, shifting enactment; nothing has a fixed substance (Gender Trouble)."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: Butler stresses interdependence but also irreducible difference and otherness; unity is not the deeper truth."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in Butler's work implies an answer."
+  },
+  "R06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Gender Trouble attacks the idea that bodies have natural purposes, such as reproduction, that dictate how to live."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Bodies That Matter explicitly denies linguistic idealism: discourse does not create matter out of mind."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Gender Trouble and Bodies That Matter: the subject is constituted by norms but not determined by them; repetition leaves room for change."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Butler's post-structuralism: 'rational order' is a historical construction, and subjects are opaque to themselves."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Precarious Life and Frames of War: beings are constituted through relations and dependency; no identity precedes them."
+  },
+  "R11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Bodies That Matter: we cannot refer to a world outside discourse without that reference shaping it."
+  },
+  "G01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position; engagement with Jewish thought in Parting Ways is ethical, not theological assertion."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in Butler's work implies an answer."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in their works implies an answer."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in their works implies an answer."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Precarious Life and Giving an Account of Oneself ground ethics in shared vulnerability and relation to others, not God."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in their works implies an answer."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in their works implies an answer."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Butler does not discuss theodicy."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Is Critique Secular? and Parting Ways resist secularist dismissal of religion, while Butler criticises religious authoritarianism."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: Giving an Account of Oneself admits limits to what can be narrated, but not truths found in mystical stillness."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Frames of War: what we perceive is already organised by frames and norms; there is no raw observation."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Butler's account of the subject as formed through language and social norms."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Contingent Foundations': all foundations are contestable, though Butler makes firm political claims."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Butler does not engage the pragmatist theory of truth."
+  },
+  "K05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Following Foucault, Butler holds that regimes of truth are historical; universality is always articulated from within particular cultures."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Gender Trouble shows scientific accounts of sex carrying cultural assumptions; critique and the humanities yield knowledge too."
+  },
+  "K07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Gender Trouble reads research on sex determination as shaped by gender norms rather than simple discovery."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Frames of War: social frames, rather than individual minds, decide what can appear as real."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Affect matters in their ethics, but no claim that feeling outranks critical reasoning."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Gender Trouble, 1999 preface: common sense naturalises the existing order, and difficult thinking is needed to unsettle it."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Central and Foucauldian: Gender Trouble and The Psychic Life of Power treat knowledge of sex and the subject as effects of power."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: language is central for Butler, but as a site of power to analyse, not confusion to dissolve."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Butler does not address the ethics of belief."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Gender Trouble criticises the Cartesian mind-body split it finds persisting in Beauvoir."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Gender Trouble: there is no doer behind the deed; the self is an effect of repeated acts."
+  },
+  "M03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Bodies That Matter rejects the sovereign, freely choosing subject; agency exists only as reworking the norms that form us."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Giving an Account of Oneself: we are responsible although formed by norms and relations we never chose."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in Butler's work implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in Butler's work implies an answer."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Bodies That Matter: gender is not given by nature, but neither is it a free choice; Butler rejects the voluntarist reading."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Precarious Life and Undoing Gender: we are undone by passion, grief and desire; the self-mastering rational subject is a fantasy."
+  },
+  "M09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Psychic Life of Power and Giving an Account of Oneself: the subject is opaque to itself, shaped by unconscious attachments."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Butler does not discuss personal identity in these terms."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: Butler denies any true inner self, let alone one identical with ultimate reality."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Force of Nonviolence follows Freud and Klein: aggression and destructiveness belong to psychic life alongside love."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Force of Nonviolence attacks the self-interested individual of social contract theory as a fiction."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: Butler sees us as socially formed throughout, though psychoanalytic drives mean there is no blank surface."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Frames of War and Notes Toward a Performative Theory of Assembly extend precariousness to non-human life and criticise anthropocentrism."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Force of Nonviolence opens by rejecting the self-sufficient individual; Precarious Life: we are constituted by our ties."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Butler denies any pre-social natural condition; the state of nature is a fiction (The Force of Nonviolence)."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Force of Nonviolence criticises state and carceral violence; aggression is to be redirected, not simply punished."
+  },
+  "H08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Gender Trouble: gender is performatively produced by repeated social norms, and even 'sex' is read through them."
+  },
+  "H09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Butler's radical egalitarianism rejects every appeal to natural hierarchy among persons."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejects any fixed human nature; the category of the human is historically produced and contested."
+  },
+  "E01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "'Contingent Foundations': norms have no ground outside history and contest, though Butler argues firmly for equal grievability."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Butler denies relativism: universality is unfinished and reached by cultural translation, but some arrangements are plainly unjust."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Butler's Levinasian ethics of responsibility and critique of instrumental reasoning about lives."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in Butler's work implies an answer."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Their ethics concerns relation and responsiveness, neither character nor rules; no clear answer."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Precarious Life and Giving an Account of Oneself: obligation arises from being addressed and affected by others, before reasoning."
+  },
+  "E07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Frames of War and Parting Ways: all lives are equally grievable, and we are bound to those we never chose."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Frames of War: precariousness is shared with non-human animals, though Butler sets no explicit ranking."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Butler holds norms constrain the marginalised and vulnerable, not a gifted few; the politics is egalitarian."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Force of Nonviolence: the 'self' is bound up with others, so pure self-interest misdescribes us."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: shared vulnerability and interdependence ground Butler's ethics; this is close to compassion but warier of sentiment."
+  },
+  "E12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Force of Nonviolence questions the self-defence exception and urges militant nonviolence, while not calling it an absolute rule."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Force of Nonviolence: destructiveness stems from aggression and disavowal, not simply from ignorance."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Butler's view of politics as open contest between competing claims to universality."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: Butler's key value is a livable life for all, not pleasure."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in Butler's work implies an answer."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Subjects of Desire and Undoing Gender: desire is constitutive of us and the suffering comes from norms."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: Butler asks what makes a life livable and grievable, not how to maximise happiness."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Adorno Prize lecture, 'Can one lead a good life in a bad life?': living well depends on social conditions."
+  },
+  "L06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: Butler asks us to acknowledge vulnerability, but answers unjust conditions with resistance rather than acceptance."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: Butler denies natural purposes, but meanings are made socially and collectively, not by lone individuals."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Butler makes no claim about the overall balance of suffering and joy."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "They write on mourning and grievability, not on whether death should be feared."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: for Butler critique serves livable lives and political change; contemplation is not ranked highest."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; Butler does not write about greatness."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in Butler's work implies an answer."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Undoing Gender defends lives lived against prevailing norms, but Gender Trouble denies a pre-social true self to be true to."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Psychic Life of Power and Precarious Life: attachments make us who we are; detachment is neither possible nor desirable."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Precarious Life says our ties compose us, yet Butler resists privileging family and kin over distant lives."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Butler writes about precarious labour but gives no view on work's place in a good life."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Frames of War and The Force of Nonviolence treat state power as a main source of violence, though Butler supports public provision."
+  },
+  "P02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Excitable Speech distrusts state restriction, but Butler rejects the isolated individual the harm principle assumes."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Notes Toward a Performative Theory of Assembly condemns the unequal distribution of precarity under neoliberalism."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Butler's demand that precarity be equalised and the most exposed lives supported."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Butler's critique of possessive individualism and defence of shared social infrastructure rule this out."
+  },
+  "P06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: Butler criticises capitalism and possessive individualism, but treats gender, race and state violence as equally basic."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Notes Toward a Performative Theory of Assembly: popular sovereignty is enacted by bodies assembling; a radical democrat."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Gender Trouble: inherited norms pass off contingent power as nature and should be questioned."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Force of Nonviolence wants radical transformation but argues that violent means reproduce the violence they oppose."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Butler's sustained critique of state violence and its justifications."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: Butler distrusts state enforcement of norms of the good; it should secure conditions for livable lives."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Parting Ways and Frames of War criticise nationalism and affirm obligations across borders."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Notes Toward a Performative Theory of Assembly attacks neoliberal markets for producing precarity and abandoning the vulnerable."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Power is central for Butler, but following Foucault it is diffuse and productive, not a simple two-sided struggle."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: Butler is anti-authoritarian, but holds that consent is itself shaped by power and criticises contract theory."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Precarious Life's rejection of vengeance and Butler's criticism of carceral violence."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Gender Trouble and Frames of War: oppressive norms work by seeming natural and so pass unnoticed."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Frames of War criticises progress narratives, which are used to cast other cultures as backward."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Butler reads Hegel without a final synthesis and rejects teleological history."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Frames of War, where poems and photographs disclose the precariousness that official frames hide."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Notes Toward a Performative Theory of Assembly: change comes from bodies acting in concert, not sovereign individuals."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Frames of War questions the story that modern secular societies embody freedom; precarity and normative violence persist."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "They defend the humanities and critique but make no such claim."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from later work such as What World Is This?, which ties human life to the living world."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Undoing Gender: theory is itself transformative and aims at making more lives livable."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: Butler uses psychoanalysis, but philosophy's task is social critique, not individual healing."
+  },
+  "S03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Butler opposes totalising theory; Gender Trouble and Subjects of Desire prefer open-ended critique."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "'What Is Critique?' urges questioning our surest assumptions, though Butler denies any knower who could prove things alone."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Giving an Account of Oneself: ethics begins from accepting our own opacity and unresolved tensions."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Gender Trouble's 1999 preface defends difficult critical thought as necessary for living more freely."
+  }
+ }
+}

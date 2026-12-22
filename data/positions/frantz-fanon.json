@@ -1,0 +1,598 @@
+{
+ "id": "frantz-fanon",
+ "profile": {
+  "displayName": "Frantz Fanon",
+  "dates": "1925–1961",
+  "blurb": "Colonialism is organized violence that deforms colonizer and colonized alike, down to their bodies and dreams. Freedom has to be taken through struggle, and its aim is a new humanity no longer sorted by race.",
+  "primaryWork": {
+   "title": "The Wretched of the Earth",
+   "note": "His last and most direct statement on colonialism, violence, and liberation."
+  },
+  "introBook": {
+   "title": "What Fanon Said: A Philosophical Introduction to His Life and Thought",
+   "author": "Lewis R. Gordon"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular, Marxist-inflected psychiatry; but his sociogeny resists reducing human reality to biology."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his phenomenology of lived experience: the concrete social world is the real one, not a copy."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his dialectical view of history and of the colonized remaking themselves in struggle."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his thought stays with social and historical division, not metaphysical unity."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no view on purpose in nature."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his materially grounded account of alienation in Black Skin, White Masks: economic first, then internalized."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Black Skin, White Masks conclusion: he refuses to be a prisoner of history and insists on invention and freedom."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about the cosmos."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Black Skin, White Masks: the Black man exists as such only in relation to the white gaze."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular humanism; he grounds nothing in God and treats religion mainly as a social force."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his humanist ethics of dignity and liberation, which makes no appeal to God."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Wretched: the colonial church calls the native to the master's ways and fatalism disarms him; he still respects religion's role in Algerian resistance."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his commitment to analysis, speech and action over contemplative silence."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his clinical practice and his method of starting from lived experience rather than abstract schemes."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Wretched of the Earth: for the colonized, truth is whatever hastens the end of the colonial regime."
+  },
+  "K05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Wretched: in the colonial setting 'objectivity' always works against the native; yet he aims at a new universal humanism."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from A Dying Colonialism on medicine: science is valuable but bound up with who controls it."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position on scientific realism."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in Kantian terms."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Black Skin, White Masks tries on negritude's embrace of feeling and rhythm, then finds it an impasse."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his analyses of everyday colonial common sense as racist ideology."
+  },
+  "K11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Black Skin, White Masks and The Wretched of the Earth attack colonial psychiatry and ethnology as instruments of domination."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: problems of alienation are social and economic; language matters but is not the root."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his embodied phenomenology (the bodily schema) and psychosomatic psychiatry."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Black Skin, White Masks: no fixed essence; he says he is endlessly creating himself."
+  },
+  "M03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Black Skin, White Masks conclusion: existentialist insistence that the human being is freedom and is not determined by the past."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He explains colonial criminality by its social causes but still condemns torturers; no settled view on the principle."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Black Skin, White Masks rejects racial essence: there is no Negro mission or white burden; one makes oneself."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; he values reason but writes from affect and the body."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Black Skin, White Masks: racism is internalized unconsciously through culture; the collective unconscious is acquired, not inherited."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: he rejects fixed human nature but trusts that a new humanity can be made."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of solidarity and sacrifice in the liberation struggle."
+  },
+  "H03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Black Skin, White Masks: sociogeny; the Black man's alienation is socially produced, not a matter of nature."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Wretched of the Earth attacks the colonial idea of a society of individuals; liberation is collective."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Black Skin, White Masks and On National Culture refuse nostalgia for a precolonial past."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his trust in the politically educated masses to govern themselves."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "A Dying Colonialism (Algeria Unveiled): women's roles are transformed by the revolution, so they are historical, not natural."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Wretched of the Earth: distrust of leaders and the national bourgeoisie; the people must understand and decide everything."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Wretched of the Earth: decolonization is the creation of new men; humanity is remade in history."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he treats human dignity and the wrong of colonialism as non-negotiable, while showing morality warped by the colonial situation."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he denies European superiority but aims at a new universal humanism, not relativism."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated ethical theory; he defends means by liberation's ends without endorsing consequentialism."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Wretched: the native owes no truth to the colonizer; the good is what protects his own people."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; he acts on solidarity across peoples but does not weigh it against family ties."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: colonial morality serves the colonizer against the masses, not ordinary people against the exceptional."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His life and The Wretched of the Earth call for commitment and sacrifice for collective liberation."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: dignity, recognition and justice, not pity, drive his ethics."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Wretched of the Earth, On Violence: decolonization is necessarily violent, and violence frees the colonized."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Wretched of the Earth: colonialism is not a reasoning machine and yields only to greater force, not argument."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: freedom, dignity and recognition are his goods, not pleasure."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Black Skin, White Masks (after Hegel): desire for recognition is what makes us human."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: dignity and freedom outrank happiness in his writing."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his core claim that alienation cannot be cured without changing material and social conditions."
+  },
+  "L06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Wretched of the Earth attacks fatalism and resignation as props of colonial rule."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Black Skin, White Masks conclusion: he will not seek the meaning of his destiny in history; he invents himself."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his life and work: thought serves action; he left the clinic to join the revolution."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Wretched of the Earth: struggle remakes the colonized and frees them from inferiority and despair."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Black Skin: disalienation means dropping the white mask and refusing the roles a racist society assigns."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his demand for worldly, political liberation."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Black Skin, White Masks treats authentic love as possible but does not rank it this way."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Wretched of the Earth: collective work should enrich the consciousness of those who do it."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Wretched of the Earth distrusts the centralized postcolonial state and single party; favors decentralized popular power."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in liberal terms."
+  },
+  "P03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Wretched of the Earth: redistribution of wealth is the question humanity must answer."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Wretched of the Earth sides with the peasantry and the dispossessed as the measure of the new nation."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Wretched of the Earth calls for a socialist path and nationalizing the economy for the people."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sympathetic to socialism and hostile to the national bourgeoisie, but in the colonies race precedes property as the root."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Wretched of the Earth, Pitfalls of National Consciousness: government by the people, with elites answering to the masses."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Dying Colonialism and On National Culture: tradition ossifies under colonialism and must be remade in struggle."
+  },
+  "P09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Wretched of the Earth, On Violence: the colonial order can only be ended by force."
+  },
+  "P10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Wretched of the Earth demands that leaders tell the masses the truth and condemns the deceit of the national bourgeoisie."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Wretched of the Earth: political education should raise the people's consciousness and form new human beings."
+  },
+  "P12": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Wretched of the Earth: national consciousness, not nationalism, is the route to an international dimension."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Wretched of the Earth: capitalist exploitation and monopolies are enemies of underdeveloped countries."
+  },
+  "P14": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Wretched of the Earth: the colonial world is split in two, settler against native."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his whole case against colonial rule and his demand for popular self-government."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Black Skin, White Masks: racism saturates language, looks, schoolbooks and desire; gender is treated less well."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: Europe's talk of progress is fraudulent, yet he hopes for a new humanism."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Black Skin, White Masks refuses historical destiny, though his dialectic keeps a hope of liberation."
+  },
+  "C03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "A Dying Colonialism (radio, medicine): technology's value depends on who controls it."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his use of Césaire and On National Culture: art discloses a people's reality, in service of struggle."
+  },
+  "C05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Wretched: there is no famous man or demiurge; the people's own hands make history."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: for the colonized, modernity arrived as domination."
+  },
+  "C07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Wretched of the Earth stresses political education of the masses, but struggle comes first."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Black Skin, White Masks and his life: analysis exists to disalienate and to change the world."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Black Skin is offered as a clinical study aiming at disalienation; but his Blida resignation letter says cure requires changing society."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Black Skin, introduction: he leaves method to botanists and mathematicians; his writing is deliberately unsystematic."
+  },
+  "S04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general method."
+  },
+  "S05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his dialectic: contradictions are to be overcome through struggle."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; he criticizes detached intellectuals but is himself a theorist."
+  }
+ }
+}

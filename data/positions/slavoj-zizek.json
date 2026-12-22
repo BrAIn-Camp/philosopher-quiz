@@ -1,0 +1,598 @@
+{
+ "id": "slavoj-zizek",
+ "profile": {
+  "displayName": "Slavoj Žižek",
+  "dates": "b. 1949",
+  "blurb": "Reality itself is incomplete and contradictory, and so are we. Ideology works less through what we believe than through what we do and enjoy, so freedom begins with facing the gaps that our comforting stories hide.",
+  "primaryWork": {
+   "title": "Violence: Six Sideways Reflections",
+   "note": "Short and lively; shows how he uncovers hidden ideology in everyday events."
+  },
+  "introBook": {
+   "title": "Slavoj Žižek",
+   "author": "Tony Myers"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Less Than Nothing, Absolute Recoil: a declared materialist, but reality is incomplete 'less than nothing', not a closed whole of matter."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Less Than Nothing: appearance conceals no truer world behind it; the Real is a gap within appearances themselves."
+  },
+  "R03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Less Than Nothing and Organs without Bodies: antagonism and negativity are basic, not flux or becoming as such."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Parallax View, Less Than Nothing: there is no One; reality is split by irreducible antagonism."
+  },
+  "R05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Less Than Nothing: criticizes both Platonist realism and constructivism; engages Badiou's mathematical ontology without adopting it."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Less Than Nothing: nature is contingent and chaotic, with no harmony; purposes appear only retroactively."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Parallax View and Less Than Nothing defend materialism against spiritualist and panpsychist views."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Less Than Nothing: necessity is itself contingent and posited retroactively, since reality is ontologically open."
+  },
+  "R09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Less Than Nothing: a Hegelian who reads reason as grasping its own cracks, not as finding a harmonious cosmic order."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Less Than Nothing: identity is differential and relational, but he criticizes pure relationism because things are also split from within."
+  },
+  "R11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Less Than Nothing: rejects correlationism and naive realism alike; the subject is a gap inscribed in reality itself."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Puppet and the Dwarf, The Monstrosity of Christ: avowed atheist who holds there is no big Other."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "In Defense of Lost Causes criticizes ecological sacralizing of nature; 'Nature doesn't exist' as a harmonious whole."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his atheism and Hegelian reading of the death of God in The Monstrosity of Christ."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "On Belief and The Fragile Absolute praise faith as commitment without guarantee, not as knowledge of a higher truth."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Violence and How to Read Lacan: reverses Dostoevsky; with God everything is permitted, and true ethics needs no divine guarantee."
+  },
+  "G06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his materialism; the Lacanian undead drive is not personal survival."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "On Belief and The Puppet and the Dwarf criticize Eastern and New Age spirituality; his materialism excludes rebirth."
+  },
+  "G08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Monstrosity of Christ and writings on Job: suffering is meaningless and shows no omnipotent God stands behind it."
+  },
+  "G09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Fragile Absolute defends Christianity's emancipatory legacy while Violence criticizes fundamentalism and religious licence to kill."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Persistent polemic against wisdom, mysticism and Western Buddhism; truth requires conceptual work."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Less Than Nothing: a Hegelian who gives primacy to conceptual mediation over raw experience."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from In Defense of Lost Causes and Less Than Nothing: rejects postmodern scepticism though no big Other guarantees truth."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from In Defense of Lost Causes: truth is tied to engaged fidelity, not to working or success."
+  },
+  "K05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "In Defense of Lost Causes, The Ticklish Subject: truth is universal, against relativism, yet accessible only from a partisan engaged position."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Parallax View, Less Than Nothing: takes physics and brain science seriously but holds philosophy and psychoanalysis reach truths too."
+  },
+  "K07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Less Than Nothing: treats modern science as touching the Real, though that Real is incomplete and not our ordinary reality."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Less Than Nothing and Tarrying with the Negative: accepts Kant's subject but, with Hegel, drops the inaccessible thing behind appearances."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his constant attacks on immediate feeling and New Age wisdom, and his defence of abstract thought."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Sublime Object of Ideology, Violence: common sense and spontaneous experience are where ideology is strongest."
+  },
+  "K11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Sublime Object of Ideology and Mapping Ideology: dominant ideology structures what appears as neutral fact."
+  },
+  "K12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Less Than Nothing: philosophical antinomies are real antagonisms, and he scorns deflationary linguistic analysis."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "On Belief: authentic belief and political acts are commitments without prior guarantee or proof."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Organs without Bodies, The Parallax View: mind emerges from matter with an irreducible gap, not as a separate substance."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Ticklish Subject: the ego is an illusion, but the subject is a persisting void, not a bundle of contents."
+  },
+  "M03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Freedom: A Disease Without Cure; Less Than Nothing: real freedom exists as the act that retroactively chooses its own causes."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Less Than Nothing and The Parallax View: like Kant and Schelling, we are responsible even for what seems determined in us."
+  },
+  "M05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Hegel in a Wired Brain: machines lack the failure, unconscious and sexuality that make a subject, though he leaves it partly open."
+  },
+  "M06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Parallax View: a parallax gap separates neuronal process and experience, though he takes cognitive science seriously."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Less Than Nothing: we retroactively posit what we are in the act, but within symbolic and unconscious constraints."
+  },
+  "M08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Lacanian view that desire and drive exceed rational control and that ethics means not giving way on desire."
+  },
+  "M09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "How to Read Lacan, The Sublime Object of Ideology: unconscious fantasy and enjoyment structure our acts."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Ticklish Subject and Living in the End Times: the subject survives erasure of its contents, as in his post-traumatic subject."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On Belief criticizes Gnostic and New Age ideas of a true inner self; the subject is a void."
+  },
+  "H01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Violence and The Neighbor: the neighbour is a monstrous, traumatic Thing, and humans are driven by excess, not goodness."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Violence: people are not simply egoists; envy and the death drive make them act against their own interests."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Lacanian view: the subject is formed in the symbolic order, but never as passive product of environment."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Less Than Nothing: humans break with nature through language and death drive, though as derailment, not as harmonious superiority."
+  },
+  "H05": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "How to Read Lacan: the subject is formed through the symbolic order, though he distrusts organic community and defends a subject uncoupled from it."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Living in the End Times and In Defense of Lost Causes reject balanced nature and nostalgia for organic premodern life."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Violence and Pandemic!: civility and norms restrain destructive tendencies; permissiveness produces its own cruelty."
+  },
+  "H08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Ticklish Subject: gender roles are symbolic, not natural, yet sexual difference is a real deadlock, not just custom."
+  },
+  "H09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Relevance of the Communist Manifesto and later essays call for a leader who pushes people to freedom, not natural hierarchy."
+  },
+  "H10": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Living in the End Times: biogenetics and capitalism are changing what being human means, though a basic antagonism persists across eras."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Ticklish Subject, Violence: defends universalism against relativism, though no big Other guarantees moral truths."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Violence and Against the Double Blackmail attack multicultural relativism and defend universal emancipatory values."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Kantian-Lacanian ethics of the Act against utilitarian calculation of goods."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his writings on Kant, politeness and lying: sincere truth can serve lies and appearances matter ethically."
+  },
+  "E05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Kantian and Lacanian ethics of the act in The Ticklish Subject, which opposes Aristotelian virtue and moderation."
+  },
+  "E06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Neighbor and Violence: ethics is a cold universal duty, opposed to sentimental empathy."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Neighbor, Violence: universal justice reaches the faceless Third beyond those close to us."
+  },
+  "E08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Less Than Nothing and Living in the End Times acknowledge horrific animal suffering, but he keeps human subjectivity ethically distinctive."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he criticizes conventional moralism as ideology, not because it hampers superior individuals."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Violence criticizes liberal egoism; egotism serves pleasure while ethics demands fidelity to a cause beyond self."
+  },
+  "E11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Against the Double Blackmail, First as Tragedy: humanitarian compassion masks structural injustice; solidarity and justice are needed."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Violence and In Defense of Lost Causes: systemic violence can call for radical, even 'divine', violence; he backed arming Ukraine."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Sublime Object of Ideology: cynical reason; they know very well what they do, yet do it."
+  },
+  "E14": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Parallax View: social antagonism cannot be removed, but he rejects liberal value pluralism for a partisan politics of universal truth."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "How to Read Lacan: enjoyment goes beyond the pleasure principle, and the modern command to enjoy is oppressive."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Puppet and the Dwarf: against Buddhism, he sides with fidelity to desire and excessive attachment."
+  },
+  "L04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Welcome to the Desert of the Real, public debates: happiness is a confused, conformist category, inferior to truth or a cause."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "L06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "On Belief: such inner peace is 'Western Buddhism', the ideal ideological supplement to global capitalism."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Less Than Nothing: no big Other gives life meaning; commitments create it retroactively, though meaning itself is suspect."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Freudian and Lacanian pessimism about happiness, though he does not weigh suffering against joy."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He puts theory before hasty action (Violence), but treats fidelity to an emancipatory cause as equally high."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "In Defense of Lost Causes values risk, discipline and sacrifice for a cause over comfortable survival."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "First as Tragedy, In Defense of Lost Causes: mocks ethical consumption and ecological simplicity as ideology."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Violence and On Belief: being true to oneself is itself today's social demand; the inner self is a lie we tell."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Puppet and the Dwarf, On Belief: praises violent attachment and love against Buddhist detachment."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "In Defense of Lost Causes and Event: love is a traumatic event worth everything, though a universal cause may override it."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Parallax View and The Relevance of the Communist Manifesto treat labour as central, but he offers no ideal of fulfilling work."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Pandemic! and Living in the End Times defend strong, coordinated public power against anarchist localism, though not from Hobbesian motives."
+  },
+  "P02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his critique of liberalism and its notion of free choice."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "First as Tragedy, Then as Farce: the divide between included and excluded is capitalism's gravest antagonism, though he criticizes egalitarian envy."
+  },
+  "P04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Violence criticizes Rawls: a justified hierarchy would provoke resentment; but he sides with the excluded, the 'part of no-part'."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "First as Tragedy and essays against Sloterdijk's attack on taxation defend collective provision over voluntary giving."
+  },
+  "P06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "First as Tragedy: private enclosure of the commons of nature, culture and biogenetics is the core contemporary evil."
+  },
+  "P07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "In Defense of Lost Causes supports emancipation of the excluded, but distrusts democratic majorities and defends expertise and leadership."
+  },
+  "P08": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Violence and The Ticklish Subject: tradition must be broken by radical acts, and present appeals to it are ideological."
+  },
+  "P09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "In Defense of Lost Causes and Violence defend revolutionary terror and radical rupture, despite his advice to think first."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "In Defense of Lost Causes defends harsh emancipatory state power and the need for public appearances, yet attacks cynical statecraft."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Relevance of the Communist Manifesto: politics should form disciplined collective life, not protect private pleasures; he dislikes moralism."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Against the Double Blackmail, Pandemic!: insists on universal solidarity and global coordination over national interest."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "First as Tragedy, Then as Farce: the 2008 crisis exposes the utopian free-market ideology."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Class struggle is the Real of society, a constitutive antagonism rather than a simple clash of two groups."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from In Defense of Lost Causes: liberal consent masks domination, and emancipatory authority may precede popular agreement."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed systematically."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Violence: systemic and symbolic violence is invisible in normal life, but he criticizes identity politics for displacing class."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Living in the End Times: moral gains, such as rape becoming indisputable wrong, are real but reversible and coexist with new barbarism."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Less Than Nothing: Hegelian history has no preset goal, and drifts toward catastrophe unless interrupted."
+  },
+  "C03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Hegel in a Wired Brain fears digital control but rejects technophobic nostalgia and sees openings in technology."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Looking Awry and Less Than Nothing: art and film stage truths of the Real, though philosophy conceptualizes them."
+  },
+  "C05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "In Defense of Lost Causes and Trouble in Paradise: leaders can trigger emancipation, but history turns on structural antagonism and collectives."
+  },
+  "C06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Violence, Trouble in Paradise: free choice is often unfreedom experienced as freedom."
+  },
+  "C07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Violence: problems are systemic, not caused by ignorance or intolerance that teaching could cure."
+  },
+  "C08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Nature does not exist as a harmonious value; he calls ecology a new opium of the masses."
+  },
+  "S01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Year of Dreaming Dangerously and interviews reverse Marx's thesis: we tried to change the world too quickly and must now interpret it."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "How to Read Lacan: psychoanalysis confronts one with truth and desire, not healing or well-being; philosophy likewise."
+  },
+  "S03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Less Than Nothing: works with Hegel's system, but reads totality as including its own failure and inconsistency."
+  },
+  "S04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Tarrying with the Negative praises the Cartesian cogito's radical doubt, but he sees knowledge as socially mediated, not individually proved."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Parallax View, Absolute Recoil: antagonism is irreducible, and Hegelian reconciliation means accepting contradiction itself."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His slogan against pseudo-activity: do not act, just think."
+  }
+ }
+}

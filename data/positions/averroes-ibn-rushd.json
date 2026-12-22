@@ -1,0 +1,598 @@
+{
+ "id": "averroes-ibn-rushd",
+ "profile": {
+  "displayName": "Averroes (Ibn Rushd)",
+  "dates": "1126–1198",
+  "blurb": "The world is an eternal, ordered whole of real natures and causes, moved by God and fully open to demonstrative reason. Philosophy and revealed law teach one truth, and the highest human life is intellectual understanding.",
+  "primaryWork": {
+   "title": "The Decisive Treatise",
+   "note": "Short, clear defence of philosophy's harmony with religious law; his most readable original work."
+  },
+  "introBook": {
+   "title": "Averroes: His Life, Works and Influence",
+   "author": "Majid Fakhry"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Long Commentaries on De Anima and Metaphysics: God, the celestial movers and the intellect are immaterial, separate substances."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Follows Aristotle against Platonic Forms: sensible substances are fully real, and forms exist in things, not in a separate realm."
+  },
+  "R03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Motion is eternal, but species, natures, the heavens' order and the unmoved mover are permanent; change is not the basic fact."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Aristotelian pluralism of individual substances; only the human intellect is one for all, and that does not make plurality illusory."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Aristotelian view in his Metaphysics commentaries: mathematical objects are abstracted from sensible things and have no separate existence."
+  },
+  "R06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Kashf (Exposition of the Methods of Proof): the argument from providence; Aristotelian final causes pervade nature."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "God is pure intellect and first cause of order, but matter is eternal and real, not reducible to mind."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Kashf on divine decree: will follows external and internal causes in a fixed order; Incoherence of the Incoherence defends necessary causation."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Decisive Treatise: demonstration yields knowledge of existents as God's ordered work; denying causes denies intellect (Incoherence of the Incoherence)."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Incoherence of the Incoherence: things have essences and proper natures; denying them abolishes names, definitions and knowledge."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism about natures independent of human perceivers; but the world's order depends on divine intellect as its cause."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Kashf and commentaries on Physics and Metaphysics: God is the first mover and cause of the world's order."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God is an immaterial first mover distinct from the cosmos, though eternally sustaining it rather than creating it in time."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Decisive Treatise and Kashf: demonstration proves God's existence; arguments from providence and invention, and Aristotle's proof from motion."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Decisive Treatise: truth does not contradict truth and demonstration is highest; yet he grants revelation supplies what intellect falls short of."
+  },
+  "G05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Kashf rejects the Ash'arite view that justice is merely what God commands; acts are good or bad in themselves."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Affirms immortality in Kashf and the Incoherence, but Long Commentary on De Anima makes only the shared intellect eternal. Disputed."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Aristotelian soul as form of one body; affirms a single afterlife taught by the Law, not transmigration."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Kashf and Metaphysics commentary: evil is incidental, arising from matter for the sake of greater good; providence governs."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Incoherence of the Incoherence: religions are necessary for virtue and civil life; philosophers must honour their community's Law."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Kashf: the Sufi way is not a method of inquiry for people as such; demonstration, expressed in argument, is the highest path."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Aristotelian: intelligibles are abstracted from sensory images, but science proper is demonstration from first principles, not observation alone."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Long Commentary on De Anima: the material intellect is pure potentiality with no content before abstraction."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Decisive Treatise: demonstrative syllogism yields certainty; ranks it above dialectical and rhetorical assent."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his view that truth is knowledge of existents as they are; useful images for the multitude are not truth itself."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Decisive Treatise: truth does not oppose truth; we must take truth from the ancients whatever their religion."
+  },
+  "K06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reading science as demonstration: it alone gives certain knowledge, yet scripture reliably conveys the same truths to non-philosophers."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Decisive Treatise: inquiry is cumulative, each generation building on predecessors; held Aristotle had largely reached the truth."
+  },
+  "K08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from Aristotelian realism: the intellect receives the forms of things themselves; knowledge conforms to existents."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Decisive Treatise: demonstration is the highest method; imaginative and rhetorical assent is for those incapable of it."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Appeals to evident causation against Ghazali's occasionalism, yet holds demonstrative truths exceed and often contradict the multitude's understanding."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart in his thought to knowledge being constituted by power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Treats metaphysical questions as substantive; only says the eternity-versus-creation dispute with theologians is nearly verbal (Decisive Treatise)."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Decisive Treatise: demonstration is required only of the capable; the multitude rightly assent through rhetorical and dialectical persuasion."
+  },
+  "M01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Long Commentary on De Anima: the intellect is separate and unmixed with body, though sense and imagination are bodily powers."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from hylomorphism: a person is a substance of body and soul as form, not a bundle of states."
+  },
+  "M03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Kashf takes a middle path between compulsion and free choice: we have will, but it is fixed by causes God ordered."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Kashf: acts flow from our will within a determined causal order, and the Law's obligations and sanctions remain valid."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that intellect is no bodily power and that artefacts lack souls; a machine could not think."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The modern problem of subjective experience has no counterpart; he treats soul within natural science without raising it."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Human essence and end are fixed by nature; habituation shapes character only within natural dispositions (Commentary on Plato's Republic)."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Commentary on Plato's Republic and Middle Commentary on the Nicomachean Ethics: the rational part should rule spirit and appetite."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his faculty psychology has no notion of hidden unconscious drives."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Memory is a bodily faculty and identity lies in the composite; his texts do not settle the case."
+  },
+  "M11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Human perfection is conjunction with the Agent Intellect, shared by all, but this is not identity with God, the first cause."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Aristotelian: nature gives the capacity for virtue, but habituation and law make people good or bad."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Aristotelian ethics: the virtuous act for the noble and the common good, though all seek their own perfection."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Intellect starts empty, but people differ by natural disposition into demonstrative, dialectical and rhetorical classes (Decisive Treatise)."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Humans alone have intellect and can conjoin with the separate intellect; Kashf presents nature as fitted to human existence."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Commentary on Plato's Republic: no individual attains the human perfections alone; man is political by nature."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Commentary on Plato's Republic: human perfection requires the city, its arts and laws."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The multitude need the Law, its sanctions and promises of reward and punishment to be virtuous (Incoherence; Kashf)."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Commentary on Plato's Republic: women share men's nature and could be philosophers and rulers; custom keeps them like plants."
+  },
+  "H09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Commentary on Plato's Republic: natures differ, and the philosopher should rule; Decisive Treatise ranks people by natural capacity."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from eternal species with fixed essences; the human end and faculties are the same in every age."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Kashf: justice and injustice are real features of acts, against the Ash'arite claim that they depend on decree."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Incoherence of the Incoherence: one should choose the best religion of one's time; Republic commentary ranks regimes as better and worse."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Aristotelian virtue ethics centred on character and the mean, though as a jurist he weighs public welfare."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Commentary on Plato's Republic accepts untrue stories told to the multitude by rulers, as medicine is given by physicians."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Middle Commentary on the Nicomachean Ethics: virtue is a settled state of character formed by habituation; law serves that end."
+  },
+  "E06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Aristotelian: virtue is desire ruled by practical reason; the rational part sets the mean."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Aristotelian friendship and the family duties of Islamic law he expounds in Bidayat al-Mujtahid."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Aristotelian hierarchy of souls in which rational beings rank above animals."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Incoherence of the Incoherence: philosophers above all must respect the Law and customs of their community."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Commentary on Plato's Republic: the citizen's good lies within the city's good; courage and justice require sacrifice."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: wisdom and justice, not compassion, head the virtues in his Platonic and Aristotelian ethics."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Bidayat al-Mujtahid sets out the law of jihad; Commentary on Plato's Republic accepts war to bring nations to virtue."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Follows Aristotle: knowledge can be overcome by appetite, so habituation and law are needed besides teaching."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Human perfections form one hierarchy, with theoretical perfection at the top and the others serving it (Commentary on Plato's Republic)."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Commentaries on the Nicomachean Ethics and Republic: happiness is activity of the rational soul, not pleasure."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Aristotelian ranking: the pleasure of theoretical understanding surpasses bodily pleasures, as intellect surpasses sense."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Aristotelian ethics: desire is to be moderated by reason, not blamed as the source of all ills."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Decisive Treatise: the Law aims at human happiness (sa'ada), understood as true knowledge and right practice."
+  },
+  "L05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Aristotelian ethics: happiness needs health, leisure and a well-ordered city, though intellectual felicity is the core."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of divine decree in Kashf; acceptance is implied but not a stressed theme."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Humans have a natural end fixed by their essence: perfection of the intellect."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Existence is good and evil incidental and lesser, per his account of providence in Kashf and the Metaphysics commentary."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the eternity of intellect and the Republic commentary's guardians trained not to fear death; the Law still threatens wrongdoers."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Theoretical perfection and conjunction with the Agent Intellect are the ultimate human end (Long Commentary on De Anima; Republic commentary)."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms; any score would be a guess."
+  },
+  "L12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Aristotelian mean, not asceticism; condemns money-loving regimes but treats external goods as instruments of the good life."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Decisive Treatise: philosophers pursue demonstration yet must conform to the community's religion and not publish their interpretations."
+  },
+  "L14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The highest good is intellectual conjunction, reached by science within political life; Kashf declines the ascetic Sufi way as the path."
+  },
+  "L15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Intellectual perfection, not personal attachments, is the deepest good; Republic commentary accepts Plato's community of families for guardians."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Commentary on Plato's Republic: each should do the one work nature suits him for; practical arts serve theoretical perfection."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Commentary on Plato's Republic: cities need rulers, law and guardians; the multitude require coercion as well as persuasion."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Law exists to make people virtuous and hold right beliefs; he accepts punishing those who deny religion's principles."
+  },
+  "P03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Commentary on Plato's Republic: wealth and poverty split a city in two; criticises the money-driven regimes of his day."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the city aims at virtue and each class's proper happiness, not at maximising the position of the least advantaged."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Bidayat al-Mujtahid treats zakat and other levies as binding legal obligations."
+  },
+  "P06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Endorses Plato's ban on property for guardians only; as a jurist he upholds property law for society at large."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Commentary on Plato's Republic: the best rule is by the philosopher; democratic cities are deficient."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Decisive Treatise: no one discovers the sciences alone, so build on the ancients; yet demonstration outranks theological custom."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Commentary on Plato's Republic: the virtuous city arises gradually through a succession of good rulers, not through upheaval."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Commentary on Plato's Republic accepts rulers' useful falsehoods and coercive war, but not cruelty or bad faith as such."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Commentary on Plato's Republic and Decisive Treatise: law and rule exist to bring citizens to virtue and happiness."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms; any score would be a guess."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought; any score would be a guess."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Describes regime change in Platonic terms of character; no clear stance on this thesis."
+  },
+  "P15": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Authority rests on wisdom and the divine Law, not on the consent of the governed (Commentary on Plato's Republic)."
+  },
+  "P16": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "As jurist he upholds both retaliation and deterrent penalties (Bidayat al-Mujtahid); likens the Lawgiver to a physician of souls."
+  },
+  "P17": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Sees society wasting women's abilities (Republic commentary), but accepts natural hierarchy and slavery as legitimate."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Republic commentary: regimes decay, as the early Muslim community did; the eternal world has no upward moral trend."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The world is eternal, without beginning or end; sciences and regimes arise and perish cyclically."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies a view of modern technology."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Poetic and rhetorical speech only image truths that demonstration grasps directly (Decisive Treatise; commentary on the Poetics)."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Prophet-lawgivers and philosopher-kings found good regimes; Aristotle is nature's model of human perfection (Long Commentary on De Anima)."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought; he does not treat freedom as a measure of societies over time."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Commentary on Plato's Republic: the virtuous city rests on educating guardians and citizens by argument, stories and habituation."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: each being has its own perfection and the heavens are nobler than man, though Kashf stresses nature's fitness for humans."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Theoretical knowledge is the final end; practical science and politics exist for the sake of it."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy is demonstrative science of existents; healing souls is the role he assigns to the Law (Decisive Treatise)."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "His commentaries treat Aristotle's sciences as one unified demonstrative body of knowledge descending from first principles."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Decisive Treatise: seek demonstration, but by building on predecessors; rejects wholesale doubt and bars the unqualified from questioning."
+  },
+  "S05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Decisive Treatise: truth cannot contradict truth; apparent conflicts of scripture and demonstration are resolved by interpretation."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Contemplation is the highest life; only for those unfit for demonstration does speculation do harm (Decisive Treatise)."
+  }
+ }
+}

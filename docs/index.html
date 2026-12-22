@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which philosopher agrees with you?</title>
+<meta name="description" content="Say how far you agree with some statements about the world and find the philosopher, out of 225, whose views are closest to yours.">
+<meta name="theme-color" content="#bfd8ea">
+<meta property="og:title" content="Which philosopher agrees with you?">
+<meta property="og:description" content="Say how far you agree with some big claims. Find the philosopher, out of 225, whose views are closest to yours, and the one who’d dispute them.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://brain-camp.github.io/philosopher-quiz/share.png">
+<meta property="og:url" content="https://brain-camp.github.io/philosopher-quiz/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- "print" until loaded, so a slow font server can't hold up the page -->
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Besley:wght@400;600;800&family=Libre+Franklin:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="cover">
+
+<main>
+  <header id="intro">
+    <h1>Which philosopher agrees with you?</h1>
+    <p>Say how far you agree with each statement and how much it matters to you. After 15 to 40 of them, we’ll pick your closest match from 225 philosophers.</p>
+  </header>
+
+  <form id="quiz" novalidate>
+    <p id="count" aria-hidden="true"></p>
+    <fieldset id="agree">
+      <legend id="ask" tabindex="-1"><span id="number" class="unseen"></span><span id="statement"></span></legend>
+      <div id="scale"></div>
+      <div id="ends" aria-hidden="true"><span>Strongly disagree</span><span>Strongly agree</span><b id="chosen"></b></div>
+    </fieldset>
+    <fieldset id="care">
+      <legend>How much does this matter to you?<span id="go"></span></legend>
+      <button type="submit" value="1">A little</button>
+      <button type="submit" value="2">Somewhat</button>
+      <button type="submit" value="3">A lot</button>
+    </fieldset>
+    <p id="prompt" role="alert"></p>
+    <div id="nav">
+      <button type="button" id="back" class="plain">Back</button>
+      <button type="button" id="ahead" class="plain">Go to where you left off</button>
+      <button type="button" id="skip" class="plain">I have no view on this</button>
+    </div>
+    <aside id="field">
+      <div id="dots" aria-hidden="true"></div>
+      <div>
+        <p id="running"></p>
+        <p id="sides"></p>
+      </div>
+    </aside>
+  </form>
+
+  <section id="pool" aria-labelledby="pool-title">
+    <h2 id="pool-title">Who you could get</h2>
+    <div id="names"></div>
+  </section>
+
+  <article id="result" hidden></article>
+</main>
+
+<footer id="foot" hidden></footer>
+
+<noscript><p>The quiz needs JavaScript to work out your match.</p></noscript>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

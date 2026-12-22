@@ -1,0 +1,598 @@
+{
+ "id": "patanjali",
+ "profile": {
+  "displayName": "Patañjali",
+  "dates": "uncertain; Yoga Sutras compiled c. 2nd century BCE – 4th century CE",
+  "blurb": "Patañjali holds that pure consciousness is eternally distinct from mind and matter, and that suffering comes from confusing the two. Stilling the mind through discipline and meditation lets the true self stand alone, free.",
+  "primaryWork": {
+   "title": "Yoga Sutras",
+   "note": "Brief aphorisms setting out the whole path; read with a good commentary."
+  },
+  "introBook": {
+   "title": "The Yoga Sutra of Patanjali: A Biography",
+   "author": "David Gordon White"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Yoga Sutras: purusha, pure consciousness, is wholly distinct from prakriti, the material principle."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras treat the material world as real, not a copy; the error lies in mistaking it for the self."
+  },
+  "R03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Yoga Sutras: the gunas of nature transform ceaselessly, but the seer, purusha, never changes."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras: irreducible dualism of consciousness and nature, with many distinct purushas (standard Samkhya-Yoga reading)."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras book 2: the seen world exists for the sake of the seer, for its experience and liberation."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Yoga Sutras book 4 argues objects do not depend on a mind; nature is a real, non-conscious principle."
+  },
+  "R08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Karma fixes birth, lifespan and experience, yet future suffering can be averted by practice; the question is not posed as determinism."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras: nature unfolds in ordered stages, and truth-bearing insight in samadhi grasps things as they are."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras: purusha has its own form as pure seeing; objects have a real nature independent of any one mind."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras book 4: an object does not depend on a single mind; yet nature exists for consciousness's sake."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Yoga Sutras book 1: Ishvara is a special purusha untouched by affliction and karma, teacher of the ancients; translated as God."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras: Ishvara is a distinct pure consciousness, separate from nature."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The sutra on Ishvara's omniscience is read by commentators as an argument, but Patanjali himself offers no clear stance."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras: faith is a prerequisite of practice, and samadhi's insight exceeds inference and scripture; insight, not faith, does the reaching."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras: karma operates by itself and the restraints are universal vows; Ishvara is not a lawgiver."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Yoga Sutras: purusha is eternal and unchanging, untouched by the body's death."
+  },
+  "G07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Yoga Sutras book 2: the store of karma rooted in the afflictions ripens as birth, lifespan and experience."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Ishvara is neither creator nor governor in the Yoga Sutras, so the question does not arise."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras prescribe devotion to Ishvara, scriptural study and austerity as the yoga of action."
+  },
+  "G10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Yoga Sutras: yoga is the stilling of mind; samadhi's truth-bearing insight differs from knowledge by words and inference."
+  },
+  "K01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Yoga Sutras book 1: valid knowledge is perception, inference and testimony; the highest is direct yogic perception."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras: latent impressions from past lives persist; clinging to life is inborn even in the wise."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras: unwavering discriminative discernment and truth-bearing wisdom give secure knowledge."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; Patanjali has no theory equating truth with usefulness."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras book 4: the object is the same though minds differ; the great vow holds regardless of time and place."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras: meditative insight and testimony are valid sources beyond ordinary observation."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart to modern science."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Yoga Sutras: the seer ordinarily identifies with the mind's fluctuations, but samadhi lets the object shine forth as it is."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras: direct insight in samadhi surpasses inference, though it is disciplined perception, not feeling."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras book 2: ordinary understanding is ignorance, taking the impermanent, impure and non-self for their opposites."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Notes verbal constructs lacking any object, but makes no claim about philosophical problems."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; values both valid proof and faith."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras: consciousness (purusha) is wholly separate from the body; the thinking mind itself is subtle matter."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Yoga Sutras: the seer is permanent and changeless; the changing ego is a misidentification."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras' call to practice and avert future suffering, though purusha itself is a non-acting witness."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras book 2: actions bear pleasant or painful fruit by their merit, though rooted in afflictions."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras book 4: mind is not self-luminous; awareness belongs only to purusha, never to mechanism."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras: the seer is never an object of knowledge and lies outside nature's processes."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras: the true self is a given, unchanging purusha; character flows from stored karmic impressions."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras: dispassion and discriminative discernment must master craving, though the final aim stills thought as well."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras: latent impressions and dormant afflictions, largely unnoticed, drive the mind and ripen as experience."
+  },
+  "M10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras: memory is one fluctuation of mind; the self is the witness behind all of them."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras: liberation is the isolation of purusha, one of many, not identity with a single cosmic reality."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Purusha is pure and beyond good or evil, while the embodied mind is afflicted; the framing does not fit."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras: the unliberated act from ego-sense, attachment and aversion, which practice can remove."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Yoga Sutras: beings are born carrying impressions and karma from earlier lives."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras: all living beings have purusha and rebirth crosses species; non-harm covers all."
+  },
+  "H05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Yoga Sutras: the goal is kaivalya, the aloneness of consciousness, won through solitary discipline."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras: the five afflictions beset all beings everywhere until removed by yoga."
+  },
+  "E01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Yoga Sutras book 2: the restraints are a great vow, universal, unconditioned by class, place, time or circumstance."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Yoga Sutras book 2: the restraints bind universally, whatever one's birth, place or era."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Yoga Sutras: the restraints are unconditional vows, not calculations of outcome."
+  },
+  "E04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Yoga Sutras: truthfulness is part of the unconditional great vow; Vyasa's commentary adds speech must not injure beings."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras pair vows with cultivating friendliness, compassion and purity of mind; both rule and inner transformation matter."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he gives no account of the source of morality in feeling or reason."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras' universal non-harm and friendliness, and non-attachment to one's own."
+  },
+  "E08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras: non-harm is not limited by the kind of being; Vyasa cites sparing only some animals as defective."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras make the moral restraints the first, indispensable limb of yoga for everyone."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Yoga Sutras seek one's own liberation but demand non-greed, non-stealing and non-harm; worldly self-interest is an affliction."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Yoga Sutras: non-harm is the first restraint and compassion is cultivated toward the suffering."
+  },
+  "E12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras book 2: non-harm holds regardless of circumstance; Vyasa rejects exceptions for warriors or sacrifice."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras book 2: ignorance is the field of all afflictions; harm springs from greed, anger and delusion."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras: one supreme goal, liberation, with non-harm foremost among duties."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Yoga Sutras book 2: pleasure breeds attachment, and to the discerning even pleasure is suffering."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear ranking of pleasures; he treats all worldly pleasure as bound up with pain."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras: attachment is an affliction, but the root of suffering is ignorance joining seer and seen."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras: the goal is liberation from suffering, kaivalya, not happiness as such."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras: contentment brings supreme happiness and the yogi is untroubled by the pairs of opposites."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Yoga Sutras: dispassion, contentment and surrender to Ishvara calm the mind, alongside strenuous practice."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Yoga Sutras book 2: nature exists for the purpose of purusha's experience and release."
+  },
+  "L08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Yoga Sutras book 2: to the discerning, all is suffering."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras: clinging to life is an affliction to be overcome; the self does not die."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Yoga Sutras: the contemplative life of discernment is highest, though it ends beyond thought."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Yoga Sutras: austerity (tapas) is part of the path and perfects body and senses."
+  },
+  "L12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Yoga Sutras: non-possessiveness, contentment and dispassion toward all objects seen or heard of."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms; his \"true self\" is the seer, not individual authenticity."
+  },
+  "L14": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Yoga Sutras: supreme dispassion leads to kaivalya, consciousness freed from nature."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras: attachment is one of the five afflictions that bind."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he speaks of practice, not of work."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Non-possessiveness is a personal vow, not a social theory."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general claim, though testimony is accepted as a means of knowledge."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras' non-harm as unconditional vow."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras: truthfulness and non-harm admit no exception for role or circumstance."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; purpose belongs to each purusha's release, not to history."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras book 2: the seen exists only for the sake of the seer."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras: knowledge aims at freeing consciousness from the world, not remaking the world."
+  },
+  "S02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Yoga Sutras book 2 follows a medical pattern (suffering, cause, release, means), as Vyasa's commentary notes."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Yoga Sutras' reliance on the ordered Samkhya scheme of principles."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Yoga Sutras: doubt is listed among the obstacles, and reliable testimony is a valid source of knowledge."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Yoga Sutras book 1: yoga is the cessation of the mind's fluctuations."
+  }
+ }
+}

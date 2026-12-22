@@ -1,0 +1,598 @@
+{
+ "id": "john-stuart-mill",
+ "profile": {
+  "displayName": "John Stuart Mill",
+  "dates": "1806–1873",
+  "blurb": "All knowledge comes from experience, and actions are right as far as they promote happiness, with the higher pleasures counting most. People flourish when left free to think and live as they choose, so long as they harm no one else.",
+  "primaryWork": {
+   "title": "On Liberty",
+   "note": "Short, clear, and still the classic defence of individual freedom."
+  },
+  "introBook": {
+   "title": "John Stuart Mill: Victorian Firebrand",
+   "author": "Richard Reeves"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Examination of Hamilton: matter is a permanent possibility of sensation; mind is not reducible to matter."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Examination of Hamilton: phenomenalism; we have no warrant for a truer reality behind experience."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No doctrine of flux; System of Logic stresses the uniformity of nature instead."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his empiricism and rejection of German idealist metaphysics."
+  },
+  "R05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "System of Logic: mathematical truths are inductive generalisations from experience; numbers are numbers of things."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Three Essays on Religion, 'Nature': nature shows no moral purpose; design has at most slight evidence."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Examination of Hamilton: all we know are sensations and their possibilities; a phenomenalism, not an idealist cosmology."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "System of Logic, Book VI: volitions follow invariably from antecedents; but he rejects fatalism and the word 'necessity'."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "System of Logic: nature is uniform and its laws discoverable by induction; he claims no rational core."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His relativity of knowledge is epistemic; no ontological thesis that things are only relations."
+  },
+  "R11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Examination of Hamilton: the external world is analysed as permanent possibilities of sensation."
+  },
+  "G01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Three Essays on Religion, 'Theism': evidence gives only a low probability of a limited designer; rational scepticism."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Nature' and 'Utility of Religion': nature deserves no worship; reverence belongs to Humanity and its ideals."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "'Theism': rejects a priori proofs; only the design argument has any, modest, inductive force."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Theism and Utility of Religion: belief must follow evidence; imaginative hope is permitted, not faith-knowledge."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Utilitarianism and 'Utility of Religion': morality rests on happiness and needs no supernatural sanction."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "'Theism': no evidence for or against immortality; hope is permissible, belief unwarranted."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Theism': no evidence for any future life, still less for rebirth."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "'Nature' and 'Theism': the world's evils are incompatible with a creator both omnipotent and good."
+  },
+  "G09": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "'Utility of Religion': supernatural religion did good and harm; a Religion of Humanity could do better."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from System of Logic: truths are established by evidence and stated in propositions; he opposed mysticism."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "System of Logic: all knowledge, even logic and mathematics, derives from experience."
+  },
+  "K02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Autobiography and Examination of Hamilton: lifelong opposition to the intuitionist school of innate truths."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On Liberty: we are fallible and never absolutely certain, though assurance enough for life is available."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Liberty and 'Utility of Religion': a belief's usefulness is distinct from its truth."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Liberty: truth is one, though each party usually holds only part of it."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "System of Logic: observation and induction are the sole route to knowledge, in moral sciences too."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "System of Logic: science finds real laws of phenomena; Examination of Hamilton: things in themselves stay unknown."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Examination of Hamilton: accepts the relativity of knowledge to our sensations, but rejects Kantian a priori forms."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Autobiography: intuitionism is the great intellectual support of false doctrines and bad institutions."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Hamilton: attacks the common-sense school's appeal to natural beliefs as evidence."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Liberty: a country's morality emanates largely from its ascendant class; Subjection of Women makes the same point."
+  },
+  "K12": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from System of Logic and the Examination of Hamilton: ambiguous words cause many errors, but the main questions concern facts and evidence."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'Theism' and On Liberty: belief should be proportioned to evidence; hope alone may exceed it."
+  },
+  "M01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "System of Logic, Book VI: mental laws are not reducible to physiology; 'Theism': dependence on brain unproven."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Hamilton: mind is a series of feelings, yet a series aware of itself as past and future is inexplicable."
+  },
+  "M03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "System of Logic, Book VI: rejects uncaused will; we can alter our character if we wish."
+  },
+  "M04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "System of Logic, Book VI, and Examination of Hamilton: causation of the will is compatible with responsibility."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies an answer."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from System of Logic: feeling is an ultimate fact distinct from its nervous conditions."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "System of Logic, Book VI: character is formed by circumstances, including our own will to reshape it."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "On Liberty: strong desires and impulses are valuable; what is needed is balance with a strong conscience."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of introspection against Comte in Auguste Comte and Positivism."
+  },
+  "M10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Examination of Hamilton: memory is what ties the series of feelings into a self."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his empiricism; he rejects such metaphysics."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "'Nature': almost every admirable quality is a victory over instinct, though social feelings have a natural germ."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Utilitarianism and the essay on Bentham: people are capable of disinterested virtue and sympathy."
+  },
+  "H03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "System of Logic, Subjection of Women: character differences come overwhelmingly from circumstances and education."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Utilitarianism: humans have higher faculties than animals, yet animal pleasures and pains count morally."
+  },
+  "H05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Utilitarianism ch. 3: the social state is natural; On Liberty: individuality is the chief ingredient of well-being."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Nature essay: following nature is irrational and immoral; civilisation is the amendment of nature."
+  },
+  "H07": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "On Liberty: a life worth having depends on enforced restraints on others. 'Nature': virtue is cultivated, not instinctive. Education matters more than punishment."
+  },
+  "H08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Subjection of Women: what is called women's nature is an eminently artificial product."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Favours guidance by the instructed, but denies natural hierarchies; competence comes from education."
+  },
+  "H10": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "On Liberty and System of Logic: human nature is highly modifiable; man is a progressive being."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Utilitarianism: the principle of utility is the objective standard of morals."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Utilitarianism and On Liberty: customs are judged by one standard, the general happiness."
+  },
+  "E03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Utilitarianism: actions are right in proportion as they tend to promote happiness."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Utilitarianism ch. 2: veracity is a weighty rule, but admits acknowledged exceptions."
+  },
+  "E05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Utilitarianism: rightness lies in consequences; but On Liberty and Bentham essay stress cultivating character."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Utilitarianism: conscience is an acquired feeling rooted in social sympathy, but morality is tested by reasoned utility."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Utilitarianism: impartial in principle, but ch. 5 approves preferring family and friends in good offices."
+  },
+  "E08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Reply to Whewell: animals' pains count in the moral calculation; higher faculties still weigh for humans."
+  },
+  "E09": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "On Liberty, chapter 3: custom stifles genius and individuality. But Utilitarianism values common moral rules as humanity's stored experience of what promotes happiness."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Utilitarianism ch. 2: readiness to sacrifice one's own happiness for others is the highest virtue."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Utilitarianism: the golden rule and love of neighbour express the utilitarian ideal; benevolence, not pity."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "'A Few Words on Non-Intervention' and 'The Contest in America' defend just wars."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Utilitarianism ch. 2: people choose the nearer good from infirmity of character, knowing it less valuable."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Utilitarianism: utility is the common umpire when secondary principles conflict."
+  },
+  "L01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Utilitarianism: pleasure and freedom from pain are the only things desirable as ends; interpreters dispute his hedonism."
+  },
+  "L02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Utilitarianism ch. 2: quality of pleasures; better Socrates dissatisfied than a fool satisfied."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Utilitarianism: desire aims at happiness; suffering stems mainly from poverty, disease, and bad institutions."
+  },
+  "L04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Utilitarianism ch. 4: happiness is the sole end of human action."
+  },
+  "L05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Utilitarianism ch. 2: poverty and disease are real evils, though inner resources help one bear them."
+  },
+  "L06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Utilitarianism ch. 2: being able to do without happiness frees one from fortune; yet most evils are removable."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Nature': nature sets no moral ends; humans must make their own improvements."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Utilitarianism ch. 2: a happy life is attainable by most; bad education and institutions are the obstacle."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "'Utility of Religion': those who have lived well can part with existence without needing an afterlife."
+  },
+  "L10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Utilitarianism ranks intellectual pleasures highest; Autobiography insists on many-sided development of feeling and action."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Representative Government: active, energetic character is formed by meeting difficulties."
+  },
+  "L12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Principles of Political Economy, stationary state: dislikes the scramble for wealth, but wants richer higher wants, not asceticism."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On Liberty ch. 3: individuality and experiments in living against the despotism of custom."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "On Liberty: rejects ascetic self-denial as an ideal; happiness lies in active engagement."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Utilitarianism ch. 2: private affections and public interest are both main sources of happiness."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Autobiography and Principles of Political Economy: purposeful activity and dignified labour matter."
+  },
+  "P01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Utilitarianism ch. 5: security is the most vital interest; On Liberty: power must be strictly limited."
+  },
+  "P02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On Liberty: the harm principle is the book's one very simple principle."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principles of Political Economy and Chapters on Socialism: condemns existing distribution; favours limits on inheritance."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: utility, not maximin, is the standard, but he gives the labouring poor's condition priority."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles of Political Economy Book V: taxation is legitimate, including heavy inheritance taxes, though he opposed graduated income tax."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Chapters on Socialism: evils stem from property's present form, which can be reformed."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Representative Government: ultimate control rests with the people, but experts administer and the educated get extra votes."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Liberty: custom is the standing hindrance to advancement; the Coleridge essay grants tradition some insight."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Supported the 1830 and 1848 French revolutions and the Union war, but preferred gradual reform."
+  },
+  "P10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Utilitarianism: trust and veracity are vital rules, with only rare exceptions."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Representative Government ch. 2: government's chief excellence is promoting the people's virtue and intelligence, without coercion."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: utilitarian concern is universal, yet Representative Government values nationality."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 3,
+   "basis": "Principles of Political Economy: laissez-faire is the general rule, with many large exceptions."
+  },
+  "P14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "On Liberty opens with the struggle between liberty and authority; System of Logic makes intellectual progress the main driver."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "On Liberty: society is not founded on a contract; Representative Government allows despotism for unready peoples."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Examination of Hamilton: punishment is justified by reforming the offender and protecting others."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Subjection of Women: domination always seems natural to those who exercise it."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Utilitarianism and System of Logic VI: mankind is progressive and improvable."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "System of Logic, Book VI: society shows a progressive tendency, but no necessity or final goal."
+  },
+  "C03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Principles of Political Economy doubts machines have yet lightened toil, but expects benefit under better institutions."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "'Thoughts on Poetry' and Autobiography: poetry cultivates feeling; truth belongs to evidence and science."
+  },
+  "C05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "On Liberty: all wise and noble things begin with individuals; System of Logic stresses general causes."
+  },
+  "C06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "On Liberty: political liberty has grown, but the tyranny of opinion over individuals is increasing."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Utilitarianism and Autobiography: education and opinion have vast power; bad education is a chief obstacle."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Principles of Political Economy prizes wild nature for human solitude and feeling; value lies in sentient experience."
+  },
+  "S01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Autobiography: philosophy matters because false theories prop up bad institutions; truth also valued for itself."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from System of Logic and his reforming aims: philosophy seeks truth and social improvement."
+  },
+  "S03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Essays on Bentham and Coleridge and Auguste Comte and Positivism: distrusts system-building; seeks many-sided half-truths."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On Liberty ch. 2: know the grounds of your opinions and hear the other side; not universal doubt."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "On Liberty: opposed doctrines usually share the truth and can be reconciled and combined."
+  },
+  "S06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Autobiography: analysis wears away feeling and must be balanced, but he never gave it up."
+  }
+ }
+}

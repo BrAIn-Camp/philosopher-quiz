@@ -1,0 +1,595 @@
+{
+ "id": "kwame-gyekye",
+ "profile": {
+  "displayName": "Kwame Gyekye",
+  "dates": "1939–2019",
+  "blurb": "A person is formed by community yet keeps a dignity, rights and a power of choice that no community grants or can remove. Morality rests on human well-being, and inherited traditions deserve keeping only where they pass critical examination.",
+  "primaryWork": {
+   "title": "Tradition and Modernity: Philosophical Reflections on the African Experience",
+   "note": "His fullest statement of moderate communitarianism, argued through concrete African political problems."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "An Essay on African Philosophical Thought: presents and defends an Akan ontology of Supreme Being, spirits and immaterial soul."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from An Essay on African Philosophical Thought: Akan thought has visible and invisible realms, but the visible world is fully real."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed change as a metaphysical thesis."
+  },
+  "R04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from An Essay on African Philosophical Thought: Akan ontology is a plural hierarchy of distinct beings under Onyame."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the status of mathematical objects."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of Akan causation and destiny: events are not accidents, and each person carries a God-given destiny."
+  },
+  "R07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "An Essay on African Philosophical Thought describes the Akan universe as essentially spiritual, though he keeps body and matter real."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "An Essay on African Philosophical Thought: every event has a cause, but human actions are not mere events and destiny fixes only broad outlines."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rationalism and his account of an ordered, created universe open to inquiry."
+  },
+  "R10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his reply to Menkiti in Tradition and Modernity: a person has an intrinsic nature the community does not confer."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed mind-independence of the world directly."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "An Essay on African Philosophical Thought: expounds Onyame, the Supreme Being, as the ground of Akan ontology, without dissent."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his account of Onyame as a creator both transcendent and immanent, not identical with nature."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Reports the Akan view that God's existence is obvious even to a child, but offers no proof by reason."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He reports Akan recognition of paranormal cognition but takes no clear stance on faith over reason."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "An Essay on African Philosophical Thought and African Ethics (SEP): Akan morality is humanistic, founded on human welfare, not divine command."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "An Essay on African Philosophical Thought: the okra, the soul, survives bodily death; he defends this dualism."
+  },
+  "G07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "An Essay on African Philosophical Thought notes Akan reincarnation beliefs but finds them in tension with the ancestral world."
+  },
+  "G08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "An Essay on African Philosophical Thought: Akan thinkers trace moral evil to human free will and character, not to Onyame."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "African Cultural Values treats religion as a pervasive positive value, while criticizing superstition that hampers science."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that traditional wisdom is articulated in proverbs and open to rational discussion."
+  },
+  "K01": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "An Essay on African Philosophical Thought: Akan proverbs draw on experience, but Akan epistemology also recognizes paranormal ways of knowing such as divination."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his reading of the proverb that no one teaches a child about God as intuitive knowledge."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his confident rationalism; he never entertains global skepticism."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the pragmatic theory of truth."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Beyond Cultures and Tradition and Modernity: ideas arise in cultures but truth and reason transcend them; rejects relativism."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Tradition and Modernity urges Africa to cultivate science, but he counts philosophical and moral knowledge as genuine too."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Tradition and Modernity: sustained scientific inquiry into nature is what traditional cultures lacked and modern Africa needs."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rationalist method; proverbs and beliefs must answer to critical reasoning."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He draws philosophy from proverbs yet demands their critical scrutiny; no general stance."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the relation of knowledge to power."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "An Essay on African Philosophical Thought: some problems depend on features of language, but most are real and universal."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of uncritical deference to ancestral beliefs and of superstition."
+  },
+  "M01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "An Essay on African Philosophical Thought: argues against Wiredu that the Akan concept of a person is dualist and interactionist."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "An Essay on African Philosophical Thought: the okra is the enduring core of the person, a spark of Onyame."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "An Essay on African Philosophical Thought: humans act freely; destiny and causation do not remove choice."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim that destiny and universal causation leave moral responsibility intact because character can be changed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Tradition and Modernity: the self is partly constituted by community and partly by its own choices; destiny adds a given element."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his emphasis on rational moral agency and trained character."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed, beyond noting the Akan view that sunsum is active in dreams."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that the okra, not memory, makes the person who they are."
+  },
+  "M11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "An Essay on African Philosophical Thought: the okra is a spark of Onyame, yet the person is distinct from God."
+  },
+  "H01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "An Essay on African Philosophical Thought: reads the proverb that God created everyone good as a capacity for virtue, not a guarantee."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Tradition and Modernity: humans are naturally social and capable of sympathy and concern for others."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "An Essay on African Philosophical Thought: character is acquired through habit, not inborn, but soul and destiny are given at birth."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Akan humanism: humans, bearing the divine okra, have a dignity and worth above all else."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Tradition and Modernity: persons are naturally social and need community to flourish, though not wholly defined by it."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tradition and Modernity rejects romantic revival of the past and calls for selective modernization."
+  },
+  "H07": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Tradition and Modernity: corruption is at root a moral failing, so character and commitment matter more than legal enforcement, though laws are needed."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in a sustained way."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Beyond Cultures: a common humanity with shared basic needs and capacities underlies all cultures."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Beyond Cultures: basic moral values rooted in human well-being hold across all cultures."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Beyond Cultures and Tradition and Modernity reject cultural relativism and openly criticise features of African cultures."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "An Essay on African Philosophical Thought: Akan ethics judges actions by their effects on human welfare, though it centers on character."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "African Ethics (SEP) and An Essay on African Philosophical Thought: African ethics is an ethics of character (suban)."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his humanism: morality arises from reflection on human welfare and social life, with sympathy as an important virtue."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "African Ethics (SEP) affirms universal human brotherhood, but his communitarianism keeps special duties to kin and community."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his humanism, which makes human welfare the criterion of moral value."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his communitarian ethics of duty and the common good; nothing supports an elitist view of morality."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "African Ethics (SEP): a morality of duty to others with no category of supererogation; self-sacrifice is expected."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "African Ethics (SEP): compassion, generosity and solidarity are the central social virtues."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his conventional political thought; he never defends pacifism."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "An Essay on African Philosophical Thought: wrongdoing comes from weak or bad character; people can know the good and not do it."
+  },
+  "E14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Tradition and Modernity: individual rights and communal goods both count, with no absolute priority for either."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "An Essay on African Philosophical Thought: the good is human well-being broadly, including dignity, peace and solidarity."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his humanism: human well-being is the goal of morality and social arrangements."
+  },
+  "L05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from African Cultural Values, which treats material welfare and prosperity as real goods."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Denies that Akan belief in destiny amounts to fatalism, but offers no ethic of acceptance."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of nkrabea: each person bears a destiny given by Onyame."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his communitarian ideal of a life of social participation and service."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "African Cultural Values: wealth and prosperity honestly gained are valued in African thought."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Tradition and Modernity: the individual can evaluate, revise and reject communal values; that autonomy is essential."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "An Essay on African Philosophical Thought: Akan values are this-worldly and humanistic, not world-renouncing."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from African Cultural Values on family and kinship, though the wider community matters equally."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from African Cultural Values, which praises work and industriousness."
+  },
+  "P01": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Tradition and Modernity: humans are social by nature, so government serves the common good rather than restraining natural enemies."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Tradition and Modernity: communal values and the common good can also justify limits on individual liberty."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethic of sharing and mutual aid, though he accepts private wealth."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that duties to the needy are strict duties and from his stress on the common good."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tradition and Modernity: responsibilities to others are part of personhood; rights are not absolute."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tradition and Modernity: private property existed in traditional Africa and communitarianism is not socialism."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tradition and Modernity: traditional Akan rule rested on consultation, consensus and the people's will; he defends democracy."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Tradition and Modernity: tradition must be sifted critically; excessive reverence for ancestral ways holds societies back."
+  },
+  "P09": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from his political writings: power needs popular consent, and the Akan model is lawful removal of bad chiefs, not seizure by force."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Tradition and Modernity's moral critique of political corruption."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his communitarian politics of the common good and his call for moral revolution."
+  },
+  "P12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Affirms a common humanity in Beyond Cultures while working to build nationhood above ethnicity."
+  },
+  "P13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects African socialism and accepts markets and property, but wants them bounded by communal responsibility."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his consensus-oriented picture of social life."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tradition and Modernity: political authority is legitimate through the consent of the governed, as in Akan chieftaincy."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He thinks cultures can improve by criticism but also laments moral decline; no overall claim."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tradition and Modernity: Africa needs technology, guided by humanist values."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Holds that individual sages originate a culture's ideas, but offers no theory of history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his emphasis on moral education in forming character."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his humanism, which grounds value in human welfare."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tradition and Modernity: philosophy should respond to the concrete problems of society."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of philosophy as conceptual response to social and cultural problems."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his own work is piecemeal conceptual analysis."
+  },
+  "S04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Tradition and Modernity: examine inherited beliefs critically, but keep what survives."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his commitment to critical reflection as necessary for social progress."
+  }
+ }
+}

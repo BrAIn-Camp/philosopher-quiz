@@ -1,0 +1,598 @@
+{
+ "id": "miguel-de-unamuno",
+ "profile": {
+  "displayName": "Miguel de Unamuno",
+  "dates": "1864–1936",
+  "blurb": "Unamuno saw each person as a creature of flesh and bone who hungers never to die, while reason says death is final. He held that we should not settle this conflict between head and heart but live passionately inside it.",
+  "primaryWork": {
+   "title": "Tragic Sense of Life",
+   "note": "His central statement on the hunger for immortality against reason's verdict."
+  },
+  "introBook": {
+   "title": "Unamuno: A Philosophy of Tragedy",
+   "author": "José Ferrater Mora"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: reason tends toward materialism, which the heart refuses because it denies personal immortality."
+  },
+  "R02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: Mist and other works play with life as God's dream, yet he insists on the concrete world of flesh and bone."
+  },
+  "R03": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "The Tragic Sense of Life: everything passes and living reality is unstable, which is why we hunger so desperately for permanence."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: absorption into the One is annihilation; he wants to remain this individual forever."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: he wills that the universe have a human purpose, consciousness, without claiming to know it."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: God imagined as the Consciousness of the universe, hoped for, not proven."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his voluntarism and from Mist, where the character rebels against his author's decree."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: the real is not rational; everything vital is anti-rational, against Hegel."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: a universe with no consciousness to know it would be as good as nothing."
+  },
+  "G01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: to believe in God is to long for him to exist and act accordingly, amid doubt."
+  },
+  "G02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: pantheism is disguised atheism; he wants a personal God who guarantees personal immortality."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Tragic Sense of Life: the classical proofs yield only an idea of God; reason ends in scepticism."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: the heart's faith affirms what reason denies, though that faith never escapes doubt."
+  },
+  "G05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: conduct is grounded in the longing for immortality and for God."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: he craves personal immortality and hopes for it against reason's verdict."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Tragic Sense of Life: he wants this flesh-and-bone self to persist, as in resurrection, not transmigration into another."
+  },
+  "G08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: God suffers in and with creatures; reason's doubt has other grounds than evil."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life and San Manuel Bueno, Martyr: religion answers the deepest human need, whatever the Church's faults."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Agony of Christianity: truth is lived in struggle and doubt, not stillness, though he loved the mystics."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: the heart has truths that observation and reason do not supply."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "K03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: neither reason nor faith gives certainty; uncertainty is the ground we must live on."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Influenced by William James: belief that sustains life has its truth; yet he insists he wants truth, not consolation."
+  },
+  "K05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: philosophy springs from each concrete person; vital truth is personal."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life attacks scientism and the claim that reason exhausts what matters."
+  },
+  "K07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he grants science and reason their truth, but says it kills and leaves out what matters."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: knowledge serves the instinct of self-preservation; we perceive what we need to live."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: he sides with the heart against the head, without letting reason be silenced."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Life of Don Quixote and Sancho: he exalts Quixote's madness over the sensible people who mock it."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the one problem that matters, death, is real and no verbal confusion."
+  },
+  "K13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: faith is willing and creating what we do not see; he defends belief beyond evidence."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: he rejects rationalist proofs of a soul-substance and wants the whole embodied person saved."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: he admits Hume's argument has force but insists on the unity and continuity of the person."
+  },
+  "M03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his voluntarism: the will to be is the core of the person."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Life of Don Quixote and Sancho: Quixote knows who he is by who he wills to be."
+  },
+  "M08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: reason is the enemy of life; neither side should be allowed to rule."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: a hunger for immortality lies beneath our pursuits of fame, love, and knowledge."
+  },
+  "M10": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Tragic Sense of Life: memory is the basis of individual personality; to become another is to cease to be."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: he wants to be everything while remaining himself, and rejects merging with the Whole."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: the drive to perpetuate oneself underlies everything, though it flowers into compassion."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: consciousness sets humans apart, as a sick animal; yet pity extends to all."
+  },
+  "H05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: a fierce defender of the unique individual, though he valued the silent common life of a people."
+  },
+  "H06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: he scorned the cult of progress and Europeanising Spain, but did not preach a return to nature."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in any developed way."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from En torno al casticismo: an eternal intrahistory of ordinary human life lies beneath changing events."
+  },
+  "E01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "E02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: act so as to deserve eternity; ethics is not a calculation of outcomes."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: ethics is about making oneself an irreplaceable person, not obeying a code."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: love and pity arise from shared suffering, not from reasoning."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He speaks of universal pity but never weighs strangers against family."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He extends pity to everything that lives but never compares animal and human suffering."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis; his Quixotism does not settle it."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Tragic Sense of Life: give yourself to others and make yourself irreplaceable; though rooted in wanting to perpetuate oneself."
+  },
+  "E11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: spiritual love is compassion, born of recognising our shared suffering and mortality."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Peace in War and Tragic Sense of Life treat struggle, even war, as a source of fellowship; he denounced the 1936 brutality."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his anti-intellectualism: will and passion, not knowledge, govern conduct."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: the claims of head and heart both stand and cannot be reconciled."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: he prefers suffering with consciousness to any contentment; what he wants is to endure."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: anguish does come from longing, but he embraces the longing and refuses to quench it."
+  },
+  "L04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: he chooses anguish and struggle over happiness, and would take pain over ceasing to be."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; happiness is not his standard."
+  },
+  "L06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: he refuses resignation; quoting Senancour, if nothingness awaits, let us perish resisting."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: we must will a purpose into the universe, though he longs for it to be real."
+  },
+  "L08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: suffering is the substance of life and the root of personality."
+  },
+  "L09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Tragic Sense of Life: the dread of ceasing to exist is the starting point of his whole philosophy."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: he opposes the man of flesh and bone to the abstract thinker; we philosophise to live."
+  },
+  "L11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life and The Agony of Christianity: life is struggle, and suffering is what makes us persons."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as an ideal."
+  },
+  "L13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Life of Don Quixote and Sancho: face ridicule as Quixote did and follow your own faith."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: he clings to self and life and rejects every doctrine of renunciation or nirvana."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: he stresses concrete persons and love as shared pity, though his deepest concern is immortality."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life, on the practical problem: do your calling with passion so that you become irreplaceable."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he was a liberal but offered no such principle."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "A socialist in youth and a liberal later; no settled mature position."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his mature work implies an answer."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his mature work implies an answer."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His early socialism faded; no settled mature position."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He opposed dictatorship yet distrusted the masses; no clear position on who should decide."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from En torno al casticismo: the living eternal tradition of the people is wise; dead traditionalism is not."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His reactions to Spain's upheavals shifted; no settled position."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He speaks as a Spaniard and Basque, urging Spain's spiritual mission against abstract cosmopolitan Europeanism."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in his mature work."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a mature view of his."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a principle."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the concept has no counterpart in his mature thought."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Tragic Sense of Life: he scorns the cult of progress; progress toward what, if we all die?"
+  },
+  "C02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Tragic Sense of Life: he hopes the universe moves toward fuller consciousness, but as longing, not knowledge."
+  },
+  "C03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "His 'let them invent' stance and Tragic Sense of Life: technical progress does not touch the spirit's needs."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: philosophy lies closer to poetry than to science; he wrote his philosophy as novels."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from En torno al casticismo: the silent millions are history's substance, despite his cult of Quixote."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "A university rector, but he never claimed schooling solves society's problems."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: we philosophise in order to live and he wrote to unsettle readers, but not to remake society."
+  },
+  "S02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life and My Religion: his aim is to disturb and wound, not to soothe."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life rejects systems; philosophy is the person's own contradiction-filled confession."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Tragic Sense of Life: he mocks Descartes' methodical doubt; real doubt is passionate and never ends in proof."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Tragic Sense of Life: the conflict of reason and faith is insoluble and must be made the basis of life."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reason is anti-vital and dissolving, yet he insists on thinking the conflict through."
+  }
+ }
+}

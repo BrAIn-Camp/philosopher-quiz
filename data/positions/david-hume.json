@@ -1,0 +1,598 @@
+{
+ "id": "david-hume",
+ "profile": {
+  "displayName": "David Hume",
+  "dates": "1711–1776",
+  "blurb": "All we can know comes from experience, and even our firmest beliefs about causes, the self and the outside world rest on habit and feeling, not proof. Morality springs from human sympathy, and religion's claims go far beyond the evidence.",
+  "primaryWork": {
+   "title": "An Enquiry Concerning Human Understanding",
+   "note": "Short, polished and readable statement of his empiricism and skepticism."
+  },
+  "introBook": {
+   "title": "Hume: A Very Short Introduction",
+   "author": "A. J. Ayer"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Treatise 1.4.5: the question of the substance of the soul is unintelligible; he condemns materialists and immaterialists alike."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Rejects metaphysical talk of a truer realm behind experience; the Enquiry confines us to impressions and common life."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Treatise 1.4.6: perceptions are in perpetual flux, and the identity we ascribe to things and selves is a fiction."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Treatise: whatever is distinguishable is separable; events are loose and separate. He calls Spinoza's monism a hideous hypothesis."
+  },
+  "R05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Enquiry 4: mathematics concerns relations of ideas, certain whatever exists, but describing no independent realm of objects."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dialogues Concerning Natural Religion undermine the inference to design and purpose in nature."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Declines any claim about the ultimate stuff of the world; never endorses Berkeley's idealism and treats body as a natural belief."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Treatise and First Enquiry, Of Liberty and Necessity: human actions and nature alike show necessity; chance is only ignorance of causes."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Enquiry 4: the ultimate springs and principles of nature are totally shut up from human curiosity."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Treatise 1.4.5: every distinct perception is a distinct existence needing nothing else to support it."
+  },
+  "R11": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Treatise 1.4.2: belief in continued, independent bodies is unavoidable and must be taken for granted, though reason cannot justify it."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Dialogues and Natural History of Religion; standard reading is sceptical irreligion, at most a thin, contentless deism."
+  },
+  "G02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Philo suggests order may be inherent in matter itself, but Hume would not call anything divine."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Dialogues, part 9, and Enquiry: no matter of fact, God's existence included, can be demonstrated a priori."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Enquiry 10, Of Miracles: his remark that religion rests on faith, not reason, is ironic; belief should follow evidence."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Treatise 3 and the second Enquiry ground morals in human sentiment with no appeal to God."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Essay Of the Immortality of the Soul argues against survival; reaffirmed to Boswell on his deathbed."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Of the Immortality of the Soul rejects any future life, though calling metempsychosis the least absurd such doctrine."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Dialogues, parts 10 and 11: the mixture of misery in the world defeats the inference to a benevolent omnipotent deity."
+  },
+  "G09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Natural History of Religion and Dialogues Part 12: popular religion breeds superstition, faction and corrupt morals."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "He treats mystical claims as enthusiasm; meaningful ideas must trace to impressions."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Treatise 1.1 and Enquiry 2: all ideas copy impressions, and all knowledge of matters of fact rests on experience."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He follows Locke in rejecting innate ideas, allowing only that impressions and instincts are original."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Mitigated skepticism: matters of fact are never certain; the Enquiry allows certainty to relations of ideas, the Treatise doubts even that."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Truth is agreement with real relations of ideas or matters of fact; custom's usefulness explains belief without defining truth."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Of the Standard of Taste: matters of fact have a real standard, unlike sentiment; human nature is uniform."
+  },
+  "K06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Enquiry 12: only abstract reasoning about quantity and experimental reasoning about fact contain knowledge; the rest is sophistry."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Enquiry 4: science reduces phenomena to a few general regularities but never reaches their ultimate causes."
+  },
+  "K08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Treatise: the mind spreads itself on objects, projecting necessity and value; we are acquainted only with perceptions."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Treatise 1.4.1: belief is more an act of the sensitive than the cogitative part; instinct succeeds where reasoning fails."
+  },
+  "K10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Philosophy is common life methodized and corrected, yet he argues the vulgar views of perception and causation are mistaken."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Notes priestly influence on belief in the essays but offers no general thesis linking knowledge to power."
+  },
+  "K12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Enquiry 8 calls the free-will dispute merely verbal; Dialogues 12 says the same of theism, and identity questions are grammatical."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Enquiry 10: a wise man proportions belief to the evidence; yet natural beliefs are unavoidable without any."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Treatise 1.4.5 rejects immaterial substance; Of the Immortality of the Soul stresses mind's dependence on body."
+  },
+  "M02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Treatise 1.4.6: the self is nothing but a bundle of perceptions in perpetual flux."
+  },
+  "M03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Treatise 2.3 and Enquiry 8 reject liberty of indifference; actions follow necessarily from motives and character."
+  },
+  "M04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Enquiry 8: necessity is essential to responsibility, since blame attaches only to actions flowing from character."
+  },
+  "M05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Treatise 1.4.5: anything may cause anything, and matter and motion may be the cause of thought."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Enquiry 7: the union of soul and body is wholly mysterious, like all ultimate connections."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Character comes from constitution, custom and circumstance, and actions flow from it by necessity."
+  },
+  "M08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Treatise 2.3.3: reason is, and ought only to be, the slave of the passions."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Treatise: calm passions pass for reason and custom works unnoticed, though he holds perceptions are known as they are."
+  },
+  "M10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Treatise 1.4.6: there is no underlying self; memory chiefly gives rise to the idea of personal identity."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "No true self exists to be identical with anything, and ultimate reality is beyond our knowledge."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Second Enquiry and Of the Dignity or Meanness of Human Nature: real benevolence exists, but generosity is limited."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Second Enquiry, appendix Of Self-Love, refutes the selfish hypothesis."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "No innate ideas, and custom shapes character (Of National Characters); yet original passions and instincts are fixed by nature."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Treatise and Enquiry, Of the Reason of Animals: animals reason and feel as we do, differing only in degree."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Treatise 2: minds mirror one another through sympathy; solitude is the worst punishment; pride depends on others' regard."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Of Refinement in the Arts: commerce and refinement improve morals and happiness; the golden age is a fiction."
+  },
+  "H07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Treatise 3.2.7: people prefer present advantage, so government must enforce justice; in politics suppose every man a knave."
+  },
+  "H08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Treatise 3.2.12 treats female chastity as an artificial convention, yet the essays assume natural differences between the sexes."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Of the Original Contract: men are nearly equal in force and faculties until cultivated by education; rank is conventional."
+  },
+  "H10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Enquiry 8: mankind are so much the same in all times and places that history shows nothing new."
+  },
+  "E01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Treatise 3.1: morality is not a matter of fact or eternal fitness discovered by reason but depends on human sentiment."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Dialogue: differing customs flow from the same principles of utility and agreeableness, and some, like monkish virtues, are worse."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Second Enquiry: utility is the chief ground of merit, but he judges traits of character, and justice requires inflexible rules."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his utility-based account of virtues; his letters condone harmless dissimulation."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Treatise: actions matter morally only as signs of durable character; morals is a catalogue of virtues."
+  },
+  "E06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Treatise 3.1: moral distinctions are not derived from reason but from a moral sense."
+  },
+  "E07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Treatise 3.2.1: we naturally and rightly love kin more than strangers, and duty follows this course of the passions."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Second Enquiry 3: we owe animals gentle usage by the laws of humanity, but not justice."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Morality rests on shared sentiments of approval for what is useful or agreeable; he rejects only monkish virtues."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Second Enquiry: benevolence is the most esteemed virtue, though qualities useful to oneself are virtues and monkish self-denial a vice."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sympathy and the sentiment of humanity ground moral approval; justice and self-regarding virtues rest on utility as well."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Accepts war, punishment and resistance to tyranny where utility requires (Of Passive Obedience)."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Treatise 2.3.3 and 3.1.1: knowledge alone never moves the will; motivation comes from passion."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A Dialogue and The Sceptic present rival ways of life and sources of merit with no single ranking."
+  },
+  "L01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Second Enquiry: ultimate ends are fixed by pleasure and pain; virtues are qualities useful or agreeable."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Of the Delicacy of Taste and Of the Standard of Taste rank refined pleasures higher; The Sceptic says value comes from passion."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The passions are the springs of life and happiness; he rejects ascetic and Stoic extirpation."
+  },
+  "L04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The second Enquiry and the four essays on happiness treat happiness as morality's aim, without assigning life a point."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Sceptic: happiness depends heavily on temperament and fortune; Stoic claims are overblown."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Showed cheerful resignation himself, but The Sceptic doubts that philosophical reflections can calm the mind."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Of Suicide and The Sceptic: nothing is valuable in itself; worth comes from human passion."
+  },
+  "L08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Philo in Dialogues 10 stresses life's misery, but calls the balance incalculable; Hume's own outlook was cheerful."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Of Suicide and his calm deathbed conversations reported by Boswell and Adam Smith."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Enquiry 1: the mixed life is best; be a philosopher, but amid all your philosophy be still a man."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He praises industry and action, but has no doctrine about hardship and greatness."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Of Refinement in the Arts defends luxury; the second Enquiry scorns the monkish virtues of self-denial."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for custom and reputation and his advice to accommodate established forms."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Second Enquiry 9: celibacy, fasting, solitude and self-denial are monkish virtues, really vices."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of friendship, conversation and family affection as chief sources of happiness."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Of Refinement in the Arts: action is one of the three ingredients of happiness, with pleasure and repose."
+  },
+  "P01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Treatise 3.2.7 and Of the Origin of Government: government is needed to enforce justice, but should be limited."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he weighs liberty against authority by utility and custom, accepting an established church for stability."
+  },
+  "P03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Of Commerce dislikes great disproportion, but the second Enquiry calls equality impracticable and pernicious; justice protects property."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: rules of justice serve general public utility, not priority for the worst-off."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Treatise: property is an artificial convention, not a natural right; he accepts moderate taxation."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Treatise: stability of possession is the first condition of society and peace."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Idea of a Perfect Commonwealth filters popular power through layered representation; he feared faction and the mob."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essays and History: custom and long possession give authority; he distrusts speculative schemes, while attacking superstition."
+  },
+  "P09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Of Passive Obedience: resistance is justified only in extreme tyranny, and the presumption favours obedience."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Treatise, Of the Laws of Nations: the morality of princes has the same extent but less force than private morality."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: institutions should be designed to work even with knaves; government exists to secure justice."
+  },
+  "P12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Of the Jealousy of Trade wishes other nations to prosper, yet his ethics endorses partiality to one's own."
+  },
+  "P13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Economic essays (Of the Balance of Trade, Of the Jealousy of Trade) argue against mercantilist restrictions."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He explains history by opinion, interest, faction and custom, not one struggle of oppressors and oppressed."
+  },
+  "P15": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Of the Original Contract: governments rest on usurpation, habit and utility, not consent."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enquiry 8 and Treatise: rewards and punishments work as motives producing good and preventing evil actions."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Of Refinement in the Arts: industry, knowledge and humanity advance together; but progress is not guaranteed."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "History shows the rise and decay of arts and states with no providential plan (Natural History, History of England)."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Of Refinement in the Arts: progress in the mechanical arts brings knowledge, sociability and humanity."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Of the Standard of Taste: beauty is no quality in things but a sentiment in the mind."
+  },
+  "C05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Of the Rise and Progress of the Arts prefers general causes; Of Parties in General honours legislators and founders most."
+  },
+  "C06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "History of England: since 1688 Britain has enjoyed the most entire system of liberty known among mankind."
+  },
+  "C07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: good institutions and laws matter more than instruction; education is also a source of prejudice."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Sceptic: nothing is in itself valuable or beautiful; value arises from human sentiment."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He is the anatomist, not the painter, of morals; though he hoped to weaken superstition."
+  },
+  "S02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Scepticism checks dogmatism and superstition, but The Sceptic doubts philosophy's medicine; his main aim is a science of man."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Treatise proposed a complete system of the sciences; the mature Enquiries stress the narrow limits of understanding."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Enquiry 12: antecedent Cartesian doubt is unattainable and incurable; only a moderate version is reasonable."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Treatise 1.4.7 and Appendix: reason ends in contradictions he cannot reconcile; nature, not argument, lets us carry on."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Treatise 1.4.7 and Enquiry 1: abstruse thought brings melancholy cured by ordinary life, yet he keeps philosophising."
+  }
+ }
+}

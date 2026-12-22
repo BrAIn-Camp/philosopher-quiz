@@ -1,0 +1,598 @@
+{
+ "id": "f-a-hayek",
+ "profile": {
+  "displayName": "F. A. Hayek",
+  "dates": "1899–1992",
+  "blurb": "Hayek saw society's most useful institutions, such as markets, law, and morals, as growing without anyone designing them. Because knowledge is scattered among millions of people, freedom under general rules works better than central planning.",
+  "primaryWork": {
+   "title": "The Road to Serfdom",
+   "note": "Short, passionate, and written for general readers; shows why he feared central planning."
+  },
+  "introBook": {
+   "title": "Friedrich Hayek: The Ideas and Influence of the Libertarian Economist",
+   "author": "Eamonn Butler"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Sensory Order: mental events are a particular order of physical events, though we must keep a practical dualism in explanation."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Sensory Order: science reclassifies sensory experience, but there is no truer Platonic realm behind it."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his evolutionary account of mind and institutions in Law, Legislation and Liberty; not a stated metaphysical thesis."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his methodological individualism and his emphasis on dispersed, distinct persons and facts."
+  },
+  "R05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his evolutionary view of mind; Popper-like objective abstract structures interested him, but he defended no Platonism."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Law, Legislation and Liberty: rejects reading purposes into orders that arose by evolution without design or aim."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Sensory Order explains mind as an order arising within the physical nervous system."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty and The Sensory Order treat conduct as causally determined in principle, though never predictable in detail."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "'The Theory of Complex Phenomena' and Nobel lecture: order exists, but minds can grasp only its general patterns."
+  },
+  "R10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Sensory Order: sensory qualities consist entirely in their relations to one another; the wider claim is an inference."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Sensory Order, which presupposes an external physical order distinct from the sensory order of the mind."
+  },
+  "G01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Fatal Conceit: a professed agnostic who could not attach meaning to the word God in its usual sense."
+  },
+  "G02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Fatal Conceit suggests that God may personify the tradition of morals sustaining a community, not nature or a person beyond it."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from professed agnosticism and the anti-rationalist limits he sets on reason."
+  },
+  "G04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Fatal Conceit: religious beliefs, though not verifiable, preserved beneficial rules that reason could not justify."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Fatal Conceit: morals come from cultural evolution, although religion helped to transmit them."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his agnosticism and the physiological account of mind in The Sensory Order."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his agnosticism and naturalistic view of mind; nothing suggests rebirth."
+  },
+  "G08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his agnosticism, which rested on finding the idea of God unintelligible rather than on suffering."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Fatal Conceit: religions helped preserve property, family, and moral traditions on which civilisation depends."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Holds that much knowledge is tacit and cannot be stated, but it is practical know-how, not mystical insight."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Sensory Order: experience depends on prior classification built by evolution, so not all knowledge derives from sense experience."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Sensory Order: inherited dispositions of the nervous system give presuppositions prior to individual experience."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Counter-Revolution of Science and Nobel lecture: human knowledge is always limited and open to correction."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Useful rules survive because they work, but he distinguishes a practice's success from the truth of beliefs about it."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his attacks on historicism and relativist sociology of knowledge in The Counter-Revolution of Science."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "'The Use of Knowledge in Society' and The Counter-Revolution of Science: scientism ignores local, practical, and tacit knowledge."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Sensory Order: science progressively replaces sensory classifications with one based on relations in the external world."
+  },
+  "K08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Sensory Order: the mind's classifying apparatus shapes all we perceive, a broadly Kantian position."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Stresses tacit skill and unstated rules over explicit reasoning, but distrusts the instinctive emotions of the small group."
+  },
+  "K10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Respects inherited practice, yet argues that sound economics and evolved order run against natural intuitions."
+  },
+  "K11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Road to Serfdom shows totalitarian states controlling truth, but in free societies knowledge grows spontaneously."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Fatal Conceit devotes a chapter to our poisoned language in social thought, but wider problems are substantive."
+  },
+  "K13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Fatal Conceit: rejecting whatever cannot be rationally justified is the constructivist error; much inherited belief is indispensable."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Sensory Order: mind is an order in the nervous system, not a substance; only our explanations remain dualistic."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Sensory Order: the self is a continually altered pattern of neural classification, not a substance."
+  },
+  "M03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty calls the free-will dispute largely a phantom problem; liberty means absence of coercion, not causelessness."
+  },
+  "M04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Constitution of Liberty: responsibility is justified because it influences conduct, and does not need uncaused action."
+  },
+  "M05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Sensory Order, where mind is a kind of organised classification that could in principle be realised physically."
+  },
+  "M06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Sensory Order: a classifying apparatus cannot fully explain one as complex as itself, so mind never completely explains itself."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Law, Legislation and Liberty: persons are formed mostly by inherited rules and culture, though freedom allows self-direction."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Rules of conduct should restrain instinct, but the restraint comes from tradition 'between instinct and reason', not from reason itself."
+  },
+  "M09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "'Rules, Perception and Intelligibility': conscious thought is governed by rules operating above or below awareness that we cannot state."
+  },
+  "M10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Sensory Order, where mind consists of connections built up by past experience."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his agnostic, naturalistic account of mind; nothing resembles this doctrine."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "'Individualism: True and False': good institutions must work for people as they are, sometimes good and more often not."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "'Individualism: True and False': self-interest includes care for others; the point is limited knowledge, not selfishness."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Fatal Conceit: culture shapes us greatly, but inherited instincts from small groups remain; people are born different."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Fatal Conceit: humans differ through cultural evolution and extended cooperation, although they remain evolved animals."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'Individualism: True and False': rejects isolated individuals; human nature is determined by existence in society."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Fatal Conceit: nostalgia for the primitive band is an atavism; civilisation sustains billions and makes freedom possible."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Law, Legislation and Liberty: civilisation depends on learned rules that restrain instincts, enforced partly by law, largely by custom."
+  },
+  "H08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on both evolved custom and natural differences; he wrote little on sex roles."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty: people are unequal in ability, but no one can know who should lead others."
+  },
+  "H10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Biological instincts persist, yet The Fatal Conceit makes learned rules and even mind the product of cultural evolution."
+  },
+  "E01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Fatal Conceit: morals evolve and have no absolute justification, although some rules are necessary for civilisation."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Moral traditions differ, but The Fatal Conceit judges them by their capacity to sustain large and prosperous orders."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Law, Legislation and Liberty criticises act utilitarianism: we cannot know all results, so we need general rules."
+  },
+  "E04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his reliance on general rules of honesty, which he defends for their social function, not absolutely."
+  },
+  "E05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Law, Legislation and Liberty: morals in the extended order consist above all in observing abstract rules."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Fatal Conceit: morality lies between instinct and reason, a learned tradition rather than sympathy or design."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Law, Legislation and Liberty: extended order replaces strong duties to known companions with a few abstract duties to everyone."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his wholly human-centred account of morals as rules for cooperation among persons."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Fatal Conceit criticises intellectual revolt against inherited morals; freedom should still permit experimental nonconformity."
+  },
+  "E10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Defends pursuing one's own chosen aims, including altruistic ones; denies that this means egoism."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Fatal Conceit: solidarity and altruism suit small groups; extended to all of society they would destroy it."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty: coercion is justified to prevent worse coercion, including law enforcement and defence."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that people follow or break rules through habit and instinct, not from moral knowledge."
+  },
+  "E14": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Road to Serfdom: no complete ethical code ranks all human ends, so people must follow their own values."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Fatal Conceit and Law, Legislation and Liberty reject hedonism; pleasure is a guide, not the ultimate end."
+  },
+  "L02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Constitution of Liberty values cultural leaders and refined tastes, but denies authority to impose one scale of value."
+  },
+  "L03": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from The Constitution of Liberty, where striving for new wants drives progress and discovery."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty: progress may not make us happier; striving and learning matter in their own right."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address whether virtue secures happiness in extreme conditions."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Road to Serfdom praises submission to impersonal forces we cannot control; peace of mind is not the point."
+  },
+  "L07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that individuals pursue ends of their own, but within values given by inherited tradition."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his favourable picture of growing civilisation and multiplying opportunities for life."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no philosophical position on fearing death."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his respect for scholarship alongside his insistence on the worth of practical, unscholarly knowledge."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Constitution of Liberty: effort, risk, and failure under competition develop people and spread useful knowledge."
+  },
+  "L12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty: new wants and luxuries tried first by the rich benefit everyone; progress is valuable."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty praises individual experiment and eccentricity, though it values voluntary conformity to conventions."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of worldly striving, commerce, and civilisation."
+  },
+  "L15": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Fatal Conceit: intimate bonds remain vital in small groups, but their morals must not govern the wider order."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Constitution of Liberty, which prizes using one's own knowledge and skills in freely chosen work."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty: government needs a monopoly of coercion to enforce law, but strictly limited by general rules."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Constitution of Liberty: coercion is justified chiefly to prevent coercion, but he allows taxation for public services and minimum provision."
+  },
+  "P03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Law, Legislation and Liberty: large differences are unavoidable in a free order, and 'social justice' is a mirage."
+  },
+  "P04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Law, Legislation and Liberty: supports a safety net and improving anyone's chances, but rejects arranging society by outcome."
+  },
+  "P05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty: attacks progressive taxation as discrimination, yet allows proportional taxes for a minimum income and services."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Fatal Conceit: several property is the foundation of morals, freedom, and civilisation."
+  },
+  "P07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Law, Legislation and Liberty: supports democracy as peaceful change, but strongly opposes unlimited majority rule; experts are also dangerous."
+  },
+  "P08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Fatal Conceit and The Constitution of Liberty: grown institutions carry more experience than any individual's reason can hold."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Favours gradual evolution within tradition and condemns revolutionary reconstruction; though tyranny might be resisted."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Road to Serfdom: 'the end justifies the means' destroys morals; governments must obey general rules."
+  },
+  "P11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty: moral conduct matters only when free, and it is not for government to impose virtue."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Supported international federation and rejected nationalism, but thought wide solidarity could not replace local attachments."
+  },
+  "P13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "'The Use of Knowledge in Society': prices use dispersed knowledge no planner could gather; the state still supplies law and some services."
+  },
+  "P14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Capitalism and the Historians and The Road to Serfdom reject class-struggle history; exchange is mutually beneficial."
+  },
+  "P15": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty: legitimacy lies in limiting power by general rules; explicit consent is not the test of freedom."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty: assigning responsibility aims to make people act more rationally in future."
+  },
+  "P17": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Law, Legislation and Liberty: injustice requires unjust conduct by someone; unplanned market patterns are not oppression."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty: civilisation and its rules evolve and spread successfully, but no law guarantees moral improvement."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Counter-Revolution of Science: rejects historicist laws and goals; social evolution has no predetermined direction."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty: material progress widens opportunity, though he criticises engineering ways of thinking."
+  },
+  "C04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his denial that science is all knowledge; he gives no developed view of art as truth."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "'Individualism: True and False': institutions grow from countless actions, though innovators and minority leaders do matter."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty: modern commercial society brought unmatched freedom, but the twentieth century endangered it."
+  },
+  "C07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty supports general education, but warns that state control and rationalist schooling threaten freedom."
+  },
+  "C08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Constitution of Liberty treats conservation mainly as wise use of resources for people."
+  },
+  "S01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Sought to influence politics through ideas, but held that social theory should first reveal the limits of deliberate change."
+  },
+  "S02": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice: philosophy clarifies knowledge, institutions, and liberty, not private distress."
+  },
+  "S03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "His works form a connected system, but he denies that one mind can hold a complete account of complex orders."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Law, Legislation and Liberty: Cartesian doubt of all that cannot be proven is the root of constructivist rationalism."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Inferred from The Fatal Conceit: we must live at once by conflicting rules for small group and extended order."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Constitution of Liberty: civilisation advances by letting us act successfully without thinking everything out."
+  }
+ }
+}

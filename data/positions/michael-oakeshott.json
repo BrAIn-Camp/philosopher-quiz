@@ -1,0 +1,598 @@
+{
+ "id": "michael-oakeshott",
+ "profile": {
+  "displayName": "Michael Oakeshott",
+  "dates": "1901–1990",
+  "blurb": "Oakeshott distrusted attempts to run life from abstract plans, holding that we learn how to live through inherited practices. Politics should keep civil order under law, leaving people free to pursue their own adventures and conversations.",
+  "primaryWork": {
+   "title": "Rationalism in Politics and Other Essays",
+   "note": "Elegant stand-alone essays, including 'On Being Conservative', that show his whole temperament."
+  },
+  "introBook": {
+   "title": "Michael Oakeshott: An Introduction",
+   "author": "Paul Franco"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Experience and Its Modes: matter and energy belong to science, one abstract mode of experience, not to reality as a whole."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Experience and Its Modes: modes are partial and abstract, but reality is experience made coherent, not something hidden behind it."
+  },
+  "R03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from On History and On Human Conduct, where identity is continuity within change and no practice stands still."
+  },
+  "R04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Experience and Its Modes, following Bradley, treats reality as one coherent whole, but his later work celebrates irreducible plurality."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Experience and Its Modes: nothing is real apart from experience; mathematical ideas belong to the scientific mode."
+  },
+  "R06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "On Human Conduct: natural processes are not purposive; only intelligent agents' actions have purposes."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Experience and Its Modes: reality is experience and inseparable from thought, though he later dropped metaphysical idealism."
+  },
+  "R08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "On Human Conduct and On History: human actions are free, intelligent responses; historical events are contingently related, not necessitated."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Experience and Its Modes seeks coherence in experience, but his later writings deny any final rational key to the world."
+  },
+  "R10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Experience and Its Modes: identity depends on a world of ideas; historical events are made up by relations to other events."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Experience and Its Modes: there is no reality separate from experience, so a world wholly without mind is an abstraction."
+  },
+  "G01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from early essays such as 'Religion and the World', sympathetic to Christianity; he treats belief as practical, not metaphysical."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from On Human Conduct, where religious faith reconciles us to finitude rather than worshipping nature."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Experience and Its Modes: religion is a form of practice; philosophical proof of a personal God mistakes its character."
+  },
+  "G04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "On Human Conduct: faith reconciles us to life's unavoidable dissonances, but its insight is practical, not theoretical truth."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Human Conduct: moral practices are human vernacular languages of conduct, not dependent on divine command."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Religion and the World' and On Human Conduct, which stress present living over an afterlife."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian-inflected, this-worldly thought; nothing in it suggests rebirth."
+  },
+  "G08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from On Human Conduct: religion's task is reconciling us to unavoidable misfortune and wrongdoing, not explaining it away."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Human Conduct and early essays treat religion as a graceful completion of moral life, although dogmatic politics is dangerous."
+  },
+  "G10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Holds that practical knowledge cannot be fully stated and poetry is contemplative delight, but claims no mystical access to truth."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Experience and Its Modes: all experience already involves thought; there is no raw observation given apart from judgement."
+  },
+  "K02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "'Learning and Teaching': human beings are what they learn to become; knowledge is inherited culturally, not inborn."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Experience and Its Modes: every mode is conditional; On Human Conduct calls theorising an unfinished journey of understanding."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Experience and Its Modes criticises pragmatism: practical success is an abstract test, not truth itself."
+  },
+  "K05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Experience and Its Modes: truth is relative to its mode, although philosophy seeks what is satisfactory without qualification."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Experience and Its Modes and 'The Voice of Poetry': science is one voice beside history, practice, and poetry."
+  },
+  "K07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Experience and Its Modes: science is an abstract, quantitative world of ideas, not a progressive picture of reality itself."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Experience and Its Modes: experience is always mediated by thought, but he denies an unknowable reality lying behind it."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "'Rationalism in Politics': tacit, practised judgement surpasses technique, though this is skill rather than feeling."
+  },
+  "K10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Trusts customary practical knowledge in conduct, but philosophy dissolves common sense's assumptions in Experience and Its Modes."
+  },
+  "K11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his picture of education and inquiry as an inherited conversation, not a disguise for power."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Philosophy, in Experience and Its Modes, examines presuppositions; the errors are of irrelevance between modes, not just of language."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "'Rationalism in Politics': demanding explicit proof for every belief destroys the unstated knowledge on which practice rests."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "On Human Conduct: rejects the mind as a separate thing, but also denies that intelligence can be described as brain process."
+  },
+  "M02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Experience and Its Modes makes the self a changing world of ideas; On Human Conduct gives it a history and self-made identity."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "On Human Conduct: agents are free because their conduct is an intelligent, chosen response, not an effect of causes."
+  },
+  "M04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from On Human Conduct: actions are not causally produced in the scientific sense, so the premise is rejected."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Learning and Teaching' and On Human Conduct, where understanding is learned self-disclosure, not mechanical process."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Human Conduct: reflective consciousness is misdescribed when explained as physical or psychological process."
+  },
+  "M07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "On Human Conduct: a human being has a history but no nature; he is what he becomes in conduct."
+  },
+  "M08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "'Rationalism in Politics' and 'The Tower of Babel': reason cannot stand outside habit and rule conduct as sovereign."
+  },
+  "M09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "On Human Conduct rejects explaining action by unconscious psychological forces, though much practical knowledge remains unstated."
+  },
+  "M10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from On Human Conduct, where a self is a learned, remembered history of self-understanding."
+  },
+  "M11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his stress on finite, historic individuality, despite the Bradleian background of Experience and Its Modes."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "On Human Conduct and 'The Tower of Babel': people are flawed, various, and unperfectible, though capable of civility."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "On Human Conduct: agents pursue imagined satisfactions, but these need not be selfish; Hobbes too, he argues, allowed generous pride."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "'Learning and Teaching': nothing human is inherited biologically; we learn to be human, though actively, not as blank material."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'Learning and Teaching': human beings live in a world of meanings and learning that marks them off from natural organisms."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "On Human Conduct and 'The Voice of Poetry': we become human in inherited practices and conversation, yet individuality is prized."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'The Voice of Poetry': civilisation is a precious inheritance of conversation; he never longs for primitive simplicity."
+  },
+  "H07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Politics needs enforceable rules to contain collision among passionate people, though habits of civility do most of the work."
+  },
+  "H08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that conduct is learned rather than natural, together with his acceptance of inherited customs."
+  },
+  "H09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from 'The Masses in Representative Democracy', which contrasts individuals and anti-individuals but makes both historical characters."
+  },
+  "H10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "On Human Conduct and 'The Masses in Representative Democracy': individuality is a historical achievement, not an unchanging nature."
+  },
+  "E01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Human Conduct: moral practices are historic, invented languages; they have no foundation outside themselves."
+  },
+  "E02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Moralities are local vernaculars that no universal standard ranks, yet he freely prefers the European morality of individuality."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On Human Conduct: moral rules are conditions on conduct, not tools for producing the best results."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from On Human Conduct, where moral rules are used with judgement and do not command particular actions."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "'The Tower of Babel': the best moral life is habit of affection and conduct, not reflective application of rules or ideals."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Tower of Babel: morality lies in habitual affection and practice, neither reflective reason nor simple sympathy."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from 'On Being Conservative', which prizes the familiar and near, and from his suspicion of universal ideals."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from On Human Conduct, which makes moral relationships hold between intelligent human agents."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "'The Tower of Babel' defends customary morality, although he admired individuality and warned against the anti-individual mass."
+  },
+  "E10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from On Human Conduct: self-chosen satisfactions are legitimate, but moral conduct limits them and self-enactment is not selfishness."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from On Human Conduct, where morality is a practice of many considerations, not one leading sentiment."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from On Human Conduct: civil rule rests on enforceable law and defence of the state."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from 'The Tower of Babel': good conduct comes from habit, not moral knowledge that guarantees action."
+  },
+  "E14": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "'The Tower of Babel' and On Human Conduct: moral traditions contain many goods with no master ideal or rational ranking."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from On Human Conduct and his essays, which value many goods, including poetry, friendship, and play."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'The Voice of Poetry' and essays on liberal learning: contemplation, friendship, and learning are enjoyed for themselves, above utility."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Work and Play: endless wants bring frustration, but On Human Conduct accepts desire as basic to agency."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Human Conduct: there is no single end of life, and happiness is not a substantive goal common to all."
+  },
+  "L05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from On Human Conduct, which finds integrity in the motive of action rather than its uncertain success."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Human Conduct: religious faith offers reconciliation to the unavoidable frustration, wrongdoing, and transience of human life."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Human Conduct: the human condition has no given meaning; agents disclose and enact themselves in conduct."
+  },
+  "L08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his picture of life as marked by frustration yet full of delight and adventure."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from early essays on religion and On Human Conduct, which seek acceptance of mortality in present living."
+  },
+  "L10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Prized philosophy, but Experience and Its Modes says it does not guide life; 'The Voice of Poetry' sets it among other voices."
+  },
+  "L11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from On Human Conduct: he admires adventure and courage but does not make hardship a path to greatness."
+  },
+  "L12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "'Work and Play' and 'On Being Conservative' prefer enjoyment to endless acquisition and satisfaction of new wants."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Human Conduct: self-enactment in one's own terms is admirable, though always within a learned moral practice."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "'On Being Conservative': delight in present, familiar attachments is the mark of a good disposition."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'On Being Conservative': friendship and love value particular people for their own sake, not for use or improvement."
+  },
+  "L16": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "'Work and Play': the modern ideal of a life devoted to work is a misfortune; play, art, and friendship matter more."
+  },
+  "P01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "'On Being Conservative' and the Hobbes essays: authority must keep peace, but ruling should be limited, not managerial."
+  },
+  "P02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Civil association limits purposes of rule by law, but he denies that any simple abstract principle settles freedom's bounds."
+  },
+  "P03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "On Human Conduct: redistributing goods to reach an outcome turns the state into an enterprise association."
+  },
+  "P04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On Human Conduct criticises substantive distributive justice, including Rawls's, as foreign to civil association."
+  },
+  "P05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his opposition to redistributive enterprise states; he would dislike the abstract claim of natural right."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'The Political Economy of Freedom': widely spread private property is an essential part of English liberty."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "'The Masses in Representative Democracy': fears mass rule by anti-individuals, but equally rejects rule by technical experts."
+  },
+  "P08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "'Rationalism in Politics' and 'Political Education': traditions hold practical knowledge that no new ideology can supply."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Political Education': politics attends to existing arrangements by pursuing their intimations; revolutions misunderstand themselves."
+  },
+  "P10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his admiration for Hobbes and Machiavelli's realism, against his ideal of rule through law and civility."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On Human Conduct and 'On Being Conservative': government rules people pursuing their own ends; it does not improve them."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from On Human Conduct and 'Political Education', which locate politics in particular states and their own traditions."
+  },
+  "P13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "'The Political Economy of Freedom' favours competition and dispersed power, but he mocked Hayek's plan to resist planning."
+  },
+  "P14": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from On History and On Human Conduct: history has no single underlying plot, and politics is more than power."
+  },
+  "P15": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "On Human Conduct: authority rests on acknowledged rules, not consent, approval, or agreement with purposes."
+  },
+  "P16": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "On Human Conduct treats punishment as answering breaches of law, not as therapy or management of future behaviour."
+  },
+  "P17": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of ideological politics and of society as a system producing outcomes."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'The Tower of Babel' and 'Rationalism in Politics': pursuing perfection damages moral life; history shows no general improvement."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On History: the past has no goal, plan, or overall direction; historical change is contingent."
+  },
+  "C03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "'Work and Play' and other essays regret a civilisation mastered by technology, productivity, and satisfaction of wants."
+  },
+  "C04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "'The Voice of Poetry': poetry is contemplative delight and a distinct voice, not a deeper statement of truth."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On History: historical events emerge from many contingent antecedents, not from the design of great individuals."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "On Human Conduct: modern Europe made individuality possible, but collectivist enterprise states also threaten it."
+  },
+  "C07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Voice of Liberal Learning: education is initiation into an inheritance and is ruined when used to solve social problems."
+  },
+  "C08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from 'On Being Conservative' and 'Work and Play', which prefer enjoying the world to exploiting it."
+  },
+  "S01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Experience and Its Modes: philosophy seeks understanding for its own sake and has no power to guide practice."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Experience and Its Modes: philosophy pursues coherent understanding, not consolation or practical benefit."
+  },
+  "S03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Experience and Its Modes seeks fully coherent experience, but his later conversation of voices resists any single system."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Rationalism in Politics': the Cartesian wish to clear the mind of all inherited beliefs is the central error of the age."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'The Voice of Poetry' and political essays: diverse voices need not be reconciled; life's tensions are to be managed."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "'The Tower of Babel': too much self-conscious reflection weakens moral habit, although he loved thinking itself."
+  }
+ }
+}

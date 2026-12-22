@@ -1,0 +1,598 @@
+{
+ "id": "pierre-joseph-proudhon",
+ "profile": {
+  "displayName": "Pierre-Joseph Proudhon",
+  "dates": "1809–1865",
+  "blurb": "Justice lives in human conscience, not in God or the State, and it demands equal exchange between free producers. Society's opposing forces can never be abolished, only held in balance through contracts, mutual credit, and federation.",
+  "primaryWork": {
+   "title": "What Is Property?",
+   "note": "The famous, readable attack on property that made his name."
+  },
+  "introBook": {
+   "title": "Pierre-Joseph Proudhon: A Biography",
+   "author": "George Woodcock"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Philosophy of Progress and Justice: he rejects materialism and spiritualism alike as absolutist doctrines."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Justice in the Revolution and in the Church: rejects every transcendent realm in favor of immanence."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Philosophy of Progress: he affirms movement and progress everywhere and denies the Absolute."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Philosophy of Progress: reality is plural, made of groups and opposed forces, not a single One."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position on the status of mathematical objects."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from System of Economic Contradictions, which rejects Providence and any guiding design."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of idealist absolutes; ideas arise from action and labor."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Justice in the Revolution and in the Church defends liberty as a real force against fatalism."
+  },
+  "R09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "He held that society has discoverable laws of order and balance, with Justice as the law of humanity."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Philosophy of Progress: every being is a group or series; we know relations, never an absolute substance."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never clearly addressed; his writings do not settle it."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "System of Economic Contradictions: his 'anti-theism' treats God as humanity's adversary; Justice rejects transcendence."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he rejected pantheism and the humanist deification of Man along with theism."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "System of Economic Contradictions treats God as a hypothesis, not a demonstrated truth; he denies knowledge of the absolute."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Justice in the Revolution and in the Church sets reason and conscience against revelation and faith."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Justice in the Revolution and in the Church: Justice is immanent in human conscience, not handed down by God."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Justice: he sets aside personal immortality with other transcendent doctrines."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of every doctrine of an afterlife or transcendent moral order."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "System of Economic Contradictions: Providence is indicted for human misery; 'God is evil'."
+  },
+  "G09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Justice in the Revolution and in the Church: the Church is the enemy of Justice, though religion once educated humanity."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rationalist, polemical method and his rejection of mysticism."
+  },
+  "K01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Justice in the Revolution and in the Church: ideas are born from action and labor; he rejects knowledge of absolutes."
+  },
+  "K02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "De la Justice: the sense of justice is innate, but its specific laws, like our ideas generally, are learned gradually through experience."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he denies absolutes but believes social science and Justice can be demonstrated."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear theory of truth; any score would be a guess."
+  },
+  "K05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Philosophy of Progress denies fixed absolute truth, yet he treats Justice as universal."
+  },
+  "K06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his lifelong aim of a positive social science replacing religion and metaphysics."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Philosophy of Progress: knowledge advances with the movement of society."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He borrowed Kant's antinomies but took no clear stand on things in themselves."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his argumentative rationalism; sentiment needs the control of the idea."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He both appeals to universal consent and attacks received opinion; no settled view."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: Church, State, and property each sustain doctrines that protect their authority."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his attack on faith and authority as grounds of belief."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he refuses both spiritualist dualism and plain materialism."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Justice in the Revolution and in the Church: liberty is a real power of the human being."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he holds persons accountable to Justice while recognizing social causes of conduct."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Humanity makes itself through labor, he holds, yet he also insists on fixed natural roles, especially of the sexes."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Justice: conscience and the idea of right should govern the passions; he was a moral rigorist."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of the Absolute and of pantheism."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "System of Economic Contradictions rejects Rousseau's natural goodness; humans hold antagonistic tendencies, though Justice is innate."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Justice in the Revolution and in the Church: we feel our own dignity in others, apart from interest."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: an inborn sense of justice and natural differences coexist with the shaping force of institutions."
+  },
+  "H04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "What Is Property? and Justice: reason, labor, and justice set humans apart; no justice holds between man and beast."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "What Is Property?: production rests on collective force and humans are social by nature; yet he guards individual liberty."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He repeatedly attacks Rousseau; society is humanity's natural condition and progress is real."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is Property? and General Idea of the Revolution: order arises from free contract; 'anarchy is order'."
+  },
+  "H08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Justice in the Revolution and in the Church and La Pornocratie: women are naturally subordinate and belong in the household."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "What Is Property?: natural inequalities are minor and do not justify hierarchy or unequal reward."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Philosophy of Progress: humanity develops, though the sense of justice is constant."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Justice in the Revolution and in the Church: Justice is a real, universal law, though immanent in humanity."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Justice in the Revolution and in the Church: one Justice measures all institutions and eras."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He opposed the utilitarian economists: right and reciprocity, not utility, are the standard."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No explicit treatment of lying that would settle a score."
+  },
+  "E05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Justice: morality is rooted in a sense of personal dignity, expressed through reciprocal contracts."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Justice in the Revolution and in the Church: justice is both sentiment and idea, and is set against mere charity or sympathy."
+  },
+  "E07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Justice and The Federative Principle: family and locality are the primary moral units."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "What Is Property?: society and justice exist only among humans, not between humans and animals."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarianism: Justice is equality, and talent earns no exemption."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Justice: he rejects egoism and economists' self-interest, while also rejecting communist self-effacement."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He insists on justice instead of charity or fraternity, which he finds degrading as a basis of society."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "War and Peace grants a 'right of force' and a moral role to war, though he wants it transformed."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he blames institutions and conflicting interests, not ignorance alone, for injustice."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His antinomies, such as liberty and authority, never resolve; yet Justice serves as the overall measure."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his moral austerity in Justice and War and Peace: dignity and right outrank enjoyment."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Justice: the aim is justice and dignity, not well-being or happiness."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from War and Peace, which treats honest poverty as humanity's normal and dignified condition."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his combative reformism; he counsels struggle and balance, not acceptance."
+  },
+  "L07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Justice is not given by God but is immanent in humanity, neither externally built in nor freely invented."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; any score would be a guess."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Justice in the Revolution and in the Church: ideas come from labor; the worker-thinker, not the contemplative, is his model."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "War and Peace: antagonism and struggle are conditions of human strength and development."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "War and Peace: frugal 'poverty' is the law of our nature; luxury corrupts."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he prizes independent conscience and dignity, but was conservative about family and morals."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his this-worldly ethic of labor, family, and justice."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Justice in the Revolution and in the Church makes marriage and family the organ of justice, though Justice itself ranks highest."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Labor is the source of dignity, ideas, and value throughout his work, from What Is Property? to Justice."
+  },
+  "P01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "General Idea of the Revolution in the Nineteenth Century: government of man by man is oppression; contract should replace it."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he opposes state coercion, but holds strict views on family and morals."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "What Is Property?: equality of conditions is what justice requires; unearned income is exploitation."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he sought the working class's emancipation through reciprocity, not redistribution or charity."
+  },
+  "P05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "What Is Property?: the worker has a right to his product; he distrusted state taxation but attacked unearned income."
+  },
+  "P06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "What Is Property? calls property theft; Theory of Property later defends it as a counterweight to the State."
+  },
+  "P07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Favours self-management by workers and communes, but distrusts universal suffrage and representative democracy."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: a revolutionary critic of Church and State who nonetheless kept traditional peasant and family morals."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "His 1846 letter to Marx rejects revolutionary violence in favor of economic transformation."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Justice in the Revolution and in the Church: reason of state is the negation of Justice."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "General Idea of the Revolution: government has no moral mission; moral life belongs to family, workshop, and free contract."
+  },
+  "P12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Federative Principle: loyalty starts with locality and commune, federated outward; he opposed large unified nations."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Mutualism keeps exchange and competition among free producers and rejects state planning, but also rejects laissez-faire capitalism."
+  },
+  "P14": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: he sees exploitation of labor by property and authority, but frames history as antinomies seeking balance."
+  },
+  "P15": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "General Idea of the Revolution in the Nineteenth Century: free contract must replace all imposed authority."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from General Idea of the Revolution, which denies society's right to judge and punish, favoring reparation."
+  },
+  "P17": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He exposed hidden class exploitation, but defended patriarchy and voiced ethnic prejudice."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Philosophy of Progress and Justice: Justice unfolds progressively in history, despite periods of decadence."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Philosophy of Progress affirms direction and movement but denies any final, absolute end state."
+  },
+  "C03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "System of Economic Contradictions: machinery is an antinomy, both liberating labor and degrading the worker."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Du principe de l'art: art serves truth and justice and must answer to reason and conscience."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is Property?: collective force, not individual genius, produces social wealth and advance."
+  },
+  "C06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: the Revolution began liberty, but a new industrial and financial feudalism has replaced the old."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "He stressed workers' education and apprenticeship, but held economic reorganization to be the real key."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "All his theory aims at social transformation; ideas arise from and return to action."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy for him is social criticism and the science of justice, not personal healing."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He denied having a system and attacked absolutism in thought, while seeking laws of order."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his 1846 letter to Marx urging perpetual criticism and no new dogmas."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Justice and Theory of Property: antinomies do not resolve into a synthesis, as Hegel thought; they can only be balanced."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he joins thought to labor rather than disparaging reflection."
+  }
+ }
+}

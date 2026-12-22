@@ -1,0 +1,598 @@
+{
+ "id": "nezahualcoyotl",
+ "profile": {
+  "displayName": "Nezahualcoyotl",
+  "dates": "1402–1472",
+  "blurb": "Everything on earth is borrowed and breaks, even jade and gold, and no one can be sure what lies beyond death. Only flower and song, the poetry sent by the Giver of Life, lets us say something true while we are here.",
+  "primaryWork": {
+   "title": "Poems, in Fifteen Poets of the Aztec World (ed. Miguel León-Portilla)",
+   "note": "The songs attributed to him, short and readable, with helpful context."
+  },
+  "introBook": {
+   "title": "Aztec Thought and Culture",
+   "author": "Miguel León-Portilla"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the attributed songs: the Giver of Life and a possible beyond are assumed throughout, never a purely material world."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Attributed songs: earth is only a painted book of the Giver of Life, dreamlike and fleeting beside what lies beyond."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Central theme of the attributed songs: jade shatters, gold breaks, quetzal plumes tear; we are on earth only a little while."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Maffie reads Nahua thought as monism of teotl; León-Portilla sees one dual god behind all. Not explicit in his songs."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart in the surviving songs or reports."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; the songs stress the Giver of Life's inscrutable whim rather than purposes in nature."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to the mind-matter contrast in the reconstructed Nahua framework."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the songs: the Giver of Life disposes of us as he wills and death is unavoidable; Nahua day-sign fate."
+  },
+  "R09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Songs attributed to him say no one can know the Giver of Life's mind and ask whether anything true is said on earth."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these abstract terms."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Songs address Ipalnemohuani and Tloque Nahuaque; Ixtlilxochitl reports his temple to an unknown god, a report some scholars think Christianized."
+  },
+  "G02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Tloque Nahuaque is 'Lord of the Near and Nigh', present in everything (Maffie: pantheism) yet invisible and beyond reach (León-Portilla)."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the songs: the Giver of Life is hidden and unknowable; no argument reaches him."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to faith versus reason; his contrast is between flower-and-song and ordinary speech."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in the songs ties right and wrong to the Giver of Life."
+  },
+  "G06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The songs waver: they ask where we go and whether one lives in the beyond, sometimes hoping, sometimes denying."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Attributed songs insist we live on earth only once and do not return."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Songs complain that the Giver of Life mocks us and that no one can be his friend; his existence is not doubted."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his devotional songs and the temples he built at Texcoco."
+  },
+  "G10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "For him truth on earth comes through flower and song, that is, crafted poetry and words, not silent stillness. León-Portilla."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Songs ask whether anyone speaks truth on earth and whether anything is lasting; León-Portilla treats this doubt as his starting point."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from flower and song: poetry inspired from above, not observation, is the way to truth."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in this form; the dream motif is about transience rather than the mind's structuring of experience."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "León-Portilla: flower and song, poetic inspiration felt in the heart, is the only way to say true things on earth."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Nahua accounts of animating forces (teyolia, tonalli) do not map onto a mind-body split, and he does not discuss it."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He stresses that persons perish, but offers no view on whether a self persists within a life."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed, though his law code held offenders strictly to account."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; the Nahua ideal of acquiring 'a face and a heart' through education is not clearly his own doctrine."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in the songs, which appeal to the heart; any score would be a guess."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Only Maffie's general teotl monism would imply this; nothing in the attributed songs says it."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Songs treat friendship and the gathering of nobles as what gives earthly life warmth and fullness."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he was a builder of cities, gardens and aqueducts."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from the severe legal code of Texcoco credited to him by Ixtlilxochitl, with death for many offences."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his life: hereditary ruler who restored his dynasty and governed through councils of nobles."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a philosophical question."
+  },
+  "E02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from León-Portilla's account of the Nahua ideal of a wise face and firm heart; yet he is also famed for laws."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his life: he retook Texcoco by war, helped destroy Azcapotzalco, and fought as a Triple Alliance ruler."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The songs urge enjoying flowers and friends while we can, but never say pleasure alone is good."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from flower and song: poetry and beauty are what is most precious and lasting on earth."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The songs doubt whether lasting happiness is possible on earth, without saying what life is for."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Some attributed songs move from grief at mortality to a calm acceptance consoled by song; others remain anguished."
+  },
+  "L07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: what gives life worth, flower and song, comes down from the Giver of Life rather than being invented by us."
+  },
+  "L08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The attributed songs are largely laments; earth is a place of sorrow, brief gladness and loss. León-Portilla's reading."
+  },
+  "L09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Songs attributed to him voice open anguish and weeping at having to die and leave earth."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his standing as a tlamatini, a sage-poet who gathered wise men at Texcoco, while also ruling and building."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed, though his youth as a hunted exile is part of his legend."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he built palaces and gardens."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: though all is fleeting, the songs cling to flowers, song and friends instead of counselling withdrawal."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Attributed songs prize friendship and brotherhood as the chief joy of our brief life."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his reign: centralized councils, courts and a harsh, strictly enforced legal code, as reported by Ixtlilxochitl."
+  },
+  "P02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from laws credited to him that punished drunkenness, adultery and breaches of rank."
+  },
+  "P03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the ranked society he ruled, with nobles and commoners kept distinct, though chronicles praise his relief of the poor."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; tribute was simply assumed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rule as hereditary tlatoani advised by councils of nobles and experts."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his reverence for the Toltec heritage and the wisdom of the ancients, standard in Nahua thought."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his life: he overthrew Tepanec rule by war, though as a dispossessed heir restoring his dynasty."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in thought; the chronicles' Cuacuauhtzin episode is conduct, not doctrine."
+  },
+  "P11": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Inferred from laws on personal morals and his councils for music, learning and education at Texcoco."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from hereditary kingship, which he fought to restore and never questioned."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; the purpose behind his harsh code is not recorded."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed by him; the Nahua succession of Suns is a cycle ending in destruction, not a goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Flower and song (in xochitl in cuicatl) is the one true thing on earth. León-Portilla's central claim about him."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed, though he sponsored schools and learning."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a question of value; flowers and birds are loved in the songs as fleeting beauty."
+  },
+  "S01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: his songs work as consolation for the anguish of mortality, though they also seek truth for its own sake."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; León-Portilla sees questioning of received belief, but no general rule of doubt."
+  },
+  "S05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: the songs hold longing for permanence and certainty of death side by side without resolving them."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  }
+ }
+}

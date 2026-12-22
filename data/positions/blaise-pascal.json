@@ -1,0 +1,598 @@
+{
+ "id": "blaise-pascal",
+ "profile": {
+  "displayName": "Blaise Pascal",
+  "dates": "1623–1662",
+  "blurb": "Human beings are great and wretched at once: thinking reeds lost between two infinities, restless and self-deceived. Reason cannot settle what matters most; only the heart, moved by grace, finds the hidden God.",
+  "primaryWork": {
+   "title": "Pensées",
+   "note": "Short, vivid fragments on the human condition, diversion, the wager, and faith."
+  },
+  "introBook": {
+   "title": "Pascal",
+   "author": "Alban Krailsheimer"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Pensées: three orders of body, mind and charity; the soul is immaterial and thought infinitely surpasses all bodies."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pensées: nature is an image of grace and visible things are figures of a hidden God, though the world is real."
+  },
+  "R03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Pensées on disproportion: nothing stays still for us, everything slips away; yet God, not flux, is the basic fact."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Christian creator and creature distinction throughout the Pensées; unity exists only as members of Christ's body, not as metaphysical monism."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Of the Geometrical Mind: number, space and infinity are real truths known by the heart, not human inventions."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the vacuum treatises, which mock attributing aims like 'horror of a vacuum' to nature; providence still governs creation."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pensées treat matter and mind as distinct real orders; body is real, though infinitely below thought and charity."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Writings on Grace and Pensées: predestination by grace, but the will consents; history turns on contingencies like Cleopatra's nose."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pensées, 'Disproportion of man': we are incapable of knowing either extreme; reason cannot grasp the whole or its principles."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says parts cannot be known without the whole, but offers no doctrine about natures as relations."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism about the created universe, which crushes man unknowingly; it depends on God, not on human perceivers."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Pensées and the Memorial: the God of Abraham, Isaac and Jacob, known through Jesus Christ."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Pensées: the hidden God transcends nature; deism and the God of the philosophers are rejected almost as firmly as atheism."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Pensées: metaphysical proofs are remote and convince few; the heart, not reason, perceives God; the wager replaces demonstration."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Pensées: 'The heart has its reasons'; faith is God felt by the heart, and reason's last step is recognising its limits."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pensées on justice: without true religion, fallen reason finds no natural law; justice varies with a river's boundary."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Pensées: the immortality of the soul matters so much that indifference to it is monstrous."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Orthodox Augustinian Christianity: one earthly life, then judgment and eternity; reincarnation has no place in the Pensées."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pensées: human wretchedness is evidence of the Fall and so confirms Christianity rather than counting against God."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Pensées are an apology for the Christian religion as the only cure for human wretchedness."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Memorial's night of fire and the heart's direct feeling of God; yet truth is also given in Scripture and doctrine."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Preface to the Treatise on the Vacuum: experiment rules physics, but theology rests on authority and first principles on the heart."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Pensées: the heart knows first principles such as space, time, motion and number by instinct, not by reasoning."
+  },
+  "K03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Pensées: reason cannot refute the sceptics, yet nature confounds them; the heart and faith give certainty, as the Memorial declares."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The wager gives a practical reason to believe, not a theory of truth; truth is God himself, regardless of usefulness."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pensées lament that human justice changes with latitude precisely because there is one truth, which corrupted humans cannot find unaided."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Pensées: the order of the heart and charity lies above the order of mind; physical science cannot console or save."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Preface to the Treatise on the Vacuum: science advances cumulatively; but Pensées deny we can reach nature's ultimate principles."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pensées on imagination, custom and the senses as deceiving powers that colour everything we judge."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pensées: 'the heart has its reasons which reason does not know'; the intuitive mind sees what the geometrical mind misses."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Pensées on the 'reason of effects': popular opinions are sound, but not for the reasons people think; vanity pervades them."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pensées: unable to make justice strong, we made force just; imagination and display manufacture respect and opinion."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Pensées: the great problems concern our real fallen condition, not words, though he valued clear definitions."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The wager argument and the heart's knowledge of God defend belief beyond what proof can establish."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pensées: man is composed of two opposite natures, body and soul, and cannot conceive how they are joined."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Pensées ask 'What is the self?' and find only borrowed qualities, yet he holds firmly to an immortal soul."
+  },
+  "M03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Writings on Grace: the fallen will is enslaved to concupiscence and turns to good only by efficacious grace."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Augustinian view in Writings on Grace and Provincial Letters: sinners are justly condemned though unable to do good without grace."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pensées: the arithmetic machine does things closer to thought than animals do, but nothing showing it has will."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Pensées: man cannot conceive what body is, still less mind, least of all how a body is united to a mind."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Pensées: our condition is given by creation, the Fall and grace; custom and chance, more than choice, fix our lives."
+  },
+  "M08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Pensées: reason and passions are at perpetual war and neither can win; reason is weak and must submit to the heart."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pensées on diversion and self-love: we hide our real motives and our misery from ourselves."
+  },
+  "M10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Pensées, \"What is the self?\": I can lose qualities such as judgment and memory without losing myself."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Pensées: 'the self is hateful'; the creature is infinitely distant from God and united to him only by grace."
+  },
+  "H01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Pensées: nature is corrupt since the Fall; the human heart is hollow and full of filth, retaining only traces of greatness."
+  },
+  "H02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pensées on amour-propre: each self makes itself the centre of everything; only grace-given charity breaks this."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Pensées: custom is a second nature that fixes trades and beliefs, yet concupiscence and the heart's principles are inborn."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Pensées: man is a thinking reed; all our dignity consists in thought, which the universe and beasts lack."
+  },
+  "H05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Pensées: we are 'thinking members' living only through Christ's body, yet human society rests on mutual deceit and we die alone."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Pensées: corruption comes from the Fall, not from civilisation; no natural state of innocence is recoverable."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pensées: concupiscence and force drive human affairs; laws and established power are needed to keep peace."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his remarks on custom as second nature are not applied to the sexes."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Three Discourses on the Condition of the Great: rank is human convention, not natural superiority; we choose rulers by birth to avoid strife."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pensées: greatness and wretchedness mark every human since the Fall, whatever the age or country."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pensées: true justice exists in God, though corrupted reason cannot discover it without revelation."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Pensées note that morals vary by latitude but treat this as a symptom of corruption; Christian morality is the true one."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Provincial Letters attack Jesuit casuistry that excuses acts by their intended good outcomes."
+  },
+  "E04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Provincial Letters condemn the Jesuit doctrines of equivocation and mental reservation in the name of Augustinian strictness."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Provincial Letters and Pensées: a heart changed by charity matters more than casuists' rules, though moral law stays strict."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pensées: 'true morality makes light of morality'; charity is of the heart, but it is grace, not natural sympathy."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pensées: charity is universal and he warns against particular attachments, including others' attachment to himself."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Pensées and Port-Royal Cartesianism: animals act by instinct without thought; human dignity is unique."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pensées deny natural superiority gives licence; the great owe duties, and all stand equally under God's law."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Pensées: 'the self is hateful'; we must love God alone and hate only ourselves."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Pensées: charity is the highest order, but it is first love of God, from which love of neighbour and the poor flows."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Provincial Letters attack Jesuit licence for private killing, yet Pensées accept that justice needs force and public authority."
+  },
+  "E13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Provincial Letters (Fourth) reject the Jesuit claim that sin requires knowledge; the will itself is corrupt."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Pensées: philosophers list hundreds of sovereign goods and fail; the one true good is God."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Pensées: God alone is man's true good; pleasures are diversions that hide our misery."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the three orders in Pensées: mind infinitely exceeds body, but intellectual pursuits too are vanity without God."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pensées: concupiscence makes us restless and wretched, but the root is separation from God, and desire for God is good."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Pensées: all men seek happiness without exception, but it is found only in God, not sought as an earthly end."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Pensées and Prayer on the Good Use of Sickness: the Christian finds joy in affliction, but by grace, not Stoic self-sufficiency."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his letters and Pensées: peace lies in submission to God's will; Epictetus is faulted for trusting human power."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Pensées: life's meaning is given by God and our eternal destiny; without him there is only misery and diversion."
+  },
+  "L08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pensées: the wretchedness of man without God; we chase diversion because we cannot bear our condition."
+  },
+  "L09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pensées: indifference to death and eternity is monstrous; 'the last act is bloody'. Only faith removes the terror."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Pensées: the order of charity is infinitely above the order of mind; 'all philosophy is not worth an hour's trouble'."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Prayer on the Good Use of Sickness: suffering detaches us from the world; greatness lies in knowing our wretchedness."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "His late ascetic life and Pensées: he loved poverty because Christ loved it and gave away his goods."
+  },
+  "L13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Pensées: the self is hateful; conform outwardly to custom while keeping a 'thought at the back of the mind'."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pensées and letters: detach from creatures, which pass away, and attach to God alone; the highest good itself is God."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pensées: it is unjust for anyone to attach themselves to me; I am no one's end and will die."
+  },
+  "L16": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Pensées on diversion: occupations and offices are sought to avoid thinking about ourselves; the hunt, not the hare."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pensées: civil war is the greatest of evils; force and established authority are needed to restrain concupiscence."
+  },
+  "P02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Augustinian politics and support for religious authority; liberty limited only by harm is foreign to him."
+  },
+  "P03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Three Discourses on the Condition of the Great: inequality of rank and wealth is accepted convention, tempered by duty to give."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Urged personal charity to the poor but never addressed principles for arranging society's distribution."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Three Discourses: your title to wealth rests on human institution alone, not natural right; lawmakers could have ordered otherwise."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Pensées: 'Mine, thine... that is my place in the sun': the beginning and image of the usurpation of the whole earth."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Pensées: the people must obey established laws and superiors; hereditary rule is defended as avoiding civil war."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Pensées: customs should be followed because established, not because just; theology rests on tradition, though physics does not."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Pensées: 'the greatest of evils is civil wars'; exposing the injustice of laws to the people is dangerous."
+  },
+  "P10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pensées, which accept that people must be deceived about law's origins, against Provincial Letters' rejection of ends justifying means."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pensées: politics is like ruling a madhouse; states order concupiscence, and only grace makes anyone good."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; his contrast is between earthly order and the kingdom of God, not nation and world."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed economic organisation."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pensées on justice and force: the strongest party imposes its rule and custom then makes it seem just."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pensées and Three Discourses: authority rests on custom and force and should be obeyed as established, not for consent."
+  },
+  "P16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Augustinian theology of sin, just condemnation and hell, where punishment is deserved."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He sees custom masking the origins of power, but has nothing on class, race or gender oppression."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Preface to the Treatise on the Vacuum allows progress in science only; Pensées hold human corruption constant."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pensées on prophecies and figures: history is ordered by providence around Christ and moves toward judgment."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he built a calculating machine and criticised diversion, but drew no conclusion about technology."
+  },
+  "C04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Pensées: 'How vain painting is', admired for resembling things we do not admire; theatre is a dangerous diversion."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pensées: Cleopatra's nose and Cromwell's grain of sand show trivial accidents, under providence, move history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Pensées: custom shapes belief, but only grace cures corruption; teaching alone cannot."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pensées: thinking should convert the self and lead to God; the world's order is to be left standing."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Pensées: philosophers cannot cure our misery; 'to make light of philosophy is to philosophise truly'. Only grace heals."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pensées: Descartes is 'useless and uncertain'; the heart's order proceeds by digression, not system."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pensées reject both dogmatism and Pyrrhonian doubt; the right course is submission of reason where it must submit."
+  },
+  "S05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Pensées: hold opposite truths together, greatness and wretchedness; reason cannot reconcile them, and faith embraces both."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pensées: thought is man's dignity; our fault is fleeing serious thought about our condition through diversion."
+  }
+ }
+}

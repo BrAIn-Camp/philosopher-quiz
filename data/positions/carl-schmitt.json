@@ -1,0 +1,598 @@
+{
+ "id": "carl-schmitt",
+ "profile": {
+  "displayName": "Carl Schmitt",
+  "dates": "1888–1985",
+  "blurb": "Politics rests on the distinction between friend and enemy, and order depends on a sovereign who decides when the rules run out. A jurist who joined the Nazi Party, he held that liberalism hides this hard truth behind endless discussion and procedure.",
+  "primaryWork": {
+   "title": "The Concept of the Political",
+   "note": "Brief and blunt; his core argument about friend, enemy, and the state."
+  },
+  "introBook": {
+   "title": "The Enemy: An Intellectual Portrait of Carl Schmitt",
+   "author": "Gopal Balakrishnan"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Roman Catholicism and Political Form and Political Theology: a Catholic thinker hostile to materialist and economic-technical world views."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "A jurist; no metaphysics of appearance and reality."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on flux as a metaphysical thesis."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Concept of the Political: the political world is a pluriverse of real, opposed groupings."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed mathematics."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No doctrine of natural purposes."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed idealism as metaphysics."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Political Theology: the exception and the decision break lawful regularity, as the miracle does in theology."
+  },
+  "R09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Political Theology: the exception escapes every general rule; he criticises the rationalist picture of a law-bound world."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on this metaphysical question."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed realism about the external world."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A lifelong, if unorthodox, Catholic; Political Theology and his later appeal to the katechon assume a transcendent God."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Political Theology: laments the nineteenth century's turn from transcendence to immanence and pantheism."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never discussed proofs of God."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Catholicism and his sympathy for Donoso Cortés against Enlightenment rationalism."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Political Theology and The Tyranny of Values: without transcendence, order has only man-made values that conflict."
+  },
+  "G06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Catholic faith; not argued in his works."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Catholic faith, which excludes reincarnation."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address the problem of evil as an argument against God."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Roman Catholicism and Political Form praises the Church as the great bearer of authority and representation."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed mystical experience."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of knowledge."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of knowledge."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on scepticism."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of truth."
+  },
+  "K05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Concept of the Political: political concepts are polemical and tied to a concrete situation; no neutral standpoint."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Age of Neutralizations and Depoliticizations and Political Theology: rejects scientific-technical positivism as the measure of thought."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed scientific realism."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed this Kantian question."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position; Political Romanticism attacks emotional subjectivism, but that is a different point."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed common sense as a test of theory."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His 1932 essay on imperialism: the truly powerful decide what political and legal concepts mean."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the nature of philosophical problems."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the ethics of belief."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed philosophy of mind."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his decisionism and Catholic doctrine; genuine decision is not derived from anything prior."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed determinism and responsibility."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed machine thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed consciousness."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on the ordering of the soul."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the unconscious."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The idea has no counterpart in his thought."
+  },
+  "H01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Concept of the Political: every genuine political theory presupposes that man is dangerous and problematic."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Concept of the Political: people kill and die for political community; he rejects liberalism's economic man."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His anthropological pessimism, tied to original sin, treats human dangerousness as given by nature."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address the human and animal difference."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His attack on liberal individualism: people exist politically as members of a concrete people and order."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects the Rousseauian belief in natural goodness as the root of anarchism and liberalism; Political Theology."
+  },
+  "H07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Political Theology and The Concept of the Political, following Hobbes and Donoso Cortés: dangerous man needs authority."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the question."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His authoritarian theory of the state and his 1930s defence of leadership assume command and obedience."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Concept of the Political: enmity and human dangerousness cannot be abolished by progress."
+  },
+  "E01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Disputed: Catholic natural law in the background, but his decisionism and The Tyranny of Values distrust objective values."
+  },
+  "E02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He rejects universal morality applied across political units, but is no egalitarian relativist about cultures."
+  },
+  "E03": {
+   "score": -2,
+   "confidence": 1,
+   "basis": "Inferred from The Tyranny of Values, which attacks sacrificing lower values to higher ones, and his scorn for economic calculation in politics."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of political necessity and the exception."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on virtue versus rules."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on the source of morality."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Concept of the Political: humanity is not a political subject; whoever invokes humanity wants to cheat."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed animals."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a Nietzschean theme of his; no clear position."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Concept of the Political: the political community can demand the sacrifice of life; liberal self-interest cannot ground that."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He treats humanitarian moralism as a mask for power and a way of dehumanising the enemy."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Concept of the Political: the real possibility of war and killing defines the political."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His stress on original sin and real evil; Political Theology follows Donoso Cortés here."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Tyranny of Values: values clash and each seeks to dominate; but he answers with decision, not tolerance."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He despises a world reduced to consumption and entertainment, lacking political seriousness."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Concept of the Political: a pacified world of amusement would lack the seriousness that gives life weight."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position."
+  },
+  "L07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Catholicism and his scorn for self-posited values in The Tyranny of Values."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on the contemplative life."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that conflict and readiness to die give human life its seriousness."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position."
+  },
+  "L13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Political Romanticism attacks the romantic self that treats the world as an occasion for its own expression."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position."
+  },
+  "P01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Concept of the Political and his Hobbes book: protection and obedience are the ground of the state."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His whole critique of liberalism rejects the individual-liberty principle as a denial of the political."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The homogeneity he requires for democracy is national, not economic; no stand on wealth gaps."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never framed justice in these terms."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he favoured private enterprise, but no individual right stands against the state."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Nomos of the Earth: appropriation and division of land are the foundation of every legal order."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Constitutional Theory: the people is the constituent power, but can only acclaim; a leader or sovereign actually decides."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Sympathetic to counter-revolutionaries, yet Political Theology says traditional legitimacy is gone and only decision remains."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Order comes first; his work on dictatorship and the katechon aims at restraining revolution and chaos."
+  },
+  "P10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Political Theology: the sovereign suspends law in the exception. In 1934 he defended Hitler's killings as upholding the law."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He rejects the neutral liberal state and sees the state as a substantive unity, though protection is its core."
+  },
+  "P12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Concept of the Political: the political world is a pluriverse; a world state would end politics."
+  },
+  "P13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "His 1932 lecture on a strong state and sound economy wants a free economy under an authoritarian state; he scorns economism."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "History is conflict between friend and enemy groupings, such as peoples and states, not between powerful and powerless."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Authority rests on protection and decision; Hobbes's maxim that authority, not truth, makes law is his motto."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of punishment's aim."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not analyse society in these terms."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects the liberal faith in progress; human dangerousness is permanent."
+  },
+  "C02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "His Christian view of history has an end and a restrainer, the katechon, but he denies any progressive direction."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Age of Neutralizations and Roman Catholicism and Political Form: technical thinking is spiritually empty and falsely neutral."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Hamlet or Hecuba treats art and history, but gives no such thesis."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Political Theology: the decision is always personal, made by a concrete sovereign."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He treats liberal freedoms as depoliticising illusions that hide who actually rules."
+  },
+  "C07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Political Theology shares Donoso Cortés's scorn for the belief that discussion and education can tame man."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on nature's value."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim that concepts are polemical weapons aimed at a concrete opponent."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No such conception of philosophy."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Political Theology: the exception is more interesting than the rule and breaks every closed system."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He sides with authority and decision against Enlightenment criticism and endless discussion."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Roman Catholicism and Political Form praises the Church as a complex of opposites; enmity itself is never overcome."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his scorn for endless discussion in place of decision; Political Romanticism and Political Theology."
+  }
+ }
+}

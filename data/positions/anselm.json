@@ -1,0 +1,598 @@
+{
+ "id": "anselm",
+ "profile": {
+  "displayName": "Anselm of Canterbury",
+  "dates": "c. 1033–1109",
+  "blurb": "God is that than which nothing greater can be thought, and a believing mind can find necessary reasons for what faith holds. Rational creatures exist to love God and to keep justice for its own sake.",
+  "primaryWork": {
+   "title": "Proslogion",
+   "note": "Brief and prayerful, it contains the famous ontological argument for God's existence."
+  },
+  "introBook": {
+   "title": "Anselm",
+   "author": "Sandra Visser and Thomas Williams"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Monologion and Proslogion: the supreme nature is spirit; rational souls are incorporeal."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Monologion: creatures scarcely exist compared with God and exist more truly in the divine Word."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Monologion: the supreme essence is immutable and eternal, beyond time and change."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Monologion: one supreme nature creates all else from nothing; creatures are really distinct from it."
+  },
+  "R05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "De veritate; Monologion 18: truth is eternal, without beginning or end, independent of human thought."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De veritate: each thing has a rightness in being and doing what it was made for."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the supreme spirit creates everything, but corporeal creatures are real."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Concordia and De Libertate Arbitrii: free choices are not necessitated, by foreknowledge or by anything preceding them."
+  },
+  "R09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Monologion and Cur Deus Homo proceed by \"necessary reasons\"; faith seeks and finds understanding."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Monologion: things have natures graded in dignity, patterned on the divine exemplar."
+  },
+  "R11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from realism about natures; they depend on the divine Word, not on human perceivers."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Proslogion 2–4; Monologion."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Proslogion: God is that than which nothing greater can be thought, creator beyond all things."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Monologion argues by reason alone; Proslogion gives the single argument."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Proslogion 1: \"I believe in order to understand\"; Monologion 64 concedes the Trinity is beyond comprehension."
+  },
+  "G05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Monologion 1: all good things are good through one supreme good; God is justice itself."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Monologion 69–72: the rational soul is immortal, made to love God without end."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Christian eschatology in Cur Deus Homo and Monologion: one life, then eternal beatitude or misery."
+  },
+  "G08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "De casu diaboli: evil is privation arising from free will; God justly permits and orders it."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A monk and archbishop for whom the Christian faith is the way to the blessedness humans were made for."
+  },
+  "G10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Proslogion 1 seeks God in the inner chamber and God exceeds thought, yet Anselm argues rigorously in words."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Proslogion and Monologion reason a priori, from concepts, not from observation."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear doctrine of innate knowledge."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Claims necessary reasons that compel assent; Proslogion says God cannot even be thought not to exist."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "De veritate: truth is rectitude perceptible by the mind alone."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De veritate 13: there is one supreme truth in all true things."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his method of faith and a priori reason."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "De veritate 6: the senses report truly; error lies in the soul's judgment."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He seeks necessary reasons throughout, though his Prayers and Meditations are intensely affective."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "De grammatico and De casu diaboli untangle puzzles through improper usage, but the questions are real."
+  },
+  "K13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Proslogion 1: \"I do not seek to understand in order to believe\"; belief comes first."
+  },
+  "M01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Monologion: the rational soul is incorporeal and immortal."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Monologion: the rational mind is an enduring image of God that remembers, understands and loves."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De libertate arbitrii; De casu diaboli: the will determines itself, though freedom is not defined as power to sin."
+  },
+  "M04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "De casu diaboli: guilt requires a choice originating from the creature itself; the standard libertarian reading (Rogers)."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "De casu diaboli: nature is given by God, though our justice or injustice comes from our own will."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Monologion: the rational mind is what is highest in us, and the will should follow what reason sees to be right."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Monologion: the creature is made from nothing and is utterly unlike the supreme essence."
+  },
+  "H01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "De conceptu virginali: human nature was created just but is now born with original sin."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Casu Diaboli and De Concordia: besides the will for benefit there is a will for justice, kept for its own sake."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De conceptu virginali: original sin and the will's affections are inherited, not learned."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Monologion 66–68: the rational mind alone images God and was made to love him."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: fallen wills cannot keep justice without grace, yet Eadmer's Life shows him urging gentleness over beatings."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from one rational nature and inherited original sin in all Adam's descendants."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De veritate 12: justice is rectitude of will kept for its own sake; God is supreme justice."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from one supreme justice and truth for all."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Cur Deus Homo I.21: not even saving the whole world could justify one act against God's will."
+  },
+  "E04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "He follows Augustine that lying is sin; Cur Deus Homo treats lying as incompatible with God's justice."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "De veritate: justice lies in the will's uprightness and motive, not in outward acts alone."
+  },
+  "E06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "De veritate: rectitude is perceived by the mind; justice belongs to rational will."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Monologion's ranking of natures, with rational nature far above the animal."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from justice as binding rectitude for every rational will."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "De casu diaboli: preferring one's own benefit to justice was the devil's sin; Christ's self-offering is supreme."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Justice, the rectitude of will, is the centre of his ethics; mercy is treated in relation to it (Proslogion)."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "De casu diaboli: the devil sinned knowingly, simply because he willed it."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Monologion 1: all goods derive from and are measured by one supreme good."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "De casu diaboli: benefit or pleasure must be subordinate to justice; God is the supreme good."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the hierarchy of goods and the joy of the blessed in Proslogion 25–26."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: desire for happiness is God-given; misery comes from abandoning justice."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Cur Deus Homo II.1: rational nature was made to be happy enjoying God, but justice must be willed for itself."
+  },
+  "L05": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Cur Deus Homo defines happiness as a sufficiency without any want; the just may suffer hopefully now, but blessedness comes later."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his teaching of obedience and conformity of the will to God's."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Monologion 68; Cur Deus Homo II.1: the rational creature was made to love and enjoy God."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Proslogion 1 laments humanity's wretched exile after the Fall."
+  },
+  "L09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "His Meditations dwell on dread of judgment as a spur to repentance."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Proslogion: the mind is raised to contemplate God; he chose and praised monastic life."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "A Benedictine monk who urged correspondents to leave worldly goods for monastic poverty."
+  },
+  "L13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The upright will obeys God; monastic obedience is central to his letters and life."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "His letters urge contempt of the world for the sake of God, who alone is the highest good."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "God alone is to be loved above all (Monologion), though his letters of friendship are famously warm."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from monastic discipline and obedience as goods."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of hierarchical church authority."
+  },
+  "P08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "He insists he says nothing at odds with the Fathers, above all Augustine (Monologion prologue), though his method was new."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his nonviolent resistance and exile under William II and Henry I."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Cur Deus Homo I.21: nothing justifies acting against God's will, whatever the good gained."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in his writings."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his insistence on obedience to God, pope and monastic superiors."
+  },
+  "P16": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Cur Deus Homo I.12–15: justice demands that sin be either punished or satisfied."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cur Deus Homo I.16–18: creation moves toward completing the heavenly city's number of the blessed."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Cur Deus Homo prizes the beauty and fittingness of reasons, but as part of rational argument."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a social claim."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Monologion: every nature is good through the supreme good, in graded degrees."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Proslogion: understanding is sought for contemplation and joy in God."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: his aim is understanding of faith and joy, not relief of mental troubles."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Proslogion preface: he sought one argument sufficient to prove all that is believed about God."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Proslogion 1; Letter on the Incarnation of the Word: faith first, then understanding."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Proslogion 9–11 and De concordia reconcile mercy with justice and foreknowledge with freedom by reason."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He holds it negligent not to seek understanding of what we believe (Cur Deus Homo)."
+  }
+ }
+}

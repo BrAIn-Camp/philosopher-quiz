@@ -1,0 +1,598 @@
+{
+ "id": "dogen",
+ "profile": {
+  "displayName": "Dōgen",
+  "dates": "1200–1253",
+  "blurb": "Enlightenment is not a distant goal but is realised in the very act of wholehearted practice, above all seated meditation. Everything impermanent, mountains, rivers, and each passing moment, is itself Buddha-nature, and the self is found by forgetting the self.",
+  "primaryWork": {
+   "title": "Shōbōgenzō (Treasury of the True Dharma Eye)",
+   "note": "Begin with its short essays Genjōkōan and Bendōwa, which hold his whole teaching."
+  },
+  "introBook": {
+   "title": "Realizing Genjokoan: The Key to Dogen's Shobogenzo",
+   "author": "Shohaku Okumura"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Shōbōgenzō treats body and mind as one, and mind as mountains, rivers and earth; not physicalism."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Genjōkōan and Sansuikyō: present phenomena are themselves the full realisation of truth, not copies of something behind them."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Busshō: impermanence itself is Buddha-nature; Genjōkōan and Uji make transience fundamental."
+  },
+  "R04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Genjōkōan: the Way leaps clear of the one and the many; each thing fully keeps its own dharma-position."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: each moment and thing is complete in itself; practice is not a means toward a later end."
+  },
+  "R07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Sokushin Zebutsu and Sangai Yuishin affirm \"mind only\" but identify mind with mountains, rivers, walls and tiles."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Affirms cause and effect strongly, but takes no position on determinism as such."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: reality exceeds discriminating thought, though he valued reasoned expression more than most Zen teachers."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Accepts emptiness and interdependence, while Genjōkōan insists each thing abides in its own dharma-position."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sansuikyō: what humans see as water is a palace to fish; no world apart from beings' realisation."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Buddhism as he taught it has no creator or supreme being; buddhas are not gods."
+  },
+  "G02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reading \"divine\" as Buddha: Keisei Sanshoku and Sansuikyō say mountains and streams are the Buddha's body and voice."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The concept of proving God has no counterpart in his thought."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reading \"faith\" as trust in the Buddha Way: Bendōwa says only those of right faith can enter."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he has no God, yet holds cause and effect and the precepts fully binding."
+  },
+  "G06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Bendōwa rejects the Senika view that a permanent soul leaves the body, though he accepts karmic rebirth."
+  },
+  "G07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Sanjigō and Jinshin Inga insist on karma ripening across past, present and future lives."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The problem of evil for an all-powerful God has no counterpart in his thought."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "He was a monk who held the Buddha Dharma to be the supreme good of human life."
+  },
+  "G10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Zazen is direct realisation, but Dōtoku and Kattō insist words and sutras fully express truth."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Empiricism as a theory of knowledge has no counterpart in his thought."
+  },
+  "K02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Bendōwa: the Dharma is amply present in everyone, but it is not manifest without practice."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a question about certainty."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Sansuikyō and Genjōkōan stress that beings see differently, yet he holds there is one correctly transmitted Dharma."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Genjōkōan: we see only as far as our eye of practice reaches; yet realisation is things as they are."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Zazenshin and Fukanzazengi: \"non-thinking\" goes beyond thinking and not-thinking; it is not feeling."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ordinary views are delusion; Genjōkōan and Sansuikyō overturn everyday perception."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he treats language as a vehicle of realisation."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: practice begins from faith in the buddhas, ancestors and one's teacher."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Bendōwa: body and mind are one; the view of a separate mind is a non-Buddhist heresy."
+  },
+  "M02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Genjōkōan: to study the self is to forget the self; no abiding self."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his constant exhortation to arouse resolve and practise; no theory of free will."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Jinshin Inga: no one, however enlightened, escapes cause and effect; we bear our karma."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: we are what we practise moment by moment, not a fixed given nature."
+  },
+  "M08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Strict discipline governs desire, but through practice and dropping body-mind, not rule by reason."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Busshō: \"entire being is Buddha-nature\"; the whole universe is the true human body, though not a Vedantic Self."
+  },
+  "H01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Reading goodness as Buddha-nature: Busshō says all beings are Buddha-nature; Shoaku Makusa says evil is ultimately not produced."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: deluded beings cling to self, but the bodhisattva vow shows another possibility."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; karma from past lives complicates any answer."
+  },
+  "H04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Human birth is a rare chance to practise, yet grasses, trees and tiles are equally Buddha-nature."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Practice happens with a teacher, a sangha and all beings; Genjōkōan: the self is verified by myriad things."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Urged leaving worldly society for the monastery, but made no claim about civilisation."
+  },
+  "H07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Wrote detailed monastic regulations (Eihei Shingi), but as forms of practice, not deterrents."
+  },
+  "H08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Raihai tokuzui: women attain the Dharma equally; barring them from sacred places is a foolish custom."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Fukanzazengi: do not distinguish clever from dull; anyone who practises wholeheartedly attains the Way."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Shoaku Makusa: \"do no evil\" is every buddha's teaching, though what counts as good and evil differs by world and time."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that the precepts and cause and effect hold universally."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: right action is practice-realisation itself, not a calculation toward results."
+  },
+  "E04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his strict upholding of the precepts, including that against false speech."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Shoaku Makusa: through practice, not doing evil becomes a spontaneous power, not obedience to a rule."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "E07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the bodhisattva vow to all beings and his insistence on leaving family ties."
+  },
+  "E08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the precept against killing and the vow to save all sentient beings."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: nothing in his ethic of humility and precepts supports it."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Genjōkōan and Bodaisatta Shishōbō: forget the self and give to others without seeking reward."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Bodaisatta Shishōbō sets out giving, kind speech, beneficial action and identity with others."
+  },
+  "E12": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the first precept against taking life; he did not discuss self-defence."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Shoaku Makusa: one who truly realises the Way no longer produces evil; delusion underlies wrongdoing."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejected pursuit of pleasure, fame and profit throughout Zuimonki."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Accepts the Buddhist teaching on craving, though he prizes the aspiration for awakening."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Practice is done for its own sake, without any gaining idea, not for happiness."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Zuimonki: students of the Way should be poor; poverty favours practice."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Shōji: neither loathe nor crave birth-and-death; then you are free within it."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the Way is already fully present in all things; it is realised, not invented."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Accepts the truth of suffering but equates birth-and-death with nirvana; no tally."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Shōji: birth-and-death is itself the life of Buddha, not something to flee."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fukanzazengi: stop chasing words and intellectual understanding; the highest life is practice."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Zuimonki and Gyōji praise severe, unremitting practice and the ancestors' hardships."
+  },
+  "L12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Hachi dainingaku: few desires and knowing satisfaction head the awarenesses of great persons; Zuimonki demands poverty."
+  },
+  "L13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Leave the world's expectations behind, yes; but by forgetting the self and following a true teacher."
+  },
+  "L14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Stressed home-leaving and dropping fame and profit, yet realisation is in everyday activity, not escape."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Zuimonki: cast aside attachment to parents, spouse and kin for the Way."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tenzo Kyōkun: the cook's work, done wholeheartedly, is itself practice and awakening."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as social theory."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Insists on the Dharma correctly transmitted from buddhas and ancestors, and on following ancient ways."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Lamented his degenerate age, though he denied that decline of the Dharma prevents practice."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Uji: time is not a flow toward a goal; each moment is complete being-time."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Gabyō holds a painted rice cake is real, and nature's forms preach Dharma; himself a poet."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the Dharma lives through individual buddhas and ancestors transmitting it face to face."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as social policy."
+  },
+  "C08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Sansuikyō and Keisei Sanshoku: mountains and waters are sutras and the Buddha's body."
+  },
+  "S01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects the framing: the point is practice-realisation, neither theorising about the world nor reforming it."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Fukanzazengi: zazen is not a technique for a result but the Dharma gate of ease and joy."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his form: separate essays that undercut fixed positions, not a system."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "His own great doubt drove him, but he teaches trust in the buddhas, ancestors and a true teacher."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his use of kōans and paradox, held in practice instead of dissolved by logic."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Discriminating thought obstructs zazen, yet he prized \"thinking of not-thinking\" and careful expression."
+  }
+ }
+}

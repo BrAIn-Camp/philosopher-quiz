@@ -1,0 +1,598 @@
+{
+ "id": "giambattista-vico",
+ "profile": {
+  "displayName": "Giambattista Vico",
+  "dates": "1668–1744",
+  "blurb": "We can truly know only what we ourselves have made, so history, law and language are more knowable than nature. Under providence, every nation passes through ages of gods, heroes and men, then declines and begins again.",
+  "primaryWork": {
+   "title": "New Science",
+   "note": "His masterwork on how nations, myths and laws arise and decay."
+  },
+  "introBook": {
+   "title": "Vico",
+   "author": "Peter Burke"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Catholic thinker; On the Most Ancient Wisdom of the Italians posits immaterial metaphysical points and a creating God."
+  },
+  "R02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his Platonism and On the Most Ancient Wisdom: physical things rest on metaphysical points known fully to God."
+  },
+  "R03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "New Science: nations constantly rise and fall, yet always follow one unchanging ideal eternal history."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his orthodox creationism and explicit rejection of Spinoza."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Verum-factum: mathematics is certain because we make it; point and unit are fictions of the human mind."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: providence orders all things to ends; his argument concerns history far more than nature."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: God is mind and creates, but the created natural world is not itself mental."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "New Science rejects Stoic fate along with Epicurean chance; humans have free choice under providence."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Providence orders the world, but nature is knowable only to God who made it; we grasp the civil world."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He ties a thing's nature to its origin in time, which is not clearly a relational view."
+  },
+  "R11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: nature is God's work, independent of human minds; the civil world exists only through human minds."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "New Science calls itself a rational civil theology of divine providence."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Providence is transcendent; he attacks Spinoza and the Stoics for making God an infinite mind in an infinite body."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "On the Most Ancient Wisdom calls a priori proofs impious curiosity; New Science shows providence through history instead."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sets sacred history and revealed truth apart from the gentile history his science explains."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Against Grotius and Bayle: law and morality arise from religion and fear of divinity."
+  },
+  "G06": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Burial, one of three universal institutions, expresses mankind's common belief in the soul's immortality."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Catholic orthodoxy; one life followed by judgment."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Providence draws good order out of human vices and disasters."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Religion is the first foundation of all nations; no society of atheists has ever existed, against Bayle."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: humanist of rhetoric and language; wisdom is expressed in speech, myth and law."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Admired Bacon, but his criterion is making, not observing: we know what we have made."
+  },
+  "K02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "New Science: the first humans were all sense and imagination, and reflection came late, though all peoples share a common mental pattern."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "We have true science of what we make (mathematics, the civil world); of nature only probability."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The true is the made, not the useful; resemblance to pragmatism is limited."
+  },
+  "K05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Each age has its own mentality and certainties, yet one eternal ideal history and one true religion stand over all."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "On the Study Methods of Our Time: Cartesian method neglects rhetoric, history, poetry and prudence."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Physics gives only the probable; nature is fully known to God alone."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: nature's inner workings stay closed to us, though the human-made world is open."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Imagination and poetic wisdom came first and are creative; abstract reflection is later and can corrode."
+  },
+  "K10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "New Science: common sense is judgment without reflection shared by a people, given by providence as a criterion."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of patricians keeping law and auspices secret from plebeians."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Language is central for him as historical evidence, not as a dissolver of problems."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Defends probability, authority, common sense and faith against the Cartesian demand for clear evidence."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from immortality of the soul; yet stresses how early minds were immersed in body and sense."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from belief in an immortal soul."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "New Science axioms: human choice, though weak, is free and can make virtues of the passions."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: providence guides history through acts that remain free and humanly owned."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from On the Most Ancient Wisdom: the mind does not make itself, so it lacks science of its own thinking."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Humanity makes itself through its institutions, but collectively and over ages, not by individual choice."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Institutions and free choice turn passions into virtues; he distrusts excess of abstract reason."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: people pursue narrow ends and unknowingly serve wider ones; early thought was unreflective."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from creator-creature distinction and rejection of Spinoza."
+  },
+  "H01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fallen man is ruled by self-love and seeks mainly his own advantage."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Axioms: men pursue private utility from self-love, yet are sociable and can make virtues of passions."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Institutions form human minds, yet every nation develops through the same fixed stages."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Religion, marriage and burial raise humans out of the bestial wandering of the giants."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Humanity is made by shared institutions; he rejects the solitary natural man of Hobbes, Grotius and Pufendorf."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The first men were brutish; civilization humanizes, though its late barbarism of reflection is worst of all."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fear of the thundering sky first tamed the giants; laws turn ferocity, avarice and ambition to civil use."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "New Science conclusion: whoever cannot govern himself must be governed by another; the naturally best always rule."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Human nature passes through poetic, heroic and fully human forms."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "An eternal justice underlies the natural law of the nations and unfolds through history."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Customs fit their ages, but a common natural law and development toward rational equity hold everywhere."
+  },
+  "E03": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "New Science, against Epicurus and Carneades: utility is only the occasion of justice, not its cause; justice itself is eternal."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Study Methods: ethics needs prudence, eloquence and practical wisdom, not geometric rules."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Morality begins in fear, shame and piety before reflective reason matures."
+  },
+  "E07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: society grows from the family, and duties arise in concrete institutions."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his sharp line between human and bestial life."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his esteem for common sense and shared custom."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Self-love is fallen man's flaw; providence and institutions direct it toward the common good."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from New Science's conclusion: piety, not compassion, grounds wisdom and morality."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: treats heroic wars and duels as part of providential order."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: wrongdoing springs from corrupted will and self-love."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Berlin reads him as a pluralist of incommensurable cultures; Vico himself keeps one providential pattern."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Repeatedly condemns Epicureans for reducing good to bodily pleasure."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a question he takes up."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He calls Stoics solitary philosophers but does not take up this claim."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed, beyond rejecting Stoic fate."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Providence gives history its order and meaning."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Faults monastic, solitary philosophers; wisdom must serve civil life."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: the plebeians' struggle and the heroes' harsh discipline drive human development."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He warns against luxury but does not hold up simplicity as the best life."
+  },
+  "L13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his reliance on common sense and tradition, despite his own isolation."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Rejects Stoic and Epicurean withdrawal; favours the political philosophers who keep man in society."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Marriage and family are founding institutions, but he does not rank personal love as life's deepest value."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "When popular states fall into faction, providence supplies a monarch to restore order."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: religion, custom and law rightly shape citizens."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Treats plebeian demands for equal rights, not economic equality as such."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Division of the fields and ownership, tied to burial, are foundations of civil life."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Popular commonwealths are humane but degenerate; monarchy best suits developed reason."
+  },
+  "P08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The vulgar wisdom of nations, in custom, law and language, outweighs the conceit of scholars."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Plebeian struggles advanced justice, but he describes rather than advocates revolt."
+  },
+  "P10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Groups Machiavelli with Hobbes and Epicurus as denying providence."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Legislation makes civil virtues out of vices; education should form prudent citizens."
+  },
+  "P12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: nations are his units, though they share a natural law."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Patrician-plebeian struggle drives the heroic and human ages, but providence is the deeper cause."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Authority began with religion and the fathers; he rejects social contract accounts."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic; no clear counterpart."
+  },
+  "C01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Within each cycle nations advance to humane reason, then decline into a new barbarism."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "History follows a providential ideal pattern, but as recurring cycles rather than toward a final goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He weighs the costs of modern method in education, not technology as such."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Poetic wisdom and imaginative universals were humanity's first truths."
+  },
+  "C05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Homer, Solon and Romulus are poetic characters standing for whole peoples; nations make history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his inaugural orations and Study Methods on education's civic role."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Wisdom should serve civil life, but New Science is contemplative; its practical sequel stayed unpublished."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy is science of the civil world, though it should raise fallen man."
+  },
+  "S03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Unites philosophy and philology in one science, while opposing Cartesian deduction."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Rejects Cartesian doubt; begins from common sense, tradition and the probable."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "New Science: excess reflection breeds a second barbarism; early critical training stunts imagination and prudence."
+  }
+ }
+}

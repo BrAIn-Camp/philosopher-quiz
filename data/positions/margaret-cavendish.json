@@ -1,0 +1,598 @@
+{
+ "id": "margaret-cavendish",
+ "profile": {
+  "displayName": "Margaret Cavendish",
+  "dates": "1623–1673",
+  "blurb": "Nature is one infinite body of living, self-moving matter that senses and reasons in every part. Human beings are only one kind of knowing creature among many, and our instruments and theories give us probability, never certainty.",
+  "primaryWork": {
+   "title": "The Blazing World",
+   "note": "A short, inventive utopian fiction that dramatizes her ideas about nature, knowledge, and rule."
+  },
+  "introBook": {
+   "title": "Pure Wit: The Revolutionary Life of Margaret Cavendish",
+   "author": "Francesca Peacock"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Observations upon Experimental Philosophy: nature is wholly material, self-moving matter; only God and a supernatural soul lie outside it."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophical Letters: rejects immaterial forms and spirits in nature; the material world is the real one."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Grounds of Natural Philosophy: nature is perpetual self-motion, endlessly composing and dissolving figures, though matter itself is eternal."
+  },
+  "R04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Observations: nature is one infinite continuous body and no part can exist singly, yet its parts and their differences are real."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her materialism: nothing immaterial exists in nature, so no self-subsisting abstract objects."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that all matter is rational and acts knowingly and orderly; she does not stress final causes."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Matter is fundamental and there are no immaterial minds in nature, although all matter itself senses and reasons."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Parts of nature move themselves freely and can act irregularly; she rejects mechanical necessity (see SEP entry on Cavendish)."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Observations: nature is rational and orderly, but a finite part cannot know the infinite whole; natural philosophy is only probable."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No part subsists alone, yet each creature has its own figurative motions; no clear answer."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: nature does not depend on human perceivers, though for her perception and knowledge pervade all matter."
+  },
+  "G01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Philosophical Letters and Observations repeatedly affirm an immaterial, incomprehensible God who is the author of nature."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Nature is God's eternal servant, infinite but subordinate; God is above and distinct from nature."
+  },
+  "G03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "God is beyond natural reason's conception; we know that he exists, not what he is, and theology belongs to faith."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophical Letters: God and the supernatural soul are matters of faith and the Church, not of natural philosophy."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She wrote little on the foundations of morality; no clear position."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Accepts an immortal supernatural soul on faith while holding the natural mind material; matter itself never perishes."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Matter is endlessly recomposed, but she offers no doctrine of rebirth or moral consequence across lives."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a problem of evil."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Defends the established Church as a support of order, while blaming religious faction for civil war."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "God is inconceivable for her, but she proposes no wordless contemplative path."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Observations upon Experimental Philosophy: reason must guide the senses; experiments and microscopes mislead more than they inform."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "All matter has innate self-knowledge, and every part of nature has some notion of God's existence."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Observations: natural philosophy reaches only probability; no creature can have certain knowledge of nature's interior."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She valued useful knowledge but offered no account of truth as what works."
+  },
+  "K05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Each kind of creature has its own way of knowing, but she states no view on truth's universality."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Observations attacks the experimentalists' claims; rational contemplation ranks above experiment, and faith covers divine matters."
+  },
+  "K07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Observations: optical instruments show distorted exteriors, never interior natural motions; art cannot disclose nature as it is."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Perception is the perceiver's own matter patterning out the object; we grasp exterior figures, not interior natures."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Rational matter is the most accurate knower; reason, not feeling, is her stated guide throughout."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Prefaces to Philosophical and Physical Opinions: men bar women from the universities and so from learning."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Complains of obscure scholastic terms but makes no general claim."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophical Letters, against Descartes and More: the natural mind is rational matter, not an immaterial substance."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that the mind is a changing composition of rational matter's parts and motions."
+  },
+  "M03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Self-moving matter acts freely; parts of nature, including humans, can move regularly or irregularly by their own choice."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She affirms freedom rather than asking whether responsibility survives determinism."
+  },
+  "M05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: all matter thinks, yet she denies that mechanical arrangement produces thought; art only imitates nature."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: sense and reason are basic to matter, not explained by mechanical motion, and nature's interior stays hidden."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Rational matter is the purest and directs sensitive matter; she praises governing the passions by reason."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Each bodily part has its own knowledge that the rest of the person does not share."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: we are finite parts of infinite nature, never identical with the whole or with God."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her royalist, Hobbes-influenced view of human unruliness in the Orations and Blazing World."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Self-love recurs in her writings as the basic motive of creatures, alongside the desire for fame."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Matter has innate knowledge, though she also blames women's weakness of mind on lack of education."
+  },
+  "H04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophical Letters and Observations: animals have their own reason and knowledge; human superiority is a human conceit."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Orations and Blazing World: peace needs firm monarchical rule; the civil wars showed what unruled people do."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Prefaces blame women's inferiority on exclusion from education; elsewhere she says nature made women weaker. Disputed."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Aristocratic royalist: defends rank, monarchy, and the unfitness of the common people to rule."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear statement."
+  },
+  "E01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No developed moral philosophy."
+  },
+  "E02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She offers no theory of right action."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Poems and Fancies, 'The Hunting of the Hare': condemns man's cruelty and his belief that creatures exist for him."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Avows ambition for fame but offers no ethical theory of self-interest."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear statement."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "A royalist commander's wife who honoured martial valour, though she lamented the miseries of civil war."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Orations argue many sides without resolution, but she states no theory."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "A True Relation and Sociable Letters: she prefers contemplation and writing to ordinary diversions."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear statement despite her years of exile."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear statement."
+  },
+  "L09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Her writings dread oblivion and seek fame as a remedy against death."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A True Relation: she describes her life as devoted to contemplation and writing, which she ranks highest."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear statement."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Loved retirement but also rank and display; no stated view."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "She cultivated singularity in dress, authorship, and opinion, publishing under her own name against custom."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: she sought worldly fame and studied nature rather than withdrawing from it."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Devoted to her husband, but states no such thesis."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Writing was her chosen employment and route to fame."
+  },
+  "P01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Blazing World and Orations: one sovereign, one religion, firm rule; divided authority brings civil war."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her defence of uniform religion and strong sovereignty."
+  },
+  "P03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her defence of nobility and rank."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her defence of noble estates, including her husband's losses in the civil war."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Orations and Blazing World: the common people are fickle and unfit to govern; monarchy is best."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Politically she defends established monarchy and church, though in philosophy she prizes novelty."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "She regarded the rebellion against Charles I as a catastrophe; obedience preserves peace."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Blazing World: the Empress uses staged wonders and force to secure obedience and peace."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "P12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her loyalty to English crown and nobility."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of history."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Monarchical authority rests on right and the need for order, not on subjects' consent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Prefaces and Sociable Letters: custom keeps women ignorant and subject, though she did not extend this to class."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear statement."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear statement."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Doubts the new optical instruments but approves useful arts; no view on technology and depth of life."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She separates fancy, a free creation, from reason's search for truth; no clear answer."
+  },
+  "C05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "She venerates heroes such as Caesar and Alexander and seeks comparable fame."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wants women educated but makes no general claim."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Poems and Fancies and Observations: nature is wise and self-knowing, not made for man's use."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "She ranks contemplative natural philosophy above experimental art, though she wants knowledge to be useful."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Grounds of Natural Philosophy sets out one comprehensive system, offered only as probable."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "She boasts of reasoning from her own thoughts rather than authorities, without a method of doubt."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear statement."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "A True Relation: she describes a life given to contemplation as her happiness."
+  }
+ }
+}

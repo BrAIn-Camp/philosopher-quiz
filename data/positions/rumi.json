@@ -1,0 +1,598 @@
+{
+ "id": "rumi",
+ "profile": {
+  "displayName": "Rumi",
+  "dates": "1207–1273",
+  "blurb": "Everything in the world is moved by love and is travelling back to the God it came from. The intellect can only take us part of the way; the heart, cooked by longing and suffering, completes the journey.",
+  "primaryWork": {
+   "title": "The Masnavi",
+   "note": "His great teaching poem: stories and parables that carry the whole of his thought."
+  },
+  "introBook": {
+   "title": "Rumi: Past and Present, East and West",
+   "author": "Franklin D. Lewis"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Masnavi throughout: spirit and meaning are the reality; body and form are the husk."
+  },
+  "R02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Masnavi's constant contrast of form (surat) and meaning (ma'na): this world is a dream and shadow of the unseen."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Masnavi: the world is renewed every moment while we, seeing its continuity, are unaware of the renewal."
+  },
+  "R04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Masnavi: the lamps are many but the light is one; duality lies in the form, not the meaning."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Masnavi: love moves every particle; creation ascends from mineral to plant, animal, human and beyond, seeking its source."
+  },
+  "R07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Masnavi calls this world a single thought of the Universal Intellect; forms derive from spirit."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Masnavi argues at length against the fatalists (jabr): all is by God's decree, yet human choice is real."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Masnavi: the Universal Intellect orders the world, but partial human reason has a wooden leg; love reaches what reason cannot."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says things are known through opposites, but gives no doctrine about natures and relations."
+  },
+  "R11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that the world of forms depends on spirit and intellect."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "God the Beloved is the subject of the whole Masnavi and Divan."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God is the transcendent source to which creation returns, though signs of him fill the world."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Masnavi: the leg of the rationalists is wooden; proofs are a blind man's staff beside direct vision."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Love and faith travel where intellect, like Gabriel at the limit, must stop; a constant Masnavi theme."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his wholly God-centred account of good and of the Law."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Masnavi and Divan: the spirit is a bird freed from its cage at death."
+  },
+  "G07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The 'I died as mineral' passage describes the soul's ascent through stages; scholars (Schimmel, Chittick) deny he taught reincarnation."
+  },
+  "G08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Masnavi: evil exists by contrast to show the good, like the painter's skill in ugly pictures; suffering ripens the soul."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A devout preacher of the Law and the Path; he mocks only empty formalism and sectarian quarrels."
+  },
+  "G10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "His ghazals end by calling for silence; Masnavi says explanation falls short when it reaches love itself."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Sense knowledge reaches only forms; real knowledge is unveiled in the purified heart."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reed's lament and the Covenant of Alast: the soul remembers its origin and longs to return."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Masnavi distinguishes knowledge, vision and certainty; the saint attains certainty by seeing."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his identifying truth with the Real, witnessed directly, though he often points to fruits as signs."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Elephant in the dark: perspectives differ and are partial, but a candle would show the one truth."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Masnavi ranks the worldly sciences far below the knowledge of the heart."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his description of worldly learning as knowledge of the stable, not of the road home."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Masnavi: blue glass makes the sun look blue; yet the polished heart can see things as they are."
+  },
+  "K09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Love against intellect is his central contrast: reason is a fine guide to the door, love alone enters."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ordinary perception is sleep and imitation; the truth overturns common judgement."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Masnavi's grape parable: the four travellers quarrel over names though they all want one thing."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Demanding proof first is the philosopher's error; trust, love and a guide come before seeing."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Masnavi: the spirit is from God's command and distinct from the body, its cage or mount."
+  },
+  "M02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The ego (nafs) must die, but the spirit is real and abiding, a ray of the divine."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Masnavi: hesitating between two courses, and feeling regret, prove that we have choice."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Masnavi's thief in the orchard who pleads God's decree is beaten 'by God's decree': fatalism excuses nothing."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim that inner states are known only by tasting, not by learned inquiry."
+  },
+  "M07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Effort and what one seeks shape a person ('you are your thought'), yet the true self is the God-given spirit."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Masnavi: intellect must rule the animal soul, but love must rule intellect."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his teaching that people are unaware of the treasure and the enemy (nafs) within."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Masnavi: humans forget their earlier states of being yet remain the same travelling spirit."
+  },
+  "M11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Drop and ocean; Fihi ma fihi defends Hallaj's 'I am the Real' as the self's annihilation in God."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Masnavi: the human is angel and animal joined; the spirit is noble, the nafs base."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of the lover who gives up self entirely for the Beloved."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The soul comes bearing its origin and aptitude; people differ in spiritual capacity from the start."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The human is the goal of creation and God's astrolabe, though one ruled by nafs falls below the beasts."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Companionship (suhbat) with a guide and with the saints is indispensable; no one travels the path alone."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that the nafs needs constant discipline and the Law."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Uses traditional gender symbolism, woman often standing for nafs, though also as a ray of God."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Saints and shaykhs are the guides of each age; most people need to follow one."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his constant picture of the human as spirit bound to nafs."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Good and evil are set by God and the Law, whatever people think."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Paths differ in form while the truth is one; he does not treat all conduct as equally valid."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of right action as obedience and love of God, judged by inner state."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He prizes truthfulness but does not address this case."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Moses and the shepherd: God looks at the inward state, not the correctness of the words."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Love, not calculating reason, moves the good person; but its source is God and the Law."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His love is universal in tone, but he does not weigh strangers against family."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his picture of animals as a lower stage of the soul's ascent; kindness is owed, not equality."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Law is the candle for the Path; saints fulfil it rather than being held back by it."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "'Die before you die': annihilation of self is the whole path."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Love is the core of his ethics, and kindness to creatures follows from love of the Creator."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He accepts righteous fighting in the traditional way, as in Ali's combat without anger; the greater struggle is inward."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Iblis knew but lacked love; wrongdoing comes from the nafs as much as from ignorance."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his teaching that all goods converge in the one Beloved."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Pleasure of the senses is bait; the good is God."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Spiritual joy outranks bodily pleasure throughout the Masnavi."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Worldly craving harms, but longing and thirst are what draw the soul home; the pain of yearning is prized."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The point is union with the Beloved; the lover welcomes pain as readily as joy."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Masnavi and Divan: the lover is joyful in affliction, as Joseph in the well and the prison."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Counsels surrender and contentment, while rejecting lazy fatalism: trust God and tie the camel's knee."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "We are sent here for a single task, he says in Fihi ma fihi; meaning is given."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "This life is separation, the reed's lament, but joy lies under it and mercy prevails."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Death is the wedding night with the Beloved: 'when was I ever made less by dying?'"
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He ranks love far above scholarship and philosophy; the philosopher misses what the lover sees."
+  },
+  "L11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Masnavi's chickpea boiled in the pot: suffering cooks the raw soul."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Praises poverty, but Masnavi says the world is heedlessness of God, not goods; water under the boat supports it."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The lover gives up name and reputation for love, but the self to be true to is the spirit, not the ego."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Detachment from the world is required, though the highest good itself is union in love."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Love of a person, as for Shams, is real but a bridge to divine love."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Masnavi: each person is made for some work and given desire for it; chiefly he means the soul's task."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of obligatory alms and praise of generosity."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his locating evil in the heart's attachment, not in possessions themselves."
+  },
+  "P07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his sharp distinction between the saints who see and the heedless many."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He reveres the Prophet's path and the chain of masters, yet scorns blind imitation (taqlid)."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Masnavi: the creed of love is apart from all religions; the lover's nation is God."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that the disciple chooses a shaykh, but authority comes from God and spiritual rank."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No view of collective moral progress; each age has its saints."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Creation as a whole is travelling from mineral up through humanity and back to God."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Poetry, music and the whirling samāʿ are his means of awakening what argument cannot."
+  },
+  "C05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Prophets and the saint who is pole of the age sustain and guide the world."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Book learning without love is a burden; the cure is a transformed heart."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Masnavi: all creatures praise God and have an inner life, though the world serves as the human's ladder."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The task is to transform oneself, not society."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Love is the physician of all our ills, the Masnavi's opening says; philosophy itself heals nothing."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Masnavi proceeds by digression and story, and distrusts systematic reason."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He attacks imitation, but the remedy is love and a guide, not methodical doubt."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Praises bewilderment over cleverness; opposites persist in the world and dissolve only in God."
+  },
+  "S06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Masnavi: sell cleverness and buy bewilderment; thought is a veil."
+  }
+ }
+}

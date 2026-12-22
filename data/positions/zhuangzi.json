@@ -1,0 +1,598 @@
+{
+ "id": "zhuangzi",
+ "profile": {
+  "displayName": "Zhuangzi",
+  "dates": "c. 369–286 BCE",
+  "blurb": "The world is an endless flow of transformations, and every fixed judgment of right and wrong, useful and useless, reflects one limited point of view. Freedom comes from loosening those judgments and moving with the Way, at ease with change and death.",
+  "primaryWork": {
+   "title": "Zhuangzi",
+   "note": "Start with the seven Inner Chapters: short, funny stories and parables anyone can enjoy."
+  },
+  "introBook": {
+   "title": "Zhuangzi: Text and Context",
+   "author": "Livia Kohn"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Things are transformations of qi, but the formless Dao and 'spirit' are not matter; the physical/non-physical split is foreign."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Dao is present in ants, tiles, and dung (ch. 22); but the butterfly dream doubts waking reality."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Inner Chapters: the 'transformation of things'; ch. 6 and Autumn Floods treat ceaseless change as basic."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ch. 2: 'the ten thousand things and I are one'; the Way makes all one, though he teases the claim."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the text implies a view on mathematical objects."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Things arise of themselves (ch. 2's pipes of Heaven); the useless tree mocks assigning purposes."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the picture of everything as gathering and scattering of qi following the Dao; no idealism."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Chs. 4-6: life, death, and fortune are fate (ming) that cannot be altered; not a causal-determinist doctrine."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ch. 2-3: the Way exceeds discursive knowledge; our limited minds cannot survey it, though skill can follow natural patterns."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ch. 2: 'this' and 'that' produce each other; things are so because they are called so."
+  },
+  "R11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Heaven's transformations run regardless of humans (Autumn Floods), but the divisions among things come from perspectives (ch. 2)."
+  },
+  "G01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Dao (ch. 6) is the source of heaven, earth, and spirits but no personal being; 'Creator' is figurative."
+  },
+  "G02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reading 'divine' as Dao/Heaven: it is the spontaneous working of nature itself, present in every thing (ch. 22)."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Reading God as Dao: ch. 2 holds argument settles nothing and the great Way cannot be stated or proven."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to religious faith in the text; his alternative to reasoning is wordless attunement, covered elsewhere."
+  },
+  "G05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Rejects the framing: right and wrong are perspectival (ch. 2), and Heaven issues no moral commands."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Ch. 6 and 18: at death one's qi disperses and is transformed into other things; no personal survival, though agnostic."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Transformation after death (ch. 6: a rat's liver, a bug's arm) is not rebirth governed by one's deeds."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No all-powerful good deity in his thought; hardship is simply fate (ch. 6). The problem does not arise."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear counterpart to 'religion' as an institution in the text; any score would be a guess."
+  },
+  "G10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ch. 6 'sitting and forgetting', ch. 4 'fasting of the mind', ch. 2 'the great Way is not named'."
+  },
+  "K01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Skill comes from practice not books (Cook Ding, Wheelwright Bian), but sense experience is perspectival; 'true knowledge' needs the True Person."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from trust in inborn, Heaven-given spontaneity over learned distinctions; not innate propositional knowledge."
+  },
+  "K03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Ch. 2: 'How do I know that what I call knowing is not ignorance?'; no neutral judge exists."
+  },
+  "K04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Ch. 2 links the 'ordinary' with the useful and skill stories prize what works, yet he praises uselessness; no truth theory."
+  },
+  "K05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ch. 2: humans, fish, deer, and monkeys each judge differently; no standpoint-free standard of right."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his distrust of all systematic inquiry and disputation (Hui Shi) as a route to the Way."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from ch. 3: pursuing limitless knowledge with a limited life is perilous; the Way escapes such inquiry."
+  },
+  "K08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Ch. 2: the 'fixed mind' imposes its this/that on things; yet the sage can see by Heaven's light."
+  },
+  "K09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Cook Ding works by spirit, not sight or analysis; but the sage is also free of ordinary feelings (ch. 5)."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The text overturns conventional judgments of use, beauty, and death, while trusting theories no more."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Rifling Trunks (ch. 10): steal a state and you become a lord, with morality and wisdom at your gate."
+  },
+  "K12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ch. 2: Confucian-Mohist disputes arise from fixing 'this' and 'that' in words whose reference is unsettled."
+  },
+  "K13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects the framing: no evidence can settle disputes (ch. 2), and he does not moralise about belief."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from heart-mind and body both being qi; 'spirit' and 'form' are distinguished but not as separate substances."
+  },
+  "M02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Ch. 1: 'the Perfect Person has no self'; ch. 2: 'I lost myself', and feelings arise with no findable master."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No concept of free will; he speaks of spontaneity and of following what cannot be helped."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he questions praise and blame generally but has no view on responsibility and causation."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the well-sweep story (ch. 12) concerns 'machine hearts' in people, not thinking machines."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart to scientific explanation of consciousness."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Chs. 5-6, 17: follow what Heaven gave and do not add the human to it; identity is not self-chosen."
+  },
+  "M08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ch. 4 'fasting of the mind': do not listen with the mind but with qi; taking one's mind as master is criticised."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Ch. 2: feelings sprout and no one knows from where; ch. 17: the 'Heavenly mechanism' moves us unknowingly."
+  },
+  "M10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects the framing: there is no fixed 'me' to keep or lose (butterfly dream); forgetting oneself is the ideal."
+  },
+  "M11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Qiwulun: the ten thousand things and I are one; ch. 6: merging with the Great Thoroughfare."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inborn nature is fine as it is until sages meddle (chs. 8-9), but not 'good' in the moral, Mencian sense."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general claim about human motivation of this kind."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from stress on inborn nature and Heaven-given endowment, which training (Horses' Hoofs) damages rather than creates."
+  },
+  "H04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ch. 2: other animals' standards are as valid as ours; Autumn Floods: humanity is a hair-tip on a horse."
+  },
+  "H05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ch. 6: fish do better forgetting each other in rivers and lakes; rejects the Confucian social self."
+  },
+  "H06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Hundun dies when given human openings (ch. 7); Outer Chapters 8-10 blame sages for ruining natural simplicity."
+  },
+  "H07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ch. 7: governing by rules is like drilling through a river; chs. 10-11: rules and punishments breed disorder."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Autumn Floods: from the Way's view nothing is noble or base; he refuses office and mocks rulers."
+  },
+  "H10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Everything transforms (Inner Chapters), yet Outer Chapters speak of the people's 'constant nature' to be preserved."
+  },
+  "E01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ch. 2: judgments of right and wrong depend on standpoint; the paths of benevolence and righteousness are hopelessly tangled."
+  },
+  "E02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ch. 2: no shared standard among creatures or schools; yet he plainly prefers the Way's ease to moralising."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Opposes the Mohists' calculation of benefit; praises the useless and non-purposive action."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from rejection of all fixed rules of right and wrong (ch. 2)."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ch. 5 'Sign of Virtue Complete': inner power (de) matters, not rules or calculation; but 'being good' is not his aim."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejects both moral reasoning and Confucian moral feeling; the contrast has no clear counterpart."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The sage is impartial ('great benevolence is not benevolent'), but he rejects Mohist-style universal obligation; 'owing' is foreign."
+  },
+  "E08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from denying human superiority and sympathy for the sea-bird and horses harmed by human treatment (chs. 9, 18)."
+  },
+  "E09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Conventional morality maims everyone's nature, not just the exceptional; he shares the hostility but not the elitism."
+  },
+  "E10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ch. 8: dying for righteousness or fame destroys one's nature as profit does; yet chasing self-interest is also rejected."
+  },
+  "E11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Qiwulun: great benevolence is not benevolent; ch. 6: better that fish forget each other than wet each other."
+  },
+  "E12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from mockery of war (kingdoms on a snail's horns, ch. 25) and non-contention; he states no absolute rule."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from ch. 4: knowledge is a tool of contention; 'knowing what is right' is itself the problem."
+  },
+  "E14": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Ch. 2: no common standard to rank creatures' or schools' values; the sage 'walks two roads'."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Perfect Happiness (ch. 18): what the world calls pleasure may not be; 'perfect happiness is without happiness'."
+  },
+  "L02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his refusal to rank; learning and refined culture are no better than simple contentment."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ch. 6: where desires run deep the Heavenly mechanism is shallow; but the root trouble is fixed likes and judgments."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Ch. 18 questions pursuing happiness; free wandering is joyful but life has no single 'point'."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Reading 'good person' as the sage: chs. 5-6 show cripples, the poor, and the dying entirely at ease."
+  },
+  "L06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Chs. 4-5: knowing what cannot be helped and resting content with it as fate is the height of virtue."
+  },
+  "L07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "No built-in purpose, but creating meaning is 'adding the human to Heaven'; one follows the Way instead."
+  },
+  "L08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Chs. 2, 18: ordinary life is toil born together with sorrow; yet the sage wanders in joy and refuses to tally."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Chs. 2, 6, 18: death is one more transformation; he drums and sings after his wife's death."
+  },
+  "L10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ch. 3: chasing limitless knowledge is perilous; Hui Shi's theorising wears out his spirit (ch. 5)."
+  },
+  "L11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Non-striving and uselessness, not struggle for greatness; the Perfect Person has no merit or fame (ch. 1)."
+  },
+  "L12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Ch. 1: the tailorbird needs one branch; Autumn Floods: he would rather drag his tail in the mud."
+  },
+  "L13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Keep what is genuine and Heaven-given against convention; but ch. 4 counsels outward accommodation, and 'self' is suspect."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Chs. 3, 6: 'freeing of the bound'; wandering beyond the dust, though within the world rather than leaving it."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ch. 6: better to forget each other in rivers and lakes; ch. 18: he ceases mourning his wife."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Skill stories (Cook Ding, woodcarver Qing) prize absorbed work that nourishes life; office and career are rejected."
+  },
+  "P01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ch. 7 and ch. 11 'Let It Be': governing harms; leave the world alone."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from opposition to governing and imposed standards; he never formulates principles for justified coercion."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Outer Chapters' ideal age without noble and base or accumulated goods; 'justice' is not his concern."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He opposes arranging society at all; no counterpart to distributive design."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no view on property rights or taxation."
+  },
+  "P06": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the Outer Chapters: disorder comes from sages' moral codes, cleverness and craving; property matters, but is not the root."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart: he rejects running society, whether by experts or by the people."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ch. 13: the ancients' books are dregs; ch. 14: old ways are like used straw dogs."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ch. 4 warns Yan Hui against trying to reform a tyrant; no activism, let alone force."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from rejection of ruling and statecraft altogether (ch. 7); he refuses office (Autumn Floods)."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Chs. 7, 8-11: governing by benevolence and righteousness mutilates people's inborn nature."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from indifference to state loyalty and wandering at home in the whole cosmos; 'citizenship' is foreign."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'let the world be' (ch. 11) against governing; he disdains commerce and profit-seeking, so support is partial."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of history as struggle; any score would be a guess."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his dismissal of rulers' authority; yet ch. 4 treats serving a lord as unavoidable fate."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejects punishment and desert alike (ch. 5's mutilated sages); no view on its proper aim."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to structural oppression by class, race, and gender; any score would be a guess."
+  },
+  "C01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ch. 2: ancient knowledge was perfect, then distinctions arose; Outer Chapters 9, 16: virtue has steadily declined."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Endless transformation without aim; no goal of history anywhere in the text."
+  },
+  "C03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Reading 'modern technology' as devices: ch. 12's gardener refuses the well-sweep, since machines breed 'machine hearts'."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Woodcarver Qing's art 'matches Heaven with Heaven' (ch. 19), but beauty is relative (ch. 2) and fine arts confuse nature (ch. 8)."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Sages and heroes disturbed the world (chs. 9-10); the Perfect Person has no merit, the sage no name."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to modern society."
+  },
+  "C07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Learning and moral instruction are the disease, not the cure (chs. 3, 8-10); 'abandon sageliness, discard wisdom'."
+  },
+  "C08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The useless tree thrives by having no human use; Autumn Floods: do not let the human destroy the Heavenly."
+  },
+  "S01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Non-action and wandering; ch. 4 mocks plans to reform the world."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His arguments aim to release the mind from anxiety and fixed judgments; the 'therapeutic' reading (Kjellberg and Ivanhoe)."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ch. 2 undermines every system and 'this/that' scheme; he writes in stories, jokes, and 'goblet words'."
+  },
+  "S04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He doubts all received teachings (ch. 2), but denies that anything can be proven."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Ch. 2: the sage harmonises right and wrong and rests on Heaven's wheel, 'walking two roads'."
+  },
+  "S06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Ch. 3: limited life, limitless knowledge; Cook Ding stops thinking and follows spirit; Hui Shi exhausts himself (ch. 5)."
+  }
+ }
+}

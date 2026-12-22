@@ -1,0 +1,598 @@
+{
+ "id": "adam-smith",
+ "profile": {
+  "displayName": "Adam Smith",
+  "dates": "1723–1790",
+  "blurb": "Morality grows out of our natural sympathy with one another, refined by imagining how an impartial spectator would judge us. Left free under just laws, people bettering their own condition unintentionally enrich society as a whole.",
+  "primaryWork": {
+   "title": "The Theory of Moral Sentiments",
+   "note": "His readable account of sympathy and conscience, the moral basis of his economics."
+  },
+  "introBook": {
+   "title": "Adam Smith: A Very Short Introduction",
+   "author": "Christopher J. Berry"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Theory of Moral Sentiments: speaks of an Author of Nature and a future state; no materialist commitment."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his empiricism: History of Astronomy treats the observed world as the thing to be explained, not a copy."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No metaphysics of flux or permanence in his works."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the status of mathematical objects."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Theory of Moral Sentiments: nature has ends (preservation, propagation, happiness) and fits our sentiments to them; distinguishes efficient from final causes."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Smith is notably silent on determinism and free will."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "TMS pictures the universe as a wisely contrived machine; History of Astronomy doubts our systems are more than imaginative inventions."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed with enough clarity to score."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Theory of Moral Sentiments repeatedly invokes a benevolent Deity and Author of Nature; scholars dispute the depth of his belief."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "TMS draws on Stoic nature-language but speaks of an Author distinct from nature; inference."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His natural theology lectures are lost; the published works do not say whether proof is possible."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his preference for natural religion and science over revelation and enthusiasm in Wealth of Nations Book V."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Theory of Moral Sentiments grounds morality in sympathy and the impartial spectator; religion only reinforces the natural sense of duty."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "TMS speaks sympathetically of the hope of a life to come, though later editions soften religious passages."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his broadly Christian-deist framework; rebirth plays no part."
+  },
+  "G08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "TMS expresses providential optimism: a benevolent administration of the universe aims at the greatest happiness."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Wealth of Nations V attacks fanaticism and established clergy but TMS holds religion enforces duty; wants many competing sects."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his empirical, discursive method; no mystical strand."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "History of Astronomy and his Humean method: knowledge is built from observation, with imagination connecting appearances."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his empiricism; he posits innate sentiments and propensities, not innate knowledge."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "History of Astronomy treats even Newton's system as an invention of imagination, suggesting fallibilism."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "History of Astronomy judges systems by how they soothe the imagination, but offers no theory of truth."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "TMS Part V: custom and fashion bend moral judgment only within limits; underlying standards are common to mankind."
+  },
+  "K06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Wealth of Nations V calls science the great antidote to enthusiasm and superstition; he does not claim exclusivity."
+  },
+  "K07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "History of Astronomy: theories are imaginative machines, yet Newton's almost compels belief in real connecting chains; realist reading disputed."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No comparable doctrine; Of the External Senses does not go this far."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "TMS Part VII: first perceptions of right and wrong come from immediate sense and feeling, not reason; limited to morals."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "TMS attacks the man of system and licentious philosophical systems that defy natural sentiments."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Wealth of Nations: interested sophistry of merchants and manufacturers shaped mercantile doctrine and confounded common sense."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote on the origin of languages but never diagnosed philosophy this way."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position on mind and body."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Does not take up Hume's bundle theory; TMS only divides the self into agent and spectator."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Smith avoided the free will question."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from TMS: merit and demerit rest on spectators' gratitude and resentment, with no appeal to uncaused will."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Wealth of Nations: differences between people arise from habit, custom and education, working on given sentiments, not self-creating choice."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "TMS: self-command is a great virtue, but the governor is the impartial spectator built from sentiment, not bare reason."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "TMS: self-deceit is the fatal weakness of mankind, and nature deceives us about wealth; invisible-hand outcomes are unintended."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart concept in his thought."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "TMS opens with natural principles that interest us in others' fortunes; also stresses vanity and selfish passions."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The first sentence of Theory of Moral Sentiments denies it; Part VII rejects Hobbes's and Mandeville's selfish systems."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Wealth of Nations I.ii: philosopher and street porter differ through habit, custom and education; but moral sentiments are natural."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Wealth of Nations: the propensity to truck and barter, reason and speech are peculiar to humans."
+  },
+  "H05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "TMS Part III: a person raised in solitude would lack any sense of his own character; society is the mirror."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Wealth of Nations sees commercial society as improvement in opulence and liberty, despite the mental cost of divided labour."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "TMS: justice, enforced by punishment, is the main pillar of society; beneficence is natural but only the ornament."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Lectures on Jurisprudence treat women's status historically but give no clear verdict on nature versus custom."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Wealth of Nations I.ii: differences of natural talent are much smaller than we suppose."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Constant principles of human nature underlie his science of man, though manners vary across the four stages of society."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "TMS: the impartial spectator corrects actual opinion and general rules are regarded as divine laws; still sentiment-based."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "TMS Part V: custom distorts particular practices, like infanticide, but cannot overturn the general style of moral judgment."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "TMS Part IV rejects utility as the chief source of moral approval, against Hume; propriety and desert come first."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "TMS Part VII criticises casuists' exact rules about veracity and promises; values truthfulness without absolutism."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "TMS Part VI Of the Character of Virtue; rules of all virtues except justice are loose, vague and indeterminate."
+  },
+  "E06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "TMS Part VII: moral distinctions arise from immediate sense and feeling, with reason only generalising rules."
+  },
+  "E07": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "TMS Part VI: nature recommends self, family, friends and country to our care first; criticises Stoic universal concern."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; nothing implies a clear answer."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from TMS: propriety and the impartial spectator bind everyone; no exemption for the exceptional."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "TMS: prudence is a virtue, but feeling much for others and little for ourselves is the perfection of human nature."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "TMS: sympathy is the root of moral judgment, but it is fellow-feeling with any passion; justice and self-command matter too."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "TMS approves resentment and punishment of injury; Wealth of Nations makes defence the sovereign's first duty."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "TMS: self-deceit and violent passion lead people to act against what they know the impartial spectator approves."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "TMS Part VII criticises systems that reduce virtue to one principle; prudence, justice, benevolence and self-command are distinct."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "TMS Part VII criticises Epicurus's system for reducing all virtue to prudence about pleasure."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms; nothing implies an answer."
+  },
+  "L03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "TMS Part III: misery arises from over-rating the difference between situations; avarice and ambition disturb tranquillity."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "TMS: happiness of mankind seems the Author of Nature's purpose, but virtue is valued for its own propriety."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "TMS: a well-disposed mind can be tranquil in almost any permanent situation, yet he rejects Stoic insensibility."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "TMS Part III: happiness consists in tranquillity and enjoyment; we adapt to whatever becomes our permanent situation."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from TMS's providential design: nature and its Author give human life its ends."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "TMS: for one person in pain or misery, he says, twenty are in prosperity and joy."
+  },
+  "L09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "TMS: dread of death rests on an illusion of imagination, yet it poisons happiness and usefully restrains injustice."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "TMS Part VI: the sublimest contemplation cannot compensate for neglecting the smallest active duty."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "TMS Part III: hardships, dangers and misfortunes are the only masters under whom we learn self-command."
+  },
+  "L12": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "TMS: wealth does not bring happiness, but the deception drives industry; Wealth of Nations welcomes general opulence."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "TMS: seek praiseworthiness, not praise; the man within can overrule actual spectators. But propriety itself is social."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "TMS Part VII rejects Stoic apathy toward private attachments as contrary to nature."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "TMS: the chief part of human happiness arises from the consciousness of being beloved."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Wealth of Nations V laments that narrow repetitive work stupefies the labourer; elsewhere treats labour as toil."
+  },
+  "P01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Wealth of Nations: government must protect each member from injustice, but its duties are few and limited."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "System of natural liberty: each free to pursue his interest within the laws of justice; he accepts several further regulations."
+  },
+  "P03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Wealth of Nations accepts inequality in commercial society while insisting the labouring poor must be well provided for."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Wealth of Nations: no society flourishes if most are poor; high wages are equitable. Not a maximin principle."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Wealth of Nations V: subjects should contribute according to ability, the rich somewhat more; favours public schooling for the poor."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Wealth of Nations: property brings inequality and needs government, but security of property drives improvement."
+  },
+  "P07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Distrusts the man of system and merchant influence, trusts individuals in their own affairs, but is no democrat."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "TMS Part VI urges respect for established constitutions and gradual reform; yet he attacks primogeniture, guilds and mercantilism."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "TMS Part VI: the wise reformer avoids violence; Lectures on Jurisprudence admit resistance in extreme cases."
+  },
+  "P10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Wealth of Nations' scorn for the crafty statesman and TMS's regret at faithless dealings between nations."
+  },
+  "P11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Wealth of Nations limits government to defence, justice and public works; yet favours schooling to counter moral decay."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "TMS Part VI: love of country does not derive from love of mankind; universal happiness is God's business."
+  },
+  "P13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Wealth of Nations: the obvious and simple system of natural liberty outperforms mercantile direction; allows limited exceptions."
+  },
+  "P14": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Four-stage history turns on modes of subsistence; yet government defends rich against poor and masters combine against workmen."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Lectures on Jurisprudence reject the original contract; allegiance rests on authority and utility."
+  },
+  "P16": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "TMS Part II: punishment rests on resentment and desert; utility is an afterthought, needed only in rare cases."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Wealth of Nations: masters' constant tacit combination goes unnoticed because it is the usual state of things."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Wealth of Nations III: commerce brought order, liberty and security; TMS notes corruption from admiring the rich."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Lectures on Jurisprudence and Wealth of Nations: societies advance through four stages; a natural direction, though no appointed goal."
+  },
+  "C03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Wealth of Nations: division of labour multiplies wealth for all ranks, though it can deaden the worker's mind."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His essay on the imitative arts explains their pleasure, not any special access to truth."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Wealth of Nations: progress comes from countless people bettering their condition, with results nobody intended."
+  },
+  "C06": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Wealth of Nations III: commerce and manufactures brought liberty and security to people once in servile dependency."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Wealth of Nations V: public schooling for common people offsets the harms of divided labour; not a cure-all."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Wealth of Nations is an attack on the mercantile system, yet he distrusts reformers who impose systems."
+  },
+  "S02": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "History of Astronomy: philosophy seeks to calm an imagination troubled by disconnected events, though it does so by explaining nature."
+  },
+  "S03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Lectures on Rhetoric admire the Newtonian method of few connecting principles; TMS warns against the spirit of system."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from TMS: deference to general rules and settled moral sentiments, with criticism reserved for particular institutions."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from TMS: active duty outranks contemplation, but he nowhere disparages thought."
+  }
+ }
+}

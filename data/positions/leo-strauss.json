@@ -1,0 +1,598 @@
+{
+ "id": "leo-strauss",
+ "profile": {
+  "displayName": "Leo Strauss",
+  "dates": "1899–1973",
+  "blurb": "The great questions about justice and the good life are permanent, and the ancient philosophers faced them more honestly than the moderns. Philosophy questions everything a society holds sacred, so it has to live carefully alongside politics and religion.",
+  "primaryWork": {
+   "title": "Natural Right and History",
+   "note": "His main case against relativism and for recovering classical political philosophy."
+  },
+  "introBook": {
+   "title": "Leo Strauss: An Introduction to His Thought and Intellectual Legacy",
+   "author": "Thomas L. Pangle"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Natural Right and History and What Is Political Philosophy?: the whole is heterogeneous; the human is not reducible to the subhuman."
+  },
+  "R02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Thoughts on Machiavelli: the problem in the surface of things is the heart of things; ideas read as permanent problems."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: philosophy seeks the permanent and eternal; historicism's flux is rejected."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is Political Philosophy? and The City and Man: Socrates discovered noetic heterogeneity, a whole of essentially different kinds."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: natural right needs a teleological view at least of man; modern science makes cosmic teleology a problem."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any score would be a guess."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim that thinkers can transcend their time and that humans choose between ways of life."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: philosophy presupposes an intelligible whole, yet knowledge of it remains elusive; philosophy is zetetic."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: philosophy is the discovery of nature; beings have natures and belong to natural kinds."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "G01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Disputed: he held revelation unrefuted and took it seriously, but most scholars read him as a non-believing philosopher."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never stated a view of his own; he contrasts the philosophers' god with the biblical God without choosing."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "'Progress or Return?' and 'Mutual Influence of Theology and Philosophy': reason can neither prove nor refute revelation."
+  },
+  "G04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "'Progress or Return?': philosophy cannot rule this out, yet cannot as philosophy accept it; the conflict stays open."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: natural right is knowable by unassisted reason; yet he grants morality's link to divine law."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not argue for or against personal immortality in his own name."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never addressed rebirth, and nothing in his thought implies a view."
+  },
+  "G08": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the Preface to Spinoza's Critique of Religion: argument cannot refute belief in an omnipotent, unfathomable God."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Persecution and the Art of Writing and Natural Right and History: society needs religion; open atheism is politically corrosive."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view of philosophy as speech and argument, ascending dialectically from opinions."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "What Is Political Philosophy?: rejects positivism, though inquiry must start from pre-scientific experience of political things."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as his own doctrine."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On Tyranny, 'Restatement': philosophy is zetetic, knowledge of ignorance; the problems are clearer than any solution."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: salutary or useful beliefs are distinct from true ones; the noble lie is useful, not true."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Natural Right and History: central attack on historicism and relativism; truth is trans-historical."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "What Is Political Philosophy? and Natural Right and History: critique of positivism and the fact-value distinction."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: modern science is hypothetical, abandons the question of the whole, and cannot understand man."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Natural Right and History: rejects Kantian and historicist claims; the natural understanding reaches things themselves."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Throughout: philosophy is the attempt to replace opinion with knowledge through reason."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "What Is Political Philosophy?: political science must begin from the citizen's common-sense view, then ascend beyond opinion."
+  },
+  "K11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The City and Man: the regime shapes a society's authoritative opinions (the cave), though not truth itself."
+  },
+  "K12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: the fundamental problems are real, permanent and coeval with human thought."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Progress or Return?': the philosopher suspends judgment without evidence; but society needs unproven beliefs."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Speaks of the soul in classical terms without taking a position on dualism."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his classical psychology of a soul with a natural order."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of social-science determinism and his emphasis on the choice of a way of life."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his claim that modern science cannot understand the human by starting from the subhuman."
+  },
+  "M07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: against existentialism and historicism; man has a nature with natural ends."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: classic natural right is the hierarchic order of the soul, with reason ruling."
+  },
+  "M09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his rule of understanding thinkers as they understood themselves, against psychological or sociological unmasking."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The identity of self and ultimate reality has no counterpart in his thought."
+  },
+  "H01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Natural Right and History and The City and Man: most need law and habituation; rejects modern optimism about man."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: against Hobbes; man is by nature social and capable of nobility."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: natural inequality of capacities; human nature is given."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "What Is Political Philosophy?: man stands between brutes and gods; human dignity rests on reason and speech."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Natural Right and History: man is by nature social, against Hobbes and Locke; yet the philosopher transcends the city."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural Right and History, on Rousseau: the city is natural to man; return to nature is a modern error."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Classical teaching he endorses: the non-philosophic many need law, compulsion and religious sanction."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not give his own view on the origins of sex differences in ways of life."
+  },
+  "H09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: natural inequality; wisdom is the natural title to rule."
+  },
+  "H10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Natural Right and History: human nature and the fundamental problems are permanent."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: defends natural right against relativism, though as a hierarchy of ends more than fixed rules."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Natural Right and History, introduction: relativism ends in nihilism; cannibalism is not just another preference."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Natural Right and History: prudence and the common good guide action, but the end is virtue, not aggregate results."
+  },
+  "E04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Persecution and the Art of Writing and The City and Man: noble lies and esoteric writing are defended."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: Aristotelian natural right has no universal rules of action; virtue and prudence decide."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: criticizes Rousseau's turn to sentiment; right is known by reason."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural Right and History and On Tyranny: the closed society is natural; rejects the universal state."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his teaching on the rank of the human above the brutes."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Disputed: publicly morality serves society's needs; some readers (Drury, Lampert) see philosophers as exempt."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his classical eudaimonism: the philosopher seeks his own highest good, yet noble self-sacrifice is honoured."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural Right and History, on Rousseau: compassion is a modern substitute for virtue."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: war and coercion belong to political life; public safety may require harsh measures."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his sympathetic treatment of the Socratic thesis that virtue is knowledge, meant in its strict sense."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Relativism' essay criticizes Berlin; there is a natural hierarchy of ends, despite Athens and Jerusalem."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: rejects hedonism, ancient and modern; the good is not identical with the pleasant."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: natural order of wants; pleasures of understanding rank above bodily ones."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of philosophic eros as the highest human striving."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his classical eudaimonism: the end is the life according to nature, happiness rightly understood."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not settle, in his own name, whether virtue suffices for happiness."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Thoughts on Machiavelli: against the modern conquest of chance and nature; classical moderation accepts limits."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: man has natural ends; existentialist self-creation is nihilism."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Socratic stance: philosophy reconciles one to mortality and to the perishing of all human things."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Natural Right and History and On Tyranny: the philosophic life is the best life by nature."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general claim."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Natural Right and History: Locke's acquisitiveness is 'the joyless quest for joy'; the philosopher needs little."
+  },
+  "L13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Persecution and the Art of Writing: think freely but respect society's opinions outwardly; authenticity is a modern ideal."
+  },
+  "L14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The City and Man: the philosopher is detached from human concerns yet attached to contemplating the whole."
+  },
+  "L15": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "On Tyranny, 'Restatement': the philosopher's deepest attachment is to truth and to potential philosophers."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no view on work as such in the good life."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Natural Right and History: coercion and law are permanent needs given human nature; but security alone is too low an aim."
+  },
+  "P02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Liberalism Ancient and Modern and Natural Right and History: criticizes permissive liberalism; law should foster virtue."
+  },
+  "P03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelian leanings: favours a mixed regime and stable middle, not equality as a goal."
+  },
+  "P04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his standard of human excellence, not welfare of the least advantaged."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Natural Right and History: Locke's near-absolute property right is a modern lowering of standards."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The City and Man: reads the Republic's communism as showing the limits of what politics can achieve."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: best regime is rule of the wise; in practice a mixed regime under law."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Politically he counsels moderation and respect for the ancestral; philosophically, the good is not the ancestral."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Natural Right and History: prudence and moderation; suspicious of revolutionary projects, though tyranny may be resisted."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: in extreme cases normal rules give way; noble lie accepted; yet Machiavelli is a teacher of evil."
+  },
+  "P11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Natural Right and History and The City and Man: the classical regime aims at virtue; moderns lowered the goal."
+  },
+  "P12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "On Tyranny, 'Restatement': against Kojève's universal state; political life needs particular, closed societies."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled position; he criticizes Locke's spirit of acquisition but took no stand on planning."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: rejects Marxism and treats the Thrasymachean view as partial and conventionalist."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: wisdom is the natural title to rule; consent is a prudent concession, not the source of right."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of Marxist and sociological unmasking, and his acceptance of natural inequality."
+  },
+  "C01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Progress or Return?' and 'The Three Waves of Modernity': modernity is a decline ending in nihilism."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Natural Right and History and On Tyranny: rejects Hegelian and historicist philosophy of history."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'Restatement' and 'What Is Liberal Education?': conquest of nature yields the last man and mass culture."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The City and Man and Socrates and Aristophanes: takes poetry seriously, but it is subordinate to philosophy."
+  },
+  "C05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Thoughts on Machiavelli: great thinkers and founders shape epochs; but history does not 'move forward'."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Liberalism Ancient and Modern: liberal democracy protects philosophy, yet breeds conformism and mass culture."
+  },
+  "C07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "'What Is Liberal Education?': liberal education is the best counter to mass culture, but universal enlightenment is impossible."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of nature as standard and not raw material for conquest."
+  },
+  "S01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "What Is Political Philosophy? and On Tyranny: philosophy is contemplative; politicized philosophy is corrupted."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his definition of philosophy as the quest for knowledge of the whole."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Tyranny, 'Restatement': philosophy is awareness of the problems, not a finished system; rejects Hegel's."
+  },
+  "S04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Natural Right and History: philosophy questions ancestral authority, but Cartesian universal doubt wrongly abandons pre-philosophic opinion."
+  },
+  "S05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "'Progress or Return?' and 'Jerusalem and Athens': reason and revelation cannot be reconciled; living that tension is the West's vitality."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Throughout: the examined, philosophic life is the best human life."
+  }
+ }
+}

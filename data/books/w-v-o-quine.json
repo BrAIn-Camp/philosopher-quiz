@@ -1,0 +1,18 @@
+[
+  {
+    "kind": "own",
+    "title": "The Web of Belief",
+    "author": "W. V. Quine and J. S. Ullian",
+    "asin": "0075536099",
+    "seen": "https://us.amazon.com/Web-Belief-W-V-Quine/dp/0075536099",
+    "why": "A short book for beginners on how we should form and revise beliefs."
+  },
+  {
+    "kind": "intro",
+    "title": "W. V. Quine",
+    "author": "Alex Orenstein",
+    "asin": "0691096066",
+    "seen": "https://www.amazon.com/W-V-Quine-Philosophy-Now/dp/0691096066",
+    "why": "Covers his main arguments topic by topic; expect some logic along the way."
+  }
+]

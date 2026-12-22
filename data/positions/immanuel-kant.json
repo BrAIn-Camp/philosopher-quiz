@@ -1,0 +1,598 @@
+{
+ "id": "immanuel-kant",
+ "profile": {
+  "displayName": "Immanuel Kant",
+  "dates": "1724–1804",
+  "blurb": "The mind actively structures experience, so we know the world only as it appears to us, never as it is in itself. Morality is a law reason gives itself: act only on principles you could will for everyone.",
+  "primaryWork": {
+   "title": "Groundwork of the Metaphysics of Morals",
+   "note": "Short, foundational statement of his ethics of duty, autonomy and human dignity."
+  },
+  "introBook": {
+   "title": "Kant: A Very Short Introduction",
+   "author": "Roger Scruton"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Critique of Pure Reason: matter is mere appearance; the Paralogisms reject materialism as an account of the thinking self."
+  },
+  "R02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Critique of Pure Reason: we know appearances, not things in themselves; but appearances are empirically real, not copies or illusion."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "First Analogy of Experience: all change presupposes a substance that persists."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects Spinozism; things in themselves are unknowable, so monism cannot be asserted, and persons are distinct moral agents."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Transcendental Aesthetic: mathematics rests on our forms of intuition, space and time, and is constructed, not mind-independent."
+  },
+  "R06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Critique of the Power of Judgment: purposiveness is a necessary regulative principle for judging nature, not a fact we can assert."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Refutation of Idealism rejects Berkeley; transcendental idealism concerns forms of knowing and leaves things in themselves unknown."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Second Analogy: every event in nature is causally determined; Third Antinomy: free agency is not, as noumenal."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Understanding prescribes laws to nature as appearance, so nature is knowable; things in themselves lie beyond our grasp."
+  },
+  "R10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Amphiboly: appearances consist wholly of relations, but things in themselves would have an inner nature unknown to us."
+  },
+  "R11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Transcendental Aesthetic: remove the knowing subject and space, time and all appearances in them vanish."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Critique of Practical Reason: God's existence is a postulate of pure practical reason, held by rational faith, not knowledge."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects Spinozist pantheism; the God of the postulates is a moral author distinct from the world."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Critique of Pure Reason refutes the ontological, cosmological and physico-theological proofs."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Second-edition Preface: denies knowledge to make room for faith; but this faith is itself rational, grounded in practical reason."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Groundwork and Religion: morality rests on autonomy of reason and needs no idea of a being above us."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Critique of Practical Reason: immortality of the soul is a postulate of practical reason."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the immortality postulate: endless progress of one person, not successive rebirths."
+  },
+  "G08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "On the Miscarriage of All Philosophical Trials in Theodicy: theodicies fail, yet reason cannot disprove divine justice; faith remains."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Religion within the Boundaries of Mere Reason: attacks priestcraft and counterfeit service but values pure moral religion."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "He consistently attacks Schwärmerei and mystical claims to intuition of the supersensible; knowledge needs concepts and discursive reason."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Critique of Pure Reason: knowledge begins with experience but does not all arise from it; synthetic a priori knowledge exists."
+  },
+  "K02": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "A priori forms are not innate ideas; in his reply to Eberhard he calls them originally acquired."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mathematics, pure natural science and the moral law have apodictic certainty; the Critique answers Hume's scepticism."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Critique of Pure Reason: truth is agreement of cognition with its object; pragmatic belief is a lesser kind of assent."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Objective validity means necessary universal validity for every knower; moral law holds for all rational beings."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Theoretical knowledge is limited to possible experience, but he also claims a priori and practical cognition beyond empirical science."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Science knows appearances lawfully and objectively but never things as they are in themselves."
+  },
+  "K08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The central thesis of the Critique of Pure Reason: transcendental idealism."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Against Jacobi and the 'superior tone' in philosophy: feeling and intuition give no cognition; only disciplined reason does."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Prolegomena scorns appeals to common sense against Hume; Groundwork respects common moral understanding."
+  },
+  "K11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "What Is Enlightenment notes guardians keep people immature, but knowledge is grounded in universal reason."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Transcendental Dialectic: metaphysical problems spring from the nature of reason itself, not from language."
+  },
+  "K13": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Canon of Pure Reason: demands grounds for assent, yet moral faith is justified without theoretical evidence."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Paralogisms: we cannot know the soul as immaterial substance; yet materialism is excluded and immortality is postulated."
+  },
+  "M02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Agrees inner sense shows no abiding self, but affirms the unity of apperception and a noumenal moral subject."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Critique of Practical Reason: transcendental freedom is the keystone; ought implies can."
+  },
+  "M04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Calls ordinary compatibilism a wretched subterfuge; yet holds acts are caused as appearances and imputable through noumenal freedom."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his views do not clearly imply an answer."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Paralogisms and Metaphysical Foundations of Natural Science: the thinking subject escapes materialist explanation; psychology cannot be strict science."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Religion: a person must make himself morally good or evil by free choice; Anthropology studies what man makes of himself."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Groundwork and Metaphysics of Morals: reason must govern inclination; virtue is self-rule by reason."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Groundwork II: we can never be sure of our real motives; Anthropology: obscure representations are the mind's largest field."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Third Paralogism denies we can know the self's identity as substance; no verdict on this case."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "The noumenal self is not God or the whole; he rejects Spinozism and mystical union."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Religion within the Boundaries of Mere Reason: a predisposition to good, but a universal propensity to evil, 'radical evil'."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Groundwork: acting from duty is possible and required, though we can never be certain self-love was absent."
+  },
+  "H03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "A priori forms of mind and natural predispositions; though Lectures on Pedagogy say man becomes human only by education."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Groundwork: rational beings are ends in themselves with dignity; animals are things."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Idea for a Universal History: human capacities develop only in society and the species; yet autonomy is individual."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Conjectural Beginning of Human History answers Rousseau: culture brings ills but is the path to humanity's vocation."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Idea for a Universal History: man is an animal who needs a master; even devils need a state."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Observations on the Beautiful and Sublime and Anthropology treat sex differences as natural."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "All persons have equal dignity and should think for themselves ('What is Enlightenment?'), though he accepts passive citizenship."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Fixed predispositions and radical evil are universal, but the species develops its capacities over history."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Groundwork: the moral law holds unconditionally for all rational beings."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The categorical imperative is universal and necessary; morality cannot rest on custom or anthropology."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Groundwork: moral worth lies in the maxim and good will, not in results."
+  },
+  "E04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "On a Supposed Right to Lie from Philanthropy: lying is wrong even to a murderer at the door."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Good will and virtue matter, but morality is defined by duty and law, not traits of character."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Groundwork: morality is grounded in pure practical reason; feeling and sympathy cannot ground obligation."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Equal dignity of all persons, but the Doctrine of Virtue allows beneficence to vary with closeness."
+  },
+  "E08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Lectures on Ethics and Doctrine of Virtue: we have only indirect duties regarding animals."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The moral law binds everyone equally; making an exception of oneself is the essence of immorality."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Groundwork: self-love cannot ground morality; duty often demands sacrificing inclination."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Groundwork: action from sympathy alone lacks moral worth; duty is the core, though sympathy should be cultivated."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Doctrine of Right: right includes authorisation to coerce; permits defensive war and capital punishment."
+  },
+  "E13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Religion: evil is freely subordinating the moral law to self-love, which common reason already knows."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "One supreme principle of morality; Metaphysics of Morals denies genuine conflicts of duty."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Groundwork: only a good will is good without qualification."
+  },
+  "L02": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Critique of Practical Reason: pleasures as motives differ only in degree; Critique of Judgment separates taste from mere agreeableness."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Groundwork calls inclinations burdensome, but Religion says natural inclinations are in themselves good; evil lies in the will."
+  },
+  "L04": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Groundwork: reason's vocation is a good will, not happiness; morality makes us worthy of happiness."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Critique of Practical Reason, Dialectic: against the Stoics, virtue does not itself make one happy; it makes one worthy of happiness."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Stoic strand in Doctrine of Virtue and Anthropology: moral apathy and composure under fate."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Humanity has a moral vocation; Critique of Judgment makes man as moral being the final end of creation."
+  },
+  "L08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Critique of the Power of Judgment: measured by enjoyment, life's value falls below zero."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled doctrine; scattered remarks do not fix an answer."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Primacy of practical reason; he says Rousseau taught him to honour humanity above learning."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Idea for a Universal History: antagonism and unsocial sociability awaken human powers; easy Arcadian life leaves talents dormant."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Groundwork: duty to develop one's talents; Universal History disparages idle pastoral contentment."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "What Is Enlightenment: dare to use your own understanding; but autonomy means universal law, not personal authenticity."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Critique of Practical Reason: the highest good is virtue with proportionate happiness, not detachment."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Moral worth and good will hold the deepest value; friendship is valued within duty."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Lectures on Pedagogy: man is the only animal that must work; duty to cultivate one's talents."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Doctrine of Right: there is a duty to leave the state of nature for coercive public law."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Universal Principle of Right: freedom limited only by others' equal freedom; Theory and Practice calls paternal government despotism."
+  },
+  "P03": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Theory and Practice: civil equality is consistent with the greatest inequality of possessions."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Doctrine of Right lets the state tax to support the poor, but welfare is not the principle of right."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Doctrine of Right: the sovereign may tax the wealthy to sustain those unable to support themselves."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Doctrine of Right: private property is a postulate of practical reason and the state exists to secure it."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Legislative power belongs to the united will of the people, exercised by representation; Perpetual Peace calls direct democracy despotic."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is Enlightenment: think for yourself; no age may bind later ones to its doctrines."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Doctrine of Right and Theory and Practice: no right of revolution, however unjust the ruler."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Perpetual Peace, appendix: politics must bend the knee to right; he rejects the political moralist."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Theory and Practice: the state secures right, not virtue or happiness; paternalism is despotism."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Perpetual Peace: cosmopolitan right and a world-citizen standpoint, but within a federation of sovereign states."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Perpetual Peace on the spirit of commerce and Theory and Practice on civil freedom; little economic theory."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Idea for a Universal History: history is driven by antagonism among all, 'unsocial sociability', toward lawful order, not class struggle."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Original contract is an idea of reason testing laws by possible consent; existing authority must be obeyed regardless."
+  },
+  "P16": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Doctrine of Right: punishment must be imposed because the criminal deserves it; law of retribution."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic; his framework does not imply an answer."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Conflict of the Faculties: humanity is progressing toward the better, chiefly in lawful conduct."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Idea for a Universal History with a Cosmopolitan Aim: nature's hidden plan leads to a just civil constitution; a regulative idea."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; remarks on luxury and culture do not settle it."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Critique of the Power of Judgment: taste is not cognition, though aesthetic ideas prompt thought beyond concepts."
+  },
+  "C05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Idea for a Universal History: progress comes through the species and unsocial sociability, unintended by individuals."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "What Is Enlightenment: an age of enlightenment, not yet an enlightened age; freedom is growing."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Lectures on Pedagogy: the human being becomes human only through education; What Is Enlightenment."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Critique of Judgment: without rational beings creation would be a wasteland without final end; duties to nature are indirect."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Primacy of practical reason: philosophy serves humanity's moral vocation and rights, though it must first understand."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Critique disciplines reason and removes illusion, but aims at a science of its limits and a ground for morals."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Critique of Pure Reason, Architectonic: reason demands systematic unity; his three Critiques form a system."
+  },
+  "S04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "First Critique preface: ours is the age of criticism to which everything must submit; think for yourself."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Antinomies are resolved by transcendental idealism, though the illusion producing them is natural."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Groundwork I: cultivated reason is poor at securing happiness and can breed misology; but reason's true task is moral."
+  }
+ }
+}

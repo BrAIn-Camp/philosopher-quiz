@@ -1,0 +1,598 @@
+{
+ "id": "thomas-kuhn",
+ "profile": {
+  "displayName": "Thomas Kuhn",
+  "dates": "1922–1996",
+  "blurb": "Science does not march steadily toward the truth. It alternates between long stretches of puzzle-solving inside a shared framework and upheavals that replace the framework, so that scientists afterward work in a different world.",
+  "primaryWork": {
+   "title": "The Structure of Scientific Revolutions",
+   "note": "Short, readable, and the source of the idea of paradigm shifts."
+  },
+  "introBook": {
+   "title": "Thomas Kuhn",
+   "author": "Alexander Bird"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; his philosophy of science takes no stand on the ultimate makeup of reality."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Road Since Structure: something stable underlies lexicons, but he denies a truer reality that theories approach."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Structure, final chapter: like Darwinian evolution, development proceeds from primitive beginnings and not toward any goal."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Postscript and later essays: he denied that the paradigm-dependence of worlds made him an idealist."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Structure Postscript: no theory-independent sense in which theories match what is really there."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He holds a holism about the meanings of scientific terms, not a metaphysics of things."
+  },
+  "R11": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Structure, chapter X: after a revolution scientists work in a different world; the world of kinds depends on the lexicon."
+  },
+  "G01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Structure: observation is shaped by the paradigm, so there is no neutral experience from which knowledge is built up."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "K03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Structure: every past paradigm has been overthrown, so no theory is secure for good."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Structure and Postscript: theories improve as puzzle-solving instruments, not as closer matches to reality; he never defined truth this way."
+  },
+  "K05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Road Since Structure: truth claims are assessed only within a lexicon, and incommensurable lexicons share no neutral standpoint."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice as a historian and The Essential Tension: science is distinctive, not the sole form of knowledge."
+  },
+  "K07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Structure's final chapter and Postscript: science progresses from earlier states, not toward a true account of what is really there."
+  },
+  "K08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Road Since Structure: calls himself a Kantian with moveable categories; the lexicon structures the world scientists experience."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Postscript: tacit knowledge from exemplars guides judgment, yet he insists this belongs to rational science, not feeling over reasoning."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Copernican Revolution and Structure: scientific revolutions repeatedly overturn what had been common sense."
+  },
+  "K11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Trouble with the Historical Philosophy of Science: rejects the strong programme's reduction of scientific knowledge to interests and power."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Function of Dogma in Scientific Research: normal science needs firm commitment to a paradigm beyond what evidence compels."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Objectivity, Value Judgment, and Theory Choice: scientific values conflict with no algorithm for weighing them; ethics itself not discussed."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Held that scientific communities must judge science themselves, but said nothing on who should run society."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from The Essential Tension: science needs both firm tradition and the occasional breaking of it."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Structure, final chapter: denies that the development of science is directed toward a goal; extended to history generally by inference."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Structure: a revolution succeeds only when a community of practitioners converts, not through a lone genius."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "S01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from incommensurability: successive paradigms do not add up to one cumulative, complete picture."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Structure and Logic of Discovery or Psychology of Research: normal science depends on not questioning fundamentals; against Popper."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Essential Tension: the pull between tradition and innovation is permanent and productive, not something to dissolve."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings on science implies an answer."
+  }
+ }
+}

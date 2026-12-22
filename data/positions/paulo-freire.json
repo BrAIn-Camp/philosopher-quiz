@@ -1,0 +1,598 @@
+{
+ "id": "paulo-freire",
+ "profile": {
+  "displayName": "Paulo Freire",
+  "dates": "1921–1997",
+  "blurb": "People are unfinished beings whose calling is to become more fully human by naming the world together and changing it. Oppression blocks that calling, and education either trains people to fit an unjust order or helps them see it and act.",
+  "primaryWork": {
+   "title": "Pedagogy of the Oppressed",
+   "note": "His central statement on oppression, dialogue and education as the practice of freedom."
+  },
+  "introBook": {
+   "title": "Reading Paulo Freire: His Life and Work",
+   "author": "Moacir Gadotti"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "A Christian humanist; Pedagogy of the Oppressed rejects mechanistic materialism that leaves out consciousness."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: reality is concrete and historical; oppression hides it behind myths, but there is no higher realm behind it."
+  },
+  "R03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Pedagogy of the Oppressed: reality is a process in constant transformation, not a fixed given."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Speaks of a human vocation to be more, but gives no view of purpose in nature."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pedagogy of the Oppressed rejects subjectivist idealism as firmly as mechanistic objectivism."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Pedagogy of Freedom: we are conditioned, not determined; history is possibility, and fatalism is ideology."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on a rational cosmic order."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his relational account of people and world; he does not generalise it to all things."
+  },
+  "R11": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Pedagogy of the Oppressed: objective reality is real, yet world and consciousness cannot be separated; he rejects both extremes."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "A professed Christian throughout; stated openly in Pedagogy of the Heart."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian faith in a God who acts in history."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed proofs of God."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Says his faith sustains his struggle, but argues from reason and experience, not revelation."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Pedagogy of Freedom grounds a universal human ethic in the vocation to humanization, shared with non-believers."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian belief; he rarely discusses it."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G08": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Pedagogy of the Oppressed: a Christian, he blames oppression on people and rejects seeing suffering as God's will."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Attacks the traditionalist church that tames the poor but praises a prophetic, liberating church."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Pedagogy of the Oppressed: to exist humanly is to name the world in dialogue; silence is imposed on the oppressed."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Knowing starts from people's lived experience and praxis, but requires critical reflection, not bare observation."
+  },
+  "K02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: knowledge is produced through inquiry and dialogue, not possessed beforehand."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Later works stress unfinishedness and humility about one's certainties, against sectarian certainty."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Praxis tests ideas in action, but he offers no theory of truth."
+  },
+  "K05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Knowledge is historical and situated, though he is no relativist about oppression."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Insists on the worth of popular knowledge from lived experience alongside rigorous knowledge."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: consciousness is conditioned, yet critical reflection can unveil reality."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Says we know with feeling and body as well as reason, but wants naive knowing to become rigorous."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Common sense is the respected starting point, but must be surpassed by critical consciousness."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Pedagogy of the Oppressed: banking education and dominant ideology serve the oppressors; education is never neutral."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the problems he addresses are material and political, though naming matters."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as an ethics of belief."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he speaks of people as conscious bodies and refuses to split consciousness from world."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He calls humans unfinished, but does not address the metaphysics of the self."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Freedom, choice and decision are central; Pedagogy of Freedom rests ethics on them."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Pedagogy of Freedom: being conditioned does not remove responsibility, because we are not determined."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "People make themselves in history through praxis, within a given vocation to be more."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Pedagogy of the Heart and Pedagogy of Freedom: refuses to split reason from emotion; we know with feeling and passion too."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Pedagogy of the Oppressed: the oppressed house the oppressor within themselves without knowing it."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Faith in people and their vocation to humanization, though dehumanization is an equally real possibility."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Builds his ethics on love and solidarity and attacks the market ethic of self-interest."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Pedagogy of Freedom: environment conditions but does not determine us."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Pedagogy of the Oppressed: animals merely adapt and have no history; humans transform the world."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Pedagogy of the Oppressed: no one liberates themselves alone; people become human in communion."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: history is the field of humanization; he has no nostalgia for a natural state."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: defends authority with limits but rejects authoritarian and punitive control."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "In Pedagogy of Hope he accepts feminist criticism and treats machismo as ideology."
+  },
+  "H09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Pedagogy of the Oppressed: leaders must act with the people in dialogue, never over them."
+  },
+  "H10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Humans are historical, unfinished beings who remake themselves."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pedagogy of Freedom defends a universal human ethic; dehumanization is a real distortion."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Respects cultures and condemns cultural invasion, but holds a universal ethic of humanization."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Pedagogy of the Oppressed: liberation cannot use manipulation or domination; means must match the humanizing end."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Demands truthfulness and condemns manipulation, but never states an absolute rule."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pedagogy of Freedom lists the educator's virtues: humility, love, courage, tolerance, coherence."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Love is the ground of dialogue, but it must be joined to critical reason."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Dominant morality serves oppressors as a class, not the suppression of superior individuals."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Liberation is communal; individualist self-seeking reproduces the oppressor's outlook."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Love is central, but he distinguishes real solidarity from the false generosity of charity."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pedagogy of the Oppressed: the oppressors begin the violence; the rebellion of the oppressed can be an act of love."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: awareness is necessary but not enough; oppressors act from interest, and action is required."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Speaks of unity in diversity but takes no position on value pluralism."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The good is humanization, becoming more fully human."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: suffering comes from oppression; hope and the desire to be more are virtues."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The aim of life is being more, humanization, not happiness as such."
+  },
+  "L05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: poverty and oppression dehumanize; inner virtue is no substitute for changed conditions."
+  },
+  "L06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Treats acceptance of one's lot as the fatalism of oppressed consciousness."
+  },
+  "L07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The vocation to humanization is given, though the history that fulfils it is ours to make."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general verdict; he insists on hope."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pedagogy of the Oppressed: reflection without action is mere verbalism."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Pedagogy of the Oppressed describes liberation as a painful childbirth won through struggle."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Opposes authentic existence to adaptation and conformity to an unjust order."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Humans exist in and with the world and are called to transform it."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Love is central for him, but as commitment to people and their liberation rather than private attachment."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Humans make culture and themselves by transforming the world through work."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his radical democracy and distrust of imposed authority."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "P03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "A democratic socialist; his late works attack growing inequality."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his commitment to the poor and oppressed."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his socialism and critique of the oppressors' possessive outlook."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Pedagogy of the Oppressed criticises the oppressors' equation of being with having; class domination is the root."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Trust in the people and popular participation run through all his work."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Respects popular culture, but treats inherited myths as things to be questioned."
+  },
+  "P09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pedagogy of the Oppressed endorses revolution by the oppressed; later he stressed democratic means."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Pedagogy of the Oppressed: leaders who manipulate or lie to the people betray the revolution."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: public education is ethical and political formation, but never prescription from above."
+  },
+  "P12": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Pedagogy of the Heart: he is first from Recife, then Brazilian, then of the world; local roots make global belonging possible."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Pedagogy of Freedom and other late works attack neoliberalism and the ethics of the market."
+  },
+  "P14": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Pedagogy of the Oppressed frames society as oppressors against oppressed."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Pedagogy of the Oppressed: authentic authority rests on free adherence, not imposition."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Culture of silence and internalised oppression; later works add race and gender to class."
+  },
+  "C01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Progress is possible but never guaranteed; history is possibility."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Rejects an inexorable future, though humanization gives history a vocation."
+  },
+  "C03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Late works say technology should be neither demonised nor worshipped."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The people make history; leaders act with them."
+  },
+  "C06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Sees mass society and neoliberal fatalism as domestication, not freedom."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 3,
+   "basis": "Says education alone does not transform society, but society does not change without it."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Late writings, such as Pedagogy of Indignation, call for love of the world and ecological care."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Praxis: reflection and action upon the world in order to transform it."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Pedagogy of the Oppressed: the troubles are social and are answered by praxis, not inner healing."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his opposition to closed, sectarian thinking."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Urges critical questioning of received views, but through dialogue rather than solitary doubt."
+  },
+  "S05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Lives with tensions such as authority and freedom, but the oppressor-oppressed contradiction must be overcome."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Action without reflection is mere activism; both are needed."
+  }
+ }
+}

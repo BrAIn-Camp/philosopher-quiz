@@ -1,0 +1,598 @@
+{
+ "id": "hans-georg-gadamer",
+ "profile": {
+  "displayName": "Hans-Georg Gadamer",
+  "dates": "1900–2002",
+  "blurb": "We understand anything only from inside a language and a history that formed us before we could judge them. Truth comes through open conversation with texts, artworks and other people, not through method alone.",
+  "primaryWork": {
+   "title": "Truth and Method",
+   "note": "Demanding, but it is the full statement of his view of understanding."
+  },
+  "introBook": {
+   "title": "Gadamer: A Guide for the Perplexed",
+   "author": "Chris Lawn"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth and Method: the human world of language, art and history cannot be reduced to objects of natural science."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth and Method on the picture: an image is an increase of being, not a lesser copy; he reads Plato without two worlds."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the historicity of all understanding in Truth and Method, balanced by the continuity of tradition."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a metaphysical thesis."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wrote on number in Plato as an interpreter but took no position of his own."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Sympathetic to Aristotle against modern science, but he never asserts natural teleology."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: 'being that can be understood is language' is not idealism, and he rejects Hegel's absolute spirit."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Truth and Method: understanding is an event, experience overturns expectation, and history stays open."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Truth and Method: language discloses an intelligible world, yet human finitude rules out Hegel's complete grasp of it."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Meaning is contextual for him, but he gives no ontology of things as relational."
+  },
+  "R11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Truth and Method, Part Three: world, unlike environment, exists only for beings with language, though languages are views of one world."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Late interviews: respects religious transcendence and the limits of knowing but professes no faith of his own."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his hermeneutics implies an answer."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on the finitude of human reason against Hegelian absolute knowledge."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Truth and Method: theological hermeneutics and proclamation carry truth claims that scientific method cannot certify."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His ethics follows Aristotle: moral knowledge rests on ethos and practical wisdom, with no theological foundation."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Essays on death treat it as incomprehensible; he affirms nothing about survival."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Truth and Method treats religious tradition and scriptural interpretation as bearers of truth, not as harm."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth and Method, Part Three: understanding is linguistic through and through; truth happens in conversation, not wordless stillness."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth and Method: understanding rests on tradition and prejudgments; his 'experience' is not empiricist observation."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: we always already stand within tradition and language, but these are inherited historically, not inborn."
+  },
+  "K03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Truth and Method: experience is open to revision and Cartesian certainty is the wrong ideal, though truth is still reached."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Truth and Method: application belongs to understanding, but truth is disclosure, not usefulness."
+  },
+  "K05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth and Method: understanding is always historically situated; we understand differently if we understand at all. He still denies relativism."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The central thesis of Truth and Method: art, history and philosophy give truth that scientific method cannot."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Truth and Method and Reason in the Age of Science: science is valid in its domain but objectifies and is not the whole truth."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Truth and Method: every view is perspectival, yet language presents the thing itself; he rejects the Kantian framing."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Truth and Method, Part One: tact, taste and judgment are genuine ways of knowing beyond methodical reasoning."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Truth and Method rehabilitates the sensus communis of Vico and the humanists as a real source of knowledge."
+  },
+  "K11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Debate with Habermas: he resists ideology critique and grounds authority in recognition of insight, not in power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Truth and Method: language is the medium in which philosophical questions live, not a source of pseudo-problems."
+  },
+  "K13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Truth and Method: rehabilitation of prejudice and authority against the Enlightenment's 'prejudice against prejudice'."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Follows Heidegger's being-in-the-world; The Enigma of Health treats the person as an embodied whole."
+  },
+  "M02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Truth and Method: individual self-awareness is only a flicker in historical life; the subject is decentred, though no bundle theory."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelian account of practical wisdom and choice in Reason in the Age of Science."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the compatibility question; his hermeneutics implies no answer."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: understanding requires belonging to a language, tradition and finite historical life."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Truth and Method: objectifying method cannot exhaust human experience."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Truth and Method: history does not belong to us, we belong to it; prejudgments more than judgments make our being."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelianism: practical wisdom guides, but only within a formed character and ethos."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Truth and Method: historically effected consciousness is 'more being than consciousness'; prejudices work behind our backs."
+  },
+  "M10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that the self is constituted by its history and tradition."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; presuming good will in dialogue is not a thesis about human nature."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from late essays on friendship and solidarity as basic to human life."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: Bildung, language and tradition form us; he has no doctrine of innate content, though 'blank slate' is not his idiom."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Truth and Method, Part Three: through language humans have a world, where animals have only an environment."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Truth and Method: we understand ourselves first through family, society, and state; the isolated subject is a distortion."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Truth and Method opens with Bildung: culture is how humans rise to their humanity."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He grounds authority in acknowledged insight, not natural fitness; no position on born leaders."
+  },
+  "H10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Truth and Method: human being is historical through and through, though finitude and language are constant."
+  },
+  "E01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Truth and Method on Aristotle's natural law: binding but changeable, realised only in concrete situations."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He denies relativism: horizons fuse, and we can learn from and be corrected by other traditions."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Truth and Method on Aristotle: practical wisdom is not technique or calculation of outcomes."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelian situational ethics, set against Kantian rigorism."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Truth and Method, 'The hermeneutic relevance of Aristotle': moral knowledge is practical wisdom rooted in ethos."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: morality is practical reason, though reason inseparable from formed character and sympathetic understanding."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelian emphasis on ethos, friendship and the communities we belong to."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Shared ethos is the substance of moral life in his Aristotelian ethics, not a constraint on the exceptional."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Essays on friendship and solidarity; dialogue requires openness to the other's claim over one's own."
+  },
+  "E11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: practical wisdom and friendship are central; sympathetic understanding matters without being the core."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "E13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Truth and Method follows Aristotle's criticism of Socratic intellectualism: moral knowledge requires formed character."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of practical wisdom: no method or system settles conflicts ahead of the situation."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His work on Plato's Philebus: the good life is a mixture ordered by reason, not pleasure alone."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Philebus studies and his elevation of art and Bildung."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L04": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from his defence of Aristotle's practical philosophy, where living well is the aim of action; he does not mean happiness as pleasant feeling."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in his own voice."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Truth and Method: real experience is insight into human finitude and the limits of planning, learned through suffering."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth and Method: meaning comes to us from tradition and we take part in it; against subjectivism."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his essay on the experience of death: anxiety before death is human and modernity wrongly represses it."
+  },
+  "L10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Praise of Theory: theoria as participation is the highest human possibility, though tied to practice."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Truth and Method: experience is negative, learning through suffering; Bildung passes through estrangement."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of Romantic subjectivism; the self belongs to tradition before it stands apart."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his worldly, dialogical humanism."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his essays on friendship as a basic human good."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Truth and Method's use of Hegel: working consciousness forms itself, as part of Bildung."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political theory."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political theory."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political theory."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political theory."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political theory."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in his own voice."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Reason in the Age of Science: against rule by experts; citizens' practical reason cannot be delegated."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Truth and Method: rehabilitation of tradition and authority, though tradition must be appropriated critically."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Debate with Habermas: even revolutions preserve more than they change; sceptical of emancipatory rupture."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His Aristotelian sympathies and liberal politics pull in different directions; no stated view."
+  },
+  "P12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from late essays on Europe: we are rooted in particular languages and traditions, which then enter dialogue."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Debate with Habermas: history is tradition and conversation, not at bottom domination."
+  },
+  "P15": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Truth and Method: authority rests on free recognition of superior insight, yet tradition binds before any consent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P17": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he grants unnoticed prejudices but resisted Habermas's hermeneutics of suspicion."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Truth and Method criticises the Enlightenment's faith in progress; he grants no steady moral advance."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth and Method: rejects Hegel's teleology and any end of history in absolute knowledge."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Reason in the Age of Science: technological civilisation and the cult of the expert erode practical reason."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Truth and Method, Part One: the experience of art is an experience of truth beyond scientific method."
+  },
+  "C05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Truth and Method: tradition and history of effects outweigh individual subjects, though classics matter."
+  },
+  "C06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his worries about technocracy and conformism in Reason in the Age of Science."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the centrality of Bildung and his late lecture on education as self-education."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Late remarks on ecological crisis do not state a view of intrinsic value."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth and Method's foreword: hermeneutics describes what happens to us beyond our wanting and doing; against Habermas's emancipatory aim."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: philosophy is participation in an ongoing conversation, not treatment of a disorder."
+  },
+  "S03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Truth and Method: prefers the open-endedness of dialogue to Hegel's closed system."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Truth and Method: critique of Cartesian doubt and of the Enlightenment's discrediting of prejudice and authority."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his open dialectic and stress on finitude, though dialogue still seeks agreement."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Praise of Theory and his lifelong defence of reflective conversation."
+  }
+ }
+}

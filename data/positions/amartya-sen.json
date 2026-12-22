@@ -1,0 +1,598 @@
+{
+ "id": "amartya-sen",
+ "profile": {
+  "displayName": "Amartya Sen",
+  "dates": "b. 1933",
+  "blurb": "Sen judges a society by the real freedoms people have to live lives they have reason to value. He thinks justice advances by comparing and removing actual injustices through open public reasoning, not by designing a perfect set of institutions.",
+  "primaryWork": {
+   "title": "Development as Freedom",
+   "note": "Clear, concrete statement of his view that poverty is a lack of freedom."
+  },
+  "introBook": {
+   "title": "Amartya Sen",
+   "author": "Lawrence Hamilton"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a metaphysician; no stated position on physicalism."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Stresses human agency but never takes a position on causal determinism."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "\"Positional Objectivity\" concerns observation and belief, not whether the world depends on minds."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Describes himself as non-religious and an atheist; The Argumentative Indian recovers India's atheist and sceptical traditions approvingly."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his atheism and his sympathy for Lokayata scepticism in The Argumentative Indian."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Argumentative Indian: praises Akbar's \"path of reason\" over reliance on faith and tradition."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Idea of Justice: ethics rests on reasoning open to all, with no appeal to religion."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his professed atheism."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his professed atheism; he treats karma doctrines as cultural history."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No sustained discussion of the problem of evil."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Identity and Violence blames reducing people to religious identity, not religion itself; he values religious traditions' heterodoxy."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his commitment to explicit argument and public reasoning in The Idea of Justice."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not an epistemologist; no stated view on empiricism."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Stresses fallibility and scrutiny but never states a general scepticism."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "\"Positional Objectivity\" and The Idea of Justice: objectivity is real, reached by scrutiny across positions; rejects cultural relativism."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "On Ethics and Economics: economics is impoverished without ethical reasoning, which is a source of understanding."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in this Kantian sense."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Idea of Justice, chapter on reason and objectivity: instinctive reactions matter but must face reasoned scrutiny."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Idea of Justice: local common convictions can be parochial and need testing from a distance."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Idea of Justice on \"objective illusion\" and adaptive beliefs: deprivation and position distort what is accepted as true."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed, despite his essay on Sraffa and Wittgenstein."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on reasoned scrutiny of beliefs and traditions."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Writes on social identity, not on the metaphysics of the self."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Development as Freedom: people are agents whose choices are real and matter."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Identity and Violence, \"Reason before Identity\": identities are chosen and ranked by reasoning, not simply discovered."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Idea of Justice, following Adam Smith: reason should examine sentiments while giving them their due."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in general terms."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He credits people with sympathy and commitment as well as self-interest, but makes no claim about inherent goodness."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "\"Rational Fools\": the purely self-interested economic man is a \"social moron\"; commitment breaks the link to self-interest."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Stresses social conditions and choice, but states no view on innate nature."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Idea of Justice mentions duties to other species from our power, without ranking humans above them."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Identity and Violence: we are socially shaped, but he rejects the communitarian claim that community fixes identity."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Development as Freedom: development, health and education expand human freedom."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on social norms, trust and public discussion over incentives and penalties."
+  },
+  "H08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "\"Missing women\" and \"Gender and Cooperative Conflicts\": gender inequalities are produced by social arrangements and perceptions."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarianism and defence of democracy."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejects cultural essentialism but makes no claim about an unchanging human nature."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Idea of Justice: ethical objectivity means surviving open, impartial scrutiny, not a realm of moral facts."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "\"Human Rights and Asian Values\" and Development as Freedom: rejects cultural relativism about rights and freedom."
+  },
+  "E03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "\"Rights and Agency\"; \"Consequential Evaluation and Practical Reason\": consequences matter deeply, but he rejects welfarism and narrow maximising."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Idea of Justice, discussing Arjuna and Krishna: consequences must count against consequence-blind duty."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Idea of Justice, \"Reason, Sentiments and the Enlightenment\": both matter, with reasoning as the arbiter."
+  },
+  "E07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Idea of Justice: open impartiality and duties across borders, without denying special ties."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Mentions obligations to animals but never compares their suffering with humans'."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarian ethics."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "\"Rational Fools\": commitment to others at personal cost is rational and admirable."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sympathy matters, but he distinguishes it from commitment and centres justice on reasoning about freedoms."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Idea of Justice on Arjuna and Krishna: takes the costs of war seriously without endorsing pacifism."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Idea of Justice: plural reasons of justice, as in the three children and the flute; partial rankings are acceptable."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "\"Utilitarianism and Welfarism\"; Commodities and Capabilities: well-being is not pleasure or desire fulfilment."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Does not frame value in terms of kinds of pleasure."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his critique of adaptive preferences: the deprived cutting down their desires is a harm, not a cure."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Idea of Justice, \"Happiness, Well-being and Capabilities\": happiness matters but is one concern among several."
+  },
+  "L05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of adaptation: contentment in deprivation does not make a life go well."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He criticises resignation to remediable injustice, but does not address acceptance of the unavoidable."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: speaks of lives people \"have reason to value\", chosen by their own reasoning, with no cosmic purpose."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from capability pluralism: many kinds of life are worth choosing."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Development as Freedom: wealth is only a means, as Aristotle said, but expanding capabilities matters; chosen simplicity differs from deprivation."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Identity and Violence: people should be free to choose their priorities and question inherited community expectations."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from a life's work on worldly deprivation and its removal."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Development as Freedom: unemployment harms far beyond lost income, damaging skills, confidence and social inclusion."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wants capable, accountable public action but does not argue in these terms."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "\"The Impossibility of a Paretian Liberal\" defends a protected personal sphere; he admires Mill but supports wide public action."
+  },
+  "P03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "On Economic Inequality; Inequality Reexamined: inequality matters greatly, though capability, not income, is the right measure."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "\"Equality of What?\": sympathetic to Rawls's priority for the worst off, but finds maximin extreme and primary goods the wrong space."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Poverty and Famines; Development as Freedom: famines can occur with all libertarian entitlements respected."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Development as Freedom: property and markets have real uses and are judged by their effects on freedom."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "\"Democracy as a Universal Value\": government by discussion; democracies with a free press avoid famine."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Argumentative Indian and The Idea of Justice: endorses Akbar's reliance on reason over tradition; traditions must face scrutiny."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: looks to public reasoning, democracy and reform to remove injustice."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Development as Freedom: rejects the claim that authoritarian harshness serves development; transparency is a basic freedom."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the state should widen people's capabilities and leave them to choose how to live."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Identity and Violence; The Idea of Justice: global concern and plural identities, with none automatically first."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Development as Freedom: markets are valuable but need public provision of health, education and security."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: learned from Marx but offers no single-key account of history."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Criticises social contract theory and gives no consent-based account of authority."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "\"Gender and Cooperative Conflicts\": inequality within families goes unseen, even by those disadvantaged; also writes on caste and class."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Idea of Justice: reasoning has helped end slavery and advance women's rights; nothing guarantees this."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his comparative approach: no ideal end-state and no historical destiny."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "How to Judge Globalism and Development as Freedom: science and technology have greatly improved lives; the issue is fair sharing."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Admires Tagore, but states no view on art as a source of truth."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Development as Freedom: freedoms have grown for many while massive unfreedoms remain."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Development as Freedom and his work with Jean Drèze: basic education, especially of women, transforms health and agency."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Idea of Justice: we may reasonably value preserving species beyond their use for our living standards."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Idea of Justice: theory should guide the removal of actual injustice, not describe a perfect society."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice of argument aimed at public reasoning and policy."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Idea of Justice: rejects transcendental, complete theories; incompleteness and partial orderings are acceptable."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Favours scrutiny of inherited belief, though without demanding proof of everything."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Idea of Justice: competing reasons can each survive scrutiny, leaving conflicts unresolved."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Idea of Justice: the remedy for bad reasoning is better reasoning, not less of it."
+  }
+ }
+}

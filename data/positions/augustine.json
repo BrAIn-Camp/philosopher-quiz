@@ -1,0 +1,598 @@
+{
+ "id": "augustine",
+ "profile": {
+  "displayName": "Augustine",
+  "dates": "354–430",
+  "blurb": "The human heart is restless until it rests in God, the unchanging source of all being, truth and goodness. Fallen people cannot heal their own divided wills; only divine grace reorders their loves.",
+  "primaryWork": {
+   "title": "Confessions",
+   "note": "A vivid spiritual autobiography that introduces nearly all his major themes."
+  },
+  "introBook": {
+   "title": "Augustine: A Very Short Introduction",
+   "author": "Henry Chadwick"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Confessions VII: breaking with Manichaean materialism, he holds God and the soul to be incorporeal."
+  },
+  "R02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Christian Platonism: changeable sensible things are lower than eternal intelligible truth, though creation is real and good."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Confessions and De Trinitate: creatures are mutable, but God, the basic reality, is immutable."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Confessions and City of God: creation from nothing sets an absolute distinction between Creator and creatures."
+  },
+  "R05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De libero arbitrio II: number and truth are immutable and above our minds, though grounded in divine Truth."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Confessions XIII: each thing is carried by its weight to its proper place within providential order."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from creation doctrine: God is spirit, but the corporeal world he made is real matter."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "City of God V: rejects fate and defends free will, while affirming God's certain foreknowledge and predestination."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De libero arbitrio II; De Trinitate: creation is ordered by divine Wisdom, grasped through illumination, though sin darkens the mind."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from De natura boni: every nature has its own measure, form and order from God."
+  },
+  "R11": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Confessions XIII: we see things because they exist, so creation does not depend on human perceivers, though it depends on God."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Central to every work; Confessions and City of God."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Confessions X: earth, sea and sky answer \"we are not your God\"; God made and transcends them."
+  },
+  "G03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De libero arbitrio II argues from eternal truth to God, but insists belief must precede understanding."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "\"Believe in order to understand\": faith on authority reaches what reason alone cannot (De utilitate credendi; Sermons)."
+  },
+  "G05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "De libero arbitrio I: eternal law is the source of all justice; God is the supreme Good."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De immortalitate animae; City of God: the soul is immortal and the body will be raised."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "City of God X and XII rejects Platonist transmigration and cyclical returns of souls."
+  },
+  "G08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Confessions VII and Enchiridion: evil is a privation arising from free will; God brings good out of it."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De vera religione; City of God: true religion is the only path to happiness."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Confessions IX, the vision at Ostia, and God's ineffability in On Christian Doctrine; yet Scripture and doctrine teach in words."
+  },
+  "K01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On the Teacher and On Free Choice II: intelligible truths are known by inner illumination, not the senses."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Confessions X: notions of truth and happiness are found in memory; mature view is illumination rather than strict innateness."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Contra Academicos; City of God XI: \"if I am mistaken, I exist\" refutes the skeptics."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Soliloquies and De vera religione: truth is what is, ultimately God himself."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De libero arbitrio II: truth is one, immutable and common to all who see it."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his reliance on Scripture, authority and illumination above natural inquiry."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Accepts astronomers' findings but distrusts curiosity; no view on cumulative scientific progress."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from illumination theory: the mind sees truths as they are in the divine light."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Confessions: the heart and love lead to God; understanding (intellectus) outranks discursive reasoning, yet reason is valued."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as such; he defends ordinary trust in testimony but offers no common-sense criterion."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from De magistro: words are only signs; the real questions concern the realities signified."
+  },
+  "K13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De utilitate credendi: believing on trustworthy authority without proof is necessary and right."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De quantitate animae: the soul is an incorporeal rational substance suited to rule the body."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "De Trinitate X: the mind knows itself as one enduring substance that remembers, understands and wills."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "On Free Choice of the Will and City of God V affirm free choice; late works stress its need for grace."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "City of God V; anti-Pelagian works: foreknowledge, predestination and inherited sin leave people justly accountable."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from holding thought to belong to an incorporeal rational soul created by God."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the incorporeal soul and Confessions X on the mind's unfathomable depth."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Anti-Pelagian writings: nature is given and fallen, and our renewal is grace, not self-making."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De libero arbitrio I: right order is reason ruling appetite; City of God XIV adds that right love governs emotions."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Confessions VIII and X: the divided will and memory's vast depths; \"I have become a question to myself.\""
+  },
+  "M10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Confessions I: his unremembered infancy was still his own life; identity lies in the soul."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Confessions: rejects the Manichaean claim that the soul is a particle of the divine."
+  },
+  "H01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "City of God XIV; anti-Pelagian works: nature was created good but is corrupted by original sin."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "City of God XIV: fallen self-love rules the earthly city, but grace makes real love of God and neighbour possible."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Confessions I and anti-Pelagian works: even infants bear inherited sin and disordered desire."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Trinitate; De Genesi ad litteram: humans alone bear God's image in the rational mind."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "City of God XIX: the life of the wise is social; we stand together in Adam and in Christ."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "City of God: corruption comes from the Fall and pride, not from civilization as such."
+  },
+  "H07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "City of God XIX; letters on the Donatists: fallen people need law, discipline and coercion to restrain sin."
+  },
+  "H08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "De Genesi ad litteram: woman is equal in mind but subordinate to man by created order."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "City of God XIX: God meant humans to rule beasts, not one another; domination comes from sin."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred: since the Fall all peoples and ages share one wounded nature until the resurrection."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De libero arbitrio I: the eternal law is unchangeable and binds all."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Confessions III: customs vary by time and place, but God's law of justice is everywhere the same."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On Lying and Against Lying: one may never do evil so that good may come."
+  },
+  "E04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De mendacio and Contra mendacium: every lie is a sin, even one that would save a life."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De moribus ecclesiae: virtue is rightly ordered love; \"love, and do what you will.\""
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Morality flows from charity, a love of the will measured by the eternal law, not from sentiment."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "De doctrina christiana I: love all equally, but attend first to those circumstance binds closest to you."
+  },
+  "E08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De moribus Manichaeorum; City of God I: irrational animals share no community of right with us."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his attack on pride and the lust for glory in City of God."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "City of God XIV: self-love to the contempt of God builds the earthly city."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "City of God IX defends mercy against the Stoics, but charity, chiefly love of God, is the centre."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Contra Faustum; Letter to Boniface: war and coercion by rightful authority can be just."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Confessions II and VIII: the pear theft and the divided will show knowing, perverse choice of evil."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "De doctrina christiana: goods form one order of love with God at the top."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "City of God XIX: God alone, not bodily or mental pleasure, is the supreme good."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "De libero arbitrio: goods of the mind surpass bodily goods, though only God is to be enjoyed."
+  },
+  "L03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Disordered desire (cupidity) is the root of evils, but holy desire for God is the Christian's whole life."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De beata vita; Confessions X: all seek the happy life, found only in enjoying God."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "City of God XIX: against the Stoics, no one amid such evils is happy except in hope."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: peace comes from resting in God and submitting to providence, not from Stoic self-mastery."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Confessions I: we are made for God and are restless until we rest in him."
+  },
+  "L08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "City of God XIX and XXII catalogues the miseries of this mortal life."
+  },
+  "L09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "City of God XIII: death is a penalty and an evil; the second death is rightly feared."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "City of God XIX: contemplation of truth is best loved, but charity can require active service."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "City of God I: tribulation tests and purifies the good; inferred regarding greatness."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Rule of Augustine: common goods and few needs; better to need less than to have more."
+  },
+  "L13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he ranks God's law above custom, but the self must be transcended, not followed."
+  },
+  "L14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "De doctrina christiana: use the world, enjoy only God; yet the highest good is God, not detachment itself."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Confessions IV: grief for his friend shows the folly of loving mortals other than in God."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "De opere monachorum insists monks should do manual work; not a central theme."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "City of God XIX: political rule and coercion restrain the wicked in a fallen world."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letters on the Donatists: coercion for a person's own spiritual good is justified (\"compel them to come in\")."
+  },
+  "P03": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Sermons say the surplus of the rich belongs to the poor, but he urges almsgiving and humility, not levelling of ranks."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Urges charity to the poor but never states a principle for arranging society around them."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tractates on John 6: property is held by human law of emperors; tribute is owed."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Pride and cupidity are the root of evils; private attachment breeds strife but is not the source."
+  },
+  "P07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "De libero arbitrio I: a corrupt people may justly lose the power to choose its magistrates."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Trusts the Church's authority and tradition, but attacks Rome's ancestral customs in City of God."
+  },
+  "P09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "City of God and sermons: obey even wicked rulers, refusing only commands to impiety."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Lying is always sin; yet City of God XIX accepts grim necessities of judges with lament."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Letters on the Donatists; City of God V: Christian rulers should serve true religion and curb sin."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "City of God XIX: the heavenly city gathers pilgrims from all nations; translated from his two cities."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "City of God: the earthly city is driven by lust for domination, but history is two loves contending."
+  },
+  "P15": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Authority comes from God's providence; servants and subjects owe obedience regardless of consent."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters to imperial officials urge correction, not vengeance, and oppose execution; yet divine punishment is deserved."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "City of God: the two cities remain mixed until the end; no earthly moral improvement is promised."
+  },
+  "C02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "City of God: history runs linearly from creation to the last judgment under providence."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; City of God XXII merely admires human ingenuity."
+  },
+  "C04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "De vera religione and De musica: beauty is order and number judged by reason, leading the mind upward; he distrusts theatre."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "City of God V: providence gives kingdoms; Roman heroes were moved by love of glory."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Confessions I criticises his schooling; only grace, not instruction, heals the will."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "City of God XI–XII: natures are good in themselves and praise their Maker, not measured by our convenience."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: knowledge aims at loving and enjoying God, not at remaking the earthly city."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "De beata vita; Confessions: wisdom seeks the happy life and Christ is the soul's physician."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: truth is one and coherent, though he wrote occasional works rather than a system."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De utilitate credendi: belief on authority must come first; proof-first doubt is pride."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Mysteries such as the Trinity and election exceed understanding but are not contradictions."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Condemns idle curiosity and philosophers' pride, yet prizes understanding what one believes."
+  }
+ }
+}

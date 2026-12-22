@@ -1,0 +1,598 @@
+{
+ "id": "huineng",
+ "profile": {
+  "displayName": "Huineng",
+  "dates": "638–713",
+  "blurb": "Everyone's own nature is originally pure and already Buddha; awakening is seeing this directly and suddenly, not building it up through study or ritual. Freedom lies in moving through ordinary life without clinging to any thought or thing.",
+  "primaryWork": {
+   "title": "The Platform Sutra of the Sixth Patriarch",
+   "note": "His life story and sermons on sudden awakening, short and vivid."
+  },
+  "introBook": {
+   "title": "Seeing through Zen: Encounter, Transformation, and Genealogy in Chinese Chan Buddhism",
+   "author": "John R. McRae"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Platform Sutra: all things are contained in one's own nature; mind, not matter, is fundamental."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Platform Sutra: afflictions are awakening and the Pure Land is here; delusion, not a second world, hides reality."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Standard Buddhist impermanence, affirmed in the Platform Sutra's dialogue on permanence and impermanence."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Platform Sutra: nonduality is the Buddha-nature; distinctions of self and other arise from deluded thought."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "R07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Platform Sutra: the ten thousand things are all within self-nature; neither wind nor flag moves, the mind moves."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Karma conditions life, yet awakening is sudden; the text takes no stand on necessity."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: reality is seen by prajna, not by discursive reason; it is not presented as a rational order."
+  },
+  "R10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Platform Sutra's prajna teaching follows the Diamond Sutra: dharmas are empty, without fixed own-being, though he also speaks of self-nature."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Platform Sutra: all things arise from and are contained in the mind's own nature."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Platform Sutra: Buddha is one's own nature, not an external supreme being; no creator God in Chan."
+  },
+  "G02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reading the divine as Buddha: Platform Sutra says Buddha and Pure Land are within one's nature, not elsewhere."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought; never addressed."
+  },
+  "G04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He rejects the framing: truth is reached by direct seeing, neither reasoning nor faith in an external saviour."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: precepts and goodness flow from one's own nature, with no lawgiving God."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of rebirth and his deathbed teaching that the nature is unborn and undying."
+  },
+  "G07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Platform Sutra accepts karma across lives while teaching that one moment of awakening dissolves ages of error."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; never addressed."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he faults merit-seeking externals like temple-building, but the Dharma itself is the path to liberation."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Platform Sutra: truth is seen directly and is not in words; yet he rejects mere sitting in stillness."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Platform Sutra: wisdom comes from seeing one's own nature, not from sense experience or learning."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Platform Sutra: the wisdom of awakening is originally possessed by everyone; delusion merely covers it."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: seeing one's nature is direct and leaves no doubt."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Teachings are expedient means, but he offers no account of truth as what works."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Platform Sutra: people are northern or southern, but Buddha-nature has no north or south; the Dharma is one."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the knowledge that matters is prajna, not empirical inquiry."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; never addressed."
+  },
+  "K08": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the Platform Sutra: deluded thought distorts experience, but awakening to one's own nature lets us see things as they truly are."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Platform Sutra: awakening is immediate insight, not reasoning; an illiterate woodcutter grasps what scholars miss."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: ordinary views are deluded, clinging to forms and to self."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He warns against clinging to words but gives no diagnosis of philosophical problems."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Platform Sutra likens body to a city and nature to its king, though its outlook is nondual."
+  },
+  "M02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Buddhist no-self is assumed; thoughts flow without abiding. His 'self-nature' is empty Buddha-nature, not a personal self."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as such; nothing clearly implies an answer."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; never addressed."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: our true nature is originally complete and given; practice reveals rather than makes it."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from no-thought: freedom comes from non-attachment amid thoughts, not from reason controlling passions."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms; nothing implies an answer."
+  },
+  "M10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the original face teaching: true nature is prior to personal history and thought."
+  },
+  "M11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Platform Sutra: one's own nature is Buddha; see your nature and become Buddha."
+  },
+  "H01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Platform Sutra: people's nature is originally pure, though strictly beyond good and evil."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: selfish grasping belongs to delusion, not to the original nature."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: everyone is born with complete Buddha-nature and innate wisdom."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Mahayana view that all sentient beings share Buddha-nature."
+  },
+  "H05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Platform Sutra: each must awaken and cross over by himself; a teacher can only point."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "H07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from formless precepts: right conduct flows from seeing one's nature, not external rules."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Speaks of sharp and dull capacities for Dharma, but says nothing on leading and following."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: the original nature is the same in everyone and neither arises nor ceases."
+  },
+  "E01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Karma is real, yet he teaches thinking of neither good nor evil; the framing is rejected."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the Dharma is one for all peoples, though moral distinctions are not ultimate."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Precepts forbid false speech, but he gives formless precepts and no absolute rule."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Platform Sutra: formless precepts; with a mind at ease, conduct is right without clinging to rules."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Vow to save all sentient beings, though the Platform Sutra's verse also commends filial care of parents."
+  },
+  "E08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Later Platform Sutra editions: living among hunters, he freed trapped animals and ate only vegetables."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: awakening is open equally to all and has nothing to do with superiority."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Clinging to self is the root delusion; the bodhisattva vows to save all beings."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Platform Sutra: compassion is Guanyin, but wisdom, seeing one's nature, is the core."
+  },
+  "E12": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Buddhist precept against killing; later editions have him forgive his would-be assassin."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Platform Sutra: deluded, a Buddha is an ordinary being; awakened, an ordinary being is a Buddha."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: attachment to pleasant states is bondage; liberation, not pleasure, is the good."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Buddhist teaching he inherits; in the Platform Sutra the root is attachment and deluded thought."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the aim is awakening and liberation, not happiness as ordinarily sought."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Platform Sutra: one who sees his nature is free in any circumstance; he himself lived poor and hunted."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: peace comes from non-abiding, clinging to nothing, more than from resignation."
+  },
+  "L07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: everyone already has Buddha-nature, and realising it is life's given task."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Buddhist view that deluded life is suffering, tempered by his teaching that afflictions are awakening."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Platform Sutra deathbed scene: he tells disciples not to weep, since the nature is unborn and undying."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Platform Sutra: awakening does not depend on learning or thought; it is found in everyday activity."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Monastic simplicity is assumed, yet he says one can practise at home as a layperson."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: seeing one's own nature comes first, but he does not set it against society."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Platform Sutra: non-abiding is the basis, yet awakening is not sought apart from the world."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: particular attachments are forms of clinging; liberation and universal compassion rank higher."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He claims a patriarchal lineage yet dismisses reliance on scripture; no clear view."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Verses express realisation in the Platform Sutra, but he states no view of art."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He prizes insight over learning, but says nothing about society's problems."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "S01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The aim is one's own awakening, neither changing the world nor theoretical understanding."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: the teaching exists to remove delusion and free the mind, as medicine fitted to the illness."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Platform Sutra: teachings are provisional pointers; clinging to any doctrine or system is an obstacle."
+  },
+  "S04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Platform Sutra: you must see your own nature yourself; no teacher or scripture can do it for you."
+  },
+  "S05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Platform Sutra's thirty-six pairs of opposites: contradictions are neither resolved nor endured but dropped in nonduality."
+  },
+  "S06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Platform Sutra: no-thought is the doctrine; conceptual clinging obscures the nature."
+  }
+ }
+}

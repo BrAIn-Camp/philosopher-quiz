@@ -1,0 +1,598 @@
+{
+ "id": "lucretius",
+ "profile": {
+  "displayName": "Lucretius",
+  "dates": "c. 99–c. 55 BCE",
+  "blurb": "Everything, the soul included, is atoms moving in the void by natural law, with no gods running the show. Once we understand this, religious terror and the fear of death fall away and a calm, modest happiness is possible.",
+  "primaryWork": {
+   "title": "On the Nature of Things (De Rerum Natura)",
+   "note": "His only work: a vivid poem explaining the whole universe without gods."
+  },
+  "introBook": {
+   "title": "The Swerve: How the World Became Modern",
+   "author": "Stephen Greenblatt"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 1: all nature consists of two things, bodies and void; there is no third."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 4: the senses are true and the foundation of all reasoning; nothing lies behind nature but atoms."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 2 and 5: all compound things flow and perish, though atoms and the sum of things never change."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 1–2: an infinite number of separate, indivisible atoms; he argues against the monists."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 1: whatever exists is body, void, or a property or accident of these."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 4 and 5: eyes were not made for seeing; the world was not made for us."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 3: mind is made of very fine atoms and is born and dies with the body."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 2: the atomic swerve breaks the decrees of fate so that cause does not follow cause for ever."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: nature keeps fixed laws that reason can fully grasp, though no mind or design lies behind them."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 1–2: atoms are solid, eternal, with fixed shapes; only sensible qualities arise from their arrangement."
+  },
+  "R11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "De Rerum Natura 1–2: atoms and void are eternal and exist whether or not anything perceives them."
+  },
+  "G01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "De Rerum Natura 2, 5 and 6: tranquil gods exist far from our world, but none made it or rules it."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "De Rerum Natura 2 and 5: earth, sea and sky are not divine; calling earth 'Mother' is permitted only as a figure."
+  },
+  "G03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5: belief in gods comes from images seen waking and in dreams, not from proofs."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 1: religion's terror is dispelled only by the look and law of nature, grasped by reason."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 5: justice arose from compacts among neighbours; the gods care nothing for human conduct."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 3: a long series of proofs that the soul dies with the body."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 3 argues explicitly against the transmigration of souls."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 5: the world was not divinely made for us, so great are its faults."
+  },
+  "G09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 1: the sacrifice of Iphigenia; so much evil could religion prompt."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 1 and 4: he aims at lucid verse on an obscure subject; truth is taught by argument."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 4: the concept of truth comes from the senses, and nothing can refute them."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Clear implication of De Rerum Natura 4: all concepts derive from sensation; the soul is born with the body."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 4: whoever says nothing can be known cannot know that either; scepticism refutes itself."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 4: trust in the senses is needed for life itself, but truth is what they report."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Clear implication of De Rerum Natura 1–2: the nature of things is one and the same for all."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura's refrain: only the look and law of nature dispels darkness; myth and prophecy are rejected."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "De Rerum Natura 5: the true account of nature was found only recently, and the arts are still advancing."
+  },
+  "K08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 4: the eyes are not deceived; error lies only in opinions the mind adds."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the senses outrank argument, but 'true reason' is his constant watchword and passion his target."
+  },
+  "K10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "De Rerum Natura 1 appeals to the common sense that bodies exist, yet the poem overturns common beliefs about gods and death."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as such; he traces false belief to fear and ignorance of causes."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 1 and 4: unfounded beliefs breed terror; judge by sense evidence and sound reasoning."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 3: mind is a part of the person no less than hand or foot, and bodily."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 3: the soul is a mortal compound, and identity rests on continuity of memory."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 2: free will, wrested from the fates, by which we go where pleasure leads each of us."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 2: if every motion were linked to a prior one, there would be no free will."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought; any score would be a guess."
+  },
+  "M06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 2–3 explains sensation as arising from insentient atoms suitably arranged."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "DRN Book 3: inborn temperaments persist, yet reason leaves so few traces that we can live like gods."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 3, 4 and 6: reason must master fear, anger and sexual passion and set a limit to desire."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 3: an unrecognized fear of death drives greed and ambition; people flee themselves without knowing why."
+  },
+  "M10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 3: if our atoms were reassembled, it would not concern us once memory was broken."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Clear implication of De Rerum Natura 3: the self is a perishable arrangement of atoms."
+  },
+  "H01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5: early humans were hardy and neither kind nor wicked; pity and compacts came later."
+  },
+  "H02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 2: divine pleasure is the guide of life; each follows where pleasure leads."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "DRN Book 3: natural temperaments of heat, cold and calm differ and cannot be wholly rooted out."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 2 and 5: animals feel and grieve as we do; nature favours them over the helpless human infant."
+  },
+  "H05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5 and 2: friendship and compacts made society, but the ideal is serene detachment."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 5: progress brought gold, greed, ambition and war; yet also law, the arts and philosophy."
+  },
+  "H07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "De Rerum Natura 5: violence reigned until laws were set up; fear of punishment restrains wrongdoers."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in a way that settles nature versus custom."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he says only that quiet obedience is better than wanting to rule."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: bodies and customs have changed since early times, but the natural limits of pleasure and desire are fixed."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: pleasure and pain are goods and evils by nature, while justice originates in compacts (De Rerum Natura 5)."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5–6: laws serve common advantage, and Epicurus' teaching is better for everyone."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his hedonism: conduct is judged by the pleasure and pain it yields, chiefly for the agent."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Epicurean doctrine: no act is bad in itself; he does not discuss lying."
+  },
+  "E05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5–6: goodness is a cleansed mind, yet it is valued for the pleasure it secures."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5: justice began when people felt it right to pity the weak, then made compacts."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5: obligations arose from compacts among neighbours, and he writes for a friend."
+  },
+  "E08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 2 and 5: vivid sympathy for animal grief and pain, but no claim of equal standing."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5: laws ended violence to everyone's relief, and ambition for pre-eminence is folly."
+  },
+  "E10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Epicurean ethics in DRN: one's own pleasure and tranquillity are the goal of life."
+  },
+  "E11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: pity for the weak begins justice (De Rerum Natura 5), yet the ideal is detached calm (Book 2 proem)."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he hates war and prays for peace (De Rerum Natura 1), but never forbids all force."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "DRN Books 2, 3 and 6: people go wrong because they do not know the limits of desire and fear."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Epicurean ethics in DRN: pleasure is the single measure of every good."
+  },
+  "L01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "DRN Book 2: divine pleasure is the guide of life; Epicurean hedonism."
+  },
+  "L02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "De Rerum Natura 5 ranks Epicurus' wisdom above grain and wine, but because it brings peace, not as a nobler kind."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 3 and 6: endless craving and fear spoil life; Epicurus set a limit to desire. Natural needs are harmless."
+  },
+  "L04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "De Rerum Natura 2 and 3: the aim is a pleasant life free of pain and fear, a life worthy of gods."
+  },
+  "L05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "DRN Books 2 and 5: nature needs little; a tranquil mind is great riches. Epicurus held the sage happy even in pain."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 3: Nature's speech bids us accept mortality calmly, like a guest leaving a feast."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5: the world was not made for us; but nature still fixes pleasure as our aim."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: dark notes (the wailing newborn, the plague) sit beside the doctrine that happiness needs little."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 3: death is nothing to us and concerns us not at all."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "DRN Book 2: nothing is sweeter than dwelling in the serene temples of the wise."
+  },
+  "L11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "DRN Book 3: Sisyphus is the man forever struggling for power; such striving is vain."
+  },
+  "L12": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "De Rerum Natura 2 and 5: great riches are to live sparingly with a calm mind; nature needs little."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 1: he treads an untrodden path and rejects ancestral religion and ambition."
+  },
+  "L14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: calm requires distance from ambition and passionate love, but the goal is pleasure within this world."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: De Rerum Natura 4 attacks passionate love, yet he prizes friendship and paints family tenderness warmly."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he scorns the toil of ambition but delights in his own poetic labour."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 5: after the kings fell came mob violence until magistrates and laws were established."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5: the founding compact was neither to harm nor be harmed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a matter of justice."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5: with property and gold, honour passed to the rich; greed breeds crime."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 1 and 5: ancestral religion is an oppressive error; truth came with Epicurus' break from it."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "DRN Book 5: it is far better to obey in quiet than to seek to rule; Epicurean withdrawal."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5: laws exist to end violence; philosophy, not the state, makes people good."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed, though he prays for peace for Rome."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a thesis; Book 5 narrates kings, wealth and revolt without drawing one."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5: people submitted to laws of their own accord, weary of violence."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5: punishment works through fear that restrains wrongdoing; desert is not invoked."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 5: skills advanced step by step, but greed and war grew with them."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "DRN Books 2 and 5: the world arose by chance and will one day collapse."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 5: new arts bred new wants and deadlier war without adding to real pleasure."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 1 and 4: poetry is honey on the rim of the cup; the medicine is reasoned doctrine."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "DRN Books 5 and 6: Epicurus and gifted individuals taught new ways, though arts grew gradually by experience."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from De Rerum Natura 1 and 6: human misery comes from ignorance, and teaching the truth about nature cures it."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he writes of nature with awe, but only pleasure and freedom from pain are goods."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: understanding nature is meant to transform the reader's life, not to change the world."
+  },
+  "S02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "De Rerum Natura 1 and 4: his doctrine is bitter medicine in a honeyed cup, to free the mind from terror."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura as a whole: one account running from atoms to soul, society and the heavens."
+  },
+  "S04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: he asks Memmius to judge by reason, not inherited fear, yet follows Epicurus as master."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Clear implication of the poem: true reason resolves the puzzles that trouble us."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "De Rerum Natura 3: one would drop everything to study the nature of things, the cure for restlessness."
+  }
+ }
+}

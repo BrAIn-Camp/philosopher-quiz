@@ -1,0 +1,598 @@
+{
+ "id": "gilbert-ryle",
+ "profile": {
+  "displayName": "Gilbert Ryle",
+  "dates": "1900–1976",
+  "blurb": "Ryle argued that the mind is not a hidden ghost inside the body but shows itself in what people do and are able to do. Many philosophical puzzles come from putting ideas in the wrong category.",
+  "primaryWork": {
+   "title": "The Concept of Mind",
+   "note": "Witty, jargon-free attack on the 'ghost in the machine', full of everyday examples."
+  },
+  "introBook": {
+   "title": "Gilbert Ryle: An Introduction to his Philosophy",
+   "author": "William Lyons"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Concept of Mind: 'there exist only bodies' repeats the same category mistake as dualism; people are not machines or ghosts."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Dilemmas, 'The World of Science and the Everyday World': rejects the idea that everyday things are appearance behind which lies the real world."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not advance or discuss a general thesis about change as the basic fact of reality."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on distinguishing categories and his rejection of monist metaphysics."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "\"Are There Propositions?\" and later attacks on reified meanings reject a third realm of abstract entities."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Concept of Mind: purposes belong to agents and their skills; physics is not a story of purposes."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Concept of Mind: idealism's reduction of matter to mind rests on the same category mistake as dualism."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dilemmas (\"It Was To Be\") dissolves fatalism, and The Concept of Mind calls mechanism a bogy."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for ordinary and scientific inquiry combined with distrust of grand cosmic claims."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address whether things in general have natures apart from their relations."
+  },
+  "R11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Dilemmas and The Concept of Mind defend ordinary, publicly observable things against sense-datum theories and phenomenalism."
+  },
+  "G01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his agnostic upbringing and wholly secular philosophical work; he published almost nothing on God's existence."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss what deserves to be called divine, and nothing in his work decides it."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His 1935 paper 'Mr. Collingwood and the Ontological Argument' denies that existence can be established by a priori argument."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular outlook and insistence that claims be open to public argument."
+  },
+  "G05": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from 'On Forgetting the Difference between Right and Wrong', which explains moral concern through learned caring, without God."
+  },
+  "G06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Concept of Mind: there is no separate inner thing that could leave the body; a person is one living being."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from The Concept of Mind, which removes any separable soul that could move between lives."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss the problem of evil in a way that settles his view."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His writings give no overall verdict on the effects of religion."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from rejecting privileged private inner access and treating thought as publicly expressible."
+  },
+  "K01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Dilemmas: observation matters, but knowing how, logic, and philosophy's conceptual knowledge do not fit a simple empiricist story."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Concept of Mind and 'Knowing How and Knowing That', where knowledge and skills are learned through training."
+  },
+  "K03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Dilemmas, 'Perception', and The Concept of Mind: mistakes presuppose getting things right, so universal doubt makes no sense."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "'Knowing How and Knowing That' stresses practice, but he does not define the truth of beliefs by success."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his treatment of facts and arguments as publicly assessable, with no hint of cultural relativism."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Dilemmas, 'The World of Science and the Everyday World': the physicist's account does not displace other kinds of knowledge."
+  },
+  "K07": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Dilemmas: physics makes real discoveries, but it does not reveal a truer world behind the everyday one; its account is one among several."
+  },
+  "K08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Concept of Mind and Dilemmas reject sense-data as screens between perceivers and objects; we see robins and gate-posts."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Values untheorised intelligent skill over explicit theory, but understands it as trained competence, not feeling or intuition."
+  },
+  "K10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Dilemmas defends everyday concepts against supposed refutation by theory, yet he denied that ordinary opinion is always right."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss power as a shaper of accepted knowledge."
+  },
+  "K12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "'Systematically Misleading Expressions' and The Concept of Mind: philosophical puzzles come from misleading grammar and category mistakes."
+  },
+  "K13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for good argument, balanced by his attention to habit, trust, and practical competence."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Concept of Mind: Cartesian dualism is the myth of the ghost in the machine."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Concept of Mind, 'The Systematic Elusiveness of I': no hidden self exists, though he also rejects streams of inner items."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Concept of Mind: people often could have done otherwise as a matter of ability, without occult volitions."
+  },
+  "M04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Concept of Mind treats voluntary action as competence not exercised; physical laws do not remove responsibility."
+  },
+  "M05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from 'On Thinking' and dispositions: intelligence is shown in performance, but he denied that people are machines."
+  },
+  "M06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Concept of Mind denies hidden phenomenal facts needing explanation, while resisting mechanical explanation of persons."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Concept of Mind: character consists of acquired dispositions, formed by training and one's own practice."
+  },
+  "M08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Concept of Mind rejects a picture of separate Reason ruling passions; self-control is one skill of a person."
+  },
+  "M09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Concept of Mind: motives are dispositions visible in conduct, open to others, although people often misjudge themselves."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Concept of Mind, where a person is a living human being with abilities, not an inner store of memories."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from rejecting the self as a hidden entity and any metaphysical absolute."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from 'On Forgetting the Difference between Right and Wrong': decency is taught and learned, not inborn goodness."
+  },
+  "H02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Concept of Mind and 'Pleasure': people act from many motives, and enjoying something does not make it self-interested."
+  },
+  "H03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Concept of Mind and 'Teaching and Training' stress learning and practice, without a general doctrine of blank slates."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Humans have self-criticism, language and learned intelligence animals lack, but animals also behave intelligently and no soul-substance divides them."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Concept of Mind and \"Can Virtue Be Taught?\": competence, language and morals are acquired from others through example and drill."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his high regard for education, craft, and inquiry; no primitivism appears."
+  },
+  "H07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that upbringing makes people care about right conduct, rather than fear of punishment."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His writings do not address the origins of gender roles in a way that settles this."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gave no view on natural leadership or followers."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no thesis about human nature across history."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "'On Forgetting the Difference between Right and Wrong' treats the difference as something really learned and known, not mere opinion."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the same paper, which takes knowing right from wrong to be a genuine achievement."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his character-centred, Aristotelian treatment of conduct, which never reduces rightness to results."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his picture of good conduct as practised judgement rather than exceptionless rules."
+  },
+  "E05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "'Can Virtue Be Taught?' and 'On Forgetting the Difference between Right and Wrong': goodness is trained caring, not applying rules."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Virtue involves learning to care, but 'On Forgetting the Difference between Right and Wrong' refuses to split it into knowledge and feeling."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not compare duties to strangers with duties to family."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss the moral weight of animal suffering."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for ordinary decency taught by parents, teachers, and good example."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of psychological egoism and admiration of unselfish character."
+  },
+  "E11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on caring about right conduct broadly, including honesty and fairness, not compassion alone."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his voluntary service in the Welsh Guards in the Second World War."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "'On Forgetting the Difference between Right and Wrong': to know right is already to care, yet people still give in to temptation."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his distrust of single-scale theories and attention to the variety of ordinary appraisal."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Pleasure' and Dilemmas: pleasure is not a separate feeling or product that everything else is done to obtain."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Aristotelian account of enjoyment as absorbed activity, and his devotion to philosophy."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Concept of Mind, where wants and inclinations are ordinary parts of active human life."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Pleasure', which rejects a single inner state as the target of all action."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss whether virtue can secure happiness in misfortune."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gives no advice on acceptance or peace of mind."
+  },
+  "L07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular outlook and dislike of cosmic questions; he would likely reject the framing."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He made no overall comparison of suffering and joy."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not write on the fear of death."
+  },
+  "L10": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Concept of Mind attacks the intellectualist picture: theorising is one skilled practice among others, not the essence or summit of mental life."
+  },
+  "L11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his stress on difficulty, practice, and self-correction in learning skills; not a claim about greatness."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wrote nothing on simplicity or possessions that supports a rating."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on independent thinking and from his readiness to break with philosophical orthodoxy."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from The Concept of Mind, which places human life wholly in worldly activity and competence."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His published work does not address love's place in a good life."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his admiration for skilled, absorbing activity in The Concept of Mind and 'Pleasure'."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wrote no political philosophy that settles the role of a strong state."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wrote no theory of the limits of liberty."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address economic equality."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address distributive justice."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address property or taxation."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address private property as a social problem."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no theory of democratic authority."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for inherited ordinary practice along with his bold criticism of the Cartesian inheritance."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his 1947 review praising Popper's Open Society, whose politics favour reform over violent upheaval."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss political necessity and deceit."
+  },
+  "P11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that virtue is taught by example and upbringing; he assigned no such role to government."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address cosmopolitanism."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address markets or planning."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his 1947 review of Popper's Open Society, sympathetic to its attack on Marxist and other historicism."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Political legitimacy and consent are not discussed in his works."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not develop a theory of punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss structural oppression."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no view of moral progress through history."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his favourable 1947 review of Popper's Open Society, which attacks historicist prophecy."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not assess modern technology's effects on life."
+  },
+  "C04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Dilemmas, which allows different kinds of account but never credits art with deeper truth."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no view of what moves history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not compare freedom in modern and earlier societies."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his lifelong interest in teaching and papers such as 'Teaching and Training'; he made no social programme."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss nature's intrinsic value."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Philosophy for him corrects the logical geography of concepts; The Concept of Mind aims at understanding, not reform."
+  },
+  "S02": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "He untangles conceptual confusions, as in Dilemmas, but presents this as argument and mapping concepts rather than as healing."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dilemmas: different disciplines ask different questions, and their apparent conflicts are settled piecemeal, not by one system."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Concept of Mind undermines Cartesian doubt, though he prized thinking for oneself over accepting authority."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dilemmas: seeming conflicts between theories can be dissolved by showing that they answer different questions."
+  },
+  "S06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "'Knowing How and Knowing That': intelligent action need not follow prior theorising, but thoughtfulness itself improves performance."
+  }
+ }
+}

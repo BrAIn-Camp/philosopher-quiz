@@ -1,0 +1,1817 @@
+{
+  "traditions": [
+    "Ancient Greek and Roman",
+    "Chinese",
+    "Indian and Buddhist",
+    "Japanese and Tibetan",
+    "Islamic and Jewish",
+    "Christian late antique and medieval",
+    "Renaissance and early modern",
+    "Nineteenth century",
+    "Continental, 1900 to today",
+    "Analytic, pragmatist and Anglo-American, 1900 to today",
+    "African, Africana, Latin American and Indigenous"
+  ],
+  "philosophers": [
+    {
+      "id": "pythagoras",
+      "name": "Pythagoras",
+      "dates": "c. 570–495 BCE",
+      "knownFor": "Number, harmony, rebirth",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": true
+    },
+    {
+      "id": "heraclitus",
+      "name": "Heraclitus",
+      "dates": "c. 535–475 BCE",
+      "knownFor": "Flux and the unity of opposites",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": true
+    },
+    {
+      "id": "parmenides",
+      "name": "Parmenides",
+      "dates": "c. 515–450 BCE",
+      "knownFor": "Being is one and unchanging",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": true
+    },
+    {
+      "id": "protagoras",
+      "name": "Protagoras",
+      "dates": "c. 490–420 BCE",
+      "knownFor": "Sophist; \"man is the measure\"",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": true
+    },
+    {
+      "id": "democritus",
+      "name": "Democritus",
+      "dates": "c. 460–370 BCE",
+      "knownFor": "Atomism",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": true
+    },
+    {
+      "id": "socrates",
+      "name": "Socrates",
+      "dates": "c. 470–399 BCE",
+      "knownFor": "The examined life",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": true
+    },
+    {
+      "id": "plato",
+      "name": "Plato",
+      "dates": "c. 428–348 BCE",
+      "knownFor": "Theory of Forms",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": false
+    },
+    {
+      "id": "aristippus",
+      "name": "Aristippus",
+      "dates": "c. 435–356 BCE",
+      "knownFor": "Cyrenaic hedonism",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": true
+    },
+    {
+      "id": "diogenes-of-sinope",
+      "name": "Diogenes of Sinope",
+      "dates": "c. 412–323 BCE",
+      "knownFor": "Cynicism",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": true
+    },
+    {
+      "id": "aristotle",
+      "name": "Aristotle",
+      "dates": "384–322 BCE",
+      "knownFor": "Virtue ethics, logic, natural purpose",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": false
+    },
+    {
+      "id": "pyrrho",
+      "name": "Pyrrho",
+      "dates": "c. 360–270 BCE",
+      "knownFor": "Skepticism",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": true
+    },
+    {
+      "id": "epicurus",
+      "name": "Epicurus",
+      "dates": "341–270 BCE",
+      "knownFor": "Epicureanism",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": false
+    },
+    {
+      "id": "zeno-of-citium",
+      "name": "Zeno of Citium",
+      "dates": "c. 334–262 BCE",
+      "knownFor": "Founder of Stoicism",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": true
+    },
+    {
+      "id": "cicero",
+      "name": "Cicero",
+      "dates": "106–43 BCE",
+      "knownFor": "Roman republicanism, natural law",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": false
+    },
+    {
+      "id": "lucretius",
+      "name": "Lucretius",
+      "dates": "c. 99–55 BCE",
+      "knownFor": "Epicurean materialism",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": false
+    },
+    {
+      "id": "seneca",
+      "name": "Seneca",
+      "dates": "c. 4 BCE–65 CE",
+      "knownFor": "Stoicism",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": false
+    },
+    {
+      "id": "epictetus",
+      "name": "Epictetus",
+      "dates": "c. 50–135 CE",
+      "knownFor": "Stoicism",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": false
+    },
+    {
+      "id": "marcus-aurelius",
+      "name": "Marcus Aurelius",
+      "dates": "121–180 CE",
+      "knownFor": "Stoicism",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": false
+    },
+    {
+      "id": "sextus-empiricus",
+      "name": "Sextus Empiricus",
+      "dates": "c. 2nd–3rd century CE",
+      "knownFor": "Pyrrhonian skepticism",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": false
+    },
+    {
+      "id": "plotinus",
+      "name": "Plotinus",
+      "dates": "c. 204–270 CE",
+      "knownFor": "Neoplatonism",
+      "tradition": "Ancient Greek and Roman",
+      "fragmentary": false
+    },
+    {
+      "id": "confucius",
+      "name": "Confucius",
+      "dates": "551–479 BCE",
+      "knownFor": "Confucianism",
+      "tradition": "Chinese",
+      "fragmentary": false
+    },
+    {
+      "id": "laozi",
+      "name": "Laozi",
+      "dates": "trad. 6th century BCE",
+      "knownFor": "Daoism",
+      "tradition": "Chinese",
+      "fragmentary": false
+    },
+    {
+      "id": "mozi",
+      "name": "Mozi",
+      "dates": "c. 470–391 BCE",
+      "knownFor": "Mohism; impartial care",
+      "tradition": "Chinese",
+      "fragmentary": false
+    },
+    {
+      "id": "yang-zhu",
+      "name": "Yang Zhu",
+      "dates": "c. 440–360 BCE",
+      "knownFor": "Self-preservation, egoism",
+      "tradition": "Chinese",
+      "fragmentary": true
+    },
+    {
+      "id": "mencius",
+      "name": "Mencius",
+      "dates": "c. 372–289 BCE",
+      "knownFor": "Confucianism; human nature is good",
+      "tradition": "Chinese",
+      "fragmentary": false
+    },
+    {
+      "id": "zhuangzi",
+      "name": "Zhuangzi",
+      "dates": "c. 369–286 BCE",
+      "knownFor": "Daoism",
+      "tradition": "Chinese",
+      "fragmentary": false
+    },
+    {
+      "id": "xunzi",
+      "name": "Xunzi",
+      "dates": "c. 310–235 BCE",
+      "knownFor": "Confucianism; human nature is bad",
+      "tradition": "Chinese",
+      "fragmentary": false
+    },
+    {
+      "id": "han-feizi",
+      "name": "Han Feizi",
+      "dates": "c. 280–233 BCE",
+      "knownFor": "Legalism",
+      "tradition": "Chinese",
+      "fragmentary": false
+    },
+    {
+      "id": "wang-chong",
+      "name": "Wang Chong",
+      "dates": "27–c. 100 CE",
+      "knownFor": "Skeptical naturalism",
+      "tradition": "Chinese",
+      "fragmentary": false
+    },
+    {
+      "id": "huineng",
+      "name": "Huineng",
+      "dates": "638–713",
+      "knownFor": "Chan (Zen) Buddhism",
+      "tradition": "Chinese",
+      "fragmentary": false
+    },
+    {
+      "id": "zhu-xi",
+      "name": "Zhu Xi",
+      "dates": "1130–1200",
+      "knownFor": "Neo-Confucianism (School of Principle)",
+      "tradition": "Chinese",
+      "fragmentary": false
+    },
+    {
+      "id": "wang-yangming",
+      "name": "Wang Yangming",
+      "dates": "1472–1529",
+      "knownFor": "Neo-Confucianism (School of Mind)",
+      "tradition": "Chinese",
+      "fragmentary": false
+    },
+    {
+      "id": "the-buddha-siddhartha-gautama",
+      "name": "The Buddha (Siddhartha Gautama)",
+      "dates": "c. 5th century BCE",
+      "knownFor": "Buddhism",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "mahavira",
+      "name": "Mahavira",
+      "dates": "c. 6th–5th century BCE",
+      "knownFor": "Jainism",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": true
+    },
+    {
+      "id": "ajita-kesakambali",
+      "name": "Ajita Kesakambali",
+      "dates": "c. 6th–5th century BCE",
+      "knownFor": "Charvaka-style materialism",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": true
+    },
+    {
+      "id": "kautilya",
+      "name": "Kautilya",
+      "dates": "c. 4th century BCE (traditional)",
+      "knownFor": "Statecraft (Arthashastra)",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "patanjali",
+      "name": "Patanjali",
+      "dates": "dates uncertain",
+      "knownFor": "Yoga",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "nagarjuna",
+      "name": "Nagarjuna",
+      "dates": "c. 150–250 CE",
+      "knownFor": "Madhyamaka Buddhism; emptiness",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "vasubandhu",
+      "name": "Vasubandhu",
+      "dates": "c. 4th–5th century CE",
+      "knownFor": "Yogacara Buddhism",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "shantideva",
+      "name": "Shantideva",
+      "dates": "8th century CE",
+      "knownFor": "Mahayana ethics",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "shankara",
+      "name": "Shankara",
+      "dates": "c. 8th century CE",
+      "knownFor": "Advaita Vedanta (non-dualism)",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "abhinavagupta",
+      "name": "Abhinavagupta",
+      "dates": "c. 950–1016",
+      "knownFor": "Kashmir Shaivism",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "ramanuja",
+      "name": "Ramanuja",
+      "dates": "c. 1017–1137 (traditional)",
+      "knownFor": "Qualified non-dualism",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "vivekananda",
+      "name": "Vivekananda",
+      "dates": "1863–1902",
+      "knownFor": "Modern Vedanta",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "rabindranath-tagore",
+      "name": "Rabindranath Tagore",
+      "dates": "1861–1941",
+      "knownFor": "Humanism, poetry, education",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "mohandas-gandhi",
+      "name": "Mohandas Gandhi",
+      "dates": "1869–1948",
+      "knownFor": "Nonviolence",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "sri-aurobindo",
+      "name": "Sri Aurobindo",
+      "dates": "1872–1950",
+      "knownFor": "Integral philosophy",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "b-r-ambedkar",
+      "name": "B.R. Ambedkar",
+      "dates": "1891–1956",
+      "knownFor": "Social equality, Buddhist modernism",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "jiddu-krishnamurti",
+      "name": "Jiddu Krishnamurti",
+      "dates": "1895–1986",
+      "knownFor": "Freedom from authority",
+      "tradition": "Indian and Buddhist",
+      "fragmentary": false
+    },
+    {
+      "id": "dogen",
+      "name": "Dogen",
+      "dates": "1200–1253",
+      "knownFor": "Soto Zen",
+      "tradition": "Japanese and Tibetan",
+      "fragmentary": false
+    },
+    {
+      "id": "tsongkhapa",
+      "name": "Tsongkhapa",
+      "dates": "1357–1419",
+      "knownFor": "Tibetan Buddhism (Gelug)",
+      "tradition": "Japanese and Tibetan",
+      "fragmentary": false
+    },
+    {
+      "id": "nishida-kitaro",
+      "name": "Nishida Kitaro",
+      "dates": "1870–1945",
+      "knownFor": "Kyoto School",
+      "tradition": "Japanese and Tibetan",
+      "fragmentary": false
+    },
+    {
+      "id": "watsuji-tetsuro",
+      "name": "Watsuji Tetsuro",
+      "dates": "1889–1960",
+      "knownFor": "Ethics of relationship",
+      "tradition": "Japanese and Tibetan",
+      "fragmentary": false
+    },
+    {
+      "id": "abu-bakr-al-razi",
+      "name": "Abu Bakr al-Razi",
+      "dates": "c. 865–925",
+      "knownFor": "Freethinking rationalism",
+      "tradition": "Islamic and Jewish",
+      "fragmentary": false
+    },
+    {
+      "id": "al-farabi",
+      "name": "Al-Farabi",
+      "dates": "c. 872–950",
+      "knownFor": "Islamic Platonism, political philosophy",
+      "tradition": "Islamic and Jewish",
+      "fragmentary": false
+    },
+    {
+      "id": "avicenna-ibn-sina",
+      "name": "Avicenna (Ibn Sina)",
+      "dates": "c. 980–1037",
+      "knownFor": "Islamic Aristotelianism",
+      "tradition": "Islamic and Jewish",
+      "fragmentary": false
+    },
+    {
+      "id": "al-ghazali",
+      "name": "Al-Ghazali",
+      "dates": "c. 1058–1111",
+      "knownFor": "Critique of the philosophers; Sufism",
+      "tradition": "Islamic and Jewish",
+      "fragmentary": false
+    },
+    {
+      "id": "ibn-tufayl",
+      "name": "Ibn Tufayl",
+      "dates": "c. 1105–1185",
+      "knownFor": "Self-taught reason",
+      "tradition": "Islamic and Jewish",
+      "fragmentary": false
+    },
+    {
+      "id": "averroes-ibn-rushd",
+      "name": "Averroes (Ibn Rushd)",
+      "dates": "1126–1198",
+      "knownFor": "Aristotelian rationalism",
+      "tradition": "Islamic and Jewish",
+      "fragmentary": false
+    },
+    {
+      "id": "maimonides",
+      "name": "Maimonides",
+      "dates": "1138–1204",
+      "knownFor": "Jewish rationalism",
+      "tradition": "Islamic and Jewish",
+      "fragmentary": false
+    },
+    {
+      "id": "ibn-arabi",
+      "name": "Ibn Arabi",
+      "dates": "1165–1240",
+      "knownFor": "Sufi metaphysics; unity of being",
+      "tradition": "Islamic and Jewish",
+      "fragmentary": false
+    },
+    {
+      "id": "rumi",
+      "name": "Rumi",
+      "dates": "1207–1273",
+      "knownFor": "Sufi mysticism",
+      "tradition": "Islamic and Jewish",
+      "fragmentary": false
+    },
+    {
+      "id": "ibn-khaldun",
+      "name": "Ibn Khaldun",
+      "dates": "1332–1406",
+      "knownFor": "Cycles of history, sociology",
+      "tradition": "Islamic and Jewish",
+      "fragmentary": false
+    },
+    {
+      "id": "mulla-sadra",
+      "name": "Mulla Sadra",
+      "dates": "c. 1571–1640",
+      "knownFor": "Transcendent theosophy",
+      "tradition": "Islamic and Jewish",
+      "fragmentary": false
+    },
+    {
+      "id": "muhammad-iqbal",
+      "name": "Muhammad Iqbal",
+      "dates": "1877–1938",
+      "knownFor": "Islamic modernism",
+      "tradition": "Islamic and Jewish",
+      "fragmentary": false
+    },
+    {
+      "id": "augustine",
+      "name": "Augustine",
+      "dates": "354–430",
+      "knownFor": "Christian Platonism",
+      "tradition": "Christian late antique and medieval",
+      "fragmentary": false
+    },
+    {
+      "id": "boethius",
+      "name": "Boethius",
+      "dates": "c. 480–524",
+      "knownFor": "Consolation of Philosophy",
+      "tradition": "Christian late antique and medieval",
+      "fragmentary": false
+    },
+    {
+      "id": "anselm",
+      "name": "Anselm",
+      "dates": "c. 1033–1109",
+      "knownFor": "Ontological argument",
+      "tradition": "Christian late antique and medieval",
+      "fragmentary": false
+    },
+    {
+      "id": "peter-abelard",
+      "name": "Peter Abelard",
+      "dates": "1079–1142",
+      "knownFor": "Ethics of intention",
+      "tradition": "Christian late antique and medieval",
+      "fragmentary": false
+    },
+    {
+      "id": "thomas-aquinas",
+      "name": "Thomas Aquinas",
+      "dates": "1225–1274",
+      "knownFor": "Scholasticism, natural law",
+      "tradition": "Christian late antique and medieval",
+      "fragmentary": false
+    },
+    {
+      "id": "meister-eckhart",
+      "name": "Meister Eckhart",
+      "dates": "c. 1260–1328",
+      "knownFor": "Christian mysticism",
+      "tradition": "Christian late antique and medieval",
+      "fragmentary": false
+    },
+    {
+      "id": "duns-scotus",
+      "name": "Duns Scotus",
+      "dates": "c. 1266–1308",
+      "knownFor": "Scholasticism; primacy of will",
+      "tradition": "Christian late antique and medieval",
+      "fragmentary": false
+    },
+    {
+      "id": "william-of-ockham",
+      "name": "William of Ockham",
+      "dates": "c. 1287–1347",
+      "knownFor": "Nominalism",
+      "tradition": "Christian late antique and medieval",
+      "fragmentary": false
+    },
+    {
+      "id": "niccolo-machiavelli",
+      "name": "Niccolo Machiavelli",
+      "dates": "1469–1527",
+      "knownFor": "Political realism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "erasmus",
+      "name": "Erasmus",
+      "dates": "c. 1466–1536",
+      "knownFor": "Christian humanism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "michel-de-montaigne",
+      "name": "Michel de Montaigne",
+      "dates": "1533–1592",
+      "knownFor": "Skeptical essayist",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "giordano-bruno",
+      "name": "Giordano Bruno",
+      "dates": "1548–1600",
+      "knownFor": "Infinite universe, pantheism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "francis-bacon",
+      "name": "Francis Bacon",
+      "dates": "1561–1626",
+      "knownFor": "Empirical method",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "thomas-hobbes",
+      "name": "Thomas Hobbes",
+      "dates": "1588–1679",
+      "knownFor": "Social contract, materialism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "rene-descartes",
+      "name": "Rene Descartes",
+      "dates": "1596–1650",
+      "knownFor": "Rationalism, dualism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "margaret-cavendish",
+      "name": "Margaret Cavendish",
+      "dates": "1623–1673",
+      "knownFor": "Vitalist materialism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "blaise-pascal",
+      "name": "Blaise Pascal",
+      "dates": "1623–1662",
+      "knownFor": "Faith and the limits of reason",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "anne-conway",
+      "name": "Anne Conway",
+      "dates": "1631–1679",
+      "knownFor": "Vitalist monism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "baruch-spinoza",
+      "name": "Baruch Spinoza",
+      "dates": "1632–1677",
+      "knownFor": "Rationalism; God or Nature",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "john-locke",
+      "name": "John Locke",
+      "dates": "1632–1704",
+      "knownFor": "Empiricism, liberalism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "gottfried-leibniz",
+      "name": "Gottfried Leibniz",
+      "dates": "1646–1716",
+      "knownFor": "Rationalism; best possible world",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "giambattista-vico",
+      "name": "Giambattista Vico",
+      "dates": "1668–1744",
+      "knownFor": "Philosophy of history",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "george-berkeley",
+      "name": "George Berkeley",
+      "dates": "1685–1753",
+      "knownFor": "Idealism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "montesquieu",
+      "name": "Montesquieu",
+      "dates": "1689–1755",
+      "knownFor": "Separation of powers",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "voltaire",
+      "name": "Voltaire",
+      "dates": "1694–1778",
+      "knownFor": "Enlightenment, tolerance",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "thomas-reid",
+      "name": "Thomas Reid",
+      "dates": "1710–1796",
+      "knownFor": "Common-sense realism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "david-hume",
+      "name": "David Hume",
+      "dates": "1711–1776",
+      "knownFor": "Empiricism, skepticism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "jean-jacques-rousseau",
+      "name": "Jean-Jacques Rousseau",
+      "dates": "1712–1778",
+      "knownFor": "General will; natural goodness",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "denis-diderot",
+      "name": "Denis Diderot",
+      "dates": "1713–1784",
+      "knownFor": "Enlightenment materialism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "baron-d-holbach",
+      "name": "Baron d'Holbach",
+      "dates": "1723–1789",
+      "knownFor": "Atheist materialism, determinism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "adam-smith",
+      "name": "Adam Smith",
+      "dates": "1723–1790",
+      "knownFor": "Moral sentiments, markets",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "immanuel-kant",
+      "name": "Immanuel Kant",
+      "dates": "1724–1804",
+      "knownFor": "Duty-based ethics, critical philosophy",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "edmund-burke",
+      "name": "Edmund Burke",
+      "dates": "1729–1797",
+      "knownFor": "Conservatism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "thomas-paine",
+      "name": "Thomas Paine",
+      "dates": "1737–1809",
+      "knownFor": "Rights, republicanism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "jeremy-bentham",
+      "name": "Jeremy Bentham",
+      "dates": "1748–1832",
+      "knownFor": "Utilitarianism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "mary-wollstonecraft",
+      "name": "Mary Wollstonecraft",
+      "dates": "1759–1797",
+      "knownFor": "Early feminism",
+      "tradition": "Renaissance and early modern",
+      "fragmentary": false
+    },
+    {
+      "id": "johann-gottlieb-fichte",
+      "name": "Johann Gottlieb Fichte",
+      "dates": "1762–1814",
+      "knownFor": "German idealism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "g-w-f-hegel",
+      "name": "G.W.F. Hegel",
+      "dates": "1770–1831",
+      "knownFor": "Absolute idealism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "friedrich-schelling",
+      "name": "Friedrich Schelling",
+      "dates": "1775–1854",
+      "knownFor": "German idealism, nature",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "arthur-schopenhauer",
+      "name": "Arthur Schopenhauer",
+      "dates": "1788–1860",
+      "knownFor": "Pessimism; the will",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "auguste-comte",
+      "name": "Auguste Comte",
+      "dates": "1798–1857",
+      "knownFor": "Positivism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "ralph-waldo-emerson",
+      "name": "Ralph Waldo Emerson",
+      "dates": "1803–1882",
+      "knownFor": "Transcendentalism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "ludwig-feuerbach",
+      "name": "Ludwig Feuerbach",
+      "dates": "1804–1872",
+      "knownFor": "Humanist critique of religion",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "alexis-de-tocqueville",
+      "name": "Alexis de Tocqueville",
+      "dates": "1805–1859",
+      "knownFor": "Democracy and its dangers",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "john-stuart-mill",
+      "name": "John Stuart Mill",
+      "dates": "1806–1873",
+      "knownFor": "Utilitarianism, liberalism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "max-stirner",
+      "name": "Max Stirner",
+      "dates": "1806–1856",
+      "knownFor": "Egoism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "pierre-joseph-proudhon",
+      "name": "Pierre-Joseph Proudhon",
+      "dates": "1809–1865",
+      "knownFor": "Mutualist anarchism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "soren-kierkegaard",
+      "name": "Soren Kierkegaard",
+      "dates": "1813–1855",
+      "knownFor": "Christian existentialism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "mikhail-bakunin",
+      "name": "Mikhail Bakunin",
+      "dates": "1814–1876",
+      "knownFor": "Collectivist anarchism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "henry-david-thoreau",
+      "name": "Henry David Thoreau",
+      "dates": "1817–1862",
+      "knownFor": "Simple living, civil disobedience",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "frederick-douglass",
+      "name": "Frederick Douglass",
+      "dates": "c. 1818–1895",
+      "knownFor": "Abolitionism, natural rights",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "karl-marx",
+      "name": "Karl Marx",
+      "dates": "1818–1883",
+      "knownFor": "Historical materialism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "herbert-spencer",
+      "name": "Herbert Spencer",
+      "dates": "1820–1903",
+      "knownFor": "Social evolutionism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "fyodor-dostoevsky",
+      "name": "Fyodor Dostoevsky",
+      "dates": "1821–1881",
+      "knownFor": "Faith, freedom, and suffering",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "leo-tolstoy",
+      "name": "Leo Tolstoy",
+      "dates": "1828–1910",
+      "knownFor": "Christian anarchism, nonviolence",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "henry-sidgwick",
+      "name": "Henry Sidgwick",
+      "dates": "1838–1900",
+      "knownFor": "Classical utilitarianism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "charles-sanders-peirce",
+      "name": "Charles Sanders Peirce",
+      "dates": "1839–1914",
+      "knownFor": "Pragmatism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "william-james",
+      "name": "William James",
+      "dates": "1842–1910",
+      "knownFor": "Pragmatism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "peter-kropotkin",
+      "name": "Peter Kropotkin",
+      "dates": "1842–1921",
+      "knownFor": "Mutual aid, anarcho-communism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "friedrich-nietzsche",
+      "name": "Friedrich Nietzsche",
+      "dates": "1844–1900",
+      "knownFor": "Will to power, life-affirmation",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "gottlob-frege",
+      "name": "Gottlob Frege",
+      "dates": "1848–1925",
+      "knownFor": "Logic, mathematical Platonism",
+      "tradition": "Nineteenth century",
+      "fragmentary": false
+    },
+    {
+      "id": "edmund-husserl",
+      "name": "Edmund Husserl",
+      "dates": "1859–1938",
+      "knownFor": "Phenomenology",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "henri-bergson",
+      "name": "Henri Bergson",
+      "dates": "1859–1941",
+      "knownFor": "Intuition, creative evolution",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "miguel-de-unamuno",
+      "name": "Miguel de Unamuno",
+      "dates": "1864–1936",
+      "knownFor": "The tragic sense of life",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "nikolai-berdyaev",
+      "name": "Nikolai Berdyaev",
+      "dates": "1874–1948",
+      "knownFor": "Christian existentialism",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "martin-buber",
+      "name": "Martin Buber",
+      "dates": "1878–1965",
+      "knownFor": "I and Thou",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "jose-ortega-y-gasset",
+      "name": "Jose Ortega y Gasset",
+      "dates": "1883–1955",
+      "knownFor": "Life as project",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "karl-jaspers",
+      "name": "Karl Jaspers",
+      "dates": "1883–1969",
+      "knownFor": "Existenz philosophy",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "carl-schmitt",
+      "name": "Carl Schmitt",
+      "dates": "1888–1985",
+      "knownFor": "Sovereignty, friend and enemy",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "martin-heidegger",
+      "name": "Martin Heidegger",
+      "dates": "1889–1976",
+      "knownFor": "Being and Time",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "antonio-gramsci",
+      "name": "Antonio Gramsci",
+      "dates": "1891–1937",
+      "knownFor": "Cultural hegemony",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "walter-benjamin",
+      "name": "Walter Benjamin",
+      "dates": "1892–1940",
+      "knownFor": "Critical theory, history",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "herbert-marcuse",
+      "name": "Herbert Marcuse",
+      "dates": "1898–1979",
+      "knownFor": "Critical theory",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "leo-strauss",
+      "name": "Leo Strauss",
+      "dates": "1899–1973",
+      "knownFor": "Return to classical political philosophy",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "peter-wessel-zapffe",
+      "name": "Peter Wessel Zapffe",
+      "dates": "1899–1990",
+      "knownFor": "Tragic pessimism",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "hans-georg-gadamer",
+      "name": "Hans-Georg Gadamer",
+      "dates": "1900–2002",
+      "knownFor": "Hermeneutics",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "theodor-adorno",
+      "name": "Theodor Adorno",
+      "dates": "1903–1969",
+      "knownFor": "Critical theory",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "jean-paul-sartre",
+      "name": "Jean-Paul Sartre",
+      "dates": "1905–1980",
+      "knownFor": "Existentialism",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "hannah-arendt",
+      "name": "Hannah Arendt",
+      "dates": "1906–1975",
+      "knownFor": "Political action, totalitarianism",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "emmanuel-levinas",
+      "name": "Emmanuel Levinas",
+      "dates": "1906–1995",
+      "knownFor": "Ethics of the Other",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "simone-de-beauvoir",
+      "name": "Simone de Beauvoir",
+      "dates": "1908–1986",
+      "knownFor": "Existentialist feminism",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "maurice-merleau-ponty",
+      "name": "Maurice Merleau-Ponty",
+      "dates": "1908–1961",
+      "knownFor": "Phenomenology of the body",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "simone-weil",
+      "name": "Simone Weil",
+      "dates": "1909–1943",
+      "knownFor": "Attention, affliction, grace",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "emil-cioran",
+      "name": "Emil Cioran",
+      "dates": "1911–1995",
+      "knownFor": "Pessimism",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "albert-camus",
+      "name": "Albert Camus",
+      "dates": "1913–1960",
+      "knownFor": "The absurd and revolt",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "frantz-fanon",
+      "name": "Frantz Fanon",
+      "dates": "1925–1961",
+      "knownFor": "Decolonization",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "gilles-deleuze",
+      "name": "Gilles Deleuze",
+      "dates": "1925–1995",
+      "knownFor": "Difference, desire",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "michel-foucault",
+      "name": "Michel Foucault",
+      "dates": "1926–1984",
+      "knownFor": "Power and knowledge",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "jurgen-habermas",
+      "name": "Jurgen Habermas",
+      "dates": "1929–2026",
+      "knownFor": "Communicative reason",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "jean-baudrillard",
+      "name": "Jean Baudrillard",
+      "dates": "1929–2007",
+      "knownFor": "Simulation, hyperreality",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "jacques-derrida",
+      "name": "Jacques Derrida",
+      "dates": "1930–2004",
+      "knownFor": "Deconstruction",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "slavoj-zizek",
+      "name": "Slavoj Zizek",
+      "dates": "b. 1949",
+      "knownFor": "Ideology critique",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "byung-chul-han",
+      "name": "Byung-Chul Han",
+      "dates": "b. 1959",
+      "knownFor": "The burnout society",
+      "tradition": "Continental, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "john-dewey",
+      "name": "John Dewey",
+      "dates": "1859–1952",
+      "knownFor": "Pragmatism, democracy, education",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "alfred-north-whitehead",
+      "name": "Alfred North Whitehead",
+      "dates": "1861–1947",
+      "knownFor": "Process philosophy",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "george-santayana",
+      "name": "George Santayana",
+      "dates": "1863–1952",
+      "knownFor": "Naturalism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "bertrand-russell",
+      "name": "Bertrand Russell",
+      "dates": "1872–1970",
+      "knownFor": "Logic, empiricism, secular humanism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "g-e-moore",
+      "name": "G.E. Moore",
+      "dates": "1873–1958",
+      "knownFor": "Common sense, ethical intuitionism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "ludwig-wittgenstein-early",
+      "name": "Ludwig Wittgenstein (early)",
+      "dates": "1889–1951",
+      "knownFor": "Tractatus: the limits of language",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "ludwig-wittgenstein-late",
+      "name": "Ludwig Wittgenstein (late)",
+      "dates": "1889–1951",
+      "knownFor": "Investigations: language games",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "rudolf-carnap",
+      "name": "Rudolf Carnap",
+      "dates": "1891–1970",
+      "knownFor": "Logical positivism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "f-a-hayek",
+      "name": "F.A. Hayek",
+      "dates": "1899–1992",
+      "knownFor": "Classical liberalism, spontaneous order",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "gilbert-ryle",
+      "name": "Gilbert Ryle",
+      "dates": "1900–1976",
+      "knownFor": "Ordinary language; critique of dualism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "michael-oakeshott",
+      "name": "Michael Oakeshott",
+      "dates": "1901–1990",
+      "knownFor": "Conservatism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "karl-popper",
+      "name": "Karl Popper",
+      "dates": "1902–1994",
+      "knownFor": "Falsification, the open society",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "ayn-rand",
+      "name": "Ayn Rand",
+      "dates": "1905–1982",
+      "knownFor": "Objectivism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "w-v-o-quine",
+      "name": "W.V.O. Quine",
+      "dates": "1908–2000",
+      "knownFor": "Naturalism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "isaiah-berlin",
+      "name": "Isaiah Berlin",
+      "dates": "1909–1997",
+      "knownFor": "Value pluralism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "a-j-ayer",
+      "name": "A.J. Ayer",
+      "dates": "1910–1989",
+      "knownFor": "Logical positivism, emotivism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "j-l-mackie",
+      "name": "J.L. Mackie",
+      "dates": "1917–1981",
+      "knownFor": "Moral error theory",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "elizabeth-anscombe",
+      "name": "Elizabeth Anscombe",
+      "dates": "1919–2001",
+      "knownFor": "Intention; critique of consequentialism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "iris-murdoch",
+      "name": "Iris Murdoch",
+      "dates": "1919–1999",
+      "knownFor": "The Good, moral attention",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "mary-midgley",
+      "name": "Mary Midgley",
+      "dates": "1919–2018",
+      "knownFor": "Humans as animals",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "r-m-hare",
+      "name": "R.M. Hare",
+      "dates": "1919–2002",
+      "knownFor": "Prescriptivism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "philippa-foot",
+      "name": "Philippa Foot",
+      "dates": "1920–2010",
+      "knownFor": "Natural goodness",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "john-rawls",
+      "name": "John Rawls",
+      "dates": "1921–2002",
+      "knownFor": "Justice as fairness",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "thomas-kuhn",
+      "name": "Thomas Kuhn",
+      "dates": "1922–1996",
+      "knownFor": "Paradigm shifts",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "paul-feyerabend",
+      "name": "Paul Feyerabend",
+      "dates": "1924–1994",
+      "knownFor": "Epistemological anarchism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "hilary-putnam",
+      "name": "Hilary Putnam",
+      "dates": "1926–2016",
+      "knownFor": "Pragmatic realism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "noam-chomsky",
+      "name": "Noam Chomsky",
+      "dates": "b. 1928",
+      "knownFor": "Innate language, libertarian socialism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "bernard-williams",
+      "name": "Bernard Williams",
+      "dates": "1929–2003",
+      "knownFor": "Critique of moral systems",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "alasdair-macintyre",
+      "name": "Alasdair MacIntyre",
+      "dates": "1929–2025",
+      "knownFor": "Virtue and tradition",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "charles-taylor",
+      "name": "Charles Taylor",
+      "dates": "b. 1931",
+      "knownFor": "Authenticity, the secular age",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "richard-rorty",
+      "name": "Richard Rorty",
+      "dates": "1931–2007",
+      "knownFor": "Neopragmatism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "john-searle",
+      "name": "John Searle",
+      "dates": "1932–2025",
+      "knownFor": "Chinese room, social reality",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "alvin-plantinga",
+      "name": "Alvin Plantinga",
+      "dates": "b. 1932",
+      "knownFor": "Reformed epistemology",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "amartya-sen",
+      "name": "Amartya Sen",
+      "dates": "b. 1933",
+      "knownFor": "Capabilities, justice",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "thomas-nagel",
+      "name": "Thomas Nagel",
+      "dates": "b. 1937",
+      "knownFor": "The view from nowhere",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "robert-nozick",
+      "name": "Robert Nozick",
+      "dates": "1938–2002",
+      "knownFor": "Libertarianism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "saul-kripke",
+      "name": "Saul Kripke",
+      "dates": "1940–2022",
+      "knownFor": "Necessity, essentialism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "david-lewis",
+      "name": "David Lewis",
+      "dates": "1941–2001",
+      "knownFor": "Possible worlds",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "derek-parfit",
+      "name": "Derek Parfit",
+      "dates": "1942–2017",
+      "knownFor": "Personal identity, objective ethics",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "daniel-dennett",
+      "name": "Daniel Dennett",
+      "dates": "1942–2024",
+      "knownFor": "Consciousness explained",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "patricia-churchland",
+      "name": "Patricia Churchland",
+      "dates": "b. 1943",
+      "knownFor": "Neurophilosophy",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "roger-scruton",
+      "name": "Roger Scruton",
+      "dates": "1944–2020",
+      "knownFor": "Conservatism, aesthetics",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "peter-singer",
+      "name": "Peter Singer",
+      "dates": "b. 1946",
+      "knownFor": "Utilitarianism, animal ethics",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "martha-nussbaum",
+      "name": "Martha Nussbaum",
+      "dates": "b. 1947",
+      "knownFor": "Capabilities, emotions",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "bell-hooks",
+      "name": "bell hooks",
+      "dates": "1952–2021",
+      "knownFor": "Intersectional feminism, love",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "christine-korsgaard",
+      "name": "Christine Korsgaard",
+      "dates": "b. 1952",
+      "knownFor": "Kantian constructivism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "michael-sandel",
+      "name": "Michael Sandel",
+      "dates": "b. 1953",
+      "knownFor": "Communitarianism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "cornel-west",
+      "name": "Cornel West",
+      "dates": "b. 1953",
+      "knownFor": "Prophetic pragmatism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "kwame-anthony-appiah",
+      "name": "Kwame Anthony Appiah",
+      "dates": "b. 1954",
+      "knownFor": "Cosmopolitanism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "judith-butler",
+      "name": "Judith Butler",
+      "dates": "b. 1956",
+      "knownFor": "Gender performativity",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "david-chalmers",
+      "name": "David Chalmers",
+      "dates": "b. 1966",
+      "knownFor": "The hard problem of consciousness",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "david-benatar",
+      "name": "David Benatar",
+      "dates": "b. 1966",
+      "knownFor": "Antinatalism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "fragmentary": false
+    },
+    {
+      "id": "nezahualcoyotl",
+      "name": "Nezahualcoyotl",
+      "dates": "1402–1472",
+      "knownFor": "Nahua poet-philosopher; impermanence",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": true
+    },
+    {
+      "id": "zera-yacob",
+      "name": "Zera Yacob",
+      "dates": "1599–1692",
+      "knownFor": "Ethiopian rationalism",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "sor-juana-ines-de-la-cruz",
+      "name": "Sor Juana Ines de la Cruz",
+      "dates": "c. 1648–1695",
+      "knownFor": "Women's right to learn",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "anton-wilhelm-amo",
+      "name": "Anton Wilhelm Amo",
+      "dates": "c. 1703–1759",
+      "knownFor": "Mind and body",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "w-e-b-du-bois",
+      "name": "W.E.B. Du Bois",
+      "dates": "1868–1963",
+      "knownFor": "Double consciousness",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "leopold-senghor",
+      "name": "Leopold Senghor",
+      "dates": "1906–2001",
+      "knownFor": "Negritude",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "paulo-freire",
+      "name": "Paulo Freire",
+      "dates": "1921–1997",
+      "knownFor": "Pedagogy of the oppressed",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "john-mbiti",
+      "name": "John Mbiti",
+      "dates": "1931–2019",
+      "knownFor": "African communalism",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "kwasi-wiredu",
+      "name": "Kwasi Wiredu",
+      "dates": "1931–2022",
+      "knownFor": "Conceptual decolonization",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "vine-deloria-jr",
+      "name": "Vine Deloria Jr.",
+      "dates": "1933–2005",
+      "knownFor": "Native American philosophy",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "enrique-dussel",
+      "name": "Enrique Dussel",
+      "dates": "1934–2023",
+      "knownFor": "Philosophy of liberation",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "kwame-gyekye",
+      "name": "Kwame Gyekye",
+      "dates": "1939–2019",
+      "knownFor": "Moderate communitarianism",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "paulin-hountondji",
+      "name": "Paulin Hountondji",
+      "dates": "1942–2024",
+      "knownFor": "Critique of ethnophilosophy",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "gloria-anzaldua",
+      "name": "Gloria Anzaldua",
+      "dates": "1942–2004",
+      "knownFor": "Borderlands",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    },
+    {
+      "id": "achille-mbembe",
+      "name": "Achille Mbembe",
+      "dates": "b. 1957",
+      "knownFor": "Postcolonial theory",
+      "tradition": "African, Africana, Latin American and Indigenous",
+      "fragmentary": false
+    }
+  ]
+}

@@ -1,0 +1,598 @@
+{
+ "id": "socrates",
+ "profile": {
+  "displayName": "Socrates",
+  "dates": "c. 470–399 BCE",
+  "blurb": "Socrates held that the unexamined life is not worth living and that caring for the soul matters more than wealth, reputation, or survival. Virtue is a kind of knowledge, so wrongdoing comes from ignorance, and honest questioning is the cure.",
+  "primaryWork": {
+   "title": "Apology (by Plato)",
+   "note": "His defence speech at trial: short, vivid, and the clearest portrait of him."
+  },
+  "introBook": {
+   "title": "Socrates: A Very Short Introduction",
+   "author": "C. C. W. Taylor"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Apology's priority of soul over body and Phaedo's report of his dissatisfaction with purely material explanations."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Aristotle reports Socrates sought definitions without separating Forms; the two-worlds doctrine is Plato's, and no Socratic view is recoverable."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Apology disavows inquiry into nature; no reported view on flux."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reported view on monism; he disclaimed cosmological speculation."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on mathematical existence is attributed to the historical Socrates."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Xenophon's Memorabilia gives him a providential design argument; Phaedo has him wanting explanations by what is best."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No metaphysical doctrine of this kind is attributed to him."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the Socratic sources implies an answer."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Xenophon's ordering divine intelligence, tempered by Apology's claim that human wisdom is worth little."
+  },
+  "R10": {
+   "score": -2,
+   "confidence": 1,
+   "basis": "Inferred from the Euthyphro: piety has one form of its own, and being loved by the gods does not explain what it is."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart in the Socratic sources."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Apology: he insists he believes in gods and treats his philosophising as service to the god at Delphi."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his gods are traditional though morally purified, and no pantheist view is reported."
+  },
+  "G03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Xenophon's Memorabilia has him argue from the design of living things to divine intelligence; Plato's Socrates offers no proof."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Apology: he trusts the oracle, dreams and his divine sign, yet tests the oracle by argument; scholars dispute the balance."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Euthyphro: the pious is loved by the gods because it is pious, not pious because loved."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Apology leaves it open, death being either dreamless sleep or a journey elsewhere, but he speaks with good hope."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Apology is agnostic about any afterlife; the rebirth doctrine of Meno and Phaedo is usually credited to Plato."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Apology: no evil can befall a good man, and the gods do not neglect his affairs."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his own piety in Apology and Xenophon, though Euthyphro questions unworthy stories about the gods."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His method is spoken argument and definition; Crito says he follows only the argument that seems best on reflection."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his reliance on cross-examination and argument about definitions rather than observation, and his turn away from natural inquiry."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Theaetetus' midwife image has him draw truths out of others; full recollection doctrine in Meno is probably Plato's."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Apology: he knows he lacks wisdom and real wisdom belongs to the god, yet he claims a few moral certainties."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his search for what each virtue really is, independent of success or persuasion; he opposes sophistic usefulness as standard."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Euthyphro and other definitional dialogues assume one answer holding for all cases; he opposes sophistic relativism throughout."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Apology and Xenophon's Memorabilia: he turned from natural science to ethical questions, which matter most and science does not settle."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Xenophon's Memorabilia reports he thought cosmological speculation fruitless and beyond human discovery; Apology merely disclaims such knowledge."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in the Socratic sources."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Crito: he obeys nothing but the argument that on reflection seems best, despite heeding his divine sign."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Crito: heed the one who knows, not the many; his paradoxes and cross-examinations overturn common opinion."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about knowledge; nothing in the sources implies his rating."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: his definitional questions diagnose muddled use of words, but aim at what virtue really is, not at mere language."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Apology: the worst ignorance is thinking you know what you do not; beliefs must survive examination."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Apology and Crito set the soul above the body as what we should care for; Phaedo's stronger dualism may be Plato's."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his treating the soul as the enduring self that is made better or worse by how we live."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The question of alternative possibilities is not posed; his view that all pursue the apparent good leaves it open."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he holds wrongdoing involuntary and calling for instruction, which does not settle this question."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The contrast of self-creation with given nature is not one he draws; any score would be a guess."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Protagoras: knowledge rules and is not dragged about like a slave by pleasure or passion."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his intellectualism: action follows belief about the good; yet people are unaware of their own ignorance."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing reliable implies an answer."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No such doctrine attributed to him."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Meno and Protagoras: everyone desires the good and no one does wrong willingly, only through ignorance."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Meno and Euthydemus: everyone wants what is good for themselves and to be happy; but virtue, not gain, is that good."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the midwife image in Theaetetus: understanding is drawn out of people rather than poured in."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Xenophon's Memorabilia: the gods favoured humans above other animals with reason, speech and a soul that knows the gods."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Crito: the laws of Athens begot and reared him; he philosophised only in conversation, yet defied the many's opinion."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he lived simply but loved the city and its talk, and Crito honours the laws that formed him."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Apology: those who err unwillingly need instruction, not punishment; ignorance, not lack of fear, is the trouble."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Meno: virtue is the same in a man and a woman; Xenophon's Symposium has him say women's nature is not inferior."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Xenophon's Memorabilia: rulers are those who know how to rule; fitness comes from knowledge rather than birth."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Crito: wrongdoing is never right whatever the many think; Euthyphro seeks what piety is independently of anyone's approval."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His search for single definitions of the virtues and his contests with sophists reject moral relativism."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Crito and Apology: one must never do injustice whatever follows, considering only whether the act is just."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Republic I: telling the truth to a madman is not just; Xenophon's Memorabilia allows deceiving friends for their good."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Apology: caring for the soul's virtue comes first; goodness is a state of soul, which he identifies with knowledge."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Protagoras and Meno: virtue is knowledge; Aristotle reports he made the virtues forms of reason."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Apology: he examines citizen and stranger alike, but his fellow citizens more, since they are closer kin."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Gorgias: he refutes Callicles' claim that conventional justice is a device of the weak to restrain the strong."
+  },
+  "E10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Rejects the framing: happiness is everyone's aim, but one's real interest is justice; he neglected his own affairs for Athens."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: knowledge and justice, not fellow-feeling, are the core of virtue in the Socratic dialogues."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Crito forbids returning wrong for wrong or harming anyone, yet he served as a soldier at Potidaea and Delium."
+  },
+  "E13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Protagoras and Meno: no one errs willingly; Aristotle's Nicomachean Ethics reports and criticises this as Socrates' view."
+  },
+  "E14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Protagoras: the virtues are one, all being knowledge of good and evil, so they cannot genuinely conflict."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Gorgias distinguishes the pleasant from the good; the hedonism argued in Protagoras is disputed and probably not his own view."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Apology: examining and understanding is the greatest good for a human, above comfort and wealth."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: ignorance, not desire, is the root of misery; but Xenophon has him praise needing little."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Euthydemus: all of us wish to be happy; the question is how, and his answer is wisdom and virtue."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Apology: no harm can come to a good man in life or death; Gorgias: the just are happy, the unjust wretched."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his calm at his trial and death in Apology, Crito and Phaedo; not stated as doctrine."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Apology: the god assigned him his task, and care of the soul is everyone's proper business."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No reliable view; reading his last words in Phaedo as pessimism is a disputed interpretation."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Apology: to fear death is to think oneself wise when one is not; it may be the greatest blessing."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Apology: the unexamined life is not worth living; daily discussion of virtue is the greatest good."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Xenophon's Memorabilia has him retell Prodicus' Choice of Heracles, where toil is the road to virtue."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Xenophon's Memorabilia: to need nothing is divine, to need little is nearest; he lived poor and barefoot by choice."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Apology: he will obey the god rather than the jury and never stop philosophising; Crito still honours the laws."
+  },
+  "L14": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the Apology: the highest good is virtue and care of the soul, pursued through active engagement with fellow citizens."
+  },
+  "L15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Apology and Phaedo: virtue and examination outrank family ties, though Lysis and Xenophon value friendship."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Apology: he treats his questioning as a god-given post he must not desert."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Crito: a city cannot survive if its laws and verdicts are set aside by private persons."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Crito's laws as parents and Gorgias' statesman who improves citizens; the city's concern exceeds harm prevention."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He warns against valuing wealth over the soul but makes no claim about property as an institution."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Crito, Protagoras and Xenophon's Memorabilia: consult the one who knows, not the many; he mocked choosing officials by lot."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he tested every inherited belief by examination, though Crito shows deep respect for established law."
+  },
+  "P09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Crito: one must persuade the city or obey; violence against one's country is impious."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Crito's rule that one must never do wrong, and his refusal of the Thirty's order in Apology."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Gorgias: the true statesman's task is to make citizens better; he claims to practise that true politics."
+  },
+  "P12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Crito's loyalty to Athens; the 'citizen of the world' saying ascribed to him by later writers is doubtful."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Crito: his duty to obey rests partly on his own agreement, shown by staying in Athens; also on gratitude."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Crito rejects retaliation; Gorgias treats punishment as medicine for the soul; Apology says unwilling wrongdoers need instruction."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Apology and Ion: poets compose by inspiration, not wisdom, and cannot explain what their own poems mean."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from virtue being knowledge and vice ignorance; though Meno and Protagoras doubt that virtue can simply be taught."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any score would be a guess."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Apology: his questioning aims to make Athenians care for virtue, not to build theories."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Apology calls philosophy care of the soul and Gorgias compares it to medicine, but its aim is truth and virtue."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he demands consistency among beliefs but builds no system; the Socratic dialogues end in perplexity."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Apology: he examines himself and others and accepts nothing unexamined, even the oracle's word."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His cross-examination treats contradiction among one's beliefs as proof that something must be given up."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Apology: the unexamined life is not worth living for a human being."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "thomas-nagel",
+ "profile": {
+  "displayName": "Thomas Nagel",
+  "dates": "b. 1937",
+  "blurb": "Nagel thinks we each see the world both from inside our own lives and from a detached, objective standpoint, and that the two views never fully merge. Consciousness, value and reason are real features of the world that physical science leaves out.",
+  "primaryWork": {
+   "title": "Mortal Questions",
+   "note": "Short, clear essays on death, absurdity, moral luck and consciousness."
+  },
+  "introBook": {
+   "title": "Thomas Nagel",
+   "author": "Alan Thomas"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mind and Cosmos; The View from Nowhere: physicalism cannot account for consciousness, reason or value."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The View from Nowhere: reality outruns our conceptions, but appearances and subjective viewpoints are themselves part of what is real."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The View from Nowhere: the irreducible plurality of individual perspectives is a basic feature of reality."
+  },
+  "R05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Last Word: arithmetic and logic are valid independently of our minds and practices."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Mind and Cosmos: proposes natural teleology, a bias in nature toward life and mind, as a serious hypothesis."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The View from Nowhere rejects idealism; Mind and Cosmos makes mind basic alongside matter, not instead of it."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The View from Nowhere treats free will as unsolved and does not commit on determinism."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mind and Cosmos: the world's intelligibility is no accident; yet The View from Nowhere says reality may exceed our grasp."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his work implies an answer."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The View from Nowhere: reality is independent of our minds and may outrun what we can conceive."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Last Word: an avowed atheist who says he hopes there is no God."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Secular Philosophy and the Religious Temperament explores a secular cosmic question but does not call nature divine."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Atheist; in Mind and Cosmos he rejects theism as an explanation."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Last Word: reason has the final say and cannot be outranked."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The View from Nowhere; The Last Word: objective moral reasons need no divine source."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "\"Death\" (Mortal Questions): treats death as permanent extinction of the person."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his atheism and his treatment of death as final extinction."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Atheist, but does not argue from evil."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; notably fair to religious thinkers."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He grants some facts may exceed human concepts, but pursues them by argument and objective understanding, not silent experience."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Last Word: logic, mathematics and ethics are known by reason, not derived from experience."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He defends reason's authority but states no doctrine of innate knowledge."
+  },
+  "K03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The View from Nowhere: scepticism cannot be refuted; The Last Word: some logical thoughts cannot be doubted."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Last Word: rejects pragmatism and Rorty; truth is not usefulness."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Last Word: against relativism and subjectivism about reason, science and ethics."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The View from Nowhere: scientism is a form of idealism; philosophy and ethics yield knowledge."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The View from Nowhere: science reveals objective physical reality, but that picture is necessarily incomplete."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The View from Nowhere: rejects Kantian idealism while granting that our viewpoint limits us."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Mortal Questions preface: trust intuitions over arguments; The Last Word: reason has final authority."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Mind and Cosmos appeals to common sense against reductionism; yet objective thought can correct appearances."
+  },
+  "K11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Last Word: rejects sociological debunking of reason and objectivity."
+  },
+  "K12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mortal Questions preface; The View from Nowhere: the problems are real, not linguistic muddles."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not address the ethics of belief as such."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 3,
+   "basis": "The View from Nowhere: rejects both substance dualism and physicalism for a dual-aspect view."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The View from Nowhere: I am probably my brain; he resists reducing the self to a bundle."
+  },
+  "M03": {
+   "score": 0.0,
+   "confidence": 3,
+   "basis": "The View from Nowhere, \"Freedom\": our sense of autonomy is inescapable, yet no coherent account of it exists."
+  },
+  "M04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "\"Moral Luck\": responsibility seems to shrink under scrutiny, yet we cannot give up judging."
+  },
+  "M05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He rejects functionalist and computational accounts of consciousness, without ruling out conscious physical systems."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "\"What Is It Like to Be a Bat?\": present physical science cannot; he hopes for a radically expanded one."
+  },
+  "M07": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "\"Moral Luck\": inclinations, capacities and temperament are largely a matter of constitutive luck, not of what we deliberately choose."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Possibility of Altruism: reason itself can motivate and should govern desire."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His essays on Freud accept unconscious motivation as a real extension of commonsense psychology."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The View from Nowhere: identity goes with the brain, not with memory or psychological continuity."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The View from Nowhere: the objective self is a standpoint each particular person has, not a cosmic identity."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general claim."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Possibility of Altruism: others' interests give us direct reasons to act."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: reason lets humans transcend their viewpoint, though he insists animals have real inner lives."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing clear follows from his liberal views."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in his work."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Equality and Partiality: human motives are not endlessly malleable, which limits utopian politics."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The View from Nowhere; The Last Word: realism about objective moral reasons."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Last Word: ethical relativism is self-undermining."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The View from Nowhere; \"War and Massacre\": agent-relative deontological constraints limit what outcomes justify."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "\"Concealment and Exposure\" defends reticence and non-acknowledgment; \"War and Massacre\" grants absolutism has limits."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: his ethics is framed in terms of reasons, not virtues."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Possibility of Altruism: against Hume, moral motivation comes from reason."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Equality and Partiality; \"The Problem of Global Justice\": personal ties and shared political institutions legitimately create stronger claims."
+  },
+  "E08": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from The View from Nowhere, where pain is bad whoever feels it, and his sympathetic review of Korsgaard; he never asserts strict equality."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His impartialist ethics treats moral requirements as binding on everyone alike."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Possibility of Altruism: egoism is rationally mistaken."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Morality rests on impersonal reasons and impartiality, not on a feeling."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "War and Massacre restricts the means of war absolutely but is not pacifist."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Possibility of Altruism: reasons can motivate, but he allows weakness and conflict."
+  },
+  "E14": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "\"The Fragmentation of Value\" (Mortal Questions): several basic kinds of value with no common measure."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "\"The Fragmentation of Value\"; \"Death\": goods go well beyond pleasant experience."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in his work."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in his work."
+  },
+  "L04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The View from Nowhere, \"Living Right and Living Well\": happiness is one consideration among several."
+  },
+  "L05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The View from Nowhere: living morally and living well can diverge; \"Moral Luck\"."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; The Absurd recommends irony but states no such doctrine."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "\"The Absurd\": nothing outside us justifies our lives, though self-made meaning is open to the same doubt."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "\"Death\" calls life worth living even when bad experiences outweigh good ones, but never says which is more common."
+  },
+  "L09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "\"Death\"; The View from Nowhere: death is a great evil that deprives us of life."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Does not rank kinds of life."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; Concealment and Exposure values social conventions of reticence but gives no general view."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "\"The Absurd\"; The View from Nowhere: full detachment is neither possible nor desirable."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Personal ties are a major source of agent-relative reasons, though one value among several."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "\"The Problem of Global Justice\": follows Hobbes that justice needs a sovereign state."
+  },
+  "P02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Equality and Partiality: he defends strong personal liberties, yet supports compulsory redistribution for fairness, which goes beyond preventing harm."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "\"Equality\" (Mortal Questions); Equality and Partiality: strongly egalitarian."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "\"Equality\": priority goes to the more urgent claims of the worse off."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Myth of Ownership (with Liam Murphy): pre-tax income has no moral standing; \"Libertarianism without Foundations\"."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Myth of Ownership: property is a legal convention to be designed justly, not abolished."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his liberal democratic commitments."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in his work."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "\"Ruthlessness in Public Life\": public office permits more impersonal, outcome-driven methods, within limits."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "\"Moral Conflict and Political Legitimacy\": the state must not enforce a contested view of the good."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "\"The Problem of Global Justice\": duties of justice hold among fellow citizens of a state."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Equality and Partiality: markets are needed for incentives, but outcomes must be corrected by the state."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in his work."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Equality and Partiality: legitimacy requires justifiability to each person, not actual consent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No developed view of punishment."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "\"Equal Treatment and Compensatory Discrimination\": accepts structural disadvantage and defends affirmative action."
+  },
+  "C01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The View from Nowhere: ethics is at an early stage and moral progress is possible."
+  },
+  "C02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Mind and Cosmos: nature may tend toward mind, and moral progress is real, but he sets no goal for human history."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Mind and Cosmos defends value realism, but he has not addressed the value of nature as such."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The View from Nowhere: philosophy seeks understanding for its own sake."
+  },
+  "S02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The View from Nowhere introduction: rejects therapeutic and deflationary conceptions of philosophy."
+  },
+  "S03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Mind and Cosmos hopes for one unified natural order; The View from Nowhere warns against forced unification."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Last Word: we cannot step outside reason to doubt it all."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The View from Nowhere: subjective and objective views clash irresolvably and must be held together."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "\"The Absurd\": reflective self-awareness unsettles us, but it is our most human trait."
+  }
+ }
+}

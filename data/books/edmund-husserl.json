@@ -1,0 +1,18 @@
+[
+  {
+    "kind": "own",
+    "title": "Cartesian Meditations: An Introduction to Phenomenology",
+    "author": "Edmund Husserl, translated by Dorion Cairns",
+    "asin": "902470068X",
+    "seen": "https://us.amazon.com/Cartesian-Meditations-Phenomenology-Edmund-Husserl/dp/902470068X",
+    "why": "Slow, technical reading that grew out of two Paris lectures; begin with the First Meditation."
+  },
+  {
+    "kind": "intro",
+    "title": "Husserl's Phenomenology",
+    "author": "Dan Zahavi",
+    "asin": "0804745463",
+    "seen": "https://us.amazon.com/Husserls-Phenomenology-Cultural-Memory-Present/dp/0804745463",
+    "why": "Under 200 pages, following Husserl from his early logic to the lifeworld; read this first."
+  }
+]

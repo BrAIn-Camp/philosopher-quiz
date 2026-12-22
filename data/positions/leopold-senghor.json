@@ -1,0 +1,598 @@
+{
+ "id": "leopold-senghor",
+ "profile": {
+  "displayName": "Léopold Sédar Senghor",
+  "dates": "1906–2001",
+  "blurb": "The world is a web of living forces that we know best by feeling our way into them, through rhythm, image and emotion. Each people brings its own gifts to a shared human civilization, and Africa's gift is this participating way of knowing.",
+  "primaryWork": {
+   "title": "On African Socialism",
+   "note": "Short political essays that set out his humanism, Negritude and rejection of dogmatic Marxism."
+  },
+  "introBook": {
+   "title": "African Art as Philosophy: Senghor, Bergson and the Idea of Negritude",
+   "author": "Souleymane Bachir Diagne"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On African Socialism rejects Marxist materialism; a Catholic who holds that reality is spiritual life-force."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Negritude essays: the African sees visible things as signs of an underlying sur-reality of life forces, though the visible is not despised."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Follows Bergson and Teilhard: being is dynamic force, growing or diminishing, within an evolving cosmos."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "'Negritude: A Humanism of the Twentieth Century': the universe is one network of life-forces flowing from and to God, though forces stay distinct."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the status of mathematical objects."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Teilhardian: the cosmos converges toward greater being and consciousness; forces aim at more life."
+  },
+  "R07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his vitalism and Teilhard: matter is a form of spiritual energy, but he resists a plain matter-versus-mind choice."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On African Socialism rejects Marxist determinism and insists on human freedom."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Holds the cosmos is ordered and knowable, but chiefly by intuitive, participating reason rather than analysis."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the life-force ontology he took from Tempels: each force exists within a hierarchy of relations to others."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position on mind-independence; his fusion of knower and known is an account of knowing, not of existence."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Lifelong Catholic; God is the source of all life force in his account of African ontology."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "God is transcendent creator though present in the world as force; he was not a pantheist."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not take up proofs of God's existence."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Criticises Marxist atheism and holds that religious faith and intuition grasp what discursive reason misses."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from On African Socialism: spiritual values and religion are the necessary ground of a humane ethic."
+  },
+  "G06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Catholic belief joined to his poems and essays on ancestors as living presences."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Ancestors remain present, but he states no doctrine of repeated lives."
+  },
+  "G08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Teilhardian optimism, in which suffering belongs to a creation moving toward fulfilment."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On African Socialism: religion is the core of African civilization and must be kept in socialism."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Deep truth comes through direct participation, yet for him it comes in rhythm, dance and poetic image, not wordless stillness."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Knowledge comes from lived sensuous participation, not detached observation; he attacks positivism."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address innate knowledge."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No real engagement with scepticism."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address pragmatist accounts of truth."
+  },
+  "K05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Liberté I: peoples have different, complementary ways of knowing, to be joined in a Civilisation of the Universal."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Negritude essays: intuitive reason, art and religion know what analytic science cannot."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Welcomed relativity, quantum physics and Teilhard's science as confirming a dynamic, unified reality."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: in knowing by sympathy the subject reaches the object itself, so things are not sealed off."
+  },
+  "K09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "His best-known thesis: emotion and intuition are a mode of knowledge, 'reason by embrace', superior for grasping the real."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "K11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his critique of colonial assimilation, which imposed European reason as the only standard."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of faith and intuitive knowing."
+  },
+  "M01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Catholic belief in the soul, but he praises the African unity of body and spirit against Cartesian dualism."
+  },
+  "M02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: the person is an enduring life force who continues among the ancestors."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Freedom is a constant theme of the Liberté volumes; he rejects determinism."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address compatibilism."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that analytic science cannot reach inner life, which only intuition grasps."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Negritude is an inherited set of Black cultural values, a given heritage, though one must also live and assume it."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Celebrates emotion as a strength and criticises Europe's cold discursive reason."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Drew on surrealism but took no clear position on unconscious motivation."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M11": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from his Catholic, Teilhard-influenced view: persons share in life-force flowing from God without being identical with God."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his humanist optimism, tempered by Catholic teaching on sin."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On African Socialism: African society is communal, built on solidarity and communion rather than egoism."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Holds that peoples have distinctive inherited temperaments; he was criticised for this essentialism."
+  },
+  "H04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Humanist and Teilhardian: man is the summit of evolution and centre of the hierarchy of forces."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "On African Socialism: the person is fulfilled only in a community-based society, unlike the European collectivity of individuals."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Praises traditional African civilization but wants a symbiosis with modernity, not a return."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that communal solidarity, not coercion, holds African society together."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from essays that treat African woman as source of life and guardian of the home."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Stressed trained cadres in nation-building, but stated no doctrine of natural rulers."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Teilhardian evolution toward greater consciousness, though he treats peoples' characters as lasting."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "His Catholic humanism assumes universal human values that every civilization serves."
+  },
+  "E02": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Denies any culture is superior, but is no relativist: all contribute to one universal humanism."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: moral life is communion and love grounded in sympathy, though faith also grounds it."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Universal humanism reached through concentric loyalties of family, people and nation."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the life-force hierarchy that places humans above animals."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his communal ethic and Catholic humanism."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "On African Socialism puts solidarity and the common good above individual interest."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Love and communion are central to his ethics; he speaks less of compassion as such."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Served as a French soldier and used state force as president, though he preferred negotiated decolonization."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Values of different civilizations complement one another and converge; he expects synthesis, not lasting conflict."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Rejects materialist and hedonist accounts of the good."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; in his account African art is woven into daily life."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his celebration of vital force, sensuality and the fullness of life."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Following Teilhard he sets 'more-being' above mere well-being as the human goal."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Meaning is given by God and by the cosmos's movement toward fuller being."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his poetry and essays, which celebrate the joy of living."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Catholic hope and his elegies, where the dead remain present."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he prizes participated life, art and rhythm above detached contemplation."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Negritude means affirming one's own identity against assimilation: assimilate, do not be assimilated."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His outlook embraces the sensuous world; participation, not detachment, is the ideal."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on family and communion as the cells of society."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of communal African work, accompanied by song and rhythm, as unalienated."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice of a strong presidential state as nation-builder."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the common good and communal values may limit individual liberty."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On African Socialism: socialism aims at a just sharing of wealth."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his socialist humanism; he gave no such principle."
+  },
+  "P05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Committed socialist with a planned economy."
+  },
+  "P06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Praises communal African landholding yet kept private enterprise and rejected collectivist dogma."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Professed democratic socialism but long ruled through a dominant party and trusted elites."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His motto is rootedness and openness: fidelity to African tradition joined to borrowing from others."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Sought independence by negotiation and federation with France, rejecting violent revolution."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated doctrine on this."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "On African Socialism: the state plans development so that people may become more fully human."
+  },
+  "P12": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Explicitly both: one must be rooted in one's own culture in order to join the Civilization of the Universal."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On African Socialism makes the Plan the instrument of development."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "On African Socialism denies that class struggle fits African society."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of peoples' self-determination."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of colonial racism and cultural alienation; he rejects the class framing."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Teilhardian faith in humanity's convergence toward a higher, more humane stage."
+  },
+  "C02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Civilization of the Universal, read through Teilhard's Omega point, is history's goal."
+  },
+  "C03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Europe's machine civilization lacks soul, yet he wants its technique married to African values."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Negritude essays: image, rhythm and art are ways of knowing reality that analysis cannot match."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general claim."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Held that culture and education come first in development and funded them accordingly."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the life-force ontology, in which nature is animate and kin to humans."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Poet-president who took from Marx the unity of thought and action."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his synthesising bent and admiration for Teilhard's total vision."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for inherited culture and faith."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Dialectical: he expects opposites to meet in symbiosis rather than remain unresolved."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of Europe's over-analytic reason, which cuts thought off from life."
+  }
+ }
+}

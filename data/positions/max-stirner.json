@@ -1,0 +1,598 @@
+{
+ "id": "max-stirner",
+ "profile": {
+  "displayName": "Max Stirner",
+  "dates": "1806–1856",
+  "blurb": "God, Humanity, the State, and Morality are all 'spooks': abstractions that people let rule over them. Only the unique, mortal individual is real, and it should take the world as its own to use and enjoy.",
+  "primaryWork": {
+   "title": "The Ego and Its Own",
+   "note": "His one major book; the whole provocative case for egoism is here."
+  },
+  "introBook": {
+   "title": "The Nihilistic Egoist: Max Stirner",
+   "author": "R. W. K. Paterson"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ego and Its Own: spirit is a spook and the ego is bodily, yet he rejects materialism as a doctrine too."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: higher essences behind things are spooks; the moderns' spirit-world is haunting, not truth."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Ego and Its Own: the unique one is a transitory, self-consuming 'creative nothing' with no fixed essence."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: only the unique individual is real; any all-embracing unity is one more abstraction."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his nominalism: abstractions with independent existence are spooks; ideas are the thinker's creatures."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: nothing has a calling or vocation; a human is 'called' to nothing, any more than a plant."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: the dominion of spirit and mind, culminating in Hegel, is the illusion to be dissolved."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He discusses ownness rather than causal determinism; no clear position."
+  },
+  "R09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: a governing Reason in the world is a secularized God; thought has no rightful dominion."
+  },
+  "R10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: he denies fixed essences, but the unique one is not constituted by its relations either."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a metaphysical question; the world interests him only as his property."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Ego and Its Own: God is the first and chief spook, an alien master over the individual."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: nothing is sacred; Nature or Humanity as a replacement divinity is merely a new master."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: God is a fixed idea; proofs only show thought's enslavement to its own products."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: faith is possession by a fixed idea, not access to any truth."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: morality is disguised religion and falls with the sacred; he draws the conclusion that there is no real right."
+  },
+  "G06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: he calls himself the transitory, mortal creator who consumes himself."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ego and Its Own: every beyond and every moral world-order is rejected as a spook."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He dismisses God as a spook without using the argument from suffering."
+  },
+  "G09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: religion makes people 'possessed' and teaches them to sacrifice themselves to phantoms."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the unique one is beyond concepts and names, but he scorns 'deep truths' and contemplative reverence."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of knowledge; he asks only whether thoughts are mine or master me."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as scepticism; he cares about owning truths, not their certainty."
+  },
+  "K04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: a truth is whatever I can use and make my own; truths are material for me."
+  },
+  "K05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: there is no Truth above the individual; truth is what is mine."
+  },
+  "K06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: science can become another fixed idea demanding service; he grants it no sacred authority."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No worked-out position on perception or things in themselves."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own attacks the rule of thought, but also instilled feelings; neither is a higher road to truth."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ego and Its Own: everyday convictions are full of 'wheels in the head'."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: hierarchy is the dominion of thoughts; church, state and school instil the ideas that rule us."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ego and Its Own: people are ruled by words like 'Man' and 'Right' taken for realities."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he recognizes no duties at all, including duties about belief."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: a spirit apart from the body is the spook of the 'moderns'; I am bodily."
+  },
+  "M02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: the self has no fixed essence, yet it is the owner of its thoughts, not a bundle of them."
+  },
+  "M03": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from The Ego and Its Own: possibility and reality always coincide, so people do only what they are able to do."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: guilt, crime, and desert are sacred fictions; I simply defend myself against what harms me."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: there is no human essence to realize; I am my own creator and creature."
+  },
+  "M08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: the rule of reason over the individual is 'hierarchy', the dominion of thoughts."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ego and Its Own: most people are 'possessed' and are egoists without knowing it."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: I am this finite, mortal unique one, not Spirit, Man, or the Absolute."
+  },
+  "H01": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: good and evil have no meaning for him; people are neither sinners nor called to be good."
+  },
+  "H02": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: everyone is an egoist; the devout and the selfless are involuntary, self-deceived egoists."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: upbringing instills fixed ideas, but the unique individual is not a product of society."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: 'Man' is no higher calling; humans, like animals and flowers, simply use their powers."
+  },
+  "H05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Ego and Its Own: society and 'Man' are spooks; the individual precedes and uses any union."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he attacks civilization's sacred ideas but holds up no natural state as a standard."
+  },
+  "H07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: law and punishment serve the State; egoists can deal with one another in free unions."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Only passing remarks on sex; no clear position on nature versus custom."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he accepts unequal power but rejects every hierarchy that claims a natural right to command."
+  },
+  "H10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: there is no 'human nature'; 'Man' is an abstraction, each individual is unique."
+  },
+  "E01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Ego and Its Own: morality is a fixed idea; nothing is binding on the unique one."
+  },
+  "E02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: all moral codes are equally spooks, though he would not call any of them valid for its own culture."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: the general good is another alien cause; I serve only my own."
+  },
+  "E04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Ego and Its Own: he explicitly defends lying and breaking one's word when it serves oneself."
+  },
+  "E05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: being 'good' in any sense is service to an ideal; he rejects the goal."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own traces morality to the sacred and to instilled ideas, neither natural sympathy nor reason."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: I owe nothing to anyone; I love those I choose because it pleases me."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: nothing matters in itself; things and beings count only as they concern me."
+  },
+  "E09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: morality subdues every individual to society, not only exceptional ones."
+  },
+  "E10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: my cause is my own; self-sacrifice is possession by a spook. He would resist the word 'purpose'."
+  },
+  "E11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: love is acceptable as my own feeling, never as a commandment or basis of duty."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: might comes before right; I take and defend what I can."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: there is no moral knowledge to be had; 'wrongdoing' is the individual asserting himself against the sacred."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: values are each individual's own creations, with no standard above them to rank them."
+  },
+  "L01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'My Self-Enjoyment': life is to be enjoyed and used up, though he states no hedonist doctrine."
+  },
+  "L02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: ranking 'spiritual' goods above sensual ones is the hierarchy of spirit he attacks."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: he rejects renunciation; the trouble is being possessed by one desire, not desiring."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'My Self-Enjoyment': one should enjoy life rather than seek it; but life has no 'point'."
+  },
+  "L05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: ownness survives in chains, but he mocks contentment with inner freedom and the ideal of the good person."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he counsels seizing what one's power allows, not resignation."
+  },
+  "L07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: 'I have founded my affair on nothing'; all value is the unique one's creation."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed directly; he notes his mortality without counsel on fearing it."
+  },
+  "L10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: devotion to thought is servitude to spirit; he praises 'thoughtlessness'."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejects greatness as a calling and says nothing clear on hardship."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: the world is my property to enjoy; asceticism is self-denial for a spook."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: ownness against society and State is his main theme, though he rejects a 'true self' as an ideal."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: the world is to be owned, consumed, and enjoyed, not renounced."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: I love because love pleases me; the beloved has no claim and is not the source of value."
+  },
+  "L16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: he attacks the communist cult of labor, while allowing that unique work is one's own."
+  },
+  "P01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Ego and Its Own: every State is a despotism and the enemy of the individual."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he recognizes no legitimate grounds at all for limiting the individual, liberal ones included."
+  },
+  "P03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: a 'just society' and equality are spooks; the poor should seize, not plead for justice."
+  },
+  "P04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: 'social liberalism' makes Society the new master; he rejects arranging society for anyone's sake."
+  },
+  "P05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: denies all rights, including property; mine is what I can hold, and theft presupposes sacred property."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: he attacks Proudhon and communism; egoistic property is good, only its sanctity is a spook."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: the sovereign people is one more master; majority rule is still rule."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Ego and Its Own: inherited ideas are the fixed ideas that possess people."
+  },
+  "P09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: he prefers egoist 'insurrection' to revolution, which only installs new institutions; force is no objection."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: lying is permissible for oneself, but 'the good of the state' is a spook that justifies nothing."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Ego and Its Own: the State's moral education of citizens is exactly the tyranny he opposes."
+  },
+  "P12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: Humanity is as much a spook as the nation; I belong to neither."
+  },
+  "P13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: criticises both liberal free competition and communist organisation; proposes unions of egoists."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he sees all relations as relations of might, and history as successive dominations by ideas."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: only a voluntary 'union of egoists' is acceptable, and even my past consent cannot bind me."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: desert and punishment are sacred fictions; self-defense against harm should replace them."
+  },
+  "P17": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: domination by unnoticed fixed ideas pervades daily life, though he does not think in class, race, or gender terms."
+  },
+  "C01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: history from ancients to moderns to liberals only exchanges one master for another."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: Hegelian world-history with its goal is a spook; the individual has no part in a plan."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the essay 'Art and Religion': art creates the ideal object that religion then worships."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has no theory of what moves history; any score would be a guess."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: political liberalism freed people from lords only to subject them to the State and law."
+  },
+  "C07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "'The False Principle of Our Education': schooling trains obedient minds; and he does not aim to solve society's problems."
+  },
+  "C08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: nothing has value apart from the individual who makes use of it."
+  },
+  "S01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: thinking is for my own use and enjoyment, neither contemplation of truth nor service to a cause."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: his book works as an exorcism of fixed ideas, likening the 'possessed' to madhouse inmates."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Ego and Its Own: systems are thought's dominion over the thinker; he writes against Hegel's."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: dissolve every inherited idea, but by taking ownership, not by rational proof, which he also distrusts."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position on wisdom or irresolvable contradiction."
+  },
+  "S06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Ego and Its Own: only 'thoughtlessness' frees me from thoughts; a stretch of the limbs shakes off their torment."
+  }
+ }
+}

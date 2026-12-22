@@ -1,0 +1,598 @@
+{
+ "id": "auguste-comte",
+ "profile": {
+  "displayName": "Auguste Comte",
+  "dates": "1798–1857",
+  "blurb": "Human thought moves from theology through metaphysics to science, which studies only observable facts and their laws. Society should be reorganised on that scientific footing, with love of Humanity replacing the worship of God.",
+  "primaryWork": {
+   "title": "A General View of Positivism",
+   "note": "His own compact overview of positivism, covering science, society, and the Religion of Humanity."
+  },
+  "introBook": {
+   "title": "Auguste Comte and Positivism",
+   "author": "John Stuart Mill"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Cours and Système: materialism is a metaphysical error, reducing higher sciences to lower; ultimate nature of things is unknowable."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Course of Positive Philosophy: only phenomena and their laws are knowable; talk of a deeper reality behind them is metaphysics."
+  },
+  "R03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Cours: the basic fact is the invariability of natural laws; dynamics presupposes statics, progress develops order."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cours: rejects metaphysical monism and even the reduction of all phenomena to a single law."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cours: mathematics is an abstract science of measurement drawn from phenomena; self-subsisting abstractions are metaphysical entities."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Cours: positive science renounces final causes, seeking only laws of succession and resemblance."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Cours: claims about the universe's inner substance are metaphysical; mind is a function of the organism."
+  },
+  "R08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Cours: all phenomena obey invariable natural laws, though complex ones are modifiable; he distinguishes this from fatalism."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Laws are discoverable, but only relatively to our needs and organization; the absolute or inner order is beyond us."
+  },
+  "R10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "His early maxim that everything is relative; we know only relations among phenomena, never natures or essences."
+  },
+  "R11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Système: an external order exists to which we must submit, though our knowledge of it is relative to us."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Theology is the first, superseded stage; he also rejects dogmatic atheism as metaphysical, but puts Humanity in God's place."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Agrees nothing beyond the world is divine, but the Great Being is Humanity, not nature; he rejected pantheism."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Proofs of God belong to the metaphysical stage and concern questions the mind cannot settle."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cours: theology gives no knowledge; the only legitimate faith is trust in demonstrable scientific results."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Système de politique positive: morality rests on innate altruism and service to Humanity, not on God."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Only 'subjective immortality': the dead live on in the memory and lives of others, within Humanity."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his rejection of all supernatural survival; only subjective immortality in Humanity."
+  },
+  "G08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Holds the world's evident imperfections tell against providential design; positivism replaces Providence with human effort."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Cours praises medieval Catholicism's social role; Système holds religion indispensable and founds the Religion of Humanity."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from the Cours: real knowledge is observed, communicable, verifiable law; mystical insight is theological or metaphysical."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Cours: all real knowledge rests on observed facts, though observation needs guiding theory."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cours: follows Gall on innate dispositions and faculties, but knowledge itself comes only from observation."
+  },
+  "K03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Discours sur l'esprit positif: certainty is a mark of the positive; knowledge is relative but not doubtful."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Knowledge is for foresight and action, and 'positive' includes useful; later he subordinates truth to human needs. Not a full pragmatist theory."
+  },
+  "K05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Knowledge is relative to our organization and to Humanity's stage of development; each stage's conceptions suited its time."
+  },
+  "K06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Cours de philosophie positive: only the positive method yields real knowledge; theology and metaphysics do not."
+  },
+  "K07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Cours: science steadily discovers laws of phenomena but renounces knowing the inner nature or causes of things."
+  },
+  "K08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Cours: knowledge is relative to our organisation and situation; absolute natures are inaccessible."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Système: feeling should direct the intellect's aims, but truth is established only by positive method."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Discours sur l'esprit positif: positive science is a methodical extension of ordinary good sense."
+  },
+  "K11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Each stage of thought goes with a social order, but he holds that ideas govern the world, not power the ideas."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Cours: metaphysical questions are insoluble pseudo-problems that treat personified abstractions as real entities."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Cours demands demonstrable grounds, but the public should accept science on trust, and late works permit useful fictions."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Cours: intellectual and moral functions are cerebral functions; introspective psychology of a separate mind is rejected."
+  },
+  "M02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Cours: the unitary 'I' of the psychologists is a metaphysical fiction; there is only the organism's changing consensus."
+  },
+  "M03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cours: human and social phenomena follow invariable laws; metaphysical free will is rejected, true liberty is following laws."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his combining lawful determination with a morality of duty, praise, and blame."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies an answer."
+  },
+  "M06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Cours: mental life is to be explained by cerebral physiology and sociology; introspection reveals nothing."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cours: character rests on innate cerebral dispositions and one's place in society and history."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Système de politique positive: the intellect should be the servant of the heart; feeling naturally preponderates."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Cours: affective impulses dominate intellect, and the mind cannot observe its own workings."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity in these terms; no clear implication."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from the Cours: such identity claims are metaphysics; individuals belong to Humanity, not a cosmic absolute."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Système: altruistic instincts are innate, against doctrines of depravity, but egoistic instincts are naturally stronger."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Système: coined 'altruism'; benevolent instincts are innate and irreducible to self-interest."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Cours: criticises Helvétius and the sensationalists, following Gall on innate faculties and dispositions."
+  },
+  "H04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Humans differ from animals in degree, and animals share intelligence and sociability; yet Humanity is the supreme being."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Cours and Système: the individual is an abstraction; only Humanity is real, and we owe everything to it."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Cours: rejects Rousseau's state of nature; civilisation develops and improves human nature."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Système: egoism naturally outweighs altruism and needs discipline, chiefly through education and opinion rather than punishment."
+  },
+  "H08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Cours and his correspondence with Mill: sex differences are biological; women excel in feeling, not intellect or command."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cours and Système: equality is a metaphysical dogma; society needs hierarchy and competent direction."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Cours: history develops human nature without transforming it; the same faculties persist with changing relative strength."
+  },
+  "E01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Système: morality becomes a positive science with demonstrable principles, though always relative to humanity's condition."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cours: each stage's morality suited its time, but positive morality is a real advance."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Système: conduct is judged by service to Humanity, but through cultivated feeling rather than calculation."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Positivist maxim 'live openly' favours candour, but he never states an exceptionless rule against lying."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Système: morality is the cultivation of altruistic feelings and habits over egoistic ones."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Système: morality springs from innate sympathetic instincts; the intellect only enlightens and serves them."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Love grows in order through family, then country, then Humanity; family affection is the necessary school of altruism."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Morality centres on Humanity; useful animals are honoured only as its auxiliaries."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Système: morality's task is to subordinate personality to sociability; no exemption for the exceptional."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Système and Catéchisme: 'Live for others' is the supreme moral formula."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Système: love is the principle; altruism, including benevolence, is the basis of all morality."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Cours: war is obsolete in the industrial age, but he was no absolute pacifist."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Système: wrongdoing comes from the natural preponderance of egoistic instincts, not merely from ignorance."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Système: all feelings, thoughts, and acts are to be unified under the service of Humanity."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Système: the good is living for others and Humanity, not pleasure."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Système: satisfactions of affection and intellect rank above personal, bodily ones."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; he diagnoses egoism and intellectual anarchy, not desire as such."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Système: life's point is service to Humanity; happiness follows from altruism and is not the aim."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; no clear implication."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cours and Système: wise resignation to unmodifiable laws is the basis of both calm and effective action."
+  },
+  "L07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: no cosmic purpose exists, but meaning comes from Humanity collectively, not from individual invention."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never weighed suffering against joy; his progressive outlook implies no clear verdict."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Catéchisme: subjective immortality in Humanity consoles and removes the terrors of theology."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Système: intellect must serve feeling and action; he attacks pedantocracy and idle speculation."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a theme he develops; no clear implication."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position; he lived austerely but welcomed industrial society."
+  },
+  "L13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Système: individualism is a revolutionary disease; duties replace rights, and personality must yield to sociability."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Système: attachment is one of the three altruistic instincts and a foundation of moral life."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Système: family affection and devotion to loved persons are the school of altruism, crowned by love of Humanity."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Positive Polity: every worker is a public functionary; 'act from affection, and think in order to act'."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cours and Système: no society without government; order requires firm temporal authority, even dictatorship."
+  },
+  "P02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Cours: unlimited liberty of conscience is a critical dogma; society must morally regulate conduct and opinion."
+  },
+  "P03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Système: capital should be concentrated in a patriciate bound by moral duties to the proletariat."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Système: positivism aims to incorporate the proletariat into society; wealth is social and must serve all."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Système: wealth is social in origin and a social trust; talk of absolute rights is metaphysical."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Système de politique positive: defends property against communism while treating it as a social function."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Cours: sovereignty of the people is a metaphysical dogma; direction belongs to the competent."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Système: the living are governed by the dead; yet theology and metaphysics must be superseded."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cours: revolutionary doctrine is purely negative; the task is to end the revolution by reorganisation."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Système: politics must be subordinated to morality, with rulers judged by the spiritual power."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Society must moralize its members, but through an independent spiritual power, not the temporal government."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Système: Humanity ranks above country; he envisaged a Western Republic of small states."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cours: political economy's laissez-faire is metaphysical; industry needs systematic moral regulation."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cours: history is driven by intellectual development through three stages, not by social conflict."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cours: rejects social contract and popular sovereignty; authority rests on competence, though spiritual authority needs voluntary trust."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No developed theory of punishment; no clear implication."
+  },
+  "P17": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he saw proletarians as unincorporated, but treated class and sexual hierarchy as natural and proper."
+  },
+  "C01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Cours: social dynamics shows the growing ascendancy of our humanity over our animality."
+  },
+  "C02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Cours: the law of three stages leads necessarily to the positive state."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cours: scientific-industrial society is the normal final state, though needing moral direction against specialism and egoism."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Système: art idealises and strengthens feeling, ranking high, but knowledge comes only from science."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Cours: great men are organs of lawful social development, though the Positivist Calendar honours them."
+  },
+  "C06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Cours: modernity dissolved old bonds, a real emancipation he judged anarchic and incomplete."
+  },
+  "C07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Cours: social crisis stems from intellectual anarchy; universal positive education and a new doctrine are the remedy."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Système: value centres on Humanity, though the late work venerates the Earth as Great Fetish."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Science yields foresight and foresight action; positive philosophy exists to reorganize society."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy cures society's intellectual anarchy, but it is primarily a systematisation of the sciences."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Cours de philosophie positive and Système: a single encyclopaedic synthesis of all sciences and life."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Cours: unlimited free examination is anarchic; nobody demands liberty of conscience in astronomy."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Système: the goal is complete harmony of feeling, thought, and action under one synthesis."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Système: speculation detached from feeling and action is sterile; intellect must serve the heart."
+  }
+ }
+}

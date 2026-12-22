@@ -1,0 +1,598 @@
+{
+ "id": "daniel-dennett",
+ "profile": {
+  "displayName": "Daniel Dennett",
+  "dates": "1942–2024",
+  "blurb": "Minds, meaning and freedom are real, but they are products of mindless evolution and brain machinery, with no extra magic ingredient. Consciousness is what a certain kind of information processing does, and science can explain it.",
+  "primaryWork": {
+   "title": "Intuition Pumps and Other Tools for Thinking",
+   "note": "A lively tour of his main ideas through short thought experiments."
+  },
+  "introBook": {
+   "title": "Dennett",
+   "author": "Tadeusz Zawidzki"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Consciousness Explained and Darwin's Dangerous Idea: thoroughgoing materialism; no 'wonder tissue', no skyhooks."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The scientific image is the true account and the manifest image a useful user-illusion; neither is a copy of a higher realm."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Darwin's Dangerous Idea: Darwinism dissolves essences; species and minds are gradual, shifting products."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his materialism and Darwinian pluralism; no monism of this kind in his work."
+  },
+  "R05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Real Patterns: abstracta such as centres of gravity are real enough; he neither embraced nor rejected mathematical Platonism."
+  },
+  "R06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Darwin's Dangerous Idea: design and 'free-floating rationales' are real in living things, but nature as a whole aims at nothing."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Consciousness Explained: mind is a late, local product of physical processes."
+  },
+  "R08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Freedom Evolves: determinism, even if true, does not imply inevitability; he stayed neutral on whether physics is deterministic."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Science shows the world is intelligible and evolution equipped us to grasp it, but order arises from mindless processes."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his functionalism and Darwinian anti-essentialism: mental states and biological kinds are fixed by roles, not inner essences."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Realist about the physical world; colours and other manifest properties depend on observers."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Breaking the Spell and Darwin's Dangerous Idea: declared atheist."
+  },
+  "G02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Darwin's Dangerous Idea closes by saying the Tree of Life, though no object of prayer, is sacred."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Breaking the Spell reviews the traditional arguments and finds none sound."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Breaking the Spell: faith earns no exemption from rational scrutiny."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Breaking the Spell and Freedom Evolves: morality is an evolved and designed human achievement needing no God."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Consciousness Explained: the self is the brain's organisation; no soul survives."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his materialism about the self."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Breaking the Spell treats the problem of evil as a standard, strong objection to theism."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Breaking the Spell: he says the balance is unknown and calls for research, while stressing religion's dangers."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Consciousness Explained and Quining Qualia reject ineffable inner knowledge."
+  },
+  "K01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Naturalist: knowledge is empirical, though evolution has built much know-how into us before any experience."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Darwin's Dangerous Idea and From Bacteria to Bach and Back: evolution installs innate competences, 'competence without comprehension'."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his fallibilism; he had no patience for global scepticism."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Postmodernism and Truth and his replies to Rorty: truth is not the same as what works."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "'Postmodernism and Truth': truth is objective and there is no serious alternative to seeking it."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Science is our best route to knowledge; he denied scientism and gave philosophy and the humanities a supporting role."
+  },
+  "K07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Scientific realist throughout; science corrects the manifest image."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "From Bacteria to Bach and Back: experience is a brain-made 'user illusion', yet science lets us get behind it."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Intuition Pumps and Consciousness Explained: intuitions about mind are unreliable and must be tested."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Consciousness Explained openly defends a counter-intuitive theory; common sense about the mind is often wrong."
+  },
+  "K11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Postmodernism and Truth: rejects the reduction of knowledge to power."
+  },
+  "K12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "A student of Ryle: many puzzles such as qualia rest on confused concepts, but philosophy must also work with science."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Breaking the Spell: 'belief in belief' is no excuse; beliefs should be open to evidence."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Consciousness Explained: no Cartesian dualism of any kind."
+  },
+  "M02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Self as a Center of Narrative Gravity: the self is a useful abstraction spun by the brain, not a thing."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Elbow Room and Freedom Evolves: we have the free will worth wanting; 'could have done otherwise' holds only in a compatibilist sense."
+  },
+  "M04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Elbow Room and Freedom Evolves: compatibilism; responsibility survives determinism."
+  },
+  "M05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Consciousness Explained and Brainstorms: a suitably organised machine would be conscious; we are such machines."
+  },
+  "M06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Quining Qualia and Consciousness Explained: there is no residue beyond what science can explain."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Freedom Evolves: selves are products of genes and culture, yet we become self-made, responsible agents over time."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Freedom Evolves: self-control and responsiveness to reasons are what freedom consists in."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Consciousness Explained: most mental work is done by sub-personal processes we have no access to."
+  },
+  "M10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the narrative-self view: without the autobiography there is no centre of narrative gravity left."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his materialism and his view of the self as an abstraction."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never took a position on innate goodness."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Freedom Evolves: evolution can produce genuine altruism, though self-interest underlies much cooperation."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Darwin's Dangerous Idea: minds come with evolved structure; the blank slate is false."
+  },
+  "H04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Kinds of Minds: language and culture make human minds radically unlike others, yet by gradual Darwinian steps."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "From Bacteria to Bach and Back: human minds and selves are built from language and culture acquired from others."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Freedom Evolves: civilisation has enlarged human freedom and competence."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Just Deserts, with Gregg Caruso: a system of rules and punishment is needed to sustain responsible conduct."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his emphasis on cultural evolution, which keeps redesigning human minds."
+  },
+  "E01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Darwin's Dangerous Idea: ethics is a human construction, yet not arbitrary; some designs are objectively better."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Darwin's Dangerous Idea and Breaking the Spell: cultural practices can be criticised and compared."
+  },
+  "E03": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Darwin's Dangerous Idea: consequences matter, but nobody can calculate the best overall result, so we need rules and habits that halt deliberation."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of exceptionless systems in The Moral First Aid Manual."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addresses virtue ethics against its rivals."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: morality grows from evolved sentiment and is refined by reasoned cultural design."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Kinds of Minds and Animal Consciousness: What Matters and Why: human suffering depends on capacities most animals lack."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Darwin's Dangerous Idea criticises Nietzsche's genealogy while admiring its questions."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Freedom Evolves, which praises genuine altruism and devotion to something larger than oneself."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his pragmatic, non-absolutist ethics and defence of punishment."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that meaning and projects, not pleasure, make lives worth living."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Breaking the Spell: the secret of happiness is to find something more important than you are."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Darwin's Dangerous Idea: meaning is real but bubbles up from below; no cosmic purpose supplies it."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his steady optimism about life and human prospects."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his essay Thank Goodness! and memoir I've Been Thinking, which face death calmly."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his own life and his praise of curiosity; never argued as a thesis."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his this-worldly naturalism and delight in the world."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Breaking the Spell: dedicate your life to something more important than yourself."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Just Deserts: law and punishment by the state are needed for a secure society."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Breaking the Spell: traditions may carry evolved, unarticulated rationales, but they must be examined, not deferred to."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Just Deserts: the practice of punishment is justified by its effects, though within it people do deserve."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Freedom Evolves: moral understanding and freedom have grown and can keep growing."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Darwin's Dangerous Idea: evolution, biological and cultural, has no foresight and no goal."
+  },
+  "C03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Largely a technological optimist, though late essays warn about 'counterfeit people' and erosion of trust."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that art is valuable but knowledge claims answer to science and reason."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "From Bacteria to Bach and Back: genius is a real product of cultural evolution, which does most of the design work."
+  },
+  "C06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Freedom Evolves: human freedom is an evolved achievement, greater now than ever."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Breaking the Spell: his main remedy for religious extremism is broad factual education about the world's religions."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Darwin's Dangerous Idea: the Tree of Life is precious and irreplaceable, though he grounds value in valuers."
+  },
+  "S01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He dissolved some puzzles in Ryle's manner, but mainly built positive, science-based theories."
+  },
+  "S03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "From Bacteria to Bach and Back: one naturalistic picture from matter to mind and culture."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He rejects the Cartesian starting point; inquiry begins in the middle, trusting science while testing pieces."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice of treating paradoxes as signs of a bad theory."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his life's work and delight in thinking tools; reflection is how we gain freedom."
+  }
+ }
+}

@@ -1,0 +1,595 @@
+{
+ "id": "kwame-anthony-appiah",
+ "profile": {
+  "displayName": "Kwame Anthony Appiah",
+  "dates": "b. 1954",
+  "blurb": "Every person matters, and so do the particular families, cultures and countries that people belong to. Identities such as race, nation and religion are stories we make and can remake, and each of us must shape a life from them.",
+  "primaryWork": {
+   "title": "Cosmopolitanism: Ethics in a World of Strangers",
+   "note": "Clear, story-filled case for universal concern that respects difference."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism and sympathy with functionalism in Thinking It Through; he does not argue for strict physicalism."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "A naturalist and scientific realist; In My Father's House treats the everyday and scientific world as the real one."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He stresses that cultures always change, but takes no view on flux as a basic fact about reality."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his pluralism and naturalism; nothing in his work favours monism."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled position; As If treats much theory as useful idealisation but does not rule on mathematical objects."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "In My Father's House contrasts scientific, impersonal explanation with explanation by purposes and agents, and sides with science."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His naturalism and functionalist leanings in Thinking It Through leave no room for idealism."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He surveys determinism in Thinking It Through without committing himself."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "As If stresses our partial, idealized pictures of the world, without a claim about cosmic order."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He denies racial and cultural essences, but offers no general metaphysics of things."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "For Truth in Semantics defends realism against anti-realism; Cosmopolitanism insists there are facts independent of belief."
+  },
+  "G01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from In My Father's House, which treats belief in spirits as false theory, and his public description of himself as non-religious."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his naturalism does not come with any talk of the divine."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Thinking It Through, where the classical arguments for God are examined and found inconclusive."
+  },
+  "G04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "In My Father's House follows Robin Horton: religious beliefs are explanatory theories and answer to evidence like any other."
+  },
+  "G05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Cosmopolitanism and Experiments in Ethics defend moral values on secular grounds shared across religious and non-religious traditions."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism about mind; In My Father's House treats ancestral spirits as a mistaken theory."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism; he gives rebirth no credence."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Lies That Bind treats religion as practice and community more than creed, and Cosmopolitanism criticises only its intolerant forms."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his commitment to conversation, argument and evidence as the route to understanding."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: Experiments in Ethics wants philosophy informed by empirical science, but he keeps room for logic and moral reflection."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Experiments in Ethics discusses evolved moral dispositions but not innate knowledge."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cosmopolitanism names fallibilism as a core commitment: our knowledge is imperfect and provisional."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "As If: idealisations are useful precisely though they are false, so usefulness and truth come apart."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cosmopolitanism argues at length against relativism: disagreement across cultures is about a shared world."
+  },
+  "K06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Cosmopolitanism, 'The Escape from Positivism': values can be reasoned about and known, not only scientific facts."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "In My Father's House credits science's adversarial, experimental method with real progress over traditional theories."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "As If says we work with multiple idealized pictures, but takes no Kantian stance."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Experiments in Ethics: intuitions are evidence but often unreliable, as psychology shows."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "In My Father's House and The Lies That Bind: commonsense beliefs about race are deeply mistaken."
+  },
+  "K11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "In My Father's House shows colonial power shaping ideas of race and Africa, yet he rejects reducing truth to power."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Thinking It Through and Experiments in Ethics treat philosophical problems as substantive, bearing on science and how to live."
+  },
+  "K13": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Cosmopolitanism: what is reasonable to believe depends on beliefs already held, and most of these rest on trust in one's community."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Thinking It Through presents functionalism favourably and rejects Cartesian dualism."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He treats identity as socially scripted, but does not address the metaphysics of the self."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not take a position on libertarian free will."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ethics of Identity and Experiments in Ethics: we rightly treat people as responsible agents despite causal explanations."
+  },
+  "M05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the functionalist account of mind he favours in Thinking It Through."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on whether consciousness will resist scientific explanation."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Ethics of Identity: following Mill, each person shapes a life, but from identities and circumstances society supplies."
+  },
+  "M08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Experiments in Ethics: emotions are part of moral competence, not merely something for reason to rule."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Experiments in Ethics accepts situationist findings that unnoticed circumstances drive much behaviour."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His work on identity concerns social identities, not survival through memory loss."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism and ethical individualism; no such metaphysics appears in his work."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not characterize human nature as good or bad."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Honor Code: people are moved by honour, respect and moral concern, not only by advantage."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Cosmopolitanism and Experiments in Ethics accept a shared, evolved human nature, with culture doing much of the rest."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Ethics of Identity: selves are formed in dialogue with others, yet individuals remain the ultimate units of moral concern."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cosmopolitanism celebrates cultural mixing and change and rejects nostalgia for purity."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Honor Code: esteem and shame within a community guide conduct more than rules and penalties."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Lies That Bind: gender roles are social scripts built on a small biological base."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Lies That Bind attacks the idea of natural rank and the meritocratic version of it; all have equal dignity."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Cosmopolitanism: shared human nature makes cross-cultural understanding possible, though customs and codes change."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cosmopolitanism: some values are universal and societies can be wrong about them, as with slavery."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Cosmopolitanism rejects relativism outright: if nobody could be wrong, conversation across cultures would be pointless."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Experiments in Ethics doubts single-principle theories; consequences matter but are one consideration among several."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "As the New York Times Ethicist he regularly accepts kind or protective untruths; his ethics is contextual."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Experiments in Ethics: ethics is about living well, though situationism complicates talk of fixed character traits."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Experiments in Ethics: moral judgement mixes evolved emotion and reasoning; The Honor Code adds honour to argument."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Cosmopolitanism, 'Kindness to Strangers': partial cosmopolitanism, with real but lesser duties to strangers than to our own."
+  },
+  "E08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he takes animal suffering seriously as a coming moral reckoning, without equating it with human suffering."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Honor Code: shared moral codes drive progress; morality is not a brake on the gifted."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Identity: making a good life for oneself matters, but always alongside obligations to others."
+  },
+  "E11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he gives respect, dignity and honour at least as much weight as kindness and compassion."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his mainstream liberal ethics; he nowhere defends absolute pacifism."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Honor Code: the arguments against duelling, footbinding and slavery were long known; knowing was not enough to end them."
+  },
+  "E14": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Cosmopolitanism: pluralism, many values worth living by that cannot all be lived at once, is one of his stated commitments."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Identity and Experiments in Ethics: flourishing involves relationships, achievement and self-authorship, not just pleasure."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He works within Mill's framework but does not take up this claim."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Experiments in Ethics: ethics aims at flourishing in Aristotle's sense, which is more than feeling happy."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a theme he addresses."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ethics of Identity: each person must make their own life, though the values involved are not arbitrary."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on the balance of suffering and joy."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in his work."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Identity: there are many good lives, and no single kind is best for everyone."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his work implies an answer."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his pluralism: a simple life is one good option among many, not the best for all."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Identity defends Mill's individuality and experiments in living, while doubting talk of a ready-made true self."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His cosmopolitanism is 'rooted': local attachments and loyalties are part of what makes life good."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cosmopolitanism and The Ethics of Identity: special ties to family and friends are central to a good life and morally legitimate."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "His writing on the philosophy of work treats work as a source of esteem, identity and significance."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his liberalism: states are needed to secure rights and basic welfare, within limits."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Ethics of Identity, 'Soul Making': the liberal state may sometimes act to help people's lives go better."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Lies That Bind criticises class hierarchy and meritocracy; equal dignity matters more to him than equal wealth."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarian liberalism, close to Rawls and Dworkin, though he does not adopt the difference principle."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His egalitarian liberalism and case for obligations to strangers assume legitimate redistribution."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "A liberal, not a socialist; he locates social evils in exclusion and disrespect, not ownership."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: a democrat who also values expertise and constitutional limits."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Cosmopolitanism praises cultural 'contamination' and denies that traditions deserve preservation for their own sake."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Honor Code studies change through shame and honor, without a doctrine on revolution."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethics of honour and respect; he does not defend political ruthlessness."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Ethics of Identity, 'Soul Making': a liberal state may shape citizens' character, within respect for autonomy."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Cosmopolitanism: we are citizens of the world, but he defends 'rooted' cosmopolitan patriots and resists ranking the two loyalties."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He welcomes global exchange but offers no view on markets against planning."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: The Honor Code explains change through shifting codes of honour, not a single struggle over power."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his liberal commitment to autonomy and democratic legitimacy."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in his main works."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Lies That Bind: race, class and gender labels quietly shape treatment and habits, though he avoids totalising accounts."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Honor Code studies moral revolutions as real progress and expects more to come."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Honor Code presents moral revolutions as contingent achievements, not steps in a destined plan."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: Cosmopolitanism says stories and art build understanding across cultures; he is also a novelist."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Honor Code: change comes when a community's shared code of honour shifts."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his liberalism and belief in moral progress; he notes persisting constraints of class and identity."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he values education and conversation, but The Honor Code shows that knowing better is not enough."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: The Honor Code studies moral revolutions partly to help bring about new ones, but he values understanding too."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He treats philosophy as substantive inquiry continuous with the sciences and with ethics."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "As If: we need many partial, mutually inconsistent pictures, and no single complete one is available."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "In My Father's House: everyone, in every culture, must take most beliefs on authority and tradition."
+  },
+  "S05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Cosmopolitanism and As If: conflicting values and incompatible models are permanent, and we must manage rather than abolish them."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "w-v-o-quine",
+ "profile": {
+  "displayName": "W.V.O. Quine",
+  "dates": "1908–2000",
+  "blurb": "Our knowledge is one web of belief, tested as a whole against experience and always open to revision. Philosophy has no higher vantage point than science; it is part of science, clarifying what we take to exist.",
+  "primaryWork": {
+   "title": "The Web of Belief",
+   "note": "Written with J.S. Ullian for beginners; explains evidence and belief without technical logic."
+  },
+  "introBook": {
+   "title": "W. V. Quine",
+   "author": "Alex Orenstein"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Physicalism in Word and Object and Theories and Things; the reservation is that he also admits abstract sets."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Things and Their Place in Theories: robust realism about ordinary bodies and physics; no higher reality behind them."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Identity, Ostension, and Hypostasis: change is differences among temporal parts of stable four-dimensional objects."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ontology of many discrete physical objects and classes, stated in Word and Object."
+  },
+  "R05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Accepts sets and numbers as indispensable to science, a reluctant realism, though as posits rather than a separate realm."
+  },
+  "R06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Natural Kinds and later essays treat purpose through Darwinian selection, not aims in nature."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Physicalism throughout: no mental substance; mentalistic idioms are not basic science."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of quantum physics; he treats determinism as an empirical matter for science."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Science finds usable regularities, but theory is underdetermined and is our construction, in Pursuit of Truth."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ontological Relativity and Structure and Nature: objects are neutral nodes in structure; essences are rejected."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Defends robust realism from within science: bodies exist independently of us, though described in our theory."
+  },
+  "G01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "His autobiography and interviews state atheism; no divine posit earns a place in science."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never treats nature as a candidate for divinity, and naturalism does not settle the comparison."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from Two Dogmas: nothing is proved about the world by reason alone, and he posited no God."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from naturalism: science and its evidence are the final arbiter of what there is."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Quiddities, Altruism: morality rests on natural selection and training; divine sanction is an unprovable story."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his physicalism, which admits no soul or mental substance outliving the body."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from physicalism and the absence of any surviving soul."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his atheism; he did not stress the problem of evil."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled published view on religion's overall social effects."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his demand that theory be stated clearly, ideally in regimented logical language."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Epistemology Naturalized: whatever evidence there is for science is sensory evidence; even mathematics is tied in holistically."
+  },
+  "K02": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Natural Kinds: we are born with similarity standards and dispositions that make learning possible, but these are not knowledge."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Two Dogmas of Empiricism: no statement is immune to revision, not even logic."
+  },
+  "K04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Pursuit of Truth: truth is disquotation, not utility, though pragmatic success guides which theory we accept."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Truth is judged from within our evolving theory, but Word and Object explicitly rejects cultural relativism about truth."
+  },
+  "K06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Naturalism: reality is identified in science itself, not in any prior philosophy (Theories and Things)."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Takes science at face value as describing reality, but underdetermination allows rival equally good theories."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Objects are posits of our conceptual scheme, yet he rejects any unknowable thing in itself behind them."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Web of Belief ranks intuition well below evidence and reasoned hypothesis."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Science is self-conscious common sense, but physics may rightly overturn it (Scope and Language of Science)."
+  },
+  "K11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of sociological relativism about science in favour of sensory evidence."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Denies a line between linguistic and factual questions; semantic ascent helps, but ontology is continuous with science."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Web of Belief: belief should be proportioned to evidence."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Rejects mental substance; mental states are physical states or behavioural dispositions (On Mental Entities)."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Identity, Ostension, and Hypostasis: persisting things are sums of momentary stages, but physical ones, not feelings."
+  },
+  "M03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Quiddities, Free Will: we are free in acting as we will, though our wills have causes."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Quiddities, Free Will: freedom and responsibility are compatible with psychological determinism."
+  },
+  "M05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his physicalism and behaviourism, which leave no principled barrier to a thinking machine."
+  },
+  "M06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Pursuit of Truth accepts that mental predicates resist reduction, but each mental event is physical; no mystery remains."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says little on hidden motives, and behaviourism does not imply the psychoanalytic claim."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from treating a person as a physical object extended through time, whose identity does not need memory."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from physicalism; no ultimate reality of a mystical kind is admitted."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "On the Nature of Moral Values: some people genuinely value others' welfare for its own sake."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Natural Kinds and Roots of Reference: innate similarity spacing is needed for any learning, though training shapes much."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Roots of Reference and naturalism treat human cognition as continuous with animal learning, language aside."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Word and Object: language and so conceptual thought are social arts."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his admiration for science and civilised order; no nostalgia for primitive life."
+  },
+  "H07": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "Quiddities, Altruism: human altruism is scarcer than one might wish, and police and penalties bring self-interest into line with social order."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offers no view on the source of differences between men's and women's lives."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never addresses natural leadership, and his philosophy does not imply an answer."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He discusses evolved dispositions but not whether human nature is constant through history."
+  },
+  "E01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On the Nature of Moral Values: ethics lacks science's checkpoints; it has coherence but no correspondence to facts."
+  },
+  "E02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Ultimate moral clashes may be unresolvable, yet he urges holding and defending one's own values."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He separates ultimate from instrumental values but endorses no consequentialist criterion of right action."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not compare character with rules or outcomes as the basis of ethics."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On the Nature of Moral Values: morality grows from innate drives, fellow feeling and conditioning, not pure reason."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear stance."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E10": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Quiddities, Altruism: altruism is morality's main concern, altruists value others' welfare for itself, and virtue should be its own reward."
+  },
+  "E11": {
+   "score": 2,
+   "confidence": 2,
+   "basis": "Quiddities, Altruism: concern for others' welfare is the core of morality, and fellow-feeling should be cultivated from childhood."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his wartime naval service and support for firm order against disruption."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "On the Nature of Moral Values allows ultimate values to clash with no factual way to settle it."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He enjoyed intellectual work but offered no theory ranking pleasures."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never discusses desire as the source of suffering."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offers no account of life's overall point."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not address whether virtue suffices for happiness."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not address peace of mind or acceptance."
+  },
+  "L07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from naturalism, which finds no purpose in nature beyond human valuing."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gives no philosophical treatment of fearing death."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He lived this way but never argued that it is the highest life."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not address hardship and greatness."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says nothing on simple living."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss authenticity against social expectation as an ideal."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his worldly naturalism, which offers no release or detachment ideal."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offers no view on whether personal love is life's deepest value."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss work as part of the good life."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy; Quiddities touches on freedom and tolerance without stating a principle."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Known to be conservative, but he states no view on taxation as theft."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His conservatism about revising theories is epistemic; no stated political doctrine."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his hostility to 1960s campus radicalism in The Time of My Life."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never discusses statecraft and dirty hands."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gives no clear view on the state's role in making citizens virtuous."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "A keen traveller, but he states no view on world citizenship."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published economic view."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss the consent theory of legitimacy."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Quiddities, Free Will: penalties work as causes shaping conduct, which fits deterrence."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gives no judgement on humanity's overall moral progress."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from naturalism and Darwinism, which leave no goal for history."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from naturalism: science is the arbiter of truth; On the Nature of Moral Values keeps aesthetics separate."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offers no theory of what drives history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not assess modern freedom historically."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Paradoxes of Plenty criticises mass education, but he states no general view on its social power."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not address nature's intrinsic value."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Has Philosophy Lost Contact with People?: philosophy seeks understanding, not inspiration or social service."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy is continuous with science, and he denied it had special gifts for consoling people."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Word and Object: philosophy clarifies one overall system of the world, with science as an interlocked web."
+  },
+  "S04": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Uses Neurath's boat: we start in the middle of inherited theory and revise piecemeal, never from scratch."
+  },
+  "S05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ways of Paradox: antinomies call for revising our concepts, and logic does not tolerate contradiction."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  }
+ }
+}

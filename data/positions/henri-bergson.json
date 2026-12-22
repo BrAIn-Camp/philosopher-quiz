@@ -1,0 +1,598 @@
+{
+ "id": "henri-bergson",
+ "profile": {
+  "displayName": "Henri Bergson",
+  "dates": "1859–1941",
+  "blurb": "Bergson saw reality as a continuous creative flow that the analysing intellect chops into fixed pieces for practical use. Only intuition, he held, can grasp lived time, freedom and the vital impulse that drives life toward ever new forms.",
+  "primaryWork": {
+   "title": "Creative Evolution",
+   "note": "His most famous book, setting out life as an open creative impulse."
+  },
+  "introBook": {
+   "title": "Thinking in Time: An Introduction to Henri Bergson",
+   "author": "Suzanne Guerlac"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Matter and Memory: memory and spirit are irreducible to the brain or to matter."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Creative Evolution criticises Platonic Forms; reality is the very flow we live, not a copy of something static behind it."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Creative Evolution and The Perception of Change: reality is duration, change itself without a fixed thing that changes."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: Matter and Memory calls separate bodies an artificial carving of a continuous whole, yet life's tendencies really diverge."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Time and Free Will: number is constructed by the mind by setting units side by side in an ideal space."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Creative Evolution: radical finalism is mechanism reversed; life has an impulse and direction but no preset goals."
+  },
+  "R07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Creative Evolution: consciousness lies at the origin of life; matter is real too, as the same movement unmaking itself."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Time and Free Will: determinism confuses duration with space; the future is genuinely new and unforeseeable."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Creative Evolution: the intellect evolved for acting on solids and cannot grasp life; reality is creative, not a logical order."
+  },
+  "R10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: he denies fixed natures since things are snapshots of process, though relational dependence is not his own idea."
+  },
+  "R11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Matter and Memory: matter exists as images in themselves, whether perceived or not."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Two Sources of Morality and Religion: the mystics' agreement gives evidence of God, who is love."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Creative Evolution's God is unceasing life, but in letters he denied pantheism and affirmed a creator distinct from the world."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Two Sources: the philosophers' proofs reach only a concept; evidence of God comes from mystical experience."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Two Sources: mystical intuition reaches the divine source of life, which intellect alone cannot reach."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Two Sources: closed morality comes from social pressure rooted in nature; only open morality comes from God's love."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Matter and Memory and Mind-Energy: since memory does not depend on the brain, survival of death is probable."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he argues only for probable survival."
+  },
+  "G08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Two Sources: the problem arises from an a priori idea of omnipotence; experience supports an empirical optimism."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Two Sources: static religion protects society and dynamic religion carries the highest human achievement."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Introduction to Metaphysics: intuition grasps the real from within and concepts cannot express it; images can only suggest."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Introduction to Metaphysics calls his method a true empiricism, but one widened to inner and mystical experience."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Creative Evolution: instinct is inborn knowledge of things and intelligence inborn knowledge of relations."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Introduction to Metaphysics: intuition gives absolute knowledge, beginning with our own duration."
+  },
+  "K04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Concepts are practical tools for him and he praised James, but intuition gives truth by direct contact with reality."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim that metaphysics reaches the absolute; he is no relativist, though intuition is personal effort."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Introduction to Metaphysics and Creative Evolution: science analyses from outside; metaphysics by intuition knows from within."
+  },
+  "K07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Creative Evolution: physical science does touch reality in the domain of inert matter, but fails with life and mind."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Creative Evolution: against Kant, knowledge is not merely relative; intuition reaches the thing itself."
+  },
+  "K09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Introduction to Metaphysics: intuition enters into reality where analysis only circles it; his central method."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Creative Mind: philosophy must reverse the habitual, practical direction of thought on which common sense rests."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; for him knowledge is shaped by practical need, and power is not discussed."
+  },
+  "K12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Time and Free Will and The Creative Mind: many problems are badly posed, through language that spatialises time."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as an ethics of belief."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Matter and Memory: the brain is an organ of action, not a store of memories; mind overflows it."
+  },
+  "M02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Time and Free Will: the self is ceaseless change, but an interpenetrating whole carrying its past, not a bundle of states."
+  },
+  "M03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Time and Free Will: freedom is a fact; though he thinks talk of alternative paths misdescribes it."
+  },
+  "M04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Time and Free Will: free acts spring from the whole self and are not determined by prior causes."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Creative Evolution: consciousness belongs to life and duration, which mechanism cannot reproduce."
+  },
+  "M06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Time and Free Will: lived duration and quality escape measurement, the tool of science."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Creative Evolution: for a conscious being to exist is to go on creating oneself endlessly."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Two Sources: creative emotion stands above intellect and is the source of the highest morality."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Matter and Memory: the whole past survives unconsciously; Time and Free Will: a deep self lies under the social one."
+  },
+  "M10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Creative Evolution and Matter and Memory: the self is its duration, the accumulated past carried forward as memory."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Creative Evolution: in intuiting our own duration we touch the vital impulse, without being simply identical to it."
+  },
+  "H01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Two Sources: natural man is built for small closed societies and war."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Two Sources: intelligence counsels egoism, but social instinct and love work against it."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Two Sources: an unchanged natural human nature lies beneath whatever education and society add."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Creative Evolution: only in humans does consciousness break free; the difference from animals is one of kind."
+  },
+  "H05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Two Sources: obligation is social through and through, yet the highest morality comes from exceptional individuals."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Two Sources: he criticises luxury and hopes for simpler life, but natural man is warlike, not better."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Two Sources describes social pressure but does not judge what people would do without punishments."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in any developed way."
+  },
+  "H09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Two Sources: nature built societies with those who command and those who obey; democracy overcomes this."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Two Sources: natural human nature is the same today as in the earliest societies, beneath acquired habits."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Two Sources: open morality has absolute value, though he grounds it in love, not in truths."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Two Sources: open morality, embracing all humanity, is higher than the closed morality of any group."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Two Sources: morality springs from obligation and love, not from calculation of results."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Two Sources of Morality and Religion: open morality is embodied in exceptional persons whose example calls us, not in rules."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Two Sources: morality has two sources, social pressure and creative emotion; reason only formulates afterward."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Two Sources: the open soul loves all humanity, a love different in kind from love of family or nation."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The open soul's love extends to all nature, but he never weighs animal against human suffering."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Two Sources: closed morality is static and heroes surpass it, but its function is social cohesion."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Two Sources: the highest morality is the self-giving love of saints and mystics."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Two Sources: love or charity is the essence of open morality."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His wartime speeches and diplomatic work defended France's cause in the First World War."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Two Sources: morality comes from pressure and emotion, so knowledge alone does not make people good."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mind-Energy, Life and Consciousness: pleasure is only nature's device for preserving life; joy signals creation."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Mind-Energy: the joy of creation stands above mere pleasure."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Mind-Energy: creation is life's aim, and joy is the sign that it has succeeded."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "L07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: life has a creative impulse and direction, yet no fixed plan, and we create ourselves."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Two Sources: defends an empirical optimism; humanity judges life good on the whole, since it clings to it."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Mind-Energy: survival is probable; Creative Evolution imagines life overcoming even death."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Two Sources: complete mysticism is action and love, above Greek contemplation."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Mind-Energy, Life and Consciousness: effort against resistance is how life draws more from itself than it had."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Two Sources, final chapter: he hopes for a return to simplicity after the modern frenzy for luxury."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Time and Free Will: free acts express the deep self, not the conventional self shaped by society."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Two Sources: mysticism of detachment is incomplete; complete mysticism returns to the world in action."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Mind-Energy: the joy of creating, in artist, thinker, or maker, marks life's success."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a political thesis."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political philosophy."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political philosophy."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political philosophy."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political philosophy."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political philosophy."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Two Sources: democracy is evangelical in spirit and the one regime that rises above nature's closed society."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general stance on tradition's wisdom."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political philosophy."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political philosophy."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political philosophy."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Two Sources: the open society is all humanity; he also worked for the League of Nations, though a French patriot."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political philosophy."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he sees history moved by moral creators, but does not discuss power struggle."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political philosophy."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote little political philosophy."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the concept has no counterpart in his thought."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Two Sources: morality has advanced by leaps through great moral figures, though natural man stays the same."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Creative Evolution and Two Sources: the future is open and unforeseeable; there is no law or preset end of history."
+  },
+  "C03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Two Sources: machinery has fed artificial wants but could free humanity; the enlarged body needs more soul."
+  },
+  "C04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Laughter: art lifts the veil that practical need draws between us and reality."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Two Sources: moral and religious advance comes from heroes, saints and mystics whom others then follow."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a social remedy."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Introduction to Metaphysics: philosophy turns away from practical interest to see reality disinterestedly."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he dissolves false problems, but philosophy's aim is positive knowledge of reality by intuition."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Creative Mind: systems are too loose for reality; philosophy should advance problem by problem with precision."
+  },
+  "S04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a method; he does not practise Cartesian doubt."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Time and Free Will and Creative Evolution: the antinomies of Zeno and Kant come from intellect and vanish under intuition."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: analysis distorts living reality, but he asks for a deeper effort of thought, not less thinking."
+  }
+ }
+}

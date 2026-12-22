@@ -1,0 +1,595 @@
+{
+ "id": "peter-wessel-zapffe",
+ "profile": {
+  "displayName": "Peter Wessel Zapffe",
+  "dates": "1899–1990",
+  "blurb": "Humans evolved more consciousness than a living creature can bear: we demand meaning and justice from a universe that offers neither. We cope only by narrowing our awareness, and the honest response is to stop having children.",
+  "primaryWork": {
+   "title": "The Last Messiah",
+   "note": "A short 1933 essay that states his whole outlook in a few pages."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his 'biosophy' in On the Tragic: humans are organisms, consciousness a biological over-development; no supernatural remainder."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Last Messiah: metaphysical and religious pictures of a higher reality are 'anchorings', protective fictions."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a metaphysical thesis."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his 'brotherhood of suffering' among living things is not a metaphysical monism."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Last Messiah and On the Tragic: nature has no purpose or meaning answering the human demand for one."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that consciousness is a late biological accident, an overgrown organ."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in a way that settles it."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On the Tragic: the cosmos does not answer the human demand for order, meaning and justice."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Last Messiah: nature is indifferent to us and would go on, silent, after humanity is gone."
+  },
+  "G01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Last Messiah: God is an 'anchoring', a protective fiction; he was an outspoken atheist."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of nature as loved but indifferent and cruel, not worthy of worship."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his treating belief in God as a psychological defence, not a conclusion of reason."
+  },
+  "G04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Last Messiah: faith is anchoring, a way of limiting consciousness, not a route to truth."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from On the Tragic: the moral demand is a human trait that the godless cosmos does not meet."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Last Messiah: death is final; afterlife beliefs belong to the anchorings."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism; nothing in his work allows rebirth."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "On the Tragic, discussion of Job: the world's unjust suffering is irreconcilable with a just, almighty ruler."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Last Messiah and his satires on Christianity: religion is illusion, though it shields people from panic."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his mountain writings do not amount to a claim about ineffable truth."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his biologically grounded method in On the Tragic, drawing on Uexkull."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Last Messiah: the beliefs that work, keeping people sane and functioning, are precisely the illusions."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Last Messiah: the human predicament is the same for all; cultures differ only in how they hide it."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis."
+  },
+  "K07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his reliance on biology to describe the human situation."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as his own thesis, despite the influence of Uexkull's Umwelt idea."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Last Messiah: the everyday outlook is a product of isolation, anchoring and distraction."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; anchorings are collective fictions, but he gives no analysis of power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that the problem of meaning is real and biological, not verbal."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his whole stance: intellectual honesty forbids consoling beliefs; he also wrote a logic textbook."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "On the Tragic: consciousness is a biological capacity of the human organism."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in a way that settles it."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his biological account: the human predicament is given by our evolved equipment, not chosen."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; for him intellect is both the source of honesty and of the trouble."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Last Messiah: most people save themselves by repressing surplus consciousness without knowing they do so."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Last Messiah: the human is a stranger in the universe, at odds with the nature that produced him."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as such."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from On the Tragic: humans have 'metaphysical' interests in meaning and justice beyond biological self-interest."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his biological account of an inherited human constitution."
+  },
+  "H04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Last Messiah: humans are radically different through surplus consciousness, but as a biological paradox, not a higher being."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from The Last Messiah: technology worsens spiritual unemployment, but the root trouble is biological, not civilization."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his biological account: the mismatch between consciousness and world is constant; only the defences vary."
+  },
+  "E01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from On the Tragic: the demand for justice is ours alone; the world contains no moral order."
+  },
+  "E02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a moral theory."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed, though he prized honesty over consolation."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Last Messiah's 'brotherhood of suffering between everything alive', though human awareness adds a unique burden."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his antinatalism, which is motivated by sparing the unborn, and the brotherhood of suffering."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from On the Tragic: human interests collide, and high capacities bring ruin, with no harmonizing order."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his esteem for sublimation in art and for autotelic pursuits such as mountaineering."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Last Messiah: the root is surplus consciousness and an unmet need for meaning, not desire as such."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Last Messiah: life has no point; happiness is mostly successful repression."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from On the Tragic: greatness and virtue bring catastrophe on their bearers; they do not protect."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Last Messiah: calm comes from repression mechanisms; seeing the human condition clearly produces panic."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Last Messiah: no built-in meaning; but the meanings people construct are anchorings, protective fictions."
+  },
+  "L08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Last Messiah: clear sight shows life as suffering and doom; this grounds his antinatalism."
+  },
+  "L09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Last Messiah: awareness of death is at the core of cosmic panic."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Last Messiah: untrammelled thought exposes the abyss; yet he chose honesty."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his simple outdoor life and his scorn for consumption and technical conquest of nature."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Last Messiah: the truth-teller defies society's protective fictions, as Zapffe himself did."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He counsels ending the species, not inner detachment; no clear position."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Last Messiah: work figures as distraction and anchoring."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote almost nothing on political theory."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Last Messiah: traditions are collective anchorings, shelters from truth, not stores of wisdom."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Last Messiah: culture only builds better defences; the underlying predicament does not improve."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Last Messiah: history has no goal; he recommends that humanity let itself die out."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Last Messiah: technology frees time and leaves 'spiritual unemployment'; he also opposed technical conquest of wild nature."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from On the Tragic and The Last Messiah: sublimation in art, tragedy above all, shows the human condition."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that the human problem is biological and has no social solution."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His conservation essays and activism for untouched mountains and wilderness; an early voice in Norwegian ecophilosophy."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice: thought first unveils; his one practical conclusion is to stop reproducing."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Last Messiah: honest thought strips away the protective mechanisms; it wounds, it does not heal."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Last Messiah: inherited beliefs are anchorings to be seen through."
+  },
+  "S05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from On the Tragic: the clash between human needs and the world cannot be resolved."
+  },
+  "S06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Last Messiah: surplus consciousness is the human affliction; living requires artificially limiting what one thinks."
+  }
+ }
+}

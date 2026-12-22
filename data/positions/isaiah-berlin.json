@@ -1,0 +1,598 @@
+{
+ "id": "isaiah-berlin",
+ "profile": {
+  "displayName": "Isaiah Berlin",
+  "dates": "1909–1997",
+  "blurb": "Human beings pursue many genuine values that can clash, so no perfect society or final answer is possible. A decent politics protects room for choice, avoids extremes of suffering, and distrusts anyone promising harmony.",
+  "primaryWork": {
+   "title": "The Crooked Timber of Humanity",
+   "note": "Lively essays, opening with a clear personal statement of his pluralism."
+  },
+  "introBook": {
+   "title": "Isaiah Berlin: A Life",
+   "author": "Michael Ignatieff"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He avoided metaphysics; his anti-reductionism about human studies does not settle an ontology."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Crooked Timber of Humanity criticises Platonic faith in a perfect, harmonious order behind appearances."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He stresses historical change in cultures but offers no metaphysics of change."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "The Hedgehog and the Fox and other essays: monism, seeing one unity beneath variety, is his lifelong target."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never takes a position on the existence of mathematical objects."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Historical Inevitability rejects teleology, the belief that everything has its place in a cosmic purpose."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his early rejection of idealism at Oxford and his empiricist outlook."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Historical Inevitability: he does not refute determinism, but finds no convincing case and thinks we cannot believe it."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He criticises the Enlightenment belief that reality forms one rational, harmonious, fully knowable whole."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not address whether things have intrinsic natures."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in his mature work."
+  },
+  "G01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Letters: he disbelieves in a personal God and otherwise finds the word unintelligible, declining the label atheist."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He called himself tone-deaf to theology and gives no view on pantheism."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his empiricism and his saying he could attach no meaning to God."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Writes sympathetically on Hamann's faith in The Magus of the North, but does not share it."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Two Concepts and The Crooked Timber: values are human creations and valid without eternal or divine guarantee."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Interviews and letters: he does not believe in an afterlife."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his disbelief in any afterlife and his this-worldly empiricism."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "As a non-believer he did not argue the problem of evil."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Unbelieving but observant of Jewish custom; he told Jahanbegloo that dry atheists miss what people live by."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his empiricism and distance from mysticism, despite interest in Hamann and Tolstoy."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Broadly empiricist, but holds with Vico that understanding people requires imaginative insight beyond observation."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed, beyond loose talk of basic categories of human thought."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Concepts and Categories rejects the quest for certainty and incorrigible foundations."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of single criteria of truth and his view that truths may be painful."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Rejects relativism; facts are objective, although outlooks and ultimate values vary by culture."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Concept of Scientific History and Vico and Herder: humane understanding is real knowledge unlike natural science."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Admires natural science's progress in its own sphere, while denying it covers all of human life."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Purpose of Philosophy: experience comes through categories and models that can change, a loosely Kantian idea."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Sense of Reality values unformalised insight and judgement, yet he remains a defender of reason."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Historical Inevitability and The Sense of Reality appeal to ordinary moral language against abstract theory."
+  },
+  "K11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of Marxist and sociological reductions of ideas to interests."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Purpose of Philosophy: philosophical questions concern the deep categories of thought, not mere verbal muddles."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gives no position on dualism."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Historical Inevitability and Two Concepts of Liberty: choice is central to being human, though determinism cannot be refuted."
+  },
+  "M04": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Historical Inevitability: if determinism were true, praise and blame in their ordinary sense would make no sense."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Two Concepts and interviews: humans are self-transforming beings, though choice works within inherited culture."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Two Concepts: a rational self ruling the empirical self is dangerously open to authoritarian abuse."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as his own view."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never discusses memory and personal identity."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Two Concepts attacks identifying the real self with a larger cosmic or collective whole."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Takes up Kant's image of humanity as crooked timber from which nothing straight is made."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that people pursue many ends, including belonging, honour and sacrifice."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Culture shapes us deeply, but a shared human horizon sets limits; we are not infinitely malleable."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed directly."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Vico and Herder: belonging to a community is a basic human need and constitutes identity."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects any lost golden age, and is critical of Rousseau in Freedom and Its Betrayal."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not address the origin of gender differences."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of Plato's and Saint-Simon's guardians and of Maistre in The Crooked Timber."
+  },
+  "H10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Vico and Herder: human nature is not static, although a common core lets us understand other ages."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "My Intellectual Path: some values are common to nearly all humanity, though not eternal Platonic truths."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Alleged Relativism in Eighteenth-Century European Thought: pluralism is not relativism, and Nazism can be condemned."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Two Concepts: ends are incommensurable, so no single scale can define the best overall result."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from The Pursuit of the Ideal: principles clash and no rule is absolute in every case."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He endorses no general theory placing character above rules or outcomes."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No worked-out metaethics on this point."
+  },
+  "E07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Herderian stress on particular loyalties, though all people share basic claims."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss the moral standing of animals."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of common decency against romantic and Nietzschean hero-worship."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for sacrifice and plural ends; no egoist strand in his work."
+  },
+  "E11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Avoiding extremes of suffering comes first, yet compassion is one value among many (The Pursuit of the Ideal)."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Pursuit of the Ideal: force may be needed in desperate situations; he backed the war against Hitler."
+  },
+  "E13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Two Concepts rejects the Socratic belief that virtue is knowledge and that rational people must agree."
+  },
+  "E14": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Two Concepts of Liberty: ultimate values are plural, incommensurable and in perpetual rivalry."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Pluralism rejects any single intrinsic good; his Mill essay faults simple Benthamite hedonism."
+  },
+  "L02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from his value pluralism: human goods are many and often incommensurable, so no fixed ranking holds, though he personally cherished art and ideas."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Two Concepts criticises killing desire as a retreat to the inner citadel."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from pluralism: happiness is one end among many, as his essay on Mill argues."
+  },
+  "L05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Two Concepts of Liberty: Stoic inner freedom under oppression is a form of sour grapes."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Two Concepts sees shrinking desires to fit necessity as sour grapes, however soothing."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letters and interviews: life as such has no meaning or purpose; people give it their own ends."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a general claim."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Personal remarks only; no philosophical position."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Pluralism: there is no single highest form of life; many incompatible lives are equally worthwhile."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of asceticism in Two Concepts and his own sociable tastes."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Admires Mill's individuality and Herzen, but warns that romantic authenticity can turn destructive."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Two Concepts treats ascetic self-emancipation as an escape, not a gain in freedom."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Pluralism names no single deepest value, though friendship mattered greatly to him."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss work as part of the good life."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Two Concepts: freedom for wolves means death to sheep, so law must restrain."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Two Concepts: liberty may also be limited for equality, justice, security or other values."
+  },
+  "P03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "A New Deal liberal; the essay Equality treats it as a genuine value needing trade-offs with others."
+  },
+  "P04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Supports welfare and protecting the weak, but would resist Rawls's single fixed priority."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Introduction to Four Essays on Liberty: laissez-faire produced misery and justified state intervention."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His Karl Marx and later essays reject Marxist single-cause explanations of social evil."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Two Concepts: democracy can crush liberty, yet he also rejects rule by experts."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Respects inherited cultures and distrusts blueprints, but rejects Burkean and Maistrean conservatism."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Pursuit of the Ideal: revolutions break eggs without producing omelettes; he prefers piecemeal compromise."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Originality of Machiavelli: public and private morality can truly conflict; he grants this without celebrating cruelty."
+  },
+  "P11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Two Concepts warns against states forcing people towards their supposed true or better selves."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Vico and Herder and interviews: people need particular national belonging; he found rootless cosmopolitanism empty."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Favoured the New Deal and welfare state, criticising unrestrained laissez-faire, but opposed total planning."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Karl Marx and Historical Inevitability: rejects any single key to history."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Two Concepts: how far authority reaches matters more to him than its source in consent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He defends responsibility and blame but gives no theory of punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He denies any guaranteed progress and called the twentieth century the worst in Western history."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Historical Inevitability: history has no libretto, following Herzen, and no goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Sense of Reality and Tolstoy essays: novelists grasp life in ways theory cannot."
+  },
+  "C05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Personal Impressions and Historical Inevitability: individuals like Churchill, Weizmann and Lenin changed events decisively."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear overall verdict."
+  },
+  "C07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his doubt that knowledge or rational education can dissolve value conflicts."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss the value of nature."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Philosophy aims at understanding our models of the world, though ideas have great political power."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Purpose of Philosophy: it helps people live in the open rather than the dark, but is not therapy."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Hedgehog and the Fox: he sides with foxes against single all-embracing systems."
+  },
+  "S04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Two Concepts and The Pursuit of the Ideal: conflicts among values are permanent and must be lived with."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  }
+ }
+}

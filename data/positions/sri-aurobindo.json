@@ -1,0 +1,598 @@
+{
+ "id": "sri-aurobindo",
+ "profile": {
+  "displayName": "Sri Aurobindo",
+  "dates": "1872–1950",
+  "blurb": "The universe is one divine consciousness that has hidden itself in matter and is slowly evolving back toward full self-awareness. Humanity is a transitional stage, and the goal is not escape from the world but a transformed, divine life on earth.",
+  "primaryWork": {
+   "title": "The Life Divine",
+   "note": "His complete vision of spirit evolving through matter, life and mind; long but lucid."
+  },
+  "introBook": {
+   "title": "Sri Aurobindo, or the Adventure of Consciousness",
+   "author": "Satprem"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Life Divine opens by rejecting \"the materialist denial\"; matter is a form of Spirit."
+  },
+  "R02": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "The Life Divine: the world veils and only partially expresses a higher divine Reality, yet it is Brahman's real manifestation, not an illusion."
+  },
+  "R03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Life Divine: Being and Becoming are both real; change is the play of an immutable Reality."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Life Divine: all is Brahman; the sense of separateness is Ignorance, though the Many are real expressions of the One."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No developed position on the status of mathematical objects."
+  },
+  "R06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Life Divine: evolution is the purposeful unfolding of involved consciousness toward Supermind."
+  },
+  "R07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Life Divine: reality is Sachchidananda; Consciousness-Force is the stuff of which matter is a form."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Synthesis of Yoga: mechanical Nature binds the ego, but spirit is free and the divine Will is not mechanical necessity."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "A Truth-Consciousness orders the world, but mental reason cannot grasp it; only supramental knowledge can."
+  },
+  "R10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Each being has its own swabhava and a true self; he rejects the Buddhist denial of self-nature."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The world is a manifestation of consciousness; without consciousness there would be no world, though it does not depend on human minds."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Divine, transcendent, universal and individual, is the foundation of his whole philosophy and yoga."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Divine is immanent in the universe but also transcends it; pantheism alone is a partial truth."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Life Divine: reason can point toward but not establish the Divine; spiritual experience is required."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Synthesis of Yoga and Letters: faith is the soul's foreknowledge of truths not yet realised in experience."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Synthesis of Yoga: moral standards are stages pointing to a divine law, their true ground."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Life Divine and Letters on Yoga: the psychic being survives death and carries evolution forward."
+  },
+  "G07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Life Divine, chapters on rebirth: rebirth is the mechanism of the soul's evolution."
+  },
+  "G08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Life Divine grants the problem defeats an extra-cosmic creator, but resolves it through delight and evolution."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Human Cycle criticises credal, institutional religion sharply but holds spirituality is humanity's essential need."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Highest knowledge is by identity and silence of mind, though he held it can be partly expressed."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Accepts experience as the test, but extends it far beyond sense observation to yogic and spiritual experience."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "All knowledge is involved within; his educational principle is that nothing can be taught, only drawn out."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Supramental knowledge by identity is direct and certain; uncertainty belongs only to the mental Ignorance."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: yoga verifies truths in experience, but truth is what is, not what succeeds."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Truth is one but infinitely many-sided; each philosophy and religion seizes one aspect of it."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Life Divine: physical science knows only the outermost surface of existence."
+  },
+  "K07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Science gives real knowledge of material process but misses the consciousness that is the world's reality."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Mind divides and distorts, so mental knowledge is indirect; but supramental consciousness can know things as they are."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Life Divine ranks intuition above reason as a higher power of knowledge, though mere feeling is unreliable."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ordinary surface consciousness is Ignorance; the truth routinely contradicts its appearances."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: philosophical disputes come from the mind's partial views of reality, not from language."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Letters on Yoga: faith must precede realisation, though it should be confirmed by experience."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mind is a distinct plane of consciousness that uses the brain as instrument, though all is ultimately one Spirit."
+  },
+  "M02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The ego is a temporary construction, but behind it stand the eternal Self and evolving psychic being."
+  },
+  "M03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Synthesis of Yoga: the ego's free will is largely illusory; real freedom belongs to the spirit."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of karma as the soul's education through the consequences of its acts."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his view that consciousness is involved in all matter gives no clear answer."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Consciousness is not a product of matter, so physical science cannot account for it."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: each soul has a given svabhava and line of development, though it grows by conscious effort."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Human Cycle: reason is a necessary governor at the mental stage but must itself be surpassed by spirit."
+  },
+  "M09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Life Divine and Letters on Yoga: the subconscient and subliminal are far vaster than our surface awareness."
+  },
+  "M10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The psychic being persists from life to life without retaining surface memories."
+  },
+  "M11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Life Divine: the individual Self is one with Brahman, following the Upanishads."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Divine dwells in every person, but surface nature is a mix of animal impulse and ego."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Egoism rules the surface nature, but the psychic being moves by love and oneness."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Each child brings a soul with its own nature; education must draw it out, not write on it."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Man is a higher, mental stage of evolution, but a transitional being continuous with animal life."
+  },
+  "H05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Human Cycle: individual and community need each other, but the individual is not merely a social unit."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His evolutionary view sees civilisation as a necessary advance, not a fall."
+  },
+  "H07": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "The Human Cycle: external law must restrain the ego while humanity is spiritually immature; the ideal is an inner law without compulsion."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote little on the question; no clear position."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Essays on the Gita defends a fourfold order of human types based on inner nature, not birth."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Central claim: human nature will be transformed; man is to be exceeded by supramental being."
+  },
+  "E01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Synthesis of Yoga: moral standards are relative stages; only the divine law beyond mental ethics is absolute."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Standards of conduct form an ascending evolutionary scale, so they are not all equal."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He criticises utilitarian ethics in The Human Cycle and The Synthesis of Yoga; right flows from the inner divine law."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of rigid moral absolutes in Essays on the Gita and elsewhere."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: conduct should express inner being and consciousness, not external rule."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Neither: morality arises from the soul's aspiration, with reason and feeling both imperfect instruments."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his teaching of the oneness of all beings."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "One consciousness dwells in all, but he ranks beings by evolution and gives no clear view on equal weight."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The spiritual person rises beyond conventional morality, but it remains a necessary stage; he criticised Nietzsche's superman."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Essays on the Gita: sacrifice is the law of life; ego and desire must be surrendered to the Divine."
+  },
+  "E11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Essays on the Gita rejects Arjuna's pity as the guide; divine love and oneness, not compassion alone, are the basis."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Essays on the Gita and his political writings defend righteous force and reject absolute nonviolence."
+  },
+  "E13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Life Divine traces falsehood and evil to the Ignorance, meaning separative consciousness, not lack of information."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: conflicts of values are real for mind but harmonised in a higher integral consciousness."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Delight (Ananda) is the essence of existence, but ordinary pleasure is its distorted surface form."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his hierarchy placing mental and aesthetic life above vital and physical satisfactions."
+  },
+  "L03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Synthesis of Yoga: desire must be rejected, but its root is ego and Ignorance."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The aim is divine life and the evolution of consciousness; delight accompanies it rather than being the goal."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His own decisive spiritual realisations came in Alipore jail; inner state is independent of circumstance."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Equality (samata) and surrender are basic to his yoga, but the aim is transformation, not resignation."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Life Divine: existence has an inherent divine meaning and evolutionary aim."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Life Divine holds that delight of existence is fundamental and pain a surface, transitional reaction."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The soul is immortal and death a passage in its evolution."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The life of mind is not the highest; it must be exceeded by spiritual and supramental life."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Evolution proceeds through struggle and difficulty; difficulties are opportunities; Savitri and Letters on Yoga."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Life Divine rejects \"the refusal of the ascetic\"; material life is to be mastered, not shunned."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Essays on the Gita: follow one's swadharma and inner law rather than external convention."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Explicitly rejects world-negating liberation as the final goal; the aim is to divinise earthly life."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letters on Yoga: ordinary human love is vital attachment; it must be turned toward the Divine."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Works done as offering (karma yoga) are an essential limb of his integral yoga."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Ideal of Human Unity treats the State as a crude machine that tends to crush individual freedom."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No explicit position on the harm principle."
+  },
+  "P03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Human Cycle treats socialist equality as a partial truth and a passing stage."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he locates social evil in ego and Ignorance, not in an institution."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Criticised both parliamentary democracy's mediocrity and rule by elites; looked to spiritual change."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Human Cycle: conventional forms harden and must be broken; the past is foundation, not authority."
+  },
+  "P09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Bande Mataram writings, including The Doctrine of Passive Resistance, defend force against foreign rule when necessary."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He denied that politics must follow saintly ethics, but did not endorse rulers' lying or cruelty."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Human Cycle: the State cannot produce inner growth; goodness cannot be imposed mechanically."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Ideal of Human Unity seeks world union, but one that preserves nations as real soul-units."
+  },
+  "P13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Criticised both commercialism (\"economic barbarism\") and state collectivism."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Human Cycle reads history as psychological stages of consciousness, not as a power struggle."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his anti-colonial writings and stress on liberty as a condition of growth."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "C01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Evolution of consciousness advances overall, though in cycles and with relapses."
+  },
+  "C02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Life Divine and The Human Cycle: history moves toward a spiritual age and supramental manifestation."
+  },
+  "C03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Human Cycle condemns the commercial age's \"economic barbarism\" yet values science and material mastery."
+  },
+  "C04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Future Poetry: poetry at its height is mantra, revealing truth beyond intellect."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Evolutionary advance comes through pioneering individuals, the vibhutis and avatars of Essays on the Gita."
+  },
+  "C06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The individualist age won outer liberty, but true freedom is spiritual and still lacking."
+  },
+  "C07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Valued integral education, but held that only a change of consciousness can solve humanity's problems."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Nature is the Divine's own manifestation and force (Shakti), with the Spirit present in all forms."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The aim of his thought and yoga is to transform earthly life, not merely to know or escape it."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy for him states truth of existence in intellectual terms; it is not mainly therapy."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Life Divine is a deliberate, all-embracing \"integral\" system reconciling matter and spirit."
+  },
+  "S04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Truth should be verified by one's own experience, but intellectual doubt is treated as an obstacle in Letters on Yoga."
+  },
+  "S05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Life Divine: apparent contradictions are reconciled in a higher synthesis, the \"logic of the Infinite\"."
+  },
+  "S06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Mind must fall silent for higher knowledge, yet he valued rigorous thought as an instrument."
+  }
+ }
+}

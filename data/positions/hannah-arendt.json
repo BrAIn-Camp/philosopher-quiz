@@ -1,0 +1,598 @@
+{
+ "id": "hannah-arendt",
+ "profile": {
+  "displayName": "Hannah Arendt",
+  "dates": "1906–1975",
+  "blurb": "Human beings are plural, and each can begin something new; freedom is real when people act and speak together in public. Great evil comes less from monsters than from ordinary people who stop thinking and judging for themselves.",
+  "primaryWork": {
+   "title": "The Human Condition",
+   "note": "Her fullest account of labour, work, action and the public world."
+  },
+  "introBook": {
+   "title": "Why Arendt Matters",
+   "author": "Elisabeth Young-Bruehl"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: The Life of the Mind treats thinking and meaning as irreducible, but she makes no metaphysical claim."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Life of the Mind, 'Thinking': being and appearing coincide; the two-world theory is a metaphysical fallacy."
+  },
+  "R03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Human Condition: nature cycles endlessly, but the human world exists to give durability against that flux."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Human Condition: plurality is the basic condition; not Man but men inhabit the earth."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in her own voice."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her insistence on a shared world of appearances that precedes and outlasts each of us."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Human Condition: natality, the capacity to begin, breaks automatic processes; she rejects historical necessity."
+  },
+  "R09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Life of the Mind and 'Understanding and Politics': events are contingent; philosophers' necessity is a retreat from reality."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a general claim about things."
+  },
+  "R11": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Life of the Mind: whatever is, is meant to be perceived; appearance presupposes spectators, though the earth precedes us."
+  },
+  "G01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Private letters and friends' reports suggest a trust in God outside traditional religion; her published thought leaves it aside."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Life of the Mind follows Kant: thinking seeks meaning and cannot yield knowledge of God."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She kept faith apart from thinking and politics without ruling on its truth-claims."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Some Questions of Moral Philosophy': morality rests on thinking, being able to live with oneself, not on divine command."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She writes of worldly immortality through remembrance, not of personal survival."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She treats radical evil politically and never argues the theological question."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she draws on Augustine and Jesus on forgiveness and treats religion's loss of authority as a loss."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Human Condition: only what can be spoken of among people gains reality and meaning; she grants philosophers' wordless wonder."
+  },
+  "K01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: thought must stay bound to lived experience and factual truth, but thinking is distinct from knowing."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "'Truth and Politics': factual truths are stubborn and compelling; The Human Condition faults Cartesian doubt."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Truth and Politics': truth stands apart from utility and interest; she attacks means-end thinking."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'Truth and Politics': facts hold whatever anyone thinks, though opinion is rightly plural."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Life of the Mind: thinking, judging and storytelling pursue meaning, which science cannot supply."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Human Condition, final chapter: modern science meets only its own instruments and patterns; 'earth alienation'."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Life of the Mind: appearances are the reality; she rejects ranking a hidden thing-in-itself above them."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "On Revolution distrusts feeling in public life; she prizes thinking and judgment, though judgment is not deduction."
+  },
+  "K10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Human Condition and The Origins of Totalitarianism: common sense fits us into a shared world; ideology's logic destroys it."
+  },
+  "K11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "'Truth and Politics': power can destroy or bury truth but cannot produce a substitute; truth and power are opposed."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Life of the Mind: metaphysical \"fallacies\" are not nonsense but clues to real experiences of thinking."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Life of the Mind: thinking withdraws from the world of appearances, but she rejects two-world metaphysics."
+  },
+  "M02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Human Condition: each person is a unique 'who' disclosed in action and story, though hidden from oneself."
+  },
+  "M03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Human Condition and The Life of the Mind, 'Willing': spontaneity and new beginnings are real."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Eichmann in Jerusalem rejects the 'cog in the machine' excuse; she denies causal determinism itself."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Human Condition: computers show that calculating 'brain power' is not thinking or understanding."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Life of the Mind: mental activities are invisible and not objects among appearances."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Human Condition: we reveal who we are in action but nobody authors their own life; she also affirms what is given."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Human Condition's critique of Plato's rule of reason over the soul as the model of rulership."
+  },
+  "M09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Life of the Mind dismisses depth psychology: inner urges are monotonously alike and reveal nobody."
+  },
+  "M10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: identity is held in a life story and in remembrance."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her commitment to plurality and distinctness."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Human Condition: human nature is unknowable to us; she speaks only of the human condition."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Origins of Totalitarianism and On Revolution: people act from principles and public spirit, often against their interest."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from natality: every newborn is a unique newcomer, though humans are conditioned beings."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Human Condition: action and speech mark a distinctly human life, above the merely biological life of 'animal laborans'."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Human Condition: action needs others; sovereignty and self-authorship are illusions; yet each person is unique."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Human Condition: building a durable world is what makes life human; On Revolution criticises Rousseau."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "'Personal Responsibility under Dictatorship': rule-followers swapped one code for another; those who thought for themselves resisted."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She avoided the question and kept her distance from feminism."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Human Condition criticises Plato's split into rulers and ruled; political freedom means equality among peers."
+  },
+  "H10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Human Condition: conditions, not a fixed nature; The Origins of Totalitarianism says human nature itself was at stake."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: some deeds 'ought never to have happened', but she grounds this in judgment without banisters, not moral facts."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Some Questions of Moral Philosophy': that mores changed overnight under Hitler shows custom is not morality."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Human Condition and On Violence: critique of means-end reasoning and of utilitarian thinking in politics."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "'Truth and Politics': truthfulness was never a political virtue and lying is a form of action; but organised lying destroys reality."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Lectures on moral philosophy: resisters asked whom they could live with, rather than applying rules."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Revolution criticises pity in politics; 'Thinking and Moral Considerations' ties morality to thinking."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her reply to Scholem: love is for friends, not peoples; what all are owed is respect and rights."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: she has no elite exempt from morality; convention failed, but thinking and judging are open to all."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Love of the world and public spirit run through The Human Condition and On Revolution."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Revolution: compassion is mute and unpolitical, and pity as a principle led to terror."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Violence: violence can be justifiable, though never legitimate; in the 1940s she called for a Jewish army."
+  },
+  "E13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Eichmann in Jerusalem and 'Thinking and Moral Considerations': evil comes from thoughtlessness, which is not ignorance or stupidity."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from plurality and 'thinking without a banister': no single standard ranks perspectives in advance."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Human Condition: hedonism and the greatest-happiness principle are the worldless ideals of 'animal laborans'."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She does not frame worth in terms of pleasures."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Human Condition criticises the consumer society's ideal of happiness; 'public happiness' is something else."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "'What Is Freedom?': Stoic inner freedom is a retreat from the world where freedom actually lives."
+  },
+  "L06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "She criticises Epictetus's inner citadel, while valuing understanding as reconciliation with what happened."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: meaning is not given by nature or history; it arises in action and storytelling among people, not solitary invention."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her love of the world and gratitude for what is given."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She stresses birth over mortality and gives no teaching on fearing death."
+  },
+  "L10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Human Condition: restores the dignity of the active life against the traditional primacy of contemplation."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She criticises consumerism but never advocates simple living."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The conscious pariah against the parvenu; Socratic harmony with oneself; the 'social' as conformism in The Human Condition."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Human Condition: world alienation is the modern ill; love of the world is her guiding attitude."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Friendship is supreme in Men in Dark Times and her letters, but The Human Condition calls love worldless."
+  },
+  "L16": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Human Condition: work builds the world, but action ranks higher and the glorification of labour is criticised."
+  },
+  "P01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "On Violence: power comes from people acting together, not command; yet she insists on stable laws and institutions."
+  },
+  "P02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: freedom is public participation, not just being left alone, though she defends privacy."
+  },
+  "P03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "On Revolution: poverty must be overcome, but making the social question the aim of politics ruins freedom."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "On Revolution: the French Revolution's turn to the needs of the poor led to terror."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Human Condition: property is a place in the world, distinct from wealth; she is no libertarian."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Human Condition: private property is the condition of entry into public life; expropriation began world alienation."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Revolution: the council system and citizen participation, against expert rule and party machines; wary of mobs."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Between Past and Future: the thread of tradition is broken; we think without banisters, salvaging fragments."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "On Revolution honours revolutions that found freedom; On Violence denies that violence can create power."
+  },
+  "P10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Admires Machiavelli's separation of politics from private goodness, but 'Lying in Politics' condemns state deception."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Human Condition and On Revolution: goodness is unpolitical; rule aimed at virtue ends in terror."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Karl Jaspers: Citizen of the World?': a world state would be tyranny; rights need a particular political community."
+  },
+  "P13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "'Thoughts on Politics and Revolution': capitalism and socialism both expropriate; she endorses neither."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects Marx's philosophy of history; history is the unpredictable stories of action."
+  },
+  "P15": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "On Violence and 'Civil Disobedience': government rests on consent and support; yet authority in education is pre-political."
+  },
+  "P16": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Eichmann in Jerusalem, epilogue: the sentence is justified by the deed itself, not by deterrence or reform."
+  },
+  "P17": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Reflections on Little Rock' and her resistance to social explanations of political questions."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Violence and the Lectures on Kant's Political Philosophy reject the idea of Progress."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Origins of Totalitarianism and The Human Condition: a 'law of History' is ideology; action is unpredictable."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Human Condition: automation, earth alienation, a society of labourers without labour; ambivalent, not nostalgic."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Men in Dark Times: storytelling reveals meaning without defining it; artworks are 'thought-things'."
+  },
+  "C05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Human Condition: someone begins, but many carry action through; the actor is never the author."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Human Condition: modernity brought the conformist 'social' and the loss of public freedom."
+  },
+  "C07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'The Crisis in Education': education must not be used to solve political problems."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She calls the earth the quintessence of the human condition but never discussed intrinsic value."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "In the Gaus interview she says she wants to understand; thinking has no results and differs from acting."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: thinking unsettles and has no healing aim."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Thinking without a banister'; Between Past and Future offers exercises, not a system."
+  },
+  "S04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Praises Lessing's thinking for oneself and Socratic examination, but The Human Condition blames Cartesian doubt for world alienation."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: she lets tensions stand and speaks of reconciling ourselves to reality without a final synthesis."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Eichmann in Jerusalem: thoughtlessness is the danger; yet thinking is distinct from acting."
+  }
+ }
+}

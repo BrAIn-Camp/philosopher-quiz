@@ -1,0 +1,598 @@
+{
+ "id": "soren-kierkegaard",
+ "profile": {
+  "displayName": "Søren Kierkegaard",
+  "dates": "1813–1855",
+  "blurb": "The truths that matter cannot be learned as facts or fitted into a system; each person must live them, alone, with passion. Becoming a self means choosing in anxiety and finally making a leap of faith before God.",
+  "primaryWork": {
+   "title": "Fear and Trembling",
+   "note": "Short and gripping: Abraham's sacrifice as the test of what faith demands."
+  },
+  "introBook": {
+   "title": "Kierkegaard: A Very Short Introduction",
+   "author": "Patrick Gardiner"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Sickness unto Death: the human being is spirit, a synthesis of temporal and eternal, standing before God."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the eternal outranks the temporal, but he rejects Platonic recollection and treats concrete existence as fully real."
+  },
+  "R03": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Postscript: existing is constant becoming. But 'The Changelessness of God' sets an unchanging God above a world where everything changes."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Insists on an infinite qualitative difference between God and humans, and on the single individual, against pantheism and Hegel."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed beyond calling mathematical truth indifferent to existence."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about nature."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he opposes Hegelian idealism's identity of thought and being, though God is spirit."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Concept of Anxiety and Philosophical Fragments: freedom acts by a leap; what comes to be is never necessary."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Concluding Unscientific Postscript: existence is a system only for God; for humans faith meets absolute paradox."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about things in general."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The God-relationship is the center of all his authorship."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God is wholly other; he attacks pantheism and Hegelian immanence throughout the Postscript."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophical Fragments: proving God's existence is folly; reason collides with the unknown."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Fear and Trembling and Postscript: faith begins where thinking leaves off and grasps the paradox."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Works of Love and The Sickness unto Death: duty is God's command and sin is before God."
+  },
+  "G06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Postscript and Christian Discourses: immortality and eternal happiness are each person's most urgent concern."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Christian view: one life, decided in time, then eternity and judgment."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Upbuilding Discourses in Various Spirits ('The Gospel of Sufferings'): suffering marks the path of faith, not evidence against God."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "True Christianity is the highest; though The Moment attacks established 'Christendom' as a harmful sham."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He prizes silence and inward appropriation and uses indirect communication, but faith is not mystical immediacy."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Philosophical Fragments: essential truth comes by revelation, and empirical knowledge is only approximation."
+  },
+  "K02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Philosophical Fragments: against Socratic recollection, the learner lacks the truth and even the condition for it."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Concluding Unscientific Postscript: all historical and empirical knowledge is approximation; faith holds fast an 'objective uncertainty'."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "\"Truth is subjectivity\" (Postscript) concerns how one relates to truth inwardly, not what gets results."
+  },
+  "K05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "'Truth is subjectivity' concerns how one holds truth; Christianity's truth is eternal and the same for every era."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Concluding Unscientific Postscript: objective inquiry cannot touch what matters, namely ethical and religious existence."
+  },
+  "K07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He concedes science its facts but, in the journals, denies it any bearing on spirit."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No worked-out view on perception and things in themselves."
+  },
+  "K09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Postscript: passion and inwardness reach what detached reflection cannot; but mere feeling is the aesthetic stage."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Faith offends sensible understanding, and \"the crowd is untruth\" (The Point of View)."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Postscript: the real problems are existential, about how to live, not verbal."
+  },
+  "K13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Postscript: faith is a passionate venture against objective uncertainty; evidence would abolish it."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Concept of Anxiety: a human is a synthesis of body and soul sustained by spirit, not a detached mind."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Sickness unto Death: the self has something eternal; failing to become it is despair."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Either/Or and The Concept of Anxiety: choice and the leap are the core of selfhood."
+  },
+  "M04": {
+   "score": -2,
+   "confidence": 1,
+   "basis": "Inferred from The Concept of Anxiety and Philosophical Fragments: sin comes by a free leap that no prior condition explains; guilt requires that freedom."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from Postscript: subjectivity cannot be captured by any objective method."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Either/Or: one must choose oneself; though the self one chooses is also a gift and task from God."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fear and Trembling and Postscript: passion, above all faith, is the highest thing in a person, not reason."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Sickness unto Death: most people are in despair without knowing it."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Sickness unto Death: the self is eternal and grounded in God, not in memory."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Sickness unto Death and Practice in Christianity: the self stands before God, never identical with God."
+  },
+  "H01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Concept of Anxiety and The Sickness unto Death: every person is a sinner."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Works of Love: natural love is disguised self-love, but self-denying love of the neighbor is real."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: spirit, freedom, and sinfulness belong to every human, whatever the upbringing."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Concept of Anxiety and The Sickness unto Death: humans alone are spirit, capable of anxiety and despair."
+  },
+  "H05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Point of View: 'the single individual' before God is his category; the crowd is untruth."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Two Ages attacks the levelling present age, but he never praises a natural state."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Sickness unto Death and Either/Or describe woman's nature as essentially different; he opposed women's emancipation."
+  },
+  "H09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "All are equal before God; authority comes from divine calling ('The Difference between a Genius and an Apostle'), not nature."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fear and Trembling: in what is essentially human every generation begins from the beginning."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fear and Trembling: the ethical is the universal, valid for all; above it stands God's command."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The ethical is universal and Christianity is the truth; custom and the crowd settle nothing."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Postscript and Purity of Heart: the ethical lies in willing the good, and results are ethically indifferent."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a rule."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "'Purity of Heart Is to Will One Thing': what counts is how one wills inwardly."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Works of Love: love is a duty commanded by God, not a feeling or inclination."
+  },
+  "E07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Works of Love: the neighbor is every human being, loved without preference."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: only humans are spirit and can be 'the neighbor'."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The ethical binds everyone; yet Fear and Trembling allows a religious exception and Two Ages decries levelling."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Works of Love and Practice in Christianity: Christianity is self-denial."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Works of Love puts love of neighbor at the center, as commanded duty, not natural pity."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position on violence or war."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Sickness unto Death: against Socrates, sin lies in the will, in defiance, not in ignorance."
+  },
+  "E14": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Fear and Trembling: ethical and religious claims can collide, but the absolute duty to God ranks above the ethical."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Either/Or: a life aimed at enjoyment ends in despair."
+  },
+  "L02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Either/Or: refined and crude pleasures alike belong to the aesthetic sphere."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Sickness unto Death: the root is despair, a misrelation to God, not desire."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Postscript makes 'eternal happiness' the absolute goal, but earthly happiness is not; Christian life means suffering."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Christian Discourses and 'The Gospel of Sufferings': the believer finds joy in the midst of suffering."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Fear and Trembling: infinite resignation brings peace, but faith goes further and hopes to receive the finite back."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Meaning is given in the God-relationship, though each must appropriate it personally."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His late journals and The Moment: to be a Christian is to suffer in this world."
+  },
+  "L09": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "The Sickness unto Death: the Christian learns not to fear death, since despair is far worse. 'At a Graveside' still demands earnestness about it."
+  },
+  "L10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Postscript ridicules the speculative thinker who forgets that he exists."
+  },
+  "L11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Fear and Trembling: each becomes great in proportion to what he strove with; anxiety is a school."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Discourses on the lilies and the birds counsel freedom from worldly care, though he states no rule of poverty."
+  },
+  "L13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Becoming the single individual against the crowd and Christendom is his constant demand."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Postscript: relate absolutely to the absolute and relatively to the relative; Fear and Trembling's knight of faith still embraces the finite."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Works of Love: preferential love for friend or beloved ranks below the God-relationship and neighbor-love."
+  },
+  "L16": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Either/Or's Judge William makes a calling central to ethical life; the religious writings do not."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He was a monarchist who opposed the 1848 democratic changes, though politics was not his concern."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Works of Love: Christianity leaves worldly dissimilarities standing; equality is before God."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: evil is rooted in sin and despair, not in social institutions."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Two Ages and the journals: rule by numbers and 'the public' is levelling and untruth."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Politically conservative, yet he denied that centuries of Christendom prove anything and attacked the established order."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He opposed the revolutions of 1848; real change happens in the single individual."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Moment: a state that undertakes to make people Christian produces only counterfeit Christendom."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He thinks in terms of the individual before God, not citizenship of world or nation."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he rejects world-historical explanation; what matters is each individual's relation to God."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: divine and apostolic authority does not rest on consent; he accepted monarchy."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fear and Trembling: no generation learns the essentially human from another; Two Ages sees decline."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Postscript: his sustained attack on Hegel's world-historical view."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Two Ages: the present age, with its press and public, is reflective, passionless and levelling."
+  },
+  "C04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The aesthetic is the lowest sphere, yet he calls himself a poet and communicates truth indirectly through art."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: world-historical greatness is beside the point; the apostle outranks the genius."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Two Ages: the present age enslaves individuals to the abstraction of 'the public'."
+  },
+  "C07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the trouble is spiritual; more knowledge only helps people evade the task of existing."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "S01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Understanding is not enough, but the task is to exist in the truth and change oneself, not the world."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Sickness unto Death presents itself as a physician's diagnosis of despair, 'for upbuilding and awakening'."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Concluding Unscientific Postscript: a system of existence is impossible."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Johannes Climacus and Fear and Trembling's preface mock the fashionable demand to doubt everything."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Either/Or, Fragments, Postscript: no mediation; the absolute paradox must be lived, not resolved."
+  },
+  "S06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Two Ages: endless reflection paralyzes decision and passion; though inward, 'subjective' thinking is essential."
+  }
+ }
+}

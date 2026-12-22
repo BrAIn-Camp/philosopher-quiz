@@ -1,0 +1,598 @@
+{
+ "id": "john-dewey",
+ "profile": {
+  "displayName": "John Dewey",
+  "dates": "1859–1952",
+  "blurb": "Ideas are tools for solving the problems life hands us, to be tested by their consequences and revised. Democracy is not only a form of government but a shared way of living, learning and growing together.",
+  "primaryWork": {
+   "title": "Reconstruction in Philosophy",
+   "note": "Accessible lectures explaining why philosophy should tackle real human problems, not eternal truths."
+  },
+  "introBook": {
+   "title": "Dewey",
+   "author": "Steven Fesmire"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Experience and Nature: a naturalist without the supernatural, but he rejects reductive materialism; life and mind are genuine emergent qualities of events."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Quest for Certainty and Reconstruction in Philosophy attack the split between a higher reality and the experienced world."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Experience and Nature, The Influence of Darwin on Philosophy: every existence is an event; nature mixes the precarious with the stable."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Experience and Nature: abandoned early Hegelian idealism for a pluralistic world of real individual events in interaction."
+  },
+  "R05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Logic: The Theory of Inquiry: mathematical and logical forms arise in inquiry and are not independent eternal entities."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Influence of Darwin on Philosophy: Darwin ended fixed final causes; ends in nature are histories' closings, not cosmic aims."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Experience and Nature: mind emerges from complex natural and social interaction; he left idealism behind."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Experience and Nature, The Quest for Certainty: contingency is real; laws express probable relations, not iron necessity."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Quest for Certainty: intelligence makes order through inquiry; belief in antecedent rational order is the spectator's mistake."
+  },
+  "R10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Knowing and the Known (transaction), Experience and Nature: things are what they are in interactions, without fixed essences."
+  },
+  "R11": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Experience and Nature: nature preceded minds, but experience is part of nature and inquiry actually alters what is known."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "A Common Faith: rejects a supernatural being; keeps 'God' only for the active union of ideal and actual."
+  },
+  "G02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Common Faith: supports natural piety and an ideal rooted in nature and humanity, though not worship of the universe itself."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A Common Faith dismisses traditional proofs and rejects the supernatural being they aim to prove."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "A Common Faith: there is one road to truth, cooperative inquiry; no special religious avenue to knowledge."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "A Common Faith, Human Nature and Conduct: morals are human, social and natural, and supernatural backing weakens them."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his naturalism: mind is a function of the living organism in Experience and Nature."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from A Common Faith's rejection of the supernatural and his biological account of mind."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "A Common Faith: the problem of evil is insoluble artifice created by belief in an all-powerful good personal God."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Common Faith: institutional religion burdens and divides, but the religious quality of experience should be freed and enlarged."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Common Faith and Experience and Nature: immediate quality is had, not known; mystical experience proves no special truth."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Need for a Recovery of Philosophy: knowledge grows from experimental experience, but not from passive sense data as old empiricism held."
+  },
+  "K02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct, Democracy and Education: we have native impulses, not innate knowledge; meaning is acquired socially."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "The Quest for Certainty: absolute certainty is an illusory goal; the best we have is warranted assertibility."
+  },
+  "K04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reconstruction in Philosophy: the hypothesis that works is the true one, meaning resolves the problem, not personal satisfaction."
+  },
+  "K05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Logic: warranted assertions are tied to inquiries and contexts, but methods are public and he was no cultural relativist."
+  },
+  "K06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Quest for Certainty: experimental method should guide all inquiry, though art and ordinary experience also disclose meaning."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Quest for Certainty rejects science as a copy of antecedent reality; it is an improving instrument of control."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Experience and Nature: experience is of and in nature; there is no veil or unknowable thing in itself."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "How We Think: reflective thought must test suggestions, though Qualitative Thought grants felt quality guides inquiry."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Logic, Experience and Nature: inquiry starts and ends in common sense, but custom must yield to experimental findings."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Quest for Certainty, The Public and Its Problems: class divisions shape ideas of knowledge, and private interests control opinion."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Influence of Darwin on Philosophy: old problems are outgrown, not solved, but their source is social and cultural, not linguistic."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "How We Think: belief should rest on examined grounds; yet A Common Faith allows moral faith in ideal possibilities."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Experience and Nature: criticizes mind-body dualism; 'body-mind' names one activity of an organism in its environment."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct: self is an interpenetration of habits in continuous making, but more organized than a bundle of sensations."
+  },
+  "M03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct, Philosophies of Freedom: freedom is intelligent choice and growth, not a metaphysical power to do otherwise."
+  },
+  "M04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct, Ethics: responsibility is prospective, shaping future conduct, and does not need uncaused will."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his functional view of mind does not settle it."
+  },
+  "M06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Experience and Nature: felt qualities are had, not known, yet they are natural events with no explanatory mystery."
+  },
+  "M07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics: in choosing we shape the self we become, though habits and society form the chooser."
+  },
+  "M08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct: reason is no separate ruler but a harmony of impulses reached through deliberation."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct: unexamined habits govern us, but he rejects Freud's separate psychic unconscious."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "He abandoned absolute idealism; A Common Faith keeps only a sense of belonging to a larger whole."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct: native impulses are neither good nor bad; everything depends on how habits form them."
+  },
+  "H02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct and the Ethics reject psychological egoism as a confusion."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct: native impulses exist but are plastic, receiving their meaning from social environment."
+  },
+  "H04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Experience and Nature: humans are continuous with animals, though language and culture make a real difference in level."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Public and Its Problems, Individualism Old and New: individuals are formed in association; the ready-made individual is a fiction."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct, Reconstruction: rejects romantic return to nature; civilization enables growth through intelligent control."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Creative Democracy: faith in ordinary people's capacity for intelligent conduct under right conditions; criticizes external discipline."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Supported suffrage and coeducation; treats supposed innate sex differences as largely products of social conditions."
+  },
+  "H09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Democracy and Educational Administration: no one is wise enough to rule others without their consent."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Does Human Nature Change?, Freedom and Culture: basic needs persist, but their expression in habits and institutions changes greatly."
+  },
+  "E01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Theory of Valuation: values are objective as testable by consequences, but there are no fixed, final moral truths."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics: moral codes vary, yet intelligence can judge customs better or worse by their consequences for growth."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct: judge acts by consequences, but criticizes utilitarian calculation and a single fixed end."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Human Nature and Conduct and Ethics: principles are tools for analysing situations, not absolute rules."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Three Independent Factors in Morals and Ethics: character and conduct are inseparable, but virtue is one of several factors."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Ethics: sympathy animates moral judgment but must be joined with reflective intelligence; he refuses the opposition."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he wants community to widen beyond nation, but The Public and Its Problems starts from local, face-to-face ties."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Animal Experimentation defends animal research as a duty to human welfare, with unnecessary cruelty avoided."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Ethics: customary morality needs reflective reconstruction for everyone's growth, not release for a few."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics: the self is realized through shared interests; criticizes both egoism and self-sacrifice as an ideal in itself."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics: intelligent sympathy is the surest guide to moral judgment, though not morality's sole heart."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Force and Coercion: force must be judged by its efficiency for ends; he backed the First World War."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: Human Nature and Conduct traces bad conduct to habits and conditions; knowing apart from habit does not ensure action."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Three Independent Factors in Morals: goods, duties and virtues conflict, though intelligent inquiry can resolve particular cases."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Theory of Valuation, Ethics: rejects hedonism and any single intrinsic good; growth and shared experience matter."
+  },
+  "L02": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Art as Experience and Democracy and Education reject the split between fine and useful; pleasures differ in quality and consequences."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Human Nature and Conduct: desire is the forward movement of life, to be made intelligent."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Ethics: happiness attends active growth but is not a separate final goal; there is no single end of life."
+  },
+  "L05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He rejects the inner-outer split; a good life needs actual social and material conditions."
+  },
+  "L06": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "The Quest for Certainty prefers intelligent control of conditions to changing only oneself, though A Common Faith gives accommodation to the unavoidable a limited place."
+  },
+  "L07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Experience and Nature: there are no fixed cosmic ends; meanings arise and are made in shared activity."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Reconstruction in Philosophy: meliorism, which rejects pessimism and wholesale optimism alike."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Quest for Certainty and Reconstruction in Philosophy: the contemplative ideal is a leisure-class inheritance."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "How We Think, Art as Experience: resistance and problems provoke thought and growth, though needless hardship is no virtue."
+  },
+  "L12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Reconstruction in Philosophy and Individualism Old and New: he wants widely shared abundance and richer experience, not renunciation."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct, Individualism Old and New: values individuality and reflective morality over conformity, within community."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Quest for Certainty and A Common Faith reject retreat from the world in favour of active engagement."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: The Public and Its Problems and Experience and Nature prize face-to-face community and shared experience above all."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Democracy and Education: an occupation that fits one's capacities and serves others is the key to happiness."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Public and Its Problems: government exists to manage indirect consequences, but democratic habits matter more than coercion."
+  },
+  "P02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Liberalism and Social Action: rejects purely negative liberty; public action should supply effective conditions of freedom."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Liberalism and Social Action: effective liberty requires socialized economic control and much greater equality."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics and Reconstruction: institutions are judged by contribution to every member's growth, not specially the worst off."
+  },
+  "P05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Liberalism and Social Action rejects laissez-faire property claims; wealth is socially produced; he backed redistributive taxation."
+  },
+  "P06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Liberalism and Social Action: favours socialized control of industry, but rejects single-cause Marxist explanations."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Public and Its Problems, against Lippmann: experts inform, but the public must judge."
+  },
+  "P08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Reconstruction in Philosophy: custom and tradition must be tested by intelligence and experiment."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Liberalism and Social Action: favours radical ends through organized intelligence; rejects violence as main method."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Means and Ends: means shape ends, so undemocratic methods corrupt democratic goals; he opposed Trotsky's argument."
+  },
+  "P11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Democracy and Education, Reconstruction: institutions are tested by how far they educate every member into full stature."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Democracy and Education: criticizes nationalism that subordinates wider human aims; favours internationalism while valuing local community."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Liberalism and Social Action, Individualism Old and New: laissez-faire is obsolete; calls for social planning."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Liberalism and Social Action, Freedom and Culture: class conflict is real, but science and cooperation drive progress more."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Democracy and Educational Administration: all affected by institutions must share in shaping them, in workplace and school also."
+  },
+  "P16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct: liability and blame are prospective, aimed at improving future conduct."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ethics, Freedom and Culture: custom sustains class, race and sex subordination, though he gave race limited attention."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Progress (1916): moral progress is possible and sometimes achieved, but only by deliberate effort, never automatically."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Human Nature and Conduct, Freedom and Culture: rejects historical laws and final goals; growth is its own end."
+  },
+  "C03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Individualism Old and New: the fault lies in profit-driven use of technology, which could enrich life."
+  },
+  "C04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Art as Experience: art expresses meanings science only states, but gives enriched experience, not a separate kind of truth."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Liberalism and Social Action: cooperative intelligence and social conditions move history; inventors draw on a common store."
+  },
+  "C06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Individualism Old and New: formal liberties have grown, but corporate industry leaves the individual lost and unfree."
+  },
+  "C07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "My Pedagogic Creed: education is the fundamental method of social progress and reform."
+  },
+  "C08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Experience and Nature and Art as Experience: natural events have immediate, intrinsic qualities, though he stresses human use."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Reconstruction in Philosophy: philosophy should become a method for dealing with the problems of men."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Philosophy is criticism and social reconstruction for him, not private therapy."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Quest for Certainty and Reconstruction oppose complete systems; inquiry is piecemeal, experimental and open."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "How We Think: doubt must arise from actual problems; wholesale Cartesian doubt is artificial, though custom should be examined."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Logic: inquiry transforms problematic situations; he sought to overcome dualisms, not live with them."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "How We Think, Human Nature and Conduct: intelligent reflection improves living, though thought cut off from action is sterile."
+  }
+ }
+}

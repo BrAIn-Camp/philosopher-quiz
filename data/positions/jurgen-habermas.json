@@ -1,0 +1,598 @@
+{
+ "id": "jurgen-habermas",
+ "profile": {
+  "displayName": "Jürgen Habermas",
+  "dates": "1929–2026",
+  "blurb": "Reason lives in the everyday practice of people giving each other reasons and trying to reach agreement without force. A society is legitimate to the extent that its rules could be accepted by everyone affected in free and open discussion.",
+  "primaryWork": {
+   "title": "The Structural Transformation of the Public Sphere",
+   "note": "Readable history of public debate that introduces his lifelong concern with democracy."
+  },
+  "introBook": {
+   "title": "Habermas: A Very Short Introduction",
+   "author": "James Gordon Finlayson"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Between Naturalism and Religion: a weak naturalism that rejects scientistic reduction of mind and norms, without anything supernatural."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Postmetaphysical Thinking: philosophy can no longer claim a truer reality behind appearances."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No metaphysical position on flux."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Postmetaphysical Thinking (The Unity of Reason in the Diversity of Its Voices): criticizes metaphysics of the One."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position on mathematical objects."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Postmetaphysical Thinking: modern nature is disenchanted; teleological worldviews are behind us."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Philosophical Discourse of Modernity: breaks with idealism and the philosophy of consciousness."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Between Naturalism and Religion (Freedom and Determinism): defends freedom against neuroscientific determinism."
+  },
+  "R09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Theory of Communicative Action: reason resides in communicative practice, not in the order of the cosmos."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Persons are constituted intersubjectively, but he makes no such claim about things in general."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Truth and Justification: we must presuppose one objective world independent of our descriptions, a pragmatic realism."
+  },
+  "G01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Describes himself as religiously unmusical and practices methodological atheism, while declining to rule on faith."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Postmetaphysical Thinking: reason can no longer supply metaphysical proofs of God."
+  },
+  "G04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Between Naturalism and Religion: religion keeps moral insights reason has not yet translated, but validity needs public reasons."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Moral Consciousness and Communicative Action: discourse ethics grounds moral norms in argument, without God."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Faith and Knowledge speaks of the void left by the lost hope of resurrection; he does not share that hope."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular, postmetaphysical outlook."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No argued position on the problem of evil."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Between Naturalism and Religion and Also a History of Philosophy: religion is a source of solidarity and moral learning."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Theory of Communicative Action: validity is tied to criticizable claims in language; he distrusts appeals to the ineffable."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Knowledge and Human Interests: against positivism; there are also interpretive and emancipatory forms of knowledge."
+  },
+  "K02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Universal communicative competences (after Chomsky, Piaget, Kohlberg) are species-wide but acquired through development."
+  },
+  "K03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Fallibilism: every claim is open to revision, though some presuppositions of argument cannot be coherently denied."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Truth and Justification: truth is unconditional and distinct from success or justified acceptance, against Rorty."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Theory of Communicative Action: validity claims transcend any local context; he argues constantly against relativism."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Knowledge and Human Interests: scientism is the mistaken belief that knowledge equals science."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Truth and Justification: science learns from a resistant objective world, but it is one perspective among knowledge interests."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Truth and Justification: a detranscendentalized Kant; the lifeworld frames experience, yet we learn about the world itself."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Philosophical Discourse of Modernity: against irrationalism; intuitions are material for rational reconstruction."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Lifeworld certainties are indispensable but criticizable; Faith and Knowledge praises a democratically enlightened common sense."
+  },
+  "K11": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Early ideology critique agrees; but against Foucault he denies validity reduces to power (Philosophical Discourse of Modernity)."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "He takes the linguistic turn but treats the problems as real, not as confusions to dissolve."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: claims should be redeemable by reasons, yet he holds that religious conviction need not be irrational."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Rejects Cartesian dualism but insists the participant's perspective cannot be reduced to brain observation."
+  },
+  "M02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Postmetaphysical Thinking (on Mead): the self is formed through interaction and achieved as identity, not a mere bundle."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Between Naturalism and Religion: freedom as acting on reasons is real and presupposed in practice."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Freedom and Determinism essay: seeks to reconcile responsibility with our natural conditioning; reasons are not just causes."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never squarely addressed."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Epistemic dualism: first- and second-person perspectives resist full translation into third-person science."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Identity is neither nature nor solo choice; it forms through socialization and critical appropriation of one's life history."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Champions rational autonomy but faults Kant for repressing inner nature; needs should be interpreted in discourse."
+  },
+  "M09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Knowledge and Human Interests uses Freud: unconscious distortions block self-understanding; less prominent in later work."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Postmetaphysical Thinking rules out identity of self and absolute."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He makes no claim about innate goodness."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Theory of Communicative Action: action oriented to understanding is basic; strategic self-interest is derivative."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Socialization forms us, but along universal developmental logics of competence."
+  },
+  "H04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Knowledge and Human Interests inaugural lecture: language raises us out of nature; dignity belongs to communicative beings."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Postmetaphysical Thinking: individuation through socialization; the isolated subject is a philosophical fiction."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Modernity: An Unfinished Project: defends modernity against nostalgic and anti-modern critiques."
+  },
+  "H07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Between Facts and Norms: coercive law must offset morality's weak motivational force; no Hobbesian pessimism."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarianism and discussion of feminist politics in Between Facts and Norms."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his radical-democratic egalitarianism and critique of elitist theories of democracy."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Communication and the Evolution of Society: societies and identities undergo learning processes, on a species-wide base."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Moral cognitivism: valid norms bind universally whatever people actually believe, though validity means ideal acceptability."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Moral Consciousness and Communicative Action: universalism against ethical relativism."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourse ethics is deontological, though its universalization principle weighs consequences for all affected."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Justification and Application: valid norms need impartial application to situations; no Kantian rigorism."
+  },
+  "E05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Moral Consciousness and Communicative Action: morality concerns justifiable norms; the right has priority over the good."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Discourse ethics is cognitivist: moral questions can be settled by reasons, feelings being only indicators."
+  },
+  "E07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Equal respect is owed to everyone, but positive obligations and ethical ties legitimately differ."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Justification and Application: duties toward animals exist by analogy, but they are not equal moral partners."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Philosophical Discourse of Modernity rejects Nietzsche's attack on morality."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his universalist ethics of justice and solidarity."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Justice and Solidarity essay: compassion alone is too narrow; morality protects vulnerability through equal respect."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He accepts legitimate state coercion and backed the Kosovo intervention; civil disobedience must stay nonviolent."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Between Facts and Norms: moral insight motivates only weakly, which is why law is needed."
+  },
+  "E14": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Conceptions of the good are irreducibly plural, but questions of justice admit rational agreement and take priority."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his deontological ethics and critique of utilitarianism."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Postmetaphysical Thinking: philosophy can no longer prescribe the good life or its point."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "No metaphysical guarantee of meaning; it is renewed in lifeworld traditions and cannot be produced at will."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Knowledge and Human Interests criticizes the classical ideal of pure theory; philosophy is stand-in and interpreter."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Future of Human Nature: authentic ethical self-choice matters, within the bounds of morality."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his this-worldly, social conception of emancipation."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He leaves the content of the good life to individuals."
+  },
+  "L16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He replaced Marx's paradigm of labor with interaction and spoke of the exhausted utopia of the laboring society."
+  },
+  "P01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Between Facts and Norms: coercive law is needed, but legitimate only through democratic procedure."
+  },
+  "P02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Private and public autonomy are co-original; The Future of Human Nature limits liberty on species-ethical grounds."
+  },
+  "P03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Between Facts and Norms: social rights and the welfare state secure the fair value of equal liberties."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Reconciliation Through the Public Use of Reason: close to Rawls, but principles are for citizens' discourse to settle."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his social-democratic defense of redistribution."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Theory of Communicative Action: the problem is colonization of the lifeworld by money and power, not property itself."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Between Facts and Norms: popular sovereignty through deliberation; opposes technocracy, with rights and procedures as framework."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His debate with Gadamer: tradition's authority must answer to critical reflection."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Condemned student violence and favors radical reformism and civil disobedience, while honoring past revolutions."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Structural Transformation of the Public Sphere: legitimacy depends on publicity and honest justification."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Between Facts and Norms: the state must not impose an ethical way of life; against republican overload."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Postnational Constellation: cosmopolitan law, constitutional patriotism and transnational democracy."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Markets must be politically tamed; he criticizes neoliberalism and the lifeworld's colonization by money."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Communication and the Evolution of Society: social evolution runs through learning processes, not class struggle alone."
+  },
+  "P15": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Discourse principle: only norms that all affected could accept in rational discourse are valid."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No developed theory of punishment."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Distorted communication and colonization of the lifeworld work unnoticed; less focused on race and gender."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Communication and the Evolution of Society: societies learn morally, reaching post-conventional universalism, though regressions occur."
+  },
+  "C02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Social evolution follows a developmental logic, but he rejects philosophy of history and any guaranteed goal."
+  },
+  "C03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Technology and Science as Ideology: criticizes technocratic consciousness but rejects Marcuse's and Heidegger's verdict on technology."
+  },
+  "C04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Aesthetic validity is its own sphere of authenticity, not truth; he resists aestheticizing philosophy."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his explanation of history through social structures and collective learning processes."
+  },
+  "C06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Theory of Communicative Action: modern rationalization freed communication and rights, though systems now threaten them."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his trust in learning processes and an enlightened public sphere."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Discourse ethics is anthropocentric; he rejected Marcuse's idea of nature as a partner."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Theory and Practice: critical theory is guided by an emancipatory interest."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Philosophy reconstructs rational competences and guards rationality; early use of psychoanalysis was a model, not philosophy's essence."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Postmetaphysical Thinking: fallible, cooperative with the sciences, no closed system, though reason remains one."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Following Peirce: wholesale doubt is impossible from within the lifeworld; criticism proceeds piecemeal."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence that conflicts over justice can in principle be resolved by argument."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his commitment to enlightenment and reflection."
+  }
+ }
+}

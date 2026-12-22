@@ -1,0 +1,598 @@
+{
+ "id": "john-searle",
+ "profile": {
+  "displayName": "John Searle",
+  "dates": "1932–2025",
+  "blurb": "Searle holds that there is one real world, described by science, in which consciousness is an ordinary biological feature of brains. On top of it humans build money, marriage, and governments by collectively agreeing to treat things as having a status.",
+  "primaryWork": {
+   "title": "Mind, Language and Society: Philosophy in the Real World",
+   "note": "A plain summary of his views on mind, language, and social reality."
+  },
+  "introBook": {
+   "title": "John Searle",
+   "author": "Nick Fotion"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Rediscovery of the Mind: the world is physical particles in fields, yet consciousness is real and irreducibly first-personal."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Seeing Things as They Are and Mind, Language and Society defend direct perception of the one real world."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address flux versus permanence."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his realist picture of a world of distinct particles, organisms, and facts."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He took no developed position on mathematical objects."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Construction of Social Reality: functions are never intrinsic to nature; they are assigned by observers."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Rediscovery of the Mind: consciousness is a late biological product of brains, not the stuff of the universe."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Rationality in Action and Freedom and Neurobiology: the gap suggests indeterminism, but he leaves the question unresolved."
+  },
+  "R09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Mind, Language and Society defends the Enlightenment vision: the universe is intelligible and we can understand it."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Construction of Social Reality distinguishes intrinsic features of things from observer-relative ones."
+  },
+  "R11": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "The Construction of Social Reality defends external realism: the world exists independently of our representations."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mind, Language and Society: he does not believe in God and treats the question as past."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism; he holds there is no good evidence or argument for God."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rationality and Realism: What Is at Stake? defends evidence and reason as the only standards of truth."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "How to Derive Ought from Is and Rationality in Action ground obligation in human institutions and commitments."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Biological naturalism: consciousness is caused by and realised in the brain, so it ends with it."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Clear implication of biological naturalism in The Rediscovery of the Mind."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss the problem of evil."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not offer a verdict on religion's effects."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Speech Acts, principle of expressibility: whatever can be meant can be said."
+  },
+  "K01": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Speech Acts: speakers know truths about their own language without observing evidence; still, he holds that perception gives direct knowledge of the world."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His Background is inborn and acquired capacity, not knowledge; he took no clear stand on innate knowledge."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mind, Language and Society: scepticism is not to be taken seriously; our default positions are sound."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Construction of Social Reality defends the correspondence theory of truth."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Rationality and Realism: What Is at Stake? and The Construction of Social Reality attack relativism."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Mind, Language and Society: science names no special domain; there is just knowledge, including philosophical and everyday knowledge."
+  },
+  "K07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "External realism plus correspondence: science progressively discovers how the world is (Mind, Language and Society)."
+  },
+  "K08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Seeing Things as They Are: we perceive objects directly; Kantian and phenomenalist views are a disaster."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of rational argument and explicit standards of evidence."
+  },
+  "K10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Mind, Language and Society: default positions are mostly right, and attacks on them mostly mistaken."
+  },
+  "K11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rationality and Realism: What Is at Stake? rejects the claim that knowledge is a mask for power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He moved beyond linguistic philosophy; problems of mind and society need substantive theories."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his defence of the Western rationalistic tradition and its standards of evidence."
+  },
+  "M01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "The Rediscovery of the Mind: mind is a higher-level feature of the brain; he rejects dualism and reduction."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rationality in Action argues against Hume: rational agency requires an irreducible self."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Rationality in Action: we cannot act without presupposing freedom, though whether it is real is unsettled."
+  },
+  "M04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Freedom and Neurobiology treats compatibilism as missing the real problem of free will."
+  },
+  "M05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Minds, Brains, and Programs: the Chinese room shows computation alone is not understanding or consciousness."
+  },
+  "M06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Mystery of Consciousness: consciousness is a biological problem that neuroscience can in principle solve."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address self-making in these terms."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Rationality in Action rejects Hume: reason can create desire-independent reasons that override inclinations."
+  },
+  "M09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Rediscovery of the Mind: the connection principle rules out deep unconscious mental states."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Mind: A Brief Introduction surveys criteria of personal identity without settling the matter."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Biological naturalism: the self is a feature of one organism's brain."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address whether people are good by nature."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rationality in Action argues that altruistic, desire-independent reasons are real and rationally binding."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "His Background includes biologically inborn capacities shared by all humans; he opposed behaviourism."
+  },
+  "H04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Animals have consciousness and intentionality; language gives humans institutions and obligations, in Making the Social World."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Construction of Social Reality: collective intentionality is basic, yet it exists only in individual brains."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of Western institutions and the Enlightenment in Mind, Language and Society."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this directly."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address the sources of gender differences."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address natural leadership."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No explicit thesis."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "How to Derive Ought from Is and Making the Social World: obligations and human rights can be objectively grounded."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His general attack on relativism, and Making the Social World's case for universal human rights."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Rationality in Action: promises create binding reasons independent of outcomes or desires."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Rationality in Action: commitments bind, but reasons conflict and must be weighed."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not develop a normative ethical theory."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rationality in Action: obligations arise from rational commitment in speech acts, not from sentiment."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address impartial obligations to strangers."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He affirmed animal consciousness but wrote little on animals' moral standing."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Rationality in Action argues that egoism is not rationally privileged; altruistic reasons bind."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address the basis of morality in these terms."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rationality in Action: weakness of will is common and real, because of the gap."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Rationality in Action: rational agents face conflicting reasons with no algorithm to settle them."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not write on what is good in itself."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address ranking pleasures."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address the purpose of life."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this."
+  },
+  "L07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Construction of Social Reality: purposes and functions are observer-relative, never built into nature."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address the fear of death."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not rank kinds of life."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address authenticity."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address detachment as an ideal."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Making the Social World: government is the ultimate institution, backed by police and military power."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not state a principle of liberty."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not write on distributive justice."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not write on distributive justice."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not state a philosophical view on taxation."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He analysed property as a status function without evaluating it."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Campus War defends academic authority in universities but gives no general theory of democracy."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Campus War criticises student radicalism but does not address deeply unjust societies."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address political dirty hands."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address the state's moral role."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address cosmopolitanism."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not state a view on markets versus planning."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Making the Social World: institutions rest on collective recognition, not simply on force."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Making the Social World: institutions need collective acceptance, which may be grudging and falls short of consent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He notes diffuse Background power but takes no such position."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address moral progress."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his denial of any intrinsic teleology in nature, in The Construction of Social Reality."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address art as a source of truth."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address what moves history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wrote on universities but made no such general claim."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that functions and values are observer-relative, imposed on a value-neutral nature."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his practice: philosophy aims at a true theoretical account of mind, language, and society."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He rejected Wittgenstein's therapeutic conception and sought general constructive theories."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mind, Language and Society: his aim is one coherent account of how everything fits together."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Mind, Language and Society: begin from default positions and demand strong reasons before abandoning them."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence that apparent conflicts, such as mind and body, dissolve under correct analysis."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address this."
+  }
+ }
+}

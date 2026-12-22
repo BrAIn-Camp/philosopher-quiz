@@ -1,0 +1,598 @@
+{
+ "id": "laozi",
+ "profile": {
+  "displayName": "Laozi",
+  "dates": "trad. 6th century BCE",
+  "blurb": "Behind everything lies the Dao, a nameless source that works without striving or speaking. People and rulers flourish by yielding, wanting little and letting things take their natural course instead of forcing them.",
+  "primaryWork": {
+   "title": "Daodejing (Tao Te Ching)",
+   "note": "Eighty-one brief, poetic chapters; the whole of his thought in an evening's reading."
+  },
+  "introBook": {
+   "title": "The Philosophy of the Daodejing",
+   "author": "Hans-Georg Moeller"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 25 and 40: the formless Dao precedes heaven and earth; being arises from non-being."
+  },
+  "R02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Daodejing 1: the nameless Dao is the deeper source, but the ten thousand things are its real offspring, not copies."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Daodejing 40 and 16: reversal is the Dao's movement; things flourish and return, though the Dao itself is constant."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Daodejing 39 and 42: all things come from and hold to the One; but their distinctness is not called illusion."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Daodejing 5 and 34: heaven and earth are not humane; the Dao accomplishes everything without aim or claim."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 25: the Dao is formless and nameless, but never described as mind or consciousness."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Daodejing 1 and 14: there is an order, but it eludes names and intellect; grasped only by non-discursive insight."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Daodejing 2: being and non-being, long and short, high and low produce one another; yet things have their own de."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 25: the Dao existed before heaven and earth, independent of any knower."
+  },
+  "G01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Daodejing 4 and 25: the Dao is an impersonal source that seems to precede the Lord; not a being."
+  },
+  "G02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Daodejing 25: the Dao models itself on what is so of itself (ziran); the sacred is the world's own way."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 1: the ultimate cannot even be named, let alone demonstrated by argument."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reading faith as wordless attunement: Daodejing 47 and 48 say the Dao is reached by unlearning, not reasoning."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Daodejing 18 and 38: moral codes appear when the Dao is lost; goodness flows from the Dao, not a god's command."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Daodejing 33's line about dying without perishing is too obscure to yield a view."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No benevolent creator is posited, so the problem never arises."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He attacks ritual (Daodejing 38), but that is not a verdict on religion as such."
+  },
+  "G10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Daodejing 1, 16, 56: the Dao that can be spoken is not the constant Dao; attain emptiness, hold to stillness."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Daodejing 47: without going out the door one knows the world; the farther one goes, the less one knows."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The infant's wholeness is praised, but not as innate knowledge."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Daodejing 71: to know that one does not know is best; yet the sage does know the Dao."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 1 and 2: the constant Dao is one for all, though named distinctions are relative."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 48: pursuing learning adds daily; pursuing the Dao subtracts daily."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Daodejing 1 and 2: desire and naming shape what we see, yet without desire one beholds the mystery itself."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Daodejing 19 and 81: discard cleverness and learned wisdom; the good do not argue."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Daodejing 41 and 78: the lowest scholar laughs at the Dao; true words seem paradoxical."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Daodejing 1 and 32: names carve up what is whole; trouble starts with naming. Not a theory of philosophy."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Daodejing 13 and 7: my troubles come from having a self; the sage puts self last. No bundle theory."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Daodejing 28 and 19: return to the uncarved block and the infant; the ideal is given naturalness, not self-making."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Daodejing 3 and 19: desires are lessened by simplicity and emptying the mind, while cleverness is discarded."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Daodejing 16 and 23: returning to the root, one who follows the Dao becomes one with it."
+  },
+  "H01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Daodejing 19 and 57: drop moralising and people return to filial love; left alone they are simple and upright."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 3 and 57: grasping is stirred up by prized goods and cleverness, not native to people."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 28: there is an original simplicity to return to; society overlays it."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Daodejing 5 treats all things as straw dogs; 25 lists the king among four greats. No human privilege."
+  },
+  "H05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Daodejing 80: ideal villagers never visit the next village; fulfilment lies in naturalness, not social formation."
+  },
+  "H06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Daodejing 18, 19, 80: benevolence, cleverness and contrivance mark decline; return to knotted cords and simple villages."
+  },
+  "H07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Daodejing 57 and 74: the more laws, the more thieves; why threaten people with death."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He prizes the feminine, but offers no view on the source of gender roles."
+  },
+  "H09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Daodejing 66 and 17: a sage does rule, but by placing himself below and barely being noticed."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 28: the original uncarved nature is constant and can always be returned to."
+  },
+  "E01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Daodejing 2 and 18: moral labels arise together and signal decline; yet heaven's way benefits and does not harm."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Daodejing 20 and 80: conventional distinctions are slight, but the simple natural life is plainly better."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 38 and 64: the sage acts without calculating or aiming; contrived action ruins things."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Daodejing 38: highest virtue (de) is unselfconscious; rightness and ritual rules come only when virtue is lost."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 19: compassion and filial love emerge spontaneously once doctrine is dropped."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Daodejing 49 and 79: the sage is good to the good and the not-good alike; heaven's way has no favourites."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Daodejing 38 and 3: conventional morality is a decline, but exalting exceptional people is also rejected."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Daodejing 7 and 81: the sage puts himself last; the more he gives to others, the more he has."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Daodejing 67: compassion (ci) is the first of his three treasures."
+  },
+  "E12": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Daodejing 30 and 31: weapons are ill-omened and victory a funeral, yet used when there is no choice."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Daodejing 65 and 46: trouble comes from too much cleverness and desire, not from lack of knowledge."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Daodejing 12: the five colours blind the eye, five flavours dull the palate; chasing pleasure deranges the mind."
+  },
+  "L02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Daodejing 12 and 80: the sage is for the belly, not the eye; plain food and clothes suffice."
+  },
+  "L03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Daodejing 46: no disaster greater than not knowing contentment, no fault greater than wanting gain."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing: the point is accord with the Dao; chasing any goal, happiness included, defeats itself."
+  },
+  "L05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Daodejing 33 and 44: whoever knows contentment is rich and meets no disgrace."
+  },
+  "L06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Daodejing 29, 44, 64: do not force or grasp; contentment and yielding bring lasting safety."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 25: humans model themselves on earth, heaven and the Dao; the way is found, not invented."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Daodejing 16 and 50: one who holds to the Dao has no place for death; life and death are natural."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Daodejing 20 and 48: give up learning and have no worries; the Dao is gained by daily decrease."
+  },
+  "L11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Daodejing 8, 34, 66: water does not contend; the sage becomes great by never striving to be great."
+  },
+  "L12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Daodejing 19: show plainness, embrace simplicity, lessen selfishness, have few desires."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Daodejing 20: I alone am different from others and value being fed by the mother."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Daodejing 2 and 10: produce without possessing, lessen desire; but the aim is living well here, not leaving the world."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 5 and 49: the sage is impartial, though simple family affection is natural."
+  },
+  "L16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Daodejing 9 and 2: act without acting, finish the task and withdraw; no stake in achievement."
+  },
+  "P01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Daodejing 17, 57, 60: the best ruler is barely known; govern like cooking a small fish."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 57: fewer prohibitions; but the ruler also keeps people simple, and freedom is not his term."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Daodejing 77 and 53: heaven's way takes from excess to supply want; splendid courts beside weedy fields are robbery."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 77: supplementing the deficient is heaven's way, though society should not be engineered."
+  },
+  "P05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Daodejing 75: the people starve because those above consume too much in taxes; no talk of rights."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Daodejing 3 and 19: do not prize rare goods and there are no thieves; valuing possessions breeds disorder."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Daodejing 49 and 65: the sage takes the people's mind as his own, yet rules and keeps them simple."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Daodejing 14 and 38: hold to the ancient Dao, but inherited ritual and learning are symptoms of decline."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Daodejing 29 and 30: the world is a sacred vessel that cannot be acted on; force rebounds."
+  },
+  "P10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Daodejing 36 and 65 advise concealment and keeping people unknowing; 17 and 74 reject distrust and killing."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Daodejing 57 and 19: I do nothing and the people transform themselves; abandon preached benevolence and rightness."
+  },
+  "P12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 80: the ideal is a small self-contained community whose people never travel."
+  },
+  "P13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Daodejing 57: the more prohibitions, the poorer the people; but he also opposes profit and prized goods."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in terms of consent."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Daodejing 74 doubts the use of the death penalty but offers no theory of punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Daodejing 18 and 38: Dao lost, then virtue, then benevolence, rightness, ritual; history is moral decline."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Daodejing 40 and 16: movement is return and reversal, not advance toward a goal."
+  },
+  "C03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Daodejing 80 and 57: have labour-saving tools and not use them; sharp implements bring confusion."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Daodejing 12 and 41: colours and tones blind and deafen; the great image has no form."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Daodejing 3 and 17: do not exalt the worthy; when work is done people say it happened naturally."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Daodejing 19, 20, 65: abandon learning; the ancients kept the people simple rather than enlightening them."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Daodejing 25, 29: the Dao follows what is naturally so; the world is a sacred vessel not to be tampered with."
+  },
+  "S01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Daodejing 29 and 64: whoever acts on the world ruins it; the sage assists natural courses and dares not act."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Daodejing 16 and 13: stillness and dropping the self remove trouble; but it also advises rulers."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Daodejing 1 and 78: aphoristic and paradoxical by design; the Dao escapes names and schemes."
+  },
+  "S04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Daodejing 48 and 20: unlearn what was taught, but proof and argument are equally distrusted."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Daodejing 2, 22, 78: opposites generate each other; yield and be whole; right words seem contrary."
+  },
+  "S06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Daodejing 19, 20, 48: abandon learning and cleverness; decrease and decrease until non-action."
+  }
+ }
+}

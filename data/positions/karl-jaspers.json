@@ -1,0 +1,598 @@
+{
+ "id": "karl-jaspers",
+ "profile": {
+  "displayName": "Karl Jaspers",
+  "dates": "1883–1969",
+  "blurb": "Science gives solid knowledge of things in the world but can never grasp the whole, or what we ourselves are. We find our true selves in freedom, in honest communication with others, and at the limits where death, guilt, and suffering point beyond the world.",
+  "primaryWork": {
+   "title": "Way to Wisdom: An Introduction to Philosophy",
+   "note": "Short radio lectures in which he explains his whole outlook plainly."
+  },
+  "introBook": {
+   "title": "Karl Jaspers: An Introduction to His Philosophy",
+   "author": "Charles F. Wallraff"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophy: Existenz and Transcendence are not objects in the world; materialism wrongly absolutises one mode of being."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Philosophy, vol. 3: the world is appearance and a cipher-script of Transcendence, though not a mere copy to be left behind."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that everything in temporal existence founders and nothing in the world endures."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Transcendence is the One, but each Existenz stays distinct and communicates with others; he rejects mystical merging."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Mathematics is valid for consciousness as such, but he takes no stand on its independent existence."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No doctrine of purposes in nature."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Von der Wahrheit: any claim about what being ultimately is, idealism included, absolutises one mode of the Encompassing."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy, vol. 2: existential freedom is original and cannot be dissolved into causal necessity."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reason is indispensable, but the world is not a closed rational whole; every world-picture fails. Philosophy, vol. 1."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on relational versus intrinsic natures."
+  },
+  "R11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Following Kant: all being for us appears within the subject-object split and is appearance, not being in itself."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Way to Wisdom: God is, as an affirmation of philosophical faith. His God is hidden Transcendence, not a describable supreme being."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy: Transcendence lies beyond the world; the world is never the whole of being."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Way to Wisdom: a proved God is no God; the proofs only confirm faith by thinking."
+  },
+  "G04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Perennial Scope of Philosophy: philosophical faith reaches Transcendence, which knowledge can never establish."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Way to Wisdom: the unconditional imperative is grounded in Transcendence, to which Existenz owes itself."
+  },
+  "G06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Immortality is a cipher of eternity in the present moment, not continued existence in time; Way to Wisdom."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Treats rebirth only as a cipher, not as a truth about successive lives."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Philosophical Faith and Revelation, on Job: every theodicy fails, though faith in hidden Transcendence is not thereby refuted."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Perennial Scope of Philosophy: biblical religion is an indispensable source, though he rejects its claims to exclusive truth."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Transcendence speaks only in ciphers and ends in silence, yet he insists on reason and communication over mysticism."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Compelling knowledge is scientific, but it includes mathematics and Kantian a priori conditions, not observation alone."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Accepts Kantian forms of consciousness but makes no claim about inborn knowledge."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Scientific knowledge is cogent and certain within its limits; existential truth is unconditional though not provable."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Von der Wahrheit: pragmatic truth is the truth of mere vital existence, one mode among several and not the highest."
+  },
+  "K05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Scientific truth is valid for everyone; existential truth is historic and unconditional only for the one who lives it."
+  },
+  "K06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Only science gives cogent knowledge of objects, but he attacks superstitious faith in science as knowledge of the whole."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Science advances endlessly with real results, but it knows appearances and particular objects, never being itself."
+  },
+  "K08": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "His Kantian starting point: everything known is appearance within the subject-object split. Way to Wisdom."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Reason and Anti-Reason in Our Time: defends reason against irrationalism, though reason is wider than mere intellect."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never treated common sense as a test of theories."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general thesis, despite his analyses of totalitarian propaganda."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Philosophical questions arise from boundary situations and the search for Being, not from linguistic muddle."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophical faith is held without proof or evidence; in science alone strict evidence rules."
+  },
+  "M01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "General Psychopathology rejects brain mythologies and also Cartesian substances; the human being is a whole beyond our knowing."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy, vol. 2: Existenz is the self I can be, not an object, but not a mere bundle either."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Philosophy, vol. 2: freedom is the core of Existenz, known in decision, not proved."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Kantian two-sided view: as empirical beings we are caused, yet as Existenz we are free and answerable. The Question of German Guilt."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that Existenz and freedom are not objects and cannot be produced or known objectively."
+  },
+  "M06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "General Psychopathology and Philosophy: man is always more than he can know of himself; science has principled limits."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy, vol. 2: I become myself through decision, though I am also given to myself by Transcendence."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reason and Existenz: reason gives clarity and bond, but Existenz supplies the content; reason is not a ruling intellect."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "General Psychopathology admits processes outside consciousness, but he sharply criticised Freud's totalising claims."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed memory and personal identity."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Existenz stands in relation to Transcendence and is never identical with it."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Man is open possibility, capable of good and evil; he refuses any fixed verdict on human nature."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Unconditional action and loving communication go beyond vital self-interest; Philosophy, vol. 2."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Man is neither fixed nature nor product of conditions; freedom eludes both accounts."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Way to Wisdom: man alone is possible Existenz, free and related to Transcendence."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Philosophy, vol. 2: I cannot become myself alone; selfhood exists only in communication with another self."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Man in the Modern Age criticises mass society, but he sees no way back and wants none."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; he defends rule of law without a thesis on what most people would do."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Took no clear position."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Man in the Modern Age and The Idea of the University: a nobility of selfhood and intellect exists, but not by birth."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Origin and Goal of History: the Axial Age transformed humanity, though boundary situations stay constant."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The unconditional imperative is absolute for the one who hears it, but cannot be stated as a universal code."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He rejects relativism; The Question of German Guilt presupposes real moral standards."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Way to Wisdom: unconditional action is the opposite of acting for the sake of results."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Truthfulness is a supreme demand for him, but he recognised that survival under tyranny required concealment."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his existential ethics: what matters is the unconditional decision of the self, not rules or calculation."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Kantian leanings: the moral demand is unconditional, not a product of feeling."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Question of German Guilt: metaphysical guilt implies solidarity with all humans; yet fidelity to one's own historic bonds is essential."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed animal suffering."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His book on Nietzsche admires the questioning but rejects the doctrine of the superman."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Way to Wisdom: the unconditional shows itself in readiness to give up mere existence for something higher."
+  },
+  "E11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Love, as loving struggle in communication, is central; pity as such is not."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Future of Mankind: freedom may have to be defended at the risk of war; he is not an absolute pacifist."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Way to Wisdom follows Kant: evil is a perversion of the will, not a lack of knowledge."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Psychology of Worldviews and Philosophy: existence is antinomial, and rival faiths and values cannot be merged."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophy: the happiness of mere existence is not the end; Existenz is."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not think in terms of ranking pleasures."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Suffering is a boundary situation inherent in existence, not removable by ending desire."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The aim is to become oneself before Transcendence, not to be happy."
+  },
+  "L05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He values inner independence but criticises Stoic calm as rigid; boundary situations genuinely shatter."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Philosophy, vol. 2: we must face boundary situations with open eyes; composure comes from trust in Transcendence."
+  },
+  "L07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Meaning is not objectively given, but it is received through Transcendence in faith, not simply invented."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Suffering is an inescapable boundary situation, but he never weighed it against joy."
+  },
+  "L09": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Philosophy, volume 2: death is a boundary situation. Arguments cannot remove the dread, which must be faced with courage and composure."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Way to Wisdom: philosophising is inner action open to everyone, but it must be realised in life and communication."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy, vol. 2: struggle, suffering, guilt, and death awaken us to Existenz; in foundering we come to ourselves."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on simplicity of life."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Man in the Modern Age: selfhood must be won against the levelling of mass existence."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy: Existenz is realised only in the world; world-denial is an exception he respects but does not follow."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy, vol. 2: loving communication with particular others is where selfhood and truth become real."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Man in the Modern Age laments the loss of joy in work under the modern apparatus."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Weberian view of the state as lawful monopoly of force needed for order."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his liberal constitutionalism; he never states the principle."
+  },
+  "P03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Origin and Goal of History accepts socialism as a striving for justice but rejects levelling and total planning."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never framed justice in these terms."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of socialism in the broad sense of social justice."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Rejects Marxism's claim to total knowledge of history and its single diagnosis of social evil."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His 1966 book on the Federal Republic demands more citizen participation, yet democracy needs self-education and reasonable elites."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Tradition is the substance we live from, but it must be appropriated freshly and cannot claim authority."
+  },
+  "P09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his preference for lawful change, though he held that freedom may be defended by force."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Politics must be grounded in a supra-political ethos of truthfulness; see The Atom Bomb and the Future of Man."
+  },
+  "P11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his idea of democracy as the self-education of a people toward reason."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Origin and Goal of History: hopes for a world order and the unity of mankind, with each rooted in its own origin."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Origin and Goal of History: argues against total planning and for free competition within a legal framework."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Origin and Goal of History rejects Marxism's claim to total knowledge of history."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of political freedom and the rule of law; he also valued genuine authority."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Question of German Guilt distinguishes kinds of guilt but gives no theory of punishment's aim."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not analyse society in these terms."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Origin and Goal of History: knowledge and technology progress, but the substance of humanity does not."
+  },
+  "C02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Origin and Goal of History: an origin and goal are held in faith but unknown; he rejects Hegelian and Marxist certainties."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Man in the Modern Age: the technical apparatus levels life; yet technology is neutral and depends on what we make of it."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy, vol. 3: art is a reading of the ciphers of Transcendence."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Great Philosophers: paradigmatic individuals such as Socrates, Buddha, Confucius, and Jesus set the measure for humanity."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Man in the Modern Age: mass order threatens selfhood, though political liberty is a real Western achievement."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Idea of the University and his political writings: democracy lives by the education of its citizens."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Nature is a cipher for him, but he takes no stand on its intrinsic value."
+  },
+  "S01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Philosophising is inner action that transforms the thinker, neither mere contemplation nor Marx's programme."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "A psychiatrist who kept the two apart: philosophy awakens Existenz; it does not soothe or cure."
+  },
+  "S03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Psychology of Worldviews and Philosophy: closed systems are shells; philosophy is always on the way."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "We philosophise by appropriating tradition; nothing essential in philosophy can be proved. Way to Wisdom."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Psychology of Worldviews and Philosophy, vol. 2: existence has an antinomial structure met in boundary situations."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Way to Wisdom: philosophical thinking is the way a person becomes awake and free."
+  }
+ }
+}

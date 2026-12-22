@@ -1,0 +1,598 @@
+{
+ "id": "nikolai-berdyaev",
+ "profile": {
+  "displayName": "Nikolai Berdyaev",
+  "dates": "1874–1948",
+  "blurb": "Berdyaev held that freedom and the unique person come before everything else, even before being itself. The everyday world of things, institutions and necessity is a fallen crust over living spirit, and humans are called to break through it by creative acts alongside God.",
+  "primaryWork": {
+   "title": "Slavery and Freedom",
+   "note": "A direct statement of his personalism and what enslaves the human person."
+  },
+  "introBook": {
+   "title": "Rebellious Prophet: A Life of Nicolai Berdyaev",
+   "author": "Donald A. Lowrie"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Spirit and Reality and Slavery and Freedom: spirit and freedom are primary; the material world is objectification."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Beginning and the End: the objectified world is fallen and symbolic; true reality is spirit, reached existentially."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his dynamic view: freedom and creative act precede static being, though personality abides through change."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Slavery and Freedom: monism destroys personality; the person is never a part of any whole."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he treats objectified nature as a realm of necessity and locates meaning in spirit and the end of history."
+  },
+  "R07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Spirit and Reality: spirit is the primary reality and the object-world derivative; though he faults idealism for depersonalising spirit."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Destiny of Man: uncreated freedom, the Ungrund, precedes being; necessity belongs only to the fallen world."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: irrational freedom lies at the root of things; rationalism cannot reach existence."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Slavery and Freedom: personality is unique and not defined by its relation to any whole."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Beginning and the End: the object-world arises from the subject's objectification, a view he draws from Kant."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Freedom and the Spirit and all his mature work: God and the God-man are the centre of his thought."
+  },
+  "G02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Freedom and the Spirit: pantheism dissolves both God's and man's personality, though the divine is present in the human."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Freedom and the Spirit: God is met in spiritual experience; rational proofs turn God into an object."
+  },
+  "G04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Freedom and the Spirit: revelation and spiritual experience disclose what discursive reason cannot."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Destiny of Man: without God man ceases to be man, yet God himself is beyond good and evil."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: personality is destined for eternity; he hopes for resurrection of the whole person."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: reincarnation breaks up the unity of the unique person, though it sees a problem hell-doctrine ignores."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: evil is atheism's one serious argument; he answers by denying God's power over uncreated freedom."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A committed Christian, though Truth and Revelation attacks the historical churches' distortions of faith."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Freedom and the Spirit: apophatic mysticism is the deepest knowledge of God; but he stresses creative ecstasy, not stillness."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Solitude and Society: observation yields only the objectified world; real knowledge is existential and spiritual."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he holds truth is attainable in spiritual experience, though not as compelled rational certainty."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Truth and Revelation: truth is spiritual and is not measured by usefulness; he rejects pragmatism."
+  },
+  "K05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Truth and Revelation: Truth is one, yet it is grasped personally and according to spiritual community."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Meaning of the Creative Act and Solitude and Society: philosophy is not science; scientism is a form of slavery."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Solitude and Society: science is valid for the objectified, phenomenal world but does not reach reality itself."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Beginning and the End: he accepts Kant's phenomenal world but holds that spirit can break through to the noumenal."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dream and Reality: he describes his own thought as intuitive, not discursive; knowledge involves the whole person."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Common sense belongs to the socialized 'everyday' world of objectification that philosophy must break through."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Solitude and Society: what passes as objective knowledge is conditioned by social life; a former Marxist."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: for him philosophy's problems are existential and spiritual, not linguistic."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Freedom and the Spirit: faith is a free act toward things unseen; evidence that compels would destroy freedom."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Slavery and Freedom: spirit is not nature, but he rejects Cartesian dualism; the body belongs to the person."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Slavery and Freedom: personality is the unchanging in change, a unique and eternal centre."
+  },
+  "M03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Destiny of Man: freedom is primordial and uncaused; though he dislikes the scholastic term free will."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Destiny of Man: freedom lies outside the causal order, and responsibility rests on it."
+  },
+  "M05": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his essay Man and the Machine: personality is spirit, which no mechanism possesses."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that objectifying science cannot reach the subject or spirit."
+  },
+  "M07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Slavery and Freedom: personality is a task to be achieved, but also God's idea of each person."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He rejects rationalist mastery; the passions are to be transfigured by spirit, not ruled by reason (The Destiny of Man)."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: draws on Freud and Jung; the subconscious and irrational depths shape moral life."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his view of personality as spiritual unity does not settle it."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Freedom and the Spirit: rejects Indian-style identity that dissolves the person; God and man remain two in communion."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: man bears God's image yet is fallen, with irrational freedom for evil; against Rousseau."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: man is capable of sacrificial love and creativeness; egoism is a form of slavery."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Slavery and Freedom: personality is not a product of society or environment; against Marxist sociologism."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Meaning of the Creative Act: man is a microcosm in God's image; he still hoped animals share in salvation."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Solitude and Society: personality is realised in communion with others, but society is never above the person."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "He attacked bourgeois civilisation but rejected Tolstoy's and Rousseau's return to nature; the answer is creative transfiguration."
+  },
+  "H07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Destiny of Man grants the ethics of law a protective role in a sinful world but ranks it lowest."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Meaning of the Creative Act: masculine and feminine are metaphysical principles, not social conventions."
+  },
+  "H09": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Slavery and Freedom: people differ in spiritual gifts, but no one should be master or slave, and leaders of the masses are themselves enslaved."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: man is a dynamic, creative being who can be transfigured; he expects a new spiritual epoch."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Destiny of Man: good is not relative, but he distrusts fixed objective norms as legalism."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: sociological accounts explain customs, not the good; ethics is rooted in spirit."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Destiny of Man: rejects utilitarianism; the person may never be a means to general welfare."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Destiny of Man criticizes legalistic rigorism such as Kant's; love and creative conscience override rules."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: the ethics of creativeness stands above law; the moral act is personal and unrepeatable."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: morality comes from spirit, freedom and grace; he rejects rationalist ethics and naturalistic sentiment alike."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Destiny of Man: love is for the concrete unique person, not for abstract humanity."
+  },
+  "E08": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from The Destiny of Man: compassion and the hope of eternal life extend to every creature, though human personality ranks highest."
+  },
+  "E09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: Nietzsche rightly saw that the herd morality of law crushes creative personality; but love is higher."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Slavery and Freedom: egocentricity is slavery to self; personality is fulfilled in sacrificial love."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Destiny of Man: the ethics of redemption centres on love and compassion, with creativeness as a further calling."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He rejected Tolstoy's non-resistance as a moral rule, though Slavery and Freedom condemns war as slavery."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His Dostoevsky and The Destiny of Man: evil springs from irrational freedom, not ignorance."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: tragedy is the clash of one good with another; no norm settles it, only a creative act."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: hedonism is rejected; freedom and creativeness rank above pleasure."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his hierarchy of values, where spiritual goods outrank material comfort."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He rejects the Buddhist diagnosis; suffering comes from fallen freedom and objectification."
+  },
+  "L04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man and his Dostoevsky: freedom with suffering is higher than happiness without freedom."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He prized inner freedom under persecution, but happiness is not his measure of a good life."
+  },
+  "L06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: Stoic resignation is passive; the Christian answer is creative transformation of the world."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Meaning of History: meaning comes from God and the end of history, though man co-creates with God."
+  },
+  "L08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Divine and the Human: suffering is the basic fact of existence in a fallen world."
+  },
+  "L09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Destiny of Man: death is the ultimate evil and must be conquered, not shrugged off; yet it gives life depth."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Meaning of the Creative Act: creativeness is man's highest calling; thought counts when it is creative."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "His Dostoevsky: freedom is a tragic burden and suffering deepens the person; comfort is the Grand Inquisitor's bribe."
+  },
+  "L12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: anti-bourgeois and respectful of asceticism as a means, but he rejected Tolstoyan simplification as an ideal."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Slavery and Freedom: the person must resist enslavement by society, state, nation, and public opinion."
+  },
+  "L14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Slavery and Freedom: be free of the objectified world, but the goal is transfiguring the world, not fleeing it."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Destiny of Man: love is always for a unique person; yet freedom and creativeness are his highest values."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Meaning of the Creative Act: creativity is man's vocation; he distinguishes it from burdensome labour."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Slavery and Freedom: the state is objectification with only a minimal function; he leans toward anarchism."
+  },
+  "P02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: he defends freedom of spirit absolutely but thinks liberal freedom formal and accepts economic compulsion."
+  },
+  "P03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Slavery and Freedom: a personalist socialism; he condemns capitalism's inequality and the bourgeois spirit."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his saying that bread for my neighbour is a spiritual question; society must secure everyone's subsistence."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Slavery and Freedom: absolute property rights are a bourgeois idol; property must be limited for the person's sake."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Slavery and Freedom: evil comes from spirit and freedom, not economics; limited personal property protects the person."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Philosophy of Inequality and The End of Our Time: majority rule cannot decide truth; later he softened."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: his mature work prizes creative novelty over conservation, though he honoured living spiritual tradition."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Origin of Russian Communism: revolutions judge the sins of the old order but breed new tyranny."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Slavery and Freedom: reason of state is an idol; the state's morality has no exemption."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Following Dostoevsky's Grand Inquisitor, compulsory virtue is the gravest attack on freedom."
+  },
+  "P12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Slavery and Freedom and The Russian Idea: he condemns nationalism but also abstract cosmopolitanism; the universal comes through nations."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Slavery and Freedom: capitalism turns persons into things; economic life should be socially organised."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Meaning of History: history is a spiritual drama of freedom; Marxism sees only a partial truth about exploitation."
+  },
+  "P15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Slavery and Freedom: no sovereignty is legitimate over the person, popular sovereignty included."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Destiny of Man: retribution springs from vengeance; he opposed the death penalty outright."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Slavery and Freedom: people are enslaved by class and social forms without noticing; race and gender go unanalysed."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Meaning of History: the doctrine of progress is false and sacrifices every generation to a future one."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Meaning of History: history has meaning because it moves to an end beyond itself, the Kingdom of God."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Man and the Machine: technics dehumanises and uproots, yet it cannot be romantically refused and has spiritual significance."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Meaning of the Creative Act: artistic creation breaks through this world toward another reality."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Meaning of the Creative Act: genius is a calling like holiness; yet history as such fails."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The End of Our Time and The Fate of Man in the Modern World: modern man is enslaved by collectives and technics."
+  },
+  "C07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he rejects Enlightenment rationalism; society's ills are spiritual at root."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he holds the cosmos awaits transfiguration with man, not mere use; his focus stays on the person."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Meaning of the Creative Act: knowing is itself a creative act that adds to being; philosophy is active."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy for him is creative knowledge and struggle for meaning, not soothing."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dream and Reality: he calls his thought unsystematic, aphoristic, and antinomic by conviction."
+  },
+  "S04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he demands freedom from authority, but starts from spiritual experience and faith, not doubt and proof."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Destiny of Man: ethics is paradoxical; its antinomies are insoluble in this world and resolved only eschatologically."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view of philosophical knowledge as a creative act and a vocation."
+  }
+ }
+}

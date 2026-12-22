@@ -1,0 +1,598 @@
+{
+ "id": "bernard-williams",
+ "profile": {
+  "displayName": "Bernard Williams",
+  "dates": "1929–2003",
+  "blurb": "Williams thinks ethical life is messier than any moral theory allows: shaped by luck, history, and personal commitments that no system can rank. He trusts truthfulness and honest self-understanding over tidy principles.",
+  "primaryWork": {
+   "title": "Ethics and the Limits of Philosophy",
+   "note": "His fullest statement of why moral theories fail to capture ethical life."
+  },
+  "introBook": {
+   "title": "Bernard Williams",
+   "author": "Mark P. Jenkins"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A naturalist whose absolute conception is drawn from physical science, though he rejects reductive scientism about human life."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Consistently anti-Platonist; Ethics and the Limits of Philosophy and Shame and Necessity reject a higher reality behind appearances."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He stressed historical contingency but offered no metaphysics of flux."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular naturalism and insistence on the separateness of persons in Persons, Character and Morality."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not take a settled position in the philosophy of mathematics."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ethics and the Limits of Philosophy: Aristotelian teleology is gone; Darwin shows nature has no built-in harmony or purpose."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His absolute conception describes a world existing independently of any experience; criticised idealism in essays on Wittgenstein."
+  },
+  "R08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from How Free Does the Will Need to Be?: he treats determinism as open and not the real issue."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Absolute conception: science can converge on the world as it is; but he denies any ethical or cosmic rational order."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on relational versus intrinsic natures of things."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Descartes and Ethics and the Limits of Philosophy: the absolute conception describes a world that is there anyway, independent of experience."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Avowed atheist throughout; Morality and later essays treat religious belief as false."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He had no interest in redescribing nature as divine."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Atheist; treated the traditional proofs as failures and discussed Descartes' arguments critically."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth and Truthfulness: the virtues of accuracy and sincerity leave no room for faith as a route to truth."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Morality: An Introduction to Ethics argues God could add nothing to morality's authority even if he existed."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Makropulos Case and Problems of the Self treat persons as bodily and death as the end."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Clear implication of his atheism and bodily account of personal identity in Problems of the Self."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his atheism and his tragic view of a world not made for human purposes in Shame and Necessity."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He thought religion false yet often more serious than secular moralism; no overall verdict."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his commitment to truthfulness and articulate reflection; no sympathy for mysticism, though he doubted theory's reach."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for science and history as sources of knowledge; he was not a doctrinaire empiricist."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled view on innate knowledge."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Descartes: The Project of Pure Enquiry: he criticises the quest for certainty without embracing scepticism."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Truth and Truthfulness attacks pragmatist deniers of truth, Rorty above all."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Truth and Truthfulness defends plain truth against relativists; relativism of distance applies only to ethical outlooks."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Philosophy as a Humanistic Discipline rejects scientism; history and humane understanding give real knowledge."
+  },
+  "K07": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Ethics and the Limits of Philosophy: science, unlike ethics, can converge on how things really are."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The absolute conception holds we can represent the world apart from our perspective, though secondary qualities are perspectival."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics and the Limits of Philosophy: unreflective ethical dispositions can know what theory destroys; reflection is not always superior."
+  },
+  "K10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his distrust of ethical theory against lived experience, combined with acceptance that science overturns common sense."
+  },
+  "K11": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Truth and Truthfulness: opposes reducing truth to power, yet uses genealogy and a critical theory test of belief."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He criticised linguistic philosophy and held that philosophical problems are real, historical, and substantive."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the virtue of accuracy in Truth and Truthfulness; he would resist the moralised absolute wording."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Descartes and Problems of the Self reject Cartesian dualism; persons are bodily beings."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Persons, Character and Morality resists Parfit's reductionism; character and ground projects give a life its unity."
+  },
+  "M03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "How Free Does the Will Need to Be? and Shame and Necessity reject the metaphysically deep notion of the voluntary."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Shame and Necessity: responsibility rests on cause, intention, state, and response, not on uncaused will."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No developed position on machine consciousness."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not take a stand on whether consciousness can be scientifically explained."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Moral Luck: constitutive and circumstantial luck shape us; deep commitments are discovered as necessities, not chosen."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Morality and the Emotions and his critique of Kant and Plato; reasons depend on one's desires and commitments."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his admiration for Nietzsche's suspicious psychology and the opacity of motive in Moral Luck."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Self and the Future: I rightly fear pain to this body even after my memories are erased."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular naturalism and emphasis on the particular, embodied person."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his unsentimental realism about motives; he distrusted flattering generalisations about human nature."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Morality and Egoism and Altruism argue that psychological egoism is false; people have genuinely other-regarding desires."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Making Sense of Humanity: evolved human nature exists but underdetermines culture and ethics."
+  },
+  "H04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Human Prejudice: humans matter more to us, defensibly, but not from any cosmic point of view."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethical life depends on shared practices and thick concepts, yet he resists communitarian nostalgia and prizes individual projects."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ethics and the Limits of Philosophy: modernity loses some ethical knowledge, but he rejects nostalgia and return."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from In the Beginning Was the Deed: the first political question is securing order and safety."
+  },
+  "H08": {
+   "score": 2,
+   "confidence": 2,
+   "basis": "Shame and Necessity: the idea that women's social roles are fixed by nature is a rationalization of social arrangements."
+  },
+  "H09": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Shame and Necessity rejects Aristotle's attempt to show that some people are slaves by nature and that social hierarchy is natural."
+  },
+  "H10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Shame and Necessity: we share more with the Greeks than progressivists think, yet ethical life is historically contingent."
+  },
+  "E01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics and the Limits of Philosophy: ethics lacks the objectivity of science; there are only internal reasons."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Morality calls vulgar relativism the anthropologist's heresy; he accepts only a limited relativism of distance."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "A Critique of Utilitarianism: consequentialism destroys integrity, as the George and Jim cases show."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Truth and Truthfulness rejects Kant's absolute ban; sincerity is a disposition with exceptions."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics and the Limits of Philosophy favours character and dispositions over the morality system's obligations and over calculation."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Internal and External Reasons is broadly Humean: reasons flow from a person's motivational set, not pure reason."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Persons, Character and Morality: impartial justification for saving one's wife is one thought too many."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Human Prejudice defends giving special weight to humans, against Singer's charge of speciesism."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Morality, the Peculiar Institution: he attacks the morality system, but for distorting everyone's ethical life."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Rejects egoism in Morality, yet defends personal projects against unlimited impartial demands."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his pluralism: no single value is the heart of ethical life."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Politics and Moral Character and his political realism accept that politics sometimes requires force."
+  },
+  "E13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Shame and Necessity and Moral Luck reject Socratic intellectualism; conflict, weakness, and necessity are real."
+  },
+  "E14": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Conflicts of Values: values are plural and incommensurable, a view he shared with Isaiah Berlin."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Utilitarianism: For and Against and Morality reject hedonism; projects and commitments matter beyond pleasure."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He distrusts the pleasure metric altogether; no stated ranking of pleasures."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Makropulos Case: categorical desires are what give us reason to go on living."
+  },
+  "L04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Persons, Character and Morality: meaning comes from ground projects, which are not simply aimed at happiness."
+  },
+  "L05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Moral Luck denies that a good life or even moral worth is immune to fortune."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of Stoic invulnerability and his defence of regret in Moral Luck."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "No cosmic order supplies meaning; ground projects and categorical desires do, in Persons, Character and Morality."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He made no overall tally of suffering against joy."
+  },
+  "L09": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Makropulos Case argues against Lucretius that death is an evil, though immortality would be tedious."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ethics and the Limits of Philosophy rejects the philosophers' elevation of contemplation and stresses philosophy's limits."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on hardship as a condition of greatness."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Integrity and the Gauguin case in Moral Luck; Truth and Truthfulness discusses authenticity sympathetically."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Makropulos Case and Persons, Character and Morality: attachments and projects are what make life worth living."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Persons, Character and Morality: deep attachments to particular persons give life substance and can override impartial morality."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from ground projects, which often include a person's work, as with Gauguin."
+  },
+  "P01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "In the Beginning Was the Deed: securing order and protection is the first political question, following Hobbes."
+  },
+  "P02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Williams Committee report on obscenity, which he chaired and drafted, applied a harm condition."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Idea of Equality argues for substantive equality of respect and opportunity; he was a social democrat."
+  },
+  "P04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his social democratic sympathies combined with his critique of Rawlsian political moralism."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reviewed Nozick critically and supported redistributive social democracy."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his non-Marxist, liberal social democratic politics."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his liberal democratic commitments, tempered by realism about politics."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for history together with his view that reflection has irreversibly unsettled tradition."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on revolution; his realism stresses both order and legitimacy."
+  },
+  "P10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Politics and Moral Character: politicians must sometimes do morally disagreeable things; Truth and Truthfulness on political secrecy and lying."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his liberalism of fear and suspicion of moralism in politics."
+  },
+  "P12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his critique of impartialism and stress on local, historically situated attachments."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Labour and social democratic allegiances."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of Marxist and other single-key readings of history."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "In the Beginning Was the Deed: the basic legitimation demand requires power to be justifiable to each subject."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He criticises both the blame system and utilitarian punishment without stating a theory."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the critical theory principle in Truth and Truthfulness: acceptance produced by power does not legitimate."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Shame and Necessity attacks progressivism about ethics, though he valued liberal gains."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "He rejects Hegelian and Marxist teleology; history is contingent and offers no redemption."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not write on technology's effect on the quality of life."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Shame and Necessity: tragedy shows truths about agency and necessity that philosophy has missed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated theory of what moves history."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his qualified endorsement of liberal modernity in In the Beginning Was the Deed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position on education as a cure for social problems."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Must a Concern for the Environment Be Centred on Human Beings? Values are ours, but need not be about us."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of philosophy as making sense of ourselves, in Philosophy as a Humanistic Discipline."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that philosophy seeks truthful understanding, not consolation or cure."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ethics and the Limits of Philosophy is a sustained attack on systematic ethical theory."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Descartes: the project of pure enquiry fails; Ethics and the Limits of Philosophy: we need confidence, not foundations."
+  },
+  "S05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Ethical Consistency and Conflicts of Values: real dilemmas leave moral remainders that no theory removes."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ethics and the Limits of Philosophy: reflection can destroy ethical knowledge; also the one thought too many."
+  }
+ }
+}

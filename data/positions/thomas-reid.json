@@ -1,0 +1,598 @@
+{
+ "id": "thomas-reid",
+ "profile": {
+  "displayName": "Thomas Reid",
+  "dates": "1710–1796",
+  "blurb": "We perceive the real world directly, and the plain convictions built into human nature deserve more trust than any philosopher's argument against them. We are free, responsible agents with a God-given conscience that sees real moral truths.",
+  "primaryWork": {
+   "title": "An Inquiry into the Human Mind on the Principles of Common Sense",
+   "note": "His shortest and liveliest statement of common-sense realism against Hume's skepticism."
+  },
+  "introBook": {
+   "title": "Thomas Reid",
+   "author": "Keith Lehrer"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Intellectual Powers: mind is an immaterial substance distinct from body; God is a spirit. He attacked Priestley's materialism."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inquiry into the Human Mind: we perceive external objects directly, not copies or images of something hidden."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Intellectual Powers: substances and persons endure with strict identity through change."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Common-sense first principles affirm many distinct minds and bodies existing really and separately."
+  },
+  "R05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Intellectual Powers: mathematical truths are necessary and immutable, yet universals are objects of conception with no existence of their own."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Intellectual Powers: marks of design in nature prove an intelligent cause; nature is God's purposeful workmanship."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Inquiry and Intellectual Powers reject Berkeley's idealism; matter really exists outside minds."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Active Powers, essay on liberty: agents have power over their own determinations; the system of necessity is false."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nature follows wise laws set by God and our faculties are fitted to discover them, though much remains beyond us."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism about substances with their own real qualities and powers."
+  },
+  "R11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Inquiry: bodies and their qualities exist whether or not perceived; this is a first principle of common sense."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Presbyterian minister; Intellectual Powers and his natural theology lectures affirm a wise and good Creator."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God is a transcendent intelligent agent, author of nature and distinct from it."
+  },
+  "G03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Lectures on natural theology and Intellectual Powers defend the design and first-cause arguments as sound."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Accepts Christian revelation as teaching what unaided reason could not discover, though reason must judge its credentials."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Active Powers: moral first principles are self-evident and immutable; God commands what is right rather than making it so."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Holds the soul immaterial and a future state credible on grounds of religion and God's moral government."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his orthodox Christian view of a single life followed by a future state."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Active Powers: moral evil comes from the abuse of liberty that God rightly permits; it does not impugn his goodness."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Minister who saw religion as a support of virtue and duty to God as part of morals."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his method: knowledge comes by attentive reflection and plain language, not wordless mystical experience."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Intellectual Powers: first principles and necessary truths are not learned from experience but belong to our constitution."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Principles of common sense arise from our original constitution, not teaching, though they appear only as faculties mature."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Intellectual Powers: first principles of common sense and of necessary truth are certain; skepticism is absurd."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his realism: truth is how things are; that skeptics cannot live their doubt is evidence, not a definition."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Common-sense principles are shared by all people in all ages, as the structure of every language shows."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Perception, memory, testimony, consciousness and conscience all yield knowledge without scientific inference."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Admirer of Bacon and Newton: induction discovers real laws of nature, though not ultimate efficient causes."
+  },
+  "K08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His whole attack on the 'way of ideas': perception gives us the external things themselves."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Intuitive judgments of common sense outrank philosophical reasoning when they conflict; feeling as such has no such authority."
+  },
+  "K10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Inquiry: a philosophy that contradicts the principles of common sense is thereby shown to be false."
+  },
+  "K11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that knowledge rests on faculties given by nature and common to all."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Blames the ambiguity of words such as idea for much philosophical error, and appeals to ordinary language as evidence."
+  },
+  "K13": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "Intellectual Powers calls belief without evidence a weakness, but counts the senses, memory, testimony and self-evident principles as good evidence."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Intellectual Powers: the mind is an unextended, indivisible, immaterial substance."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Intellectual Powers, on identity: the self is a permanent indivisible subject, against Hume's bundle."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Active Powers: moral liberty is power over the determinations of one's own will."
+  },
+  "M04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Active Powers: if actions were necessitated by prior causes there could be no accountability, praise or blame."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim, against Priestley, that matter is inert and cannot think."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inquiry: how impressions on the organs are followed by sensation is a mystery we cannot explain."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: our constitution and its principles are given by nature, though free agents shape their own character."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Active Powers: rational principles, duty and our good on the whole, ought to govern the animal principles; against Hume."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: consciousness reveals the mind's operations, though many sensations pass unnoticed as mere signs."
+  },
+  "M10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Intellectual Powers, against Locke: memory is evidence of personal identity, not what makes it."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his theism: each person is a distinct created substance, not identical with God or the whole."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Active Powers: benevolent affections and conscience are natural to us, but so are passions needing government."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Active Powers: benevolent affections and the sense of duty are original principles, not disguised self-love."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Original principles of belief and action belong to the human constitution before any education."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Active Powers: reason, conscience and moral liberty set humans above brutes, which have neither."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The social operations of mind, such as promising and testimony, are original; humans are made for society."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his belief in improvement through society, education and knowledge."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; he affirms both natural conscience and the need for law."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the source of differences between men and women."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; his writings do not settle whether leadership is a natural endowment."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The principles of common sense and of action are the same in all ages and nations."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Active Powers: first principles of morals are self-evident truths discerned by conscience."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Moral first principles are universal; cultural variation reflects error or circumstance, not equal validity."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Active Powers: duty is known directly by conscience; rejects Hume's reduction of justice to utility."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: veracity is a natural principle and a duty, but he gives no exceptionless rule and lets duties be weighed."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Active Powers: virtue is a fixed purpose to do one's duty, and morals form a system of rules of duty."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Active Powers: moral approbation includes a real judgment; argues at length against Hume's sentimentalism."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Active Powers: particular affections to children, friends and country are natural and carry their own duties."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his sharp ranking of rational, accountable humans above brutes."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Morality binds all rational agents alike through conscience."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Active Powers: duty is a distinct and higher principle than interest; disinterested virtue is real."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Benevolence is one duty among several; the core of morality is conscience and regard to duty."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His jurisprudence lectures and Active Powers accept rights of self-defence and just resistance."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Active Powers: people knowingly act against conscience; guilt presupposes knowing better."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Active Powers lists several first principles of morals but adds an order of precedence among them."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Active Powers: duty and virtue are good apart from pleasure; rejects the Epicurean system."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ranking of rational above animal principles and his essay on taste."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Active Powers: natural desires for knowledge, esteem and power are useful parts of our constitution."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Active Powers: regard to duty is distinct from and superior to regard for our own happiness."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: admires the Stoics and holds that virtue and happiness coincide under God, while finding Stoic claims overstrained."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of Stoic magnanimity and trust in providence."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Human life has a purpose set by its Creator: to do our duty and improve our powers."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his confidence in the goodness of God's government of the world."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No distinct teaching on fear of death beyond Christian hope of a future state."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Active Powers, introduction: knowledge gets its value from enlarging and directing our power to act."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says powers improve with exercise, but takes no stand on hardship and greatness."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No doctrine about simplicity or possessions as the best life."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: conscience has supreme authority, so one must follow it against fashion or opinion."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: natural affections and active engagement in the world are good parts of our constitution."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Active Powers praises the benevolent affections as a main source of human happiness, under duty."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Active Powers: humans are made for action and useful exertion."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his politics lectures: government and law are needed to secure rights."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his lectures and utopian paper, which give the state a role in education and morals."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Some Thoughts on the Utopian System: criticises private accumulation and praises a system without it, as an ideal."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Active Powers, on justice: property is limited by the public good and the necessities of the poor."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Some Thoughts on the Utopian System links many vices to private property, but warns against attempting to abolish it."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Ordinary people are competent judges of first principles, but he leaves political rule by them unsettled."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Universal consent of ages counts as evidence; yet he follows Bacon in rejecting the authority of old systems."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Utopian paper warns against violent change of government, while his lectures allow resistance to tyranny."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the same moral first principles bind rulers and subjects."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Utopian paper and politics lectures: the state should attend to education and the morals of citizens."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Affirms both love of country and of mankind without ranking them."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Utopian paper's preference for public direction of labour over private gain."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Offered no theory of history as a conflict between groups."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His lectures discuss contract between rulers and subjects, but no clear verdict fits this wording."
+  },
+  "P16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Active Powers: guilt and ill desert are real and central to moral judgment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought, though he supported abolition of the slave trade."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his hopes for the improvement of mankind through knowledge and education."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from belief in providence governing the world; he wrote no philosophy of history."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no counterpart."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Essay on taste: beauty is real excellence in objects, but taste involves judgment and reveals nothing closed to reason."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on what drives history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not compare modern with earlier freedom in any settled way."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Utopian paper and Active Powers, which stress education in forming virtue."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Essay on taste: natural beauty is a real excellence, though it derives from the mind of its Maker."
+  },
+  "S01": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Active Powers, introduction: knowledge gets its value from enlarging and directing our power to act; acting well outranks thinking well."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Philosophy is a science of the mind; common sense cures skepticism only as a side effect."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Warns that love of simplicity and of systems misleads philosophers; prefers cautious induction and plural first principles."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Inquiry and Intellectual Powers: Descartes' universal doubt is impossible and self-defeating; first principles need no proof."
+  },
+  "S05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: truth is consistent, so contradiction shows a false premise; mysteries beyond us are not contradictions."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Mocks philosophy that reasons itself out of common sense, yet values careful reflection on the mind."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "tsongkhapa",
+ "profile": {
+  "displayName": "Tsongkhapa",
+  "dates": "1357–1419",
+  "blurb": "Nothing exists by its own nature; everything, the self included, exists only in dependence on causes, parts and the mind that names it. Seeing this through careful reasoning, joined with compassion and strict ethics, frees us from suffering.",
+  "primaryWork": {
+   "title": "The Great Treatise on the Stages of the Path to Enlightenment",
+   "note": "His step-by-step map of the whole Buddhist path, from first motives to wisdom."
+  },
+  "introBook": {
+   "title": "Tsongkhapa: A Buddha in the Land of Snows",
+   "author": "Thupten Jinpa"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Great Treatise: mind is a non-material continuum running through beginningless rebirths; Buddhist scholasticism rejects materialism."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Two truths: appearances deceive, but emptiness is their own nature, not a separate realm; he defends conventional reality as valid."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Great Treatise: all conditioned things are momentary and impermanent; yet emptiness, not change, is the deepest fact."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Emptiness is each thing's lack of inherent existence, not a single substance; conventional distinctions are valid, and he rejects monism."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Prasangika view that nothing exists from its own side; everything is merely designated by thought."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from dependent origination and rejection of a creator: things arise from causes and karma, not from built-in purposes."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essence of Eloquence and Illumination of the Thought: rejects Mind-Only as final and accepts external objects conventionally."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Great Treatise: everything arises from causes and karma is certain, yet karma can be purified and fatalism is rejected."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence that reasoning establishes dependent arising and emptiness; yet reality has no inherent core."
+  },
+  "R10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Praise of Dependent Origination and Ocean of Reasoning: things lack intrinsic nature and exist only dependently."
+  },
+  "R11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Prasangika as he reads it: things exist only as designated by thought, not from their own side, though external objects exist conventionally."
+  },
+  "G01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Follows Dharmakirti and Shantideva in rejecting a permanent creator god; Great Treatise treats worldly gods as unfit refuges."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart: neither nature nor the universe is treated as divine in his system."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Accepts the Buddhist epistemologists' refutations of a creator; reasoning disproves rather than proves such a being."
+  },
+  "G04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Essence of Eloquence: reasoning settles scripture's final meaning; trust in scripture on very hidden matters must itself pass rational tests."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Great Treatise: karma's law of cause and effect grounds virtue and nonvirtue with no creator involved."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Great Treatise: the mental continuum continues after death into further rebirths, though no permanent soul exists."
+  },
+  "G07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Great Treatise: rebirth and karma are the foundation of the paths of the small and middle scopes."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Buddhist arguments he accepts against a creator, which include that suffering is incompatible with a good, omnipotent maker."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Great Treatise: the Dharma is the only real medicine for suffering and the Three Jewels the true refuge."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Great Treatise insight section: against the Hashang view of non-thought, emptiness is expressible and must first be understood by reasoned analysis."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Follows the pramana tradition: inference is a valid source alongside perception, with scriptural testimony for hidden matters."
+  },
+  "K02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Great Treatise: what is inborn is chiefly ignorance and past habit; knowledge comes through study, reflection and meditation."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Great Treatise insight section: defends valid cognition and certainty against skeptical readings of Madhyamaka as having no positions."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from pramana theory: valid cognition is non-deceptive, but truth concerns how things exist, not usefulness."
+  },
+  "K05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Emptiness and karma hold for all beings; conventional truths are fixed by valid cognition, not opinion, though relative to perceivers."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of inference, yogic perception and tested scripture as sources of knowledge beyond ordinary observation."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; modern science lies outside his framework."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ordinary cognition mistakenly sees things as inherently existent and thought designates the world, but noble beings do directly see reality."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Great Treatise: analytical meditation and reasoning are indispensable; he attacks those who set analysis aside for non-conceptual feeling."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "With Candrakirti he upholds worldly convention against revisionary theories, yet ordinary perception's sense of inherent existence is the root error."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies a view on power and knowledge."
+  },
+  "K12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Prasangika: we reify what words merely designate, but the root problem is innate ignorance, not language alone."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Essence of Eloquence cites testing the Buddha's words like gold; yet faith in teacher and scripture also has a role."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Follows Dharmakirti: consciousness is not matter and cannot arise from it; the mental continuum outlasts the body."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Great Treatise: no inherently existent self; the person is merely designated on the changing aggregates, though a conventional self exists."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Great Treatise: exhortation to practice presupposes real choice, but no doctrine of uncaused free will."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Great Treatise: dependent arising and emptiness are fully compatible with agents, actions and their karmic results."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any answer would be a guess."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; modern science of consciousness lies outside his framework."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from karma doctrine: our condition results from our own intentional actions, and we have no fixed intrinsic nature."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Great Treatise: analytical wisdom is the antidote that uproots the afflictions of attachment, anger and ignorance."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Great Treatise: innate self-grasping and karmic imprints steer us unnoticed until identified through careful analysis."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from rebirth doctrine: the merely designated 'I' continues across lives without memory of them."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejects any real self and the Jonang view of an inherently existent absolute; emptiness is not a true self."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: afflictions are adventitious and the mind's nature allows buddhahood, though beings are dominated by afflictions since beginningless time."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Great Treatise: ordinary beings are driven by self-cherishing, but it can be replaced by genuine altruism (bodhicitta)."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Great Treatise: beings arrive with karma and habits from past lives, which explain differing dispositions."
+  },
+  "H04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Great Treatise: human rebirth is precious and superior for practice, yet animals are sentient beings in the same cycle."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Great Treatise: progress depends on teacher, community and other beings; yet he also praises solitary retreat."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms; his contrast is cyclic existence versus liberation, not civilization versus nature."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on monastic discipline and on reflecting on karmic consequences to restrain afflicted minds."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his three levels of spiritual capacity are stages, not natural classes of rulers and ruled."
+  },
+  "H10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: afflictions recur in every era, but the mind is fully transformable, so no fixed nature binds us."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Great Treatise: karma operates whatever one believes; some deeds are naturally unwholesome apart from any rule."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Great Treatise: the ten nonvirtues bring suffering for anyone; paths are ranked as correct or mistaken."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Mahayana ethics: benefit to beings can override precepts, but motivation and vows remain central."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Basic Path to Awakening, on bodhisattva ethics: a bodhisattva may lie out of compassion to save others."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Great Treatise: training the mind and motivation is primary, yet he insists strongly on keeping vows."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Great Treatise: compassion is the root, but it is cultivated by reasoning and must be joined with wisdom."
+  },
+  "E07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Great Treatise: equanimity toward friend, enemy and stranger, seeing all beings as one's mothers, grounds great compassion."
+  },
+  "E08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Great Treatise: compassion extends to all sentient beings alike, though harming a human is karmically weightier."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "He insisted that even advanced tantric practitioners keep monastic and bodhisattva vows; no one outgrows ethics."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Great Treatise: self-cherishing is the source of all harm; exchange self for others and practise giving."
+  },
+  "E11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Great Treatise and Illumination of the Thought: great compassion is the root of the whole Mahayana path."
+  },
+  "E12": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "His commentary on bodhisattva ethics allows killing out of compassion in rare cases, though non-harm remains basic."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Great Treatise: ignorance grasping at self is the root of all afflictions and so of wrongdoing."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the stages-of-the-path scheme, which orders all aims and teachings into one non-contradictory hierarchy."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Great Treatise: worldly pleasures are the suffering of change; the aim is liberation and enlightenment."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Great Treatise: sense pleasures deceive, while the joy of meditation and wisdom is higher."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Great Treatise: craving drives rebirth, but ignorance grasping at self is the deeper root."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Great Treatise: all beings seek happiness, and life's purpose is lasting freedom from suffering for all."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Great Treatise on patience, following Shantideva: a trained mind stays joyful under hardship."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Great Treatise on patience cites Shantideva: no use in distress over what cannot be fixed; but wisdom is the real cure."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Great Treatise: a human life has a great purpose, to be seized by practising the path."
+  },
+  "L08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Great Treatise: cyclic existence is pervaded by suffering; even its pleasures are forms of suffering."
+  },
+  "L09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Great Treatise: mindfulness of death and fear of bad rebirth are needed motives; only the accomplished die without fear."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: study and analysis are essential, but the highest life joins wisdom with compassionate action for others."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Great Treatise on patience and joyous effort: bodhisattvas grow by bearing hardship over long ages."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Great Treatise: having few desires and contentment is a precondition for meditative serenity."
+  },
+  "L13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: renouncing worldly concerns is praised, but fidelity to self is alien; self-cherishing is the enemy."
+  },
+  "L14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Three Principal Aspects of the Path: renunciation is essential, but the highest aim is buddhahood for others' sake."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Great Treatise: attachment to relatives and friends is bias to be replaced by equanimity toward all."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; work in the modern sense has no counterpart in his thought."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote no political theory."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote no political theory."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote no political theory."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote no political theory."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote no political theory."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: the root of evils is ignorance, attachment and hatred in the mind, not an institution."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote no political theory."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his reliance on the Indian lineage of Nagarjuna, Candrakirti and Atisha, though he tests tradition by reasoning."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote no political theory."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote no political theory."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Buddhist ideal of the righteous king, as in Nagarjuna's Precious Garland, which he relied on."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; universal compassion is not a political claim about citizenship."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote no political or economic theory."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote no theory of history."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he wrote no political theory."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Great Treatise on patience: retaliation is rejected and wrongdoers are objects of compassion."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Buddhist view he shared that this is a degenerate age in which the teaching declines."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Buddhist cyclic cosmology: worlds arise and perish without a goal; only individual paths have one."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; modern technology lies outside his framework."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he gives art no special cognitive role."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a thesis about history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; modern society lies outside his framework."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: ignorance is the root of suffering, and study, reflection and meditation are its remedy."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; moral concern centres on sentient beings, and nothing has intrinsic nature."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Great Treatise: all teachings are practical instructions for transforming the mind and freeing beings, not mere theory."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Great Treatise: regard the teaching as medicine, the teacher as physician and oneself as the patient."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Great Treatise: all the Buddha's teachings are free of contradiction and fit into one graded path."
+  },
+  "S04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He prizes testing doctrine by reason, but also proper reliance on teacher and scripture rather than wholesale doubt."
+  },
+  "S05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His whole project shows emptiness and dependent arising, and all scriptures, to be non-contradictory."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Great Treatise: rejects the Hashang doctrine that all thought obstructs awakening; analysis is essential."
+  }
+ }
+}

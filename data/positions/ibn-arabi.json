@@ -1,0 +1,598 @@
+{
+ "id": "ibn-arabi",
+ "profile": {
+  "displayName": "Ibn ʿArabī",
+  "dates": "1165–1240",
+  "blurb": "Only God truly is, and the whole cosmos is his endless self-disclosure, renewed at every instant. The human being is the mirror in which the Real comes to know itself, through direct unveiling rather than argument.",
+  "primaryWork": {
+   "title": "The Bezels of Wisdom (Fuṣūṣ al-Ḥikam)",
+   "note": "His compact late summary: one chapter per prophet, each showing a face of God."
+  },
+  "introBook": {
+   "title": "Ibn 'Arabi: Heir to the Prophets",
+   "author": "William C. Chittick"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Futuhat and Fusus: being belongs to God alone; bodies are the lowest level of his self-disclosure."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fusus: the cosmos is imagination, a dream needing interpretation; yet it is also the Real's own self-disclosure, He/not He."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Doctrine of the renewal of creation at each instant: self-disclosure never repeats; only the Real's Essence is unchanging."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Being is one and is God's; multiplicity belongs to the entities, which are He/not He rather than sheer illusion."
+  },
+  "R05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from the fixed entities: all intelligibles are eternally known by God, independent of human thought but not self-subsistent."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hidden Treasure tradition as he reads it: every thing exists to manifest a divine name and glorifies God."
+  },
+  "R07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Chittick's reading: wujud is both being and finding (awareness); all things are alive and knowing; the cosmos is imagination."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fusus on the secret of destiny: each thing unfolds exactly what its fixed entity requires; God's knowledge follows the known."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Futuhat: the cosmos is ordered by the names, but reason binds and grasps only incomparability; the heart's unveiling is required."
+  },
+  "R10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Things have no being of their own and names are relations, yet each has an immutable fixed entity in God's knowledge."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Fusus, chapter on Adam: the cosmos is an unpolished mirror without the Perfect Human; it exists to be known."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Real (al-Haqq) is the sole true being; the whole of his writing presupposes it."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Fusus insists on both similarity and incomparability: God is manifest in the cosmos, yet the Essence is beyond it."
+  },
+  "G03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Futuhat: reason can establish that God exists and is incomparable, but cannot know him; kalam proofs are of limited worth."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Futuhat: unveiling and prophetic revelation lie beyond the stage of reason and give what reflection cannot reach."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Good and evil in the moral sense are fixed by revealed Law, not by reason; ontologically all that exists is good."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Futuhat's long treatments of the barzakh, resurrection, Garden and Fire."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects transmigration; the soul moves on through barzakh and resurrection, never back, though deeds shape its next state."
+  },
+  "G08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Evil is relative and a kind of non-existence; mercy embraces all things, and even the Fire ends in mercy."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Revealed Law is the path to felicity; even varied beliefs are grounded in God's self-disclosures."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Knowledge by tasting (dhawq) cannot be conveyed to one who has not tasted; yet revelation and his own vast writings use words."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Sense and reflection give limited knowledge; real knowledge comes by revelation and unveiling (Futuhat; Chittick, Sufi Path of Knowledge)."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his use of fitra and the Covenant of Alast: the soul already acknowledged its Lord; knowing is remembering."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Unveiling gives certainty, though he also calls bewilderment (hayra) the highest station of knowers."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his identifying truth with the Real and with things as God knows them, not with what proves useful."
+  },
+  "K05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Fusus on the god created in beliefs: every belief captures a true delimitation; the Real is one, and only the perfect see it whole."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Translating science as rational inquiry: Futuhat holds reflection inferior to unveiling and prophecy."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that reflective inquiry is valid at its level but reaches only the outward; realities are known by unveiling."
+  },
+  "K08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Quotes Junayd: water takes the colour of its cup; each knows the Real only in the measure of his preparedness."
+  },
+  "K09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Fusus, chapter on Shu'ayb: the heart, which fluctuates with God's disclosures, knows what binding reason cannot."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He cites the saying that people are asleep and awaken when they die; ordinary perception is veiled."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; nothing in his writings implies a view on power and knowledge."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in this form; his concern with names and language does not yield this thesis."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Futuhat: following God and the prophets on authority is safer than following one's own reasoning."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The spirit is breathed into and governs the body and survives it, though it always has some bodily or imaginal form."
+  },
+  "M02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Everything is renewed each instant, but each person's fixed entity in God's knowledge is a permanent identity."
+  },
+  "M03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Futuhat: the human being is compelled in his choosing; acts follow what the fixed entity demands."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fusus on the conclusive argument belonging to God: people receive only what their own entities gave, so blame is theirs."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no clear implication."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim that tasting cannot be reached by reflective inquiry or conveyed in concepts."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What each person is and becomes is fixed by the immutable entity and its preparedness."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reason rightly fetters caprice, but reason itself must submit to revelation and the heart."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his teaching that people are veiled and do not know the self through which they would know their Lord."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the fixed entity: identity rests in what God eternally knows a person to be, not in memory."
+  },
+  "M11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Whoever knows himself knows his Lord: the self's being is the Real's being, though the servant stays servant."
+  },
+  "H01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The human is created in God's form with an original nature (fitra); being is good and mercy prevails."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; his account of love as ultimately love of God does not map onto psychological egoism."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Preparedness (isti'dad) fixed by the immutable entity determines what each person can receive."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fusus on Adam: the human is the all-comprehensive being and vicegerent; yet heedless humans rank below animals in knowing God."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He stresses dependence on God and a guide, but offers no view on community constituting the person."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his insistence that the revealed Law and its penalties are needed for general felicity."
+  },
+  "H08": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Fusus and Futuhat root male and female in cosmic activity and receptivity, though women can reach every spiritual rank."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Futuhat's hierarchy of saints, with the Pole and the Perfect Human at its summit; preparedness differs by nature."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from fitra and the human's creation on the divine form, constant across eras."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The revealed Law's rulings bind whatever anyone thinks, although ontologically all acts are good as God's."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "All revealed paths are valid, but the Muhammadan Law is the most comprehensive, like the sun among stars."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his ethics of following the Law and assuming divine character traits, with no weighing of outcomes."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his adherence to the Law, whose hadith permit untruth in a few cases such as reconciliation."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sufism as assuming the character traits of God (takhalluq), a recurring theme in the Futuhat, alongside strict Law."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects the framing: morality comes from the revealed Law and the divine character traits, neither human feeling nor reason."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; universal mercy is affirmed but the Law's graded duties to kin are kept."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that animals know God and are owed mercy, while the human vicegerent ranks higher and may lawfully use them."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Futuhat: the greatest gnostics, the People of Blame, keep the Law outwardly; he rejects antinomianism."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Pure servanthood ('ubudiyya) and giving up one's own will are the highest station."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mercy is the root of existence (Breath of the All-Merciful) and precedes wrath; the gnostic shows mercy to all."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Accepts jihad and legal penalties under the Law; advised the Seljuk ruler Kaykaus on enforcing it."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his tracing disobedience to heedlessness and being veiled, though preparedness also determines acts."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The divine names truly oppose each other, yet the Law gives a scale and mercy has precedence."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Felicity is knowledge of God and nearness to him, not pleasure."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ranking of the bliss of knowing and seeing God above sensory delights of the Garden."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Love and desire are the root of creation itself; suffering comes from veiling and distance."
+  },
+  "L04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Creation exists so that God may be known; felicity is the fruit of knowledge and servanthood, not the whole purpose."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the station of contentment (rida): the gnostic sees God's self-disclosure in every state."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Futuhat's stations of trust and contentment with the divine decree."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Creation exists so that the Hidden Treasure be known; meaning is given, not made."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mercy embraces everything and precedes wrath; being itself is good."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Death is an awakening and a meeting with God, though fear of God remains a proper station."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Knowledge of God is the highest aim, but it comes through tasting and practice, not reflective thought."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Spiritual struggle (mujahada) and discipline, and the trials sent to God's friends, prepare the heart for unveiling."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Renunciation is a station on the way; the perfect abandon even renunciation, since all things are God's self-disclosure."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "His highest type, the People of Blame, conform outwardly and hide their state rather than break with custom."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Detachment from other-than-God is a stage; the highest is subsistence, seeing God in all things and returning to creation."
+  },
+  "L15": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Fusus, chapter on Muhammad: love of a person, especially of women, is highest as contemplation of God, the only true beloved."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his conventional acceptance that a ruler must uphold the Law."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his commitment to the revealed Law, which restricts far more than harm to others."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of obligatory alms (zakat), treated at length in the Futuhat."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his strict hierarchy of knowledge and sainthood."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reveres prophetic tradition, yet criticises jurists' imitation and prizes fresh unveiling."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his letter of counsel to Kaykaus urging the ruler to enforce religion."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; history for him is the unfolding of prophecy and sainthood."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his deriving authority from God, the Law and spiritual rank, not consent."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his teaching that divine chastisement purifies and ends in mercy."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the traditional view he shares that the Prophet's generation was best and the age declines toward the end."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sacred history has a shape: prophecy sealed by Muhammad, sainthood by its Seals, all moving to resurrection."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Imagination perceives what reason denies; God is beautiful and loves beauty; he wrote poetry (Tarjuman) to convey realities."
+  },
+  "C05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Prophets and the Pole sustain the world; the Perfect Human is the pillar of the cosmos."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; true knowledge for him is God-given, not schooled."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Every creature is a self-disclosure of God, alive and glorifying him, whatever its use to humans."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The aim is realization (tahqiq): knowing the Real and giving each thing its due, not remaking the world."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The goal is knowledge of God; healing the heart is a means, and rational philosophy he criticises."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Chittick: he resists any closed system; the highest standpoint is the station of no station."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Urges verification over imitating thinkers, but by unveiling and by following the Prophet, not by doubt."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Fusus cites Kharraz: God is known by joining opposites; bewilderment (hayra) is the knower's final station."
+  },
+  "S06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Reflective thought is a veil; in retreat the seeker empties the heart of thinking to receive unveiling (Futuhat)."
+  }
+ }
+}

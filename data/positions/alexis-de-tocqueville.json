@@ -1,0 +1,598 @@
+{
+ "id": "alexis-de-tocqueville",
+ "profile": {
+  "displayName": "Alexis de Tocqueville",
+  "dates": "1805–1859",
+  "blurb": "Equality of conditions is spreading irresistibly, and the question is whether it will bring freedom or a mild new despotism. Liberty survives only where citizens govern themselves locally, join together, and keep strong moral and religious habits.",
+  "primaryWork": {
+   "title": "Democracy in America",
+   "note": "His great study of how equality reshapes politics, manners, and the mind."
+  },
+  "introBook": {
+   "title": "Tocqueville: A Very Short Introduction",
+   "author": "Harvey C. Mansfield"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Democracy in America vol. 2: calls materialism a dangerous malady of the human mind."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No metaphysics of appearance and reality in his work."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Describes the restlessness of democratic society, but makes no metaphysical claim about change."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Democracy in America vol. 2, chapter on pantheism: it destroys human individuality and should be fought."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Believes in Providence in history, but never discusses purposes in nature."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "A spiritualist about the soul, but no view on the ultimate stuff of the universe."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Democracy in America's close and letters to Gobineau: rejects fatalist doctrines; within wide limits man is free."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Believes in a providential order, but Democracy in America stresses the weakness of human intelligence before it."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letters, including to Madame Swetchine: lost Catholic certainty young but kept belief in God and Providence."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Democracy in America vol. 2: opposes pantheism as destroying human individuality."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his letters: he found metaphysical demonstration unable to deliver the certainty he wanted."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Democracy in America vol. 2: fixed religious beliefs answer questions reason alone cannot settle for most people."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Democracy in America: moral ties depend on religious belief; liberty cannot do without faith."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letters affirm belief in another life; Democracy in America treats immortality of the soul as vital."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Democracy in America vol. 2: mentions metempsychosis only as less degrading than materialism."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Troubled by religious doubt, but does not argue from evil."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Democracy in America: religion is the first of America's political institutions and indispensable to liberty."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Empirical in method, but offers no theory of knowledge's sources."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Speaks of natural religious instincts, not innate knowledge."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letter to Charles Stoffels: demonstrable certainty is mostly unattainable; we must act on probabilities."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Democracy in America weighs beliefs by social usefulness while expressly setting aside their truth."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Democracy in America: opinions vary with social state, yet justice and truth stand above them."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Democracy in America: religion, mores and practical experience guide peoples; science alone cannot."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Discusses science's social conditions in democracies, not its realism."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Prefers practical experience to abstract theory, but says nothing clear on intuition versus reasoning."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Old Regime faults men of letters for abstract theories; he prefers practical experience, yet distrusts majority opinion."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Democracy in America: the majority's power over thought fixes what democratic peoples believe."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Democracy in America vol. 2: dogmatic beliefs taken on trust are necessary for individuals and societies."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Democracy in America vol. 2: defends spiritualist belief in an immaterial, immortal soul."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his belief in the soul and its immortality."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Democracy in America's conclusion and letters to Gobineau: human liberty is real within limits."
+  },
+  "M04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from letters to Gobineau: doctrines of necessity destroy liberty and responsibility together."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from letters to Gobineau: peoples and persons make their fate, within limits set by circumstances."
+  },
+  "M08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Praises self-command and enlightened interest, yet admires great passions over calculating mediocrity."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position; he studies unreflective habits, not hidden drives."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Democracy in America vol. 2: pantheism absorbs the individual and should be resisted."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "A Pascalian view throughout: humans are capable of both greatness and baseness."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Democracy in America: Americans credit self-interest more than they follow it; disinterested impulses are real."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Democracy in America: mores, laws, and origins shape peoples more than race or physical causes."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Democracy in America vol. 2: perfectibility and the taste for the infinite set man above beasts."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Democracy in America vol. 2: heart and mind develop only by men's reciprocal action; individualism is a danger."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Memoir on Pauperism notes civilisation multiplies needs, but he never idealises primitive life."
+  },
+  "H07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Democracy in America: people need restraint, chiefly from mores and religion rather than punishment."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Democracy in America vol. 2: approves American separate spheres, grounded in natural differences of the sexes."
+  },
+  "H09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Democracy in America: intellectual inequality comes from God; yet he rejects hereditary and racial hierarchies."
+  },
+  "H10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Democracy in America's close: aristocratic and democratic peoples are like two distinct humanities, with some constants."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Democracy in America vol. 1: justice is a general law of mankind limiting every majority."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Democracy in America's chapter on honor: conventions vary by society, but general moral laws bind all."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Democracy in America: self-interest rightly understood is useful but not lofty; liberty is valued for itself."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Democracy in America: mores, the habits of the heart, matter more than laws."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Describes sympathy growing with equality, but gives no account of morality's source."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His notes hold that humanity is better served by attachment to a particular country than by universal love."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he fears majority conformism stifling greatness, but upholds morality and religion."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Democracy in America: admires disinterested devotion and finds the doctrine of interest lacking in grandeur."
+  },
+  "E11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he notes compassion's growth, but his moral core is liberty, dignity, and greatness."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "His writings on Algeria and Recollections accept war and force for national and public ends."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Pascalian view of passions and weakness alongside the need for enlightenment."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Democracy in America's close: aristocratic greatness and democratic justice are different goods, hard to compare."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Democracy in America vol. 2: the passion for material well-being degrades souls."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Democracy in America vol. 2: immaterial pleasures elevate beyond physical gratification."
+  },
+  "L03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Democracy in America: craving for well-being makes Americans restless, yet he admires great ambitions."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letters: life is neither pleasure nor sorrow but a serious charge to be carried out with honour."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Accepts democracy as irresistible, but offers no teaching on peace of mind."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letters and Democracy in America: life is a providentially given duty."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Melancholic in letters, but makes no general claim."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he honours contemplation, but prized public action and political liberty most."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Democracy in America: liberty is arduous; comfort and tutelage shrink souls, trials enlarge them."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Criticises love of comfort without advocating a life of few wants."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Democracy in America: defends independence of mind against majority opinion, while valuing shared mores."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he urges engagement in public life, not withdrawal."
+  },
+  "L15": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Democracy in America: withdrawal into family and friends weakens public life; he valued intimate ties but ranked liberty and greatness higher."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Notes the honour Americans give to work, but states no view of his own."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Democracy in America: fears centralised power; order rests on mores, associations, and local self-government."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his attack on tutelary despotism; yet he wants liberty bounded by mores and religion."
+  },
+  "P03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Calls equality of conditions more just, but his 1848 speech defends property against socialist levelling."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Memoir on Pauperism: opposes a legal right to relief as breeding dependency; prefers private charity."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Defends property against socialism, but accepts taxation and limited public assistance."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "1848 speech on the right to work: defends property as inseparable from liberty."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Democracy in America: places the origin of all powers in the majority, but denies its right to do everything."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Old Regime condemns abstract radicalism; yet a new world needs a new political science."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Recollections: detests the revolutionary spirit and fought the June insurrection, while honouring 1789's ideals."
+  },
+  "P10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Rejected Machiavellian politics and the 1851 coup, yet defended harsh measures in Algeria as necessities."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Democracy in America: leaders must educate democracy and elevate souls, but without state tutelage."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A committed patriot; his notes prefer love of a particular country to cosmopolitan sentiment."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "1848 speech against socialism and The Old Regime on centralisation; no doctrinaire laissez-faire."
+  },
+  "P14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Old Regime: only classes should occupy history; but the master theme is equality's advance."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Democracy in America: accepts popular sovereignty as the source of political power, subject to justice."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from On the Penitentiary System, with Beaumont: prisons should protect society and deter."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Democracy in America: racial prejudice persists in mores after law changes; but he accepts separate spheres."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Democracy in America: mores soften and justice grows with equality, at the risk of mediocrity and servitude."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Democracy in America introduction: equality of conditions is a providential, universal, lasting fact; its outcome stays open."
+  },
+  "C03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Democracy in America: industrial division of labour degrades the worker and comfort-seeking narrows souls."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Treats literature and art sociologically; no claim about truth."
+  },
+  "C05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Democracy in America and Recollections: rejects both great-man history and pure general causes."
+  },
+  "C06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Democracy in America: equality brings independence but also majority tyranny and soft despotism."
+  },
+  "C07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Democracy in America: instruction alone does not make citizens; mores and practice of liberty do."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Awed by the American wilderness, but states no view of nature's value."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Democracy in America introduction: a new political science is needed to guide democracy."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No such conception of philosophy in his work."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Recollections: detests absolute systems that chain all events to great first causes."
+  },
+  "S04": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Democracy in America vol. 2: criticises the Americans' Cartesian habit; no one can prove everything himself."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: holds liberty and equality, aristocratic and democratic goods, in unresolved tension."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters: found metaphysical inquiry tormenting and fruitless, and doubt paralysing; action is the remedy."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "saul-kripke",
+ "profile": {
+  "displayName": "Saul Kripke",
+  "dates": "1940–2022",
+  "blurb": "Kripke holds that things have essential natures which science discovers, so some truths are necessary even though we learn them from experience. Names pick out their objects directly, through a chain of use, not through descriptions in our heads.",
+  "primaryWork": {
+   "title": "Naming and Necessity",
+   "note": "Three informal lectures, conversational in tone, that reshaped metaphysics and philosophy of language."
+  },
+  "introBook": {
+   "title": "Kripke: Puzzles and Mysteries",
+   "author": "John P. Burgess"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Naming and Necessity, Lecture III: the argument against identifying mental states with physical states."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Naming and Necessity: distinct objects are necessarily distinct, each with its own essence."
+  },
+  "R05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Naming and Necessity: mathematical truths such as Goldbach's conjecture, if true, are necessary whatever anyone knows."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His contingency is metaphysical possibility, which leaves causal determinism open."
+  },
+  "R09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "R10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Naming and Necessity: objects and natural kinds have essential properties, such as origin and composition."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Naming and Necessity: necessity is metaphysical, not epistemic; water was H2O before anyone knew it."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "A lifelong observant Jew who said in interview that he rejected the naturalist world view; not argued in his works."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in his writings."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his own religious practice."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Naming and Necessity: there is a priori knowledge, including some contingent truths, alongside necessary truths known by experience."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general position on certainty."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his realist treatment of truth and necessity; \"Outline of a Theory of Truth\" is not pragmatist."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Naming and Necessity: necessity and truth are metaphysical matters, not relative to perspective."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Relies on intuition and a priori argument, and said in interview he rejected naturalism."
+  },
+  "K07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Naming and Necessity: science discovers the essences of kinds, such as gold's atomic number and heat as molecular motion."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Naming and Necessity separates metaphysical necessity from what the mind knows a priori, against the Kantian picture."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Naming and Necessity: intuitive content is \"very heavy evidence\"; but intuition works within careful argument, and feeling plays no part."
+  },
+  "K10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Naming and Necessity distrusts philosophical theories that defy ordinary judgment; he calls the rule-following sceptic's conclusion incredible."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Naming and Necessity separates metaphysical necessity from linguistic analyticity and revives substantive metaphysics."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Naming and Necessity: a Cartesian modal argument against identity theory, while calling the mind-body problem wide open."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Naming and Necessity: a person is one individual, the same across possible worlds, with essential origins."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his lectures criticizing functionalism: a physical machine does not fix which program it computes."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Naming and Necessity: no physical identification of pain can explain away the felt quality."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from essentiality of origin: what one fundamentally is does not depend on choice."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Naming and Necessity: Nixon would be Nixon through a wholly different life; identity is not qualitative."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "E02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "E03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on ethics."
+  },
+  "L01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Lived a life of pure thought but never argued it was the best."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on the good life."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote nothing on politics."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice: purely theoretical work in logic, language and metaphysics."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Treats puzzles about reference, belief and rules as real problems, and does not endorse Wittgenstein's therapeutic approach."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Naming and Necessity: offers a \"better picture\", not a theory, and warns that philosophical theories tend to be false."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his method: start from intuitive judgments and ordinary usage, not from wholesale doubt."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Leaves some puzzles open, as in \"A Puzzle about Belief\", but draws no such moral."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  }
+ }
+}

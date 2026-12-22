@@ -1,0 +1,598 @@
+{
+ "id": "vine-deloria-jr",
+ "profile": {
+  "displayName": "Vine Deloria Jr.",
+  "dates": "1933–2005",
+  "blurb": "The universe is alive and personal, and everything in it is related; knowledge comes from long experience of particular places. Western religion and science went wrong by chasing abstract, universal truths cut off from land and community.",
+  "primaryWork": {
+   "title": "God Is Red: A Native View of Religion",
+   "note": "His fullest contrast of land-based tribal religion with history-based Christianity."
+  },
+  "introBook": {
+   "title": "Life of the Indigenous Mind: Vine Deloria Jr. and the Birth of the Red Power Movement",
+   "author": "David Martínez"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God Is Red and Spirit and Reason: the universe is alive and spiritual, not inert matter."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "God Is Red: the sacred is met in this land and these places, not in a realm behind them."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general thesis about change."
+  },
+  "R04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Everything is related in one living universe, but the distinct beings and places related are real."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Spirit and Reason: every entity has its own part to play in a purposeful, moral universe."
+  },
+  "R07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Holds the universe is alive and personal, and cites with approval physicists who liken it to mind."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from a universe of personal agents who choose and bear responsibility."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The universe has moral order one can learn to live by, but it remains a Great Mystery, known through experience."
+  },
+  "R10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Power and Place: things are known through relationships, and power and place produce personality; yet each being is unique."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: a living, personal universe is never without mind, and knowing is participation."
+  },
+  "G01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Read as the Great Mystery or sacred power: affirmed, while God Is Red rejects the Christian personal deity."
+  },
+  "G02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God Is Red: the sacred is present in land, places and the natural world."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "God Is Red: religion rests on experience and ceremony, not doctrine or argument."
+  },
+  "G04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Visions and ceremony reach what reasoning cannot, but he contrasts such experience with Christian belief-faith."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Morality arises from relationships within a moral universe, not from a lawgiver's commands."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God Is Red and The World We Used to Live In treat spirits and continued existence as real."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Mentions tribal beliefs about return but takes no clear position."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from God Is Red's criticism of Christian doctrines of creation, fall and an all-powerful ruler."
+  },
+  "G09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Holds Christianity did great harm, yet religion rooted in land is the heart of a people."
+  },
+  "G10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Truth is met directly in vision and ceremony, though tribes also pass it on in stories."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Spirit and Reason: tribal knowledge comes from accumulated experience, with dreams and visions counted as data."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of elders who leave anomalies open and do not force dogmatic answers."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: tribal knowledge is tested by whether it guides people to live rightly in their place."
+  },
+  "K05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God Is Red: religious truths belong to particular peoples and places; no religion is valid for all."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Red Earth, White Lies: oral tradition and spiritual experience are knowledge; science is not the sole judge."
+  },
+  "K07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Red Earth, White Lies treats much orthodox science as dogma and myth guarded by an establishment."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "K09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Gives dreams, visions and intuition evidential weight and criticises reasoning cut off from experience."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Appeals to tribal tradition, not to common sense as such."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Custer Died for Your Sins on anthropologists; Red Earth, White Lies on scientific orthodoxy serving the dominant society."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Demands evidence from scientists yet counts oral tradition and visions as evidence; no clear rule."
+  },
+  "M01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Spirit persists beyond the body, yet The Metaphysics of Modern Existence seeks to overcome the mind-matter split."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: personality is real, formed by power and place, and persists as spirit."
+  },
+  "M03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his moral universe, in which beings choose and are responsible."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Holds reductive scientific method cannot reach the spiritual and experiential side of reality."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Identity comes from tribe, kin and land; he attacks Western individualism."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of Western over-reliance on abstract reason."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "C.G. Jung and the Sioux Traditions engages Jung's unconscious with sympathy, though critically."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a question in his framework."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general verdict on human goodness."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tribal life rests on generosity and kinship duty; self-seeking is a product of Western individualism."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Place and community form personality, but each person also has a given spiritual calling."
+  },
+  "H04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God Is Red: other species are peoples in their own right; humans are not above them."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Custer Died for Your Sins and We Talk, You Listen defend tribalism against individualism."
+  },
+  "H06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Judges Western civilization destructive and tribal ways of living wiser."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tribal societies kept order by custom, kinship and shame without coercive institutions."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in general terms."
+  },
+  "H09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: traditional leaders emerged through ability and generosity, and people followed them freely."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Holds the universe is moral, though the right ways differ among peoples."
+  },
+  "E02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Each people has ways fitted to its place, yet he plainly judges Western ways worse."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: right action is fitting conduct within relationships, not calculation."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Contrasts tribal custom, example and kinship formation with Western codes and commandments."
+  },
+  "E06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: morality grows from felt kinship and respect, not abstract principle."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ethics follows kinship and community; God Is Red is sceptical of abstract universal brotherhood."
+  },
+  "E08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Animals are peoples owed respect, though hunting with respect is proper."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his communal ethic."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Generosity and duty to relatives are the core tribal virtues."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: respect and generosity toward all relatives is central; he seldom speaks of compassion."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Not a pacifist: served in the Marines and defended Indian resistance."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "God Is Red: different peoples have their own ways and revelations, with no single one for all."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "The good is right relationship with community, land and spirit."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Power and Place: the aim is maturity and fulfilling one's responsibilities."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of tribal acceptance of natural cycles and death."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The universe is moral and purposeful, and each being has its role."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God Is Red contrasts tribal acceptance of death with Christian fear of it."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: knowledge exists for living rightly, not contemplation for its own sake."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for vision quest and Sun Dance, where ordeal brings power."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of generosity over accumulation and criticism of consumer society."
+  },
+  "L13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Urges Indians to stay true to tribal ways against American society, but not the individual against the tribe."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Attachment to particular land and kin is itself sacred."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Kinship is the centre of life, extended to land and other creatures."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tribes lived well without coercive government; federal power has been the Indians' chief problem."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from tribal sharing and his criticism of corporate wealth."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the tribal ethic of sharing."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Treats land as a commodity and allotment into private plots as ruinous for tribes."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Custer Died for Your Sins: Indian communities, not officials or anthropologists, should decide their affairs."
+  },
+  "P08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Tribal traditions carry the tested experience of many generations."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Wanted deep change but worked through law, treaties and tribal sovereignty rather than revolution."
+  },
+  "P10": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Behind the Trail of Broken Treaties treats the broken promises of the United States as a central wrong."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; character is formed by community and custom, not government."
+  },
+  "P12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Belonging to one's own people and place comes first."
+  },
+  "P13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: hostile to corporate capitalism and also to bureaucratic planning; favours tribal economies."
+  },
+  "P14": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "He documents conquest and dispossession, but rejects Marxist class history as Western and stresses clashing religious views of land and time."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Tribal sovereignty and treaties: relations between peoples must rest on agreement."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "American Indians, American Justice: tribal justice aimed at compensation and restoring harmony, not retribution."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Custer Died for Your Sins exposes stereotypes and institutional habits that harm Indians."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects the Western story of linear progress."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God Is Red: the Western, Christian idea of history moving to a goal is a basic error."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "We Talk, You Listen criticises the artificial universe of technological society."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: ceremony, story and vision convey what analysis cannot."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: peoples and communities, not lone heroes, carry history."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Sees modern individuals as isolated and managed; tribal people were freer."
+  },
+  "C07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Western schooling served assimilation, but Power and Place sets great store by Indigenous education."
+  },
+  "C08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "God Is Red: land and all living things are sacred and have their own standing."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "A lawyer and activist whose writing served Indian self-determination; knowledge is for living."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Metaphysics of Modern Existence seeks a unified vision of science, religion and society."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Doubts Western orthodoxies but respects knowledge handed down by elders."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of mystery and unresolved anomalies."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of abstraction divorced from lived experience."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "xunzi",
+ "profile": {
+  "displayName": "Xunzi",
+  "dates": "c. 310–c. 235 BCE",
+  "blurb": "Human beings are born with unruly desires, and goodness is a hard-won achievement of ritual, teachers, and deliberate effort. Heaven is simply nature, indifferent to us, so order and disorder are entirely in human hands.",
+  "primaryWork": {
+   "title": "Xunzi",
+   "note": "Clear, forceful essays on learning, ritual, Heaven, and why human nature needs reshaping."
+  },
+  "introBook": {
+   "title": "Rituals of the Way: The Philosophy of Xunzi",
+   "author": "Paul Rakita Goldin"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Discourse on Heaven: a naturalistic cosmos of qi with no spirits intervening, though he states no materialist thesis."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his naturalism: the observable world of Heaven, Earth and human ritual is the only reality he discusses."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Discourse on Heaven opens by stressing that Heaven's course is constant; the Way stays the same through changes."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Distinctions (fen) are real and essential; he criticises Zhuangzi for being blinded by Heaven and ignoring the human."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in the text implies a view on mathematical objects."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourse on Heaven: Heaven acts without intent and does not operate for the sake of human beings."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his naturalism: Heaven and Earth produce things; the heart-mind is an organ within the body."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Discourse on Heaven: order and disorder depend on human effort, not on fate or Heaven."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dispelling Blindness: the heart-mind, made empty, unified and still, can know the Way and the patterns of things."
+  },
+  "R10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Rectifying Names: names are conventional, but they track real similarities and differences among kinds of things."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourse on Heaven: Heaven's course does not persist for Yao or perish for Jie; nature is independent of us."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourse on Heaven: Heaven is impersonal nature with no will; rain sacrifices do not cause rain."
+  },
+  "G02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourse on Heaven: Heaven is the natural order, and its unseen workings are what he calls spirit-like."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his denial that Heaven is a purposive being; there is no deity to prove."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Discourse on Heaven: the gentleman treats rites as cultural form, while only commoners think them dealings with spirits."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Human Nature Is Bad: ritual and rightness come from the sages' deliberate effort, not from Heaven."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourse on Ritual: funeral and sacrificial rites express the feelings of the living, serving the dead only as if present."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism; rebirth is absent from his world and fortune depends on present human conduct."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His Heaven is impersonal and not good or in charge, so the problem does not arise for him."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Discourse on Ritual: rites and sacrifices, rightly understood as culture, are the height of human order."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Exhortation to Learning: the Way is acquired through study, teachers and the classics, and is taught in words."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Rectifying Names: the senses register things and the heart-mind verifies them; but learning from teachers and classics matters equally."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Human Nature Is Bad: against Mencius, moral knowledge is acquired by learning, not inborn; only the capacity is innate."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dispelling Blindness: a clear, unobstructed heart-mind can know the Way reliably."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Human Nature Is Bad: a sound doctrine must be verifiable and able to be put into practice."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dispelling Blindness: there are not two Ways under Heaven, and the sage is not of two minds."
+  },
+  "K06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to science in his thought; he even says the sage does not seek to know Heaven."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to cumulative natural science; he discourages inquiry into Heaven's workings."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Dispelling Blindness: obsession distorts perception, but a clear mind sees things as they are."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Human Nature Is Bad: following inborn feelings leads to strife; deliberation and learning are required."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Rectifying Names attacks paradoxes that defy ordinary usage, yet he distrusts the untrained views of common people."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wants kings to fix names, but offers no descriptive thesis that knowledge reflects power."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Rectifying Names: rival schools' paradoxes arise from three kinds of confusion about names and actualities."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Against Physiognomy and Discourse on Heaven reject omens and unverified claims; doctrines need a tally in evidence."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Discourse on Heaven: when the bodily form is complete, spirit arises; the heart is the body's ruler, within it."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his account of nature and heart-mind does not settle the question."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dispelling Blindness: the heart-mind issues commands and takes none; it restrains, employs, and chooses for itself."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He holds people responsible but never considers whether prior causes would undermine that."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Human Nature Is Bad: deliberate effort and accumulated practice transform nature; anyone in the street can become a Yu."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Rectifying Names: desires arise from nature, but the heart-mind's approval must govern whether they are acted on."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he treats desires as evident rather than hidden."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourse on Heaven: humans form a triad with Heaven and Earth but have their own distinct role."
+  },
+  "H01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Human Nature Is Bad: people's nature is bad; their goodness is the product of deliberate effort."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Human Nature Is Bad: people are born loving profit, though ritual training can make them genuinely love rightness."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Encouraging Learning: children of different peoples cry alike at birth and differ through teaching; yet inborn nature has bad tendencies."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Regulations of a King: humans alone have rightness and so are the noblest beings under Heaven."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Regulations of a King: humans cannot live without forming communities, ordered by social divisions and ritual."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Human Nature Is Bad: without the sages' ritual and culture, people follow nature into strife and chaos."
+  },
+  "H07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Human Nature Is Bad: remove rulers, ritual, laws and punishments, and the strong would at once harm the weak."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He upholds ritual distinction between husband and wife but never discusses whether it is natural or customary."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Human Nature Is Bad: Yao and Jie share one nature; rank should follow acquired virtue, not birth."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nothing Improper and Against Physiognomy: past and present are one; inborn nature is the same in all people."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Way of the sage kings is the single correct standard, though scholars dispute how constructed it is."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Dispelling Blindness and Against the Twelve Masters: there is one Way, and rival teachings are partial errors."
+  },
+  "E03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Discourse on Ritual justifies ritual by the order it produces, yet he faults Mozi for being blinded by utility."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Confucian weighing of circumstances; trustworthiness is prized but not made an exceptionless rule."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Way of a Lord: there are people who create order, not rules that create order; the gentleman is the source."
+  },
+  "E06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Human Nature Is Bad: morality comes from the sages' deliberation and effort, not from inborn feelings as Mencius held."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Discourse on Ritual defends graded obligations; he attacks Mozi for failing to recognise distinctions."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Regulations of a King: humans rank above animals and rightly use them, husbanding resources for human benefit."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ritual and rightness are what make anyone excellent; the sage is their fullest embodiment."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Honor and Disgrace: putting profit before rightness is disgrace; the gentleman will die rather than abandon rightness."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Ritual and rightness, not compassionate feeling, are central for him; humaneness is practised through them."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Debating Military Affairs: the humane ruler's punitive wars and fitting punishments are justified."
+  },
+  "E13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Rectifying Names: everyone follows what they approve; no one who knows nothing equals the Way fails to follow it."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discourse on Ritual: the Way unifies and ranks human goods; rival thinkers each grasped only one corner."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Honor and Disgrace and Discourse on Ritual: rightness outranks satisfying desires; ritual shapes pleasures rather than serving them."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Discourse on Music: the gentleman delights in attaining the Way, the petty man in gratifying his desires."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Rectifying Names: order depends on what the heart approves, not on having few desires; desires need guiding, not removing."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his aim of becoming a sage and ordering society; joy accompanies the Way but is not the goal."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cultivating Oneself: with will and intention cultivated, one looks down on wealth and rank; the gentleman is broad though poor."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discourse on Heaven: the gentleman attends to what lies within himself and does not long for what lies with Heaven."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Discourse on Heaven: Heaven has no purposes; the human Way is the sages' creation, not individual invention."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an overall tally."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He treats death solemnly in ritual and says the gentleman does not shun it for rightness, without calling it harmless."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Exhortation to Learning and Achievements of the Ru: learning culminates in practice; study beats a day of mere thinking."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Exhortation to Learning: achievement comes from unceasing accumulation and perseverance, like carving metal and stone."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Enriching the State and Rectifying Names reject Mozi's austerity and Song Xing's reduction of desires."
+  },
+  "L13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Human Nature Is Bad: following one's inborn self brings disorder; one must be reshaped by teachers and ritual."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Way is fulfilled in social roles, ritual and government; he criticises withdrawal from the human realm."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Confucian stress on family roles; but he says to follow rightness rather than one's father."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Regulations of a King: each person has an allotted role, and lifelong learning is one's task."
+  },
+  "P01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Human Nature Is Bad and Enriching the State: without a ruler's authority and divisions, people contend and fall into chaos."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Government exists to transform people through ritual and to silence perverse doctrines, not merely to prevent harm."
+  },
+  "P03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Regulations of a King: equal shares cannot go round; graded ranks of rich and poor are needed."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Regulations of a King: the state should support orphans, widows and the disabled, but within a ranked hierarchy."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Regulations of a King: taxation of a tenth is proper, though it should be light."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that strife stems from unregulated desire and scarcity, not from property."
+  },
+  "P07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Regulations of a King: the worthy and able should govern; commoners are to be led and transformed."
+  },
+  "P08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The rituals and models of the sage kings, accumulated over generations, are the standard for all conduct."
+  },
+  "P09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Correcting Judgments: Tang and Wu rightly removed tyrants, which was punishing criminals, not regicide."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The humane ruler would not do one wrong deed or kill one innocent to gain the empire; trustworthiness sustains rule."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Regulations of a King: the ruler transforms the people by ritual, music and teaching."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The ideal is All-under-Heaven unified under a true king; the citizenship contrast has no clear counterpart."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Regulations of a King: light taxes and free flow of goods, but under officials managing every economic sphere."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his account of history as order under sages and disorder under tyrants, not class struggle."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Authority rests on virtue and ritual hierarchy, though rulers who lose the people fall: the people are the water."
+  },
+  "P16": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Correcting Judgments: punishment must match the crime as its recompense, though it also deters."
+  },
+  "P17": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of rank and distinction as the basis of social order."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The age of the sage kings was the standard; the present is degenerate and must return to their model."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that order and disorder alternate according to rulers' conduct, with no destined goal."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart; he approves of using and managing things but did not consider technology's effect on depth."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Discourse on Music: music harmonises feeling and transforms people; it is not a source of truths beyond reason."
+  },
+  "C05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Human Nature Is Bad: the sage kings created ritual and rightness, and order depends on such people."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to the modern world; nothing implies an answer."
+  },
+  "C07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Exhortation to Learning: learning under teachers and ritual is how people and society are made good."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Discourse on Heaven: rather than exalt Heaven and contemplate it, tend its things and regulate them for use."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Achievements of the Ru: learning reaches its end only when put into practice; the aim is ordering the world."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Dispelling Blindness treats the mind's obsessions, but the main aim is moral cultivation and government."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dispelling Blindness: other thinkers grasp one corner; the Way must be seen whole and comprehensively."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Cultivating the Self: to reject teacher and model and rely on yourself is to be like the blind."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his claim that the Way is unified and a clear mind weighs all things correctly."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Exhortation to Learning: a day of thinking is worth less than a moment of study, yet deliberation remains essential."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "ludwig-wittgenstein-early",
+ "profile": {
+  "displayName": "Ludwig Wittgenstein (early)",
+  "dates": "1889–1951",
+  "blurb": "Language can only picture facts, so science says everything that can be said. What matters most, including ethics, beauty, and the meaning of life, cannot be stated; it shows itself, and we must meet it in silence.",
+  "primaryWork": {
+   "title": "Tractatus Logico-Philosophicus",
+   "note": "His only early book: brief numbered remarks, difficult but unforgettable."
+  },
+  "introBook": {
+   "title": "Wittgenstein's Tractatus: An Introduction",
+   "author": "H. O. Mounce"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Tractatus: the world is the totality of facts, not things, and what matters most lies outside the world."
+  },
+  "R02": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "Tractatus: the world is the totality of facts, not a copy of anything; what lies outside it is value, not a truer reality."
+  },
+  "R03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Tractatus: objects, the substance of the world, are unalterable; only their configurations change."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tractatus: states of affairs are independent of one another, though the mystical sees the world as a limited whole."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tractatus: numbers are exponents of operations and mathematical propositions are equations that express no thoughts."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tractatus: everything in the world simply happens as it does, with no value or purpose within it."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Tractatus: solipsism, strictly followed out, coincides with pure realism, so idealism is not a separate doctrine."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Tractatus: belief in a causal nexus is superstition, and only logical necessity exists."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Tractatus: logic pervades the world, yet everything could be otherwise and there is no a priori order of things."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Tractatus: simple objects have internal properties, though these are possibilities of combining with other objects."
+  },
+  "R11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Tractatus: the world is my world, yet this solipsism collapses into realism; scholars dispute the balance."
+  },
+  "G01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Notebooks 1914-1916 link belief in God with life's meaning; Tractatus says God does not reveal himself in the world."
+  },
+  "G02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Notebooks speak of God as fate or the world independent of our will; Tractatus places the higher outside the world."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Tractatus: logic yields only tautologies, so no reasoning could prove a being beyond the facts."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Tractatus and Notebooks: what is higher shows itself beyond reason, but it is not a set of statable truths."
+  },
+  "G05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Tractatus and Notebooks: ethics is transcendental and near to the religious, but it is not derived from God's commands."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tractatus: survival of the soul is not guaranteed and would solve nothing; eternity belongs to living in the present."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Tractatus: endless survival leaves the riddle of life untouched, and consequences do not matter to ethics."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Notebooks and wartime diaries: Tolstoy's Gospel sustained him, and he took prayer and faith seriously."
+  },
+  "G10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Tractatus: there is the inexpressible, which shows itself; it is the mystical, and we must be silent."
+  },
+  "K01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Tractatus: no picture is true a priori, so truth must be compared with reality; logic says nothing."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tractatus: no thought is true a priori, though logic is presupposed by all experience."
+  },
+  "K03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Tractatus: scepticism is not irrefutable but nonsensical, and logical truths are certain."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from Tractatus: a proposition is true when it agrees with reality, whatever its usefulness."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tractatus: a proposition's truth depends only on whether the pictured state of affairs obtains."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tractatus: the totality of true propositions is the whole of natural science."
+  },
+  "K07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Tractatus: natural laws are a chosen net for describing the world and do not explain it."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Tractatus: the limits of language are the limits of my world, but facts are pictured directly."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Tractatus: feeling the world as a limited whole matters most, yet truth belongs only to clear propositions."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Tractatus calls everyday language logically in order, but that does not settle whether common sense beliefs are trustworthy."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the Tractatus treats knowledge without social theory."
+  },
+  "K12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Tractatus: most philosophical questions are nonsense arising from failure to understand the logic of our language."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss an ethics of belief in this period."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Tractatus: there is no thinking subject in the world, only a metaphysical subject as its limit."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Tractatus: the soul of psychology is composite and so no soul, though a metaphysical self remains as limit."
+  },
+  "M03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Tractatus: freedom consists in not being able to know future acts, and the world is independent of my will."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Tractatus mentions reward and punishment within the act itself but does not treat causes and responsibility."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in this period and not implied by the picture theory."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tractatus: even with all scientific questions answered, the problems of life remain untouched."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss self-creation versus nature in the early work."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The early writings stress the attitude of the will, not a rule of reason over desire."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address unconscious motivation in this period."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss memory and personal identity in the early work."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Tractatus: I am my world; Notebooks consider the will as a world-will, echoing Schopenhauer."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The early works offer no account of natural human goodness."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The early works offer no psychological theory of motives."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He left such questions to psychology and took no position."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in the early work."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in the early writings."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in the early writings."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in his early philosophical writings."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in the early writings."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in the early writings."
+  },
+  "E01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Tractatus: there can be no ethical propositions, yet ethics is transcendental and not a matter of opinion."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Tractatus 6.41 and Lecture on Ethics (1929): ethical value is absolute, not relative to any fact or custom."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Tractatus: the consequences of an action, in the usual sense, are irrelevant to its ethical worth."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Personally severe about honesty, but states no such rule."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Tractatus and Notebooks: good willing changes one's whole world, with no rules or outcomes doing the work."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Tractatus: ethics is transcendental, and will or feeling as a psychological fact is no part of it."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in the early writings."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in the early writings."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in the early writings."
+  },
+  "E10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in the early writings."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Notebooks: the happy life is harmony with the world, not pleasure from its amenities."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Notebooks: suggests happiness lies in not depending on wishes, though they wonder whether wishing can be avoided."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Notebooks: the happy life justifies itself, and being happy fulfils the purpose of existence."
+  },
+  "L05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Notebooks: the life of knowledge is happy in spite of the misery of the world."
+  },
+  "L06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Notebooks: I cannot bend events to my will and become independent only by renouncing influence on them."
+  },
+  "L07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Tractatus: the sense of the world must lie outside it, so it is neither built in nor invented."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Notebooks mention the misery of the world but do not weigh it against joy."
+  },
+  "L09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Tractatus 6.4311: death is not an event in life; Notebooks: fear of death marks a false life."
+  },
+  "L10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Notebooks: the life of knowledge is the happy life, though the Tractatus finds theory powerless over life's problems."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from wartime diaries: he sought danger at the front as a test that might make him decent."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Notebooks: a life that can renounce amenities is happy; he gave away his inherited fortune."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L14": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Notebooks: happiness comes from renouncing influence on events and seeing the world from the standpoint of eternity."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His early writings do not say where love for particular people ranks."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His early philosophical writings do not discuss work as part of the good life."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy in the early writings."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy in the early writings."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy in the early writings."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy in the early writings."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy in the early writings."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Giving away his fortune was personal; he drew no social theory from it."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy in the early writings."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No view on the authority of tradition in the early writings."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy in the early writings."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy in the early writings."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political philosophy in the early writings."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No statement on cosmopolitan citizenship in the early writings."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No political or economic philosophy in the early writings."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of history in the early writings."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of legitimacy in the early writings."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Tractatus speaks of ethical punishment as within the act, which says nothing about penal policy."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No social theory in the early writings."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss moral progress in the early writings."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; Notebooks: 'what has history to do with me?'"
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in the early work."
+  },
+  "C04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Tractatus: ethics and aesthetics are one; Notebooks and letters say art shows what cannot be said."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss the role of great individuals in history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss modern freedom in the early writings."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He became a schoolteacher but set out no such social view in this period."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Tractatus: philosophy clarifies thoughts and changes no facts, though right seeing alters one's attitude to life."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Tractatus: philosophy is an activity of clarification in which problems vanish, though its method is logical analysis."
+  },
+  "S03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Tractatus: claims a final solution through one logical account, yet its propositions must be thrown away."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Tractatus: doubt makes sense only where a question and an answer can exist."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Tractatus: if a question can be asked it can be answered; the riddle does not exist."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Tractatus: the solution of the problem of life is seen in the vanishing of the problem."
+  }
+ }
+}

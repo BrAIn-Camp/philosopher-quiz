@@ -1,0 +1,598 @@
+{
+ "id": "fyodor-dostoevsky",
+ "profile": {
+  "displayName": "Fyodor Dostoevsky",
+  "dates": "1821–1881",
+  "blurb": "Human beings are free, irrational, and capable of both great evil and great love, and no theory can calculate them. Only faith in Christ and active love for others, reached through suffering, can save them.",
+  "primaryWork": {
+   "title": "The Brothers Karamazov",
+   "note": "His fullest statement on faith, doubt, freedom, and love, told as a murder story."
+  },
+  "introBook": {
+   "title": "Dostoevsky: A Writer in His Time",
+   "author": "Joseph Frank"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Brothers Karamazov and Diary of a Writer: materialism is the root error of the age; soul and God are real."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Zosima in The Brothers Karamazov: the roots of our thoughts and feelings lie in other worlds."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about reality."
+  },
+  "R04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Zosima's teaching that all is like an ocean where everything flows and connects; not monism."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; the Underground Man's revolt against arithmetic is about freedom, not mathematics."
+  },
+  "R06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Zosima: all creation, every leaf, strives toward the Word and praises God."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a metaphysical thesis."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Notes from Underground: man is not a piano key; he will go mad to prove laws of nature do not bind him."
+  },
+  "R09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Brothers Karamazov: Ivan's Euclidean mind cannot grasp God's world; reality exceeds reason."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Orthodox Christian; his notebooks say his hosanna passed through a great furnace of doubt."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God is personal and Christ is central, though Zosima and Alyosha revere the earth as God's creation."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Brothers Karamazov: reason cannot settle God's existence; Zosima says one is convinced only through active love."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "1854 letter to Fonvizina: he would stay with Christ even if truth were shown to lie elsewhere."
+  },
+  "G05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Brothers Karamazov: without God and immortality everything is permitted; Diary of a Writer argues the same."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Diary of a Writer, 1876: immortality is the highest idea, without which neither person nor nation can live."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Orthodox belief in resurrection and one earthly life; no doctrine of rebirth."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ivan's Rebellion in The Brothers Karamazov: he gave the argument from children's suffering full force, and felt it."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Diary of a Writer: Orthodoxy is the Russian people's whole treasure; his hostility is to Roman Catholicism and atheism."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Zosima and Myshkin: deepest truth is lived in active love and glimpsed in ecstasy, more than argued."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Faith, conscience, and artistic insight reach what observation cannot; hostile to positivism throughout."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his belief that conscience and the image of Christ live in the people's heart."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He lived with doubt but made no claim about certainty as such."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Grand Inquisitor: what secures happiness and order is set against truth and freedom."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Pushkin speech: Christ's truth is for all humanity, though the Russian people carry it."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Notes from Underground and The Brothers Karamazov attack the claim that science exhausts human reality."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that science is valid in its sphere but blind to what matters most."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Brothers Karamazov: love life more than its meaning; the heart knows what logic cannot."
+  },
+  "K10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Disputed: he distrusts theories that defy living life, yet despises prudent common sense and calls the fantastic real."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letter to Fonvizina: prefers Christ to proof; faith is not a matter of evidence."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Believes in an immortal soul; Diary of a Writer makes it the ground of all higher life."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Characters are split and doubled, but each is an immortal, answerable person."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Notes from Underground and The Grand Inquisitor: freedom of choice is man's burden and dignity."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Diary of a Writer, Environment: rejects excusing crime by circumstances; the criminal remains answerable."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Notes from Underground: a human being is not a mechanism or an organ stop."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that the soul lies beyond scientific law and calculation."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on free choice between good and evil within a God-given nature."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Notes from Underground: reason is one twentieth of living; Raskolnikov's rational theory leads to murder."
+  },
+  "M09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Double, Notes from Underground, and the major novels: people act from motives they hide from themselves."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Orthodox teaching: the soul is God's creature and image, not God."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Brothers Karamazov: God and the devil fight in the human heart; man is broad."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Notes from Underground: people act against their own advantage to assert free will."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Diary of a Writer, Environment, and Crime and Punishment reject the doctrine that surroundings make the person."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Humans have immortal souls, yet Zosima warns against exalting ourselves above the sinless animals."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Brothers Karamazov: each is responsible for all; modern isolation is spiritual suicide."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Notes from Underground and The Dream of a Ridiculous Man: civilization refines cruelty; he urged return to the native soil."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Grand Inquisitor, whose low view of humanity Christ's silent kiss rejects."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Praised Russian women and backed their education, but gave no clear view on nature against custom."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Crime and Punishment refutes Raskolnikov's division into ordinary and extraordinary people."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Notes from Underground: man stays the same ungrateful creature however civilization advances."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Christ is the absolute moral ideal, binding whatever anyone thinks; central across the late novels and Diary."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Diary of a Writer judges nations by one Christian ideal."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Brothers Karamazov: would you build human happiness on one tortured child? Crime and Punishment refutes utilitarian arithmetic."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Zosima warns above all against lying to oneself, but no rule about protective lies."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Zosima's active love and Sonya: goodness is a state of heart, not rule or calculation."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his making love and the heart, grounded in Christ, the source of goodness against rational ethics."
+  },
+  "E07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Disputed: each is responsible for all, yet he mocks love of distant humanity that neglects the neighbor."
+  },
+  "E08": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Zosima's love for animals and Raskolnikov's dream of the beaten horse: cruelty is evil, but human souls remain central."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Crime and Punishment exists to destroy Raskolnikov's theory of the extraordinary man."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Winter Notes on Summer Impressions: freely sacrificing oneself for all is the highest development of personality."
+  },
+  "E11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Idiot: compassion is the chief and perhaps only law of human existence."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diary of a Writer, 1877: defends war for the Balkan Slavs against Tolstoy's Levin."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Notes from Underground mocks the idea that people do wrong only from ignorance of their interests."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his novels voicing clashing values while he himself held Christ as the single measure."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Notes from Underground: man wants freedom and even suffering, not pleasure; the Crystal Palace is rejected."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defense of art against utilitarian critics and belief that beauty will save the world."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his locating suffering in sin and isolation, and valuing suffering as redemptive."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Crime and Punishment notebooks: man is not born for happiness but earns it by suffering; Zosima speaks otherwise."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Brothers Karamazov: Dmitri expects to sing a hymn to God from the mines; his own Siberian rebirth."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Sonya's call to accept suffering and from Zosima's humility."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Diary of a Writer: without God and immortality life is senseless; meaning is given, not made."
+  },
+  "L08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Disputed: Ivan sees the earth soaked in tears; Zosima insists life is paradise if we would see it."
+  },
+  "L09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Disputed: immortality answers death, yet The Idiot dwells on the condemned man's terror, which he had known."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Notes from Underground: too much consciousness is a disease; living life outranks thought."
+  },
+  "L11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Crime and Punishment: suffering is the path to rebirth; pain is the lot of a great heart."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Zosima: the world's freedom is multiplying needs; the monk cuts away the superfluous."
+  },
+  "L13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Pushkin speech's call to humble thyself; self-will is his characters' ruin."
+  },
+  "L14": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Zosima sends Alyosha into the world and teaches love of the earth and all creation."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Zosima: hell is being unable to love; active love of the nearby person, under God."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The House of the Dead: utterly pointless labor would be the worst torture; Zosima commends tireless work."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his support for tsarist autocracy as fatherly rule, against the Inquisitor's model."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of Western liberal individualism in Winter Notes and the Diary."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Christian brotherhood and attack on bourgeois greed, without socialist levelling."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Compassion for the insulted and injured, but no principle of social arrangement."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diary of a Writer, 1877: evil lies deeper in humanity than socialist physicians suppose."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Disputed: the educated must bow to the common people's truth, yet he upheld the tsar."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Demons and Diary of a Writer: Orthodoxy and the people's inherited faith against the new ideas."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Demons: revolution ends in murder and unlimited despotism."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Grand Inquisitor: ruling by deception and force for people's own good is the betrayal of Christ."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Brothers Karamazov's hope that the state become a church, a moral community."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diary of a Writer: Russian national mission; the Pushkin speech's universal sympathy flows from nationality."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Winter Notes on Summer Impressions, which loathes bourgeois commerce as much as socialism."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view of history as a spiritual struggle over faith."
+  },
+  "P15": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Disputed: Christ wants only freely given faith, yet he accepted autocracy and Church."
+  },
+  "P16": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Crime and Punishment and Diary of a Writer: the criminal needs to accept suffering to be redeemed."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Notes from Underground: civilization has made man only more inventively bloodthirsty."
+  },
+  "C02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Christian and Russian messianic hope in the Diary, but secular progress toward the Crystal Palace is rejected."
+  },
+  "C03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Notes from Underground's Crystal Palace and The Idiot's talk of railways: material progress starves the spirit."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Idiot: beauty will save the world; he called his art realism in a higher sense."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Crime and Punishment refutes the Napoleonic idea that great men may step over others for history."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Zosima: the world proclaims freedom but delivers slavery to needs and isolation."
+  },
+  "C07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Diary of a Writer: evil is rooted in the soul, beyond the reach of schooling, though he backed literacy."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Zosima: love every leaf, every ray, the animals and plants; kiss the earth."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his distrust of theories for remaking society; change begins in each heart."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Notes from Underground: man loves systems so much he will distort the truth to keep them."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his faith being tested by doubt but received from tradition, not proved."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Brothers Karamazov: Dmitri says all contradictions live together; the novels leave them standing."
+  },
+  "S06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Notes from Underground: excess consciousness paralyzes; Alyosha says love life before logic."
+  }
+ }
+}

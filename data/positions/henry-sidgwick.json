@@ -1,0 +1,598 @@
+{
+ "id": "henry-sidgwick",
+ "profile": {
+  "displayName": "Henry Sidgwick",
+  "dates": "1838–1900",
+  "blurb": "Sidgwick holds that reason can discover what we ought to do, and that it tells us to promote the greatest happiness of all. He admits, with rare honesty, that reason seems to endorse self-interest just as firmly.",
+  "primaryWork": {
+   "title": "The Methods of Ethics",
+   "note": "His masterpiece: a patient, fair-minded comparison of egoism, common-sense morality, and utilitarianism."
+  },
+  "introBook": {
+   "title": "Sidgwick's The Methods of Ethics: A Guide",
+   "author": "David Phillips"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Rejected materialism in Philosophy, Its Scope and Relations; treated mind as irreducible and pursued psychical research partly to test it."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Lectures on the Philosophy of Kant and his criticism of Green reject idealist demotions of the empirical world; sided with common-sense realism."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed flux as a metaphysical thesis; nothing in his work implies a view."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics treats the distinction between individuals as real and fundamental; criticised Green's and Bradley's absolute idealism."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Methods of Ethics, which models self-evident ethical axioms on mathematical axioms taken as objectively true."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Methods denies we can derive ends from nature; hopes for cosmic moral order without affirming natural teleology."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Criticised Green's spiritual principle and Kantian idealism; held a Reid-like natural dualism of mind and matter."
+  },
+  "R08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Methods of Ethics, chapter on free will: the cumulative case for determinism is formidable, yet consciousness of freedom opposes it; he suspends judgment."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Seeks rational cosmos and trusts reason's axioms, but the dualism of practical reason leaves its order unproven."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not discuss relational accounts of what things are; no clear implication."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Defended common-sense natural realism against Kantian and idealist views in his lectures on Kant and on philosophy's scope."
+  },
+  "G01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Leaned to theism as a hope needed to harmonise duty and interest, but never claimed knowledge; resigned his fellowship over religious doubts."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Methods' conclusion: the God he hoped for is a moral governor of the universe, not nature itself."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics, concluding chapter: finds no adequate rational proof of a moral government of the world."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Insisted on reason and evidence; only tentatively allowed theism as a postulate comparable to unproved assumptions in science."
+  },
+  "G05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Methods of Ethics: ethical axioms are self-evident without theology, though without a moral order duty and self-interest cannot be reconciled."
+  },
+  "G06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Co-founded the Society for Psychical Research to test survival; after decades reported himself still in doubt, though hopeful."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his writings on survival, which never entertain rebirth; his interest was in personal survival of a single life."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his loss of orthodox faith and inability to affirm a moral government of the world in the Methods."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Valued Christianity's moral and social role and feared the effects of its decline, as his memoir and letters show."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "His whole method is explicit, precise statement and argument; the Methods tests intuitions by clarity and consistency, not ineffable experience."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essay Incoherence of Empirical Philosophy and the Methods: empiricism cannot ground knowledge; some truths are known by rational intuition."
+  },
+  "K02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Methods of Ethics: self-evident axioms exist, but whether intuitions are innate or acquired is irrelevant to their validity."
+  },
+  "K03": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Methods of Ethics tests apparent self-evidence for clarity, consistency and agreement, admitting we can err, yet holds some ethical axioms to be really certain."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics separates the truth of a belief from the usefulness of holding it, as in his discussion of esoteric morality."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Methods' consensus test and the point of view of the universe presuppose one truth for all rational minds."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Held that ethics and philosophy yield rational knowledge not reducible to natural science; Philosophy, Its Scope and Relations."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Philosophy, Its Scope and Relations treats the sciences as real, growing knowledge that philosophy must coordinate."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Lectures on the Philosophy of Kant reject the critical doctrine that we know only appearances."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics: his intuitions are rational and must survive careful reflective tests; mere feeling is not a guide to truth."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics Book III respects common-sense morality as a starting point but finds it vague and in need of systematic correction."
+  },
+  "K11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that consensus of competent inquirers tracks truth; he did not analyse knowledge in terms of power."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Methods: he prized exact definition, yet treated the central problems, such as egoism against duty, as real."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His scruples over religious subscription and The Ethics of Religious Conformity show a strict duty of intellectual honesty."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Rejected materialism and held mind distinct from matter, though undecided whether it can exist apart from the brain."
+  },
+  "M02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Methods of Ethics raises the Humean bundle view as a challenge to egoism but keeps the common-sense persisting self."
+  },
+  "M03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Methods I.5 declares the free will issue unresolved: determinism's argument is strong, yet choice seems free."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Methods I.5: responsibility and punishment keep a utilitarian justification under determinism, though desert is altered."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of materialist reductions of mind in his lectures on philosophy."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Methods' free will chapter, which gives heavy weight to inherited character and circumstance."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics: right conduct is what reason dictates, and impulses are to be governed by rational judgment."
+  },
+  "M09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Methods' reliance on careful introspection as generally trustworthy evidence about our motives."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his treating the identity of the self as a primitive datum of common sense rather than a matter of memory."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Insisted on the real separateness of persons and rejected absolute idealist identifications of self and whole."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Methods of Ethics: humans have both self-regarding and genuinely benevolent impulses, with neither reliably dominant."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Methods of Ethics Book I refutes psychological hedonism and egoism, following Butler: we have disinterested desires."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of inherited dispositions and evolved moral sentiments in the Methods."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his treating rational agency as distinctively human while counting animal pleasure and pain in the utilitarian sum."
+  },
+  "H05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Methods' stress on the separate individual as the basic unit of rational concern."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Held that happiness and moral opinion have improved with civilisation; no primitivist strain in the Methods or Elements of Politics."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Elements of Politics: legal coercion is needed; he also feared moral loosening if religious sanctions lost force."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Co-founded Newnham and promoted women's education, though accepting some natural and useful differences."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Methods on esoteric morality and Elements of Politics on the need for educated, independent representatives."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his recognition in the Methods that moral sentiments and opinions have developed historically."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Methods of Ethics: there are objective, self-evident ethical axioms binding on all rational beings."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics: moral judgments claim objective truth; disagreement shows error somewhere, not relative validity."
+  },
+  "E03": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Methods of Ethics Book IV defends utilitarianism as the rational account of duty, though rational egoism remains unrefuted."
+  },
+  "E04": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Methods of Ethics, chapter on veracity: common sense and utilitarianism both admit justified exceptions to truth-telling."
+  },
+  "E05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics Book III: virtue concepts presuppose a prior criterion of right action and cannot supply one."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics: moral judgments are cognitions of reason, not expressions of feeling."
+  },
+  "E07": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "The Methods of Ethics counts everyone's good equally from the point of view of the universe, but defends special duties to family on utilitarian grounds."
+  },
+  "E08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Methods IV.1: utilitarian concern extends to all sentient beings; excluding animal pleasure is arbitrary."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Methods of Ethics: common-sense morality is roughly utilitarian accumulated experience and should usually be upheld."
+  },
+  "E10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Dualism of practical reason: rational egoism is equally self-evident, but universal benevolence also binds."
+  },
+  "E11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Benevolence is a rational axiom governing ethics; tender pity is useful but not itself the foundation."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Elements of Politics and the essay The Morality of Strife accept defensive war and coercion."
+  },
+  "E13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "His essay Unreasonable Action holds that people do knowingly act against their own judgment of what is right."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Utilitarianism offers one systematic ranking, but egoism and benevolence conflict without rational resolution."
+  },
+  "L01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Methods of Ethics Book III: ultimate good is desirable consciousness, that is, pleasure."
+  },
+  "L02": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Methods of Ethics rejects Mill's qualitative distinction; pleasures differ in value only by quantity."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics Book I argues desire is not in itself painful and is often part of enjoyment."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics: happiness, one's own or everyone's, is the ultimate rational end."
+  },
+  "L05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Methods of Ethics: virtue and happiness do not reliably coincide in this life; that gap creates the dualism of practical reason."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his hedonistic prudence: useless regret is pain without benefit."
+  },
+  "L07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his sustained hope, never abandoned, for a moral order in the universe."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics, discussing population, assumes average human happiness is positive and rejects pessimism."
+  },
+  "L09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his lifelong anxiety about whether personal survival could be established."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Methods of Ethics Book III: knowledge and contemplation have no value apart from the desirable consciousness they bring."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address greatness through hardship; no clear implication."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "His essay Luxury gives a qualified defence of refined consumption rather than commending austerity."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Resigned his fellowship for conscience, yet Methods counsels caution about openly deviating from common morality."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Methods of Ethics: the good is happiness enjoyed in the world, not release from it."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Methods values affection as a chief source of happiness, but ultimate value is pleasure of all."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Methods II notes the deep satisfaction of activity and absorbing pursuits; valued useful work personally."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Elements of Politics: government coercion is needed to secure persons, property and contracts."
+  },
+  "P02": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Elements of Politics takes preventing harm to others as a leading principle, but denies it is sufficient and allows exceptions for general happiness."
+  },
+  "P03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Principles of Political Economy: diminishing utility favours more equal distribution, limited by the need for incentives."
+  },
+  "P04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Methods of Ethics: the aim is the greatest total happiness; equality only breaks ties."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Elements of Politics and Principles of Political Economy defend taxation and limited redistribution; property rights rest on utility."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Elements of Politics and his writings on socialism defend private property as generally conducive to happiness."
+  },
+  "P07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Elements of Politics: representative government with independent, competent representatives; wary of direct popular rule."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics Book IV: established morality embodies long experience, so reformers should innovate cautiously."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Elements of Politics admits a right of revolution only in extreme cases, weighing heavily the evils of disorder."
+  },
+  "P10": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "'Public Morality' denies that statesmen are exempt from morality, but permits deception or breaking treaties in urgent need, especially against states that do likewise."
+  },
+  "P11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Elements of Politics favours public education but doubts law's competence to enforce morality directly."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Elements of Politics: the cosmopolitan ideal may be the ideal of the future, but the national ideal rightly governs present policy."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Principles of Political Economy: laissez-faire is a sound general presumption with many exceptions where markets fail."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Development of European Polity, which explains political history by institutions and ideas, not class struggle."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Elements of Politics rejects social contract theories; government is justified by its utility."
+  },
+  "P16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Methods of Ethics and Elements of Politics: punishment is justified by deterrence and prevention, not retribution."
+  },
+  "P17": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his gradualist liberalism, which saw particular removable disabilities rather than pervasive hidden oppression."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics: moral opinion has on the whole advanced, and further improvement is possible."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Criticised Comte's and Spencer's laws of historical development as unproven; essay The Relation of Ethics to Sociology."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his generally favourable view of modern material and intellectual progress."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Methods: beauty has value through the consciousness it produces, and truth is reached by reasoning."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not take a position on the role of great individuals in history."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Development of European Polity, which traces the growth of constitutional liberty in modern states."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "A lifelong university reformer and advocate of wider education, though he saw no single cure for social ills."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Methods of Ethics: nothing is good apart from its relation to conscious experience; beauty unperceived has no value."
+  },
+  "S01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Methods of Ethics, preface: the aim is knowledge of what is reasonable, pursued with scientific detachment rather than edification."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Treats philosophy as the rational systematisation of knowledge, not a cure; Philosophy, Its Scope and Relations."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy, Its Scope and Relations: philosophy aims to coordinate all knowledge into one coherent whole."
+  },
+  "S04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Applied a Cartesian test of self-evidence, yet treated common sense and expert consensus as necessary starting points."
+  },
+  "S05": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "The Methods of Ethics ends with duty and self-interest unreconciled, but he regards this contradiction as a failure of ethics, not as wisdom."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Methods: happiness is often best gained indirectly, but careful reflection remains essential."
+  }
+ }
+}

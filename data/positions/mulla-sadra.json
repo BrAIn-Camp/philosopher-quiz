@@ -1,0 +1,598 @@
+{
+ "id": "mulla-sadra",
+ "profile": {
+  "displayName": "Mulla Sadra",
+  "dates": "c. 1571–1640",
+  "blurb": "Existence, not essence, is what is real: a single reality graded in intensity from God down to matter. The whole natural world is in ceaseless inner motion, and the soul rises out of the body toward pure intellect.",
+  "primaryWork": {
+   "title": "The Wisdom of the Throne",
+   "note": "A short late summary of his views on God, the soul and the afterlife."
+  },
+  "introBook": {
+   "title": "Mulla Sadra",
+   "author": "Sayeh Meisami"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Asfar: being is graded, and matter is only its weakest level beneath the imaginal and intelligible worlds."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Gradation of being: the material world is the dimmest grade; imaginal and intelligible worlds are more intense and real."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Substantial motion: every natural substance is renewed at each instant; only immaterial intellects and God are beyond change."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "One reality of being graded in intensity; the quiddities that divide things are mental abstractions, though the grades are real."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of Platonic Forms and of realities subsisting in the intelligible world and divine knowledge."
+  },
+  "R06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Asfar: love pervades all beings; through substantial motion everything moves toward its perfection and returns to God."
+  },
+  "R07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Being is the fundamental reality and is identical with knowledge and life in proportion to its intensity; matter has least."
+  },
+  "R08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Accepts the Avicennan rule that nothing exists unless necessitated by its cause; human will falls within this order."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Defines philosophy as the soul becoming an intelligible world mirroring the objective order, through demonstration joined to unveiling."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Quiddities have no reality of their own and contingent beings are pure relation to God; but not relations among things."
+  },
+  "R11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that being is everywhere bound up with knowledge and that everything subsists in God's knowing."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "God as Necessary Being, pure and infinite existence, is the summit of his system."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God is the infinitely intense Necessary Being; 'the simple reality is all things' yet none of them, and nature is being's lowest grade."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "His version of the proof of the truthful (burhan al-siddiqin) argues from the reality of being itself to God."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Revelation and unveiling reach truths first, but he holds that sound demonstration can and must confirm them."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his identifying goodness with being, which flows from God, though as a Shi'i thinker he lets reason know good."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Asfar's fourth journey: the soul survives, with both spiritual and imaginal-bodily resurrection."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Asfar refutes transmigration at length; substantial motion cannot run backward. Deeds do shape the soul's afterlife form."
+  },
+  "G08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Evil is privation and accidental; the world is the best possible order (Asfar on providence)."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Prophetic religion is the path to human perfection; his philosophy is offered as its inner meaning."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Knowledge by presence and unveiling is indispensable, but he faults Sufis for not putting it into demonstrative form."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Sensation only prepares the soul; knowledge is the soul's own creative act and its union with the intelligible."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The soul is 'bodily in origin' and begins as pure potential intellect; only its presence to itself is unlearned."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Demonstration and knowledge by presence yield certainty; that is the aim of transcendent wisdom."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Truth is the mind's conformity with being, grasped by demonstration or presence."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reality is one; grasp of it differs by degree of the knower, not by culture or standpoint."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His method joins demonstration, mystical unveiling and revelation; natural inquiry alone is insufficient."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his confidence that rational inquiry, joined to illumination, knows things as they are."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The soul actively produces perceptual forms, yet knower and known unite, so reality itself is known."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Unveiling and tasting are necessary and higher, but must be joined to rigorous demonstration; neither suffices alone."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Primacy of existence and substantial motion both overturn the ordinary view of fixed things with essences."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He attacks worldly clerics in Sih Asl, but offers no thesis about power shaping knowledge."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his treating metaphysical problems as real, solved by correct insight into being."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sih Asl and the Asfar's preface condemn blind imitation and demand demonstration, with revelation and unveiling counted as grounds."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The soul arises from the body and becomes immaterial; body and soul are grades of one being, not two separate things."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The soul is always changing through substantial motion, yet it is one continuous existence, not a bundle."
+  },
+  "M03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Takes the Shi'i middle position, neither compulsion nor delegation: we truly choose, yet choice is necessitated."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Holds necessitated causes and moral responsibility together; our acts are truly ours and form our afterlife."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; no clear implication."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that awareness is immaterial presence, known by presence and not by study of bodies."
+  },
+  "M07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Asfar and Wisdom of the Throne: humans are one species outwardly but become many species inwardly through acts and knowledge."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Practical intellect should govern appetite and anger, as in the classical ethics he adopts."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his placing personal identity in the soul's continuous existence, though acquired knowledge and habits shape what it becomes."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The soul can unite with the Active Intellect and is a pure relation to God, but is not God's Essence."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the soul's innate orientation (fitra) toward perfection, which most fail to actualise."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Every being loves its own perfection, but this is ultimately love of God, not self-interest."
+  },
+  "H03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The soul begins as bare potential and becomes what its acts and knowledge make it, though aptitudes differ."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The human is the microcosm and summit of natural motion, though continuous with lower grades and often remaining animal."
+  },
+  "H05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Following Farabi and Avicenna, humans need society and law, but perfection is the individual intellect's ascent."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Avicennan argument for prophecy, which he adopts: people need a law and lawgiver with sanctions to prevent injustice."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Asfar's passing remarks treating women's role as fixed by nature."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Souls differ in rank; prophets, imams and sages are fit to guide the rest."
+  },
+  "H10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from substantial motion and his denial that humans stay a single fixed species."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Good and evil are grounded in being and known by reason and revelation."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his objective account of perfection and of revealed law."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that right action is what perfects the soul, according to intellect and Law."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Shi'i acceptance of precautionary concealment and his own advice to hide wisdom from the unworthy."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Acts form settled dispositions that become the soul's substance and determine its form in the afterlife."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics belongs to practical intellect."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He grants animals with imagination a kind of afterlife, but ranks the human soul far higher."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He complains that literalist clerics persecute sages, but holds the moral law binding on all."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The goal is nearness to God through detachment from the lower self, not self-interest."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Wisdom and knowledge of God are central; love runs through all being but compassion is not the core."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of Islamic law."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Vice is rooted in ignorance and attachment to the body, though ingrained dispositions also bind the soul."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "All perfections are ranked in a single hierarchy of being."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Good is being and perfection; pleasure is only awareness of them."
+  },
+  "L02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Asfar on felicity: intellectual perception is the most intense being and so the highest joy, far above sensory pleasure."
+  },
+  "L03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Attachment to matter brings misery, but longing for perfection is the motor of all existence."
+  },
+  "L04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Felicity (sa'ada) is the soul's goal, understood as perfection of being and nearness to God."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that true felicity is intellectual and independent of bodily conditions."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his teaching that the world is the best possible order."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Every being has a God-given end to which substantial motion carries it."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Following Avicenna: being is good and evil is the lesser, accidental part."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Death is the soul's natural completion as it grows independent of the body, though fearful for the vicious."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The perfected theoretical intellect is the human end; philosophy makes the soul an intelligible world."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Spiritual exercise and withdrawal, as in his own years at Kahak, purify the soul for knowledge."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sih Asl attacks scholars' love of wealth and rank; he practised and urged ascetic simplicity."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He defied the clerical establishment for truth's sake, but his ideal is perfection, not self-expression."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Detachment (tajarrud) from matter is the soul's perfection, though the final journey returns to creation with God."
+  },
+  "L15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Asfar treats chaste love of a beautiful person as a bridge to divine love, not the deepest value."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Avicennan argument that social life needs law and an enforcing authority."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of religious law as guiding souls to perfection."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his acceptance of the Law's obligatory dues."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that love of the world is the root of vice, while property as such is lawful."
+  },
+  "P07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Following Farabi: rule belongs to the prophet, imam or sage who has attained perfection."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reveres revelation, the imams' sayings and ancient sages, yet attacks imitation and overturns earlier philosophers."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prophetic law and the ideal ruler exist to lead people toward perfection."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "As a Twelver Shi'i he holds that the imam's authority comes by divine designation."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He treats afterlife punishment as the soul's own acts embodied; no clear view on earthly punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed for human history."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "All existence is in motion toward perfection and return (ma'ad) to God."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He holds that unveiled truths can be demonstrated; art is not discussed."
+  },
+  "C05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the role he gives prophets, imams and perfect humans as guides."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Sih Asl, which traces human ruin to ignorance of the self."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Every being has existence, hence goodness, life and love in its own degree."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He defines philosophy as perfecting the soul through knowing things as they are."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Philosophy transforms and perfects the soul, more than it soothes or cures."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Asfar is a deliberate synthesis of Peripatetic, Illuminationist, Sufi and scriptural thought."
+  },
+  "S04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He rejects imitation and demands proof, and revised what his teachers taught, but keeps faith in revelation."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He claims to reconcile reason, unveiling and revelation."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Intellectual contemplation is the highest life, though argument without purification falls short."
+  }
+ }
+}

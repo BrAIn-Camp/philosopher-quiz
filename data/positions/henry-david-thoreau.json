@@ -1,0 +1,598 @@
+{
+ "id": "henry-david-thoreau",
+ "profile": {
+  "displayName": "Henry David Thoreau",
+  "dates": "1817–1862",
+  "blurb": "Most people waste their lives chasing things they do not need. Live simply and deliberately, close to wild nature, and obey your own conscience over any law, custom, or majority.",
+  "primaryWork": {
+   "title": "Walden",
+   "note": "His two-year experiment in simple living, told with wit and close observation."
+  },
+  "introBook": {
+   "title": "Henry David Thoreau: A Life",
+   "author": "Laura Dassow Walls"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Walden: a Transcendentalist who finds spirit and 'higher laws' in and beyond matter."
+  },
+  "R02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Walden, 'Where I Lived': we mistake appearances for reality, yet reality is found by fronting nature here and now."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Walden, 'Spring': the thawing sandbank shows a living earth always in flux, not a fossil one."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Walden's kinship with nature and his reading of Hindu scriptures; he never argues strict monism."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Walden: nature is living and expressive, a kind of poetry, not dead mechanism."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Transcendentalist idealism, which is milder and more earthbound than Emerson's."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Walden: man's unquestionable ability to elevate his life by conscious endeavour."
+  },
+  "R09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Walden, 'The Pond in Winter': if we knew all nature's laws, one fact would yield every particular result."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Maine Woods ('Ktaadn'): wild nature is vast and indifferent to human presence."
+  },
+  "G01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "He speaks freely of God and a Maker in Walden and A Week, but in an unorthodox, nature-centered sense."
+  },
+  "G02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Walden and A Week: he meets the divine in woods and ponds rather than in church doctrine."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Transcendentalism: the divine is known by intuition and experience, not argument."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Transcendentalist trust in intuition over the understanding; Walden urges that we may trust far more than we do."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: higher law is read in conscience and does not rest on any creed, though he sees it as sacred."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Walden's conclusion affirms faith in resurrection and immortality, though he stayed focused on this world."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He toyed with previous existences in letters but held no settled doctrine."
+  },
+  "G08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Walden ('Spring'): nature's waste and carnage show its abundant health, not a problem."
+  },
+  "G09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "A Week ('Sunday') attacks churches and creeds sharply, yet he reveres scriptures and the religious life."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Walden ('Sounds', 'Solitude') and A Week: truth comes in silence and solitary attention more than in speech."
+  },
+  "K01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "A meticulous field observer in the Journal who also held to Transcendentalist intuition beyond the senses."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Walden: he regrets not being as wise as the day he was born; conscience and genius are native."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Walden's search for a 'hard bottom' of reality one can stand on."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He tests ideas by living them, but states no theory of truth."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: higher laws hold for all, though each person must find truth by their own path."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Journal complains that science is narrow and leaves out the observer's own experience."
+  },
+  "K07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "'The Succession of Forest Trees' is real science; yet the Journal fears science narrows his sight."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No worked-out position on perception and things in themselves."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Walden and 'Walking': instinct, genius, and sympathy with nature see further than the understanding."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Walden, 'Conclusion': the commonest sense is the sense of men asleep, expressed by snoring."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Slavery in Massachusetts': press, church, and state manufacture respectable opinion."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he demands personal proof of customs, but also trusts faith and intuition."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Walden, 'Higher Laws': an animal in us awakens as the higher nature slumbers; spirit and body contrasted."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Walden: there is a genius or higher self in each person to be faithful to."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Walden: he knows of no more encouraging fact than our ability to elevate life by conscious endeavor."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He holds people strictly responsible but never considers the question of prior causes."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Journal remarks that science cannot account for inner experience."
+  },
+  "M07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Walden, 'Economy': what a man thinks of himself determines his fate; yet each has his own genius."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Walden ('Higher Laws'): the higher nature should master appetite; yet he also reveres wild instinct."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Speaks of unconscious despair but has no doctrine of hidden drives."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Transcendentalism and Hindu reading; much less explicit than in Emerson."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Transcendentalist faith in each person's inner genius, alongside Walden's bleak view of how most actually live."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "'Civil Disobedience': action from principle and conscience, against expediency."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: each has an inborn genius; custom and upbringing mostly bury it."
+  },
+  "H04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "'Higher Laws' bids us outgrow the animal in us, while 'Walking' calls man part and parcel of Nature."
+  },
+  "H05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Walden ('Solitude') and 'Walking': he speaks for the individual as an inhabitant of nature rather than a member of society."
+  },
+  "H06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Walden ('Economy'): civilization's comforts enslave; he wants its real gains without the cost."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "'Civil Disobedience': law never made men more just; conscience does."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No sustained position on the sexes."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he admires heroes but wants each person to follow their own conscience, not a leader."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "'Civil Disobedience' and 'Slavery in Massachusetts': a higher law stands above constitutions and majorities."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "He admired other cultures, but held slavery wrong whatever law or custom said."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "'Civil Disobedience' attacks Paley's expediency: do justice, cost what it may."
+  },
+  "E04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Walden prizes truth and sincerity above love, money, and fame; he states no absolute rule and sheltered fugitive slaves."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: integrity and self-culture come first, expressed as fidelity to principle and conscience."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: morality comes from conscience as intuition of higher law; he is cool toward sympathy and philanthropy."
+  },
+  "E07": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Walden, which mocks philanthropists who seek out distant peoples, and 'Civil Disobedience': our duty is to avoid wrongdoing, not remedy every evil."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Walden, 'Higher Laws': the race is destined to stop eating animals; yet he fished and felt the hunter's impulse."
+  },
+  "E09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Walden, 'Economy': much of what his neighbours call good he believes in his soul to be bad."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "One's first duty is to one's own life and integrity, yet he revered John Brown's sacrifice for principle."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Walden ('Economy') calls philanthropy overrated; goodness should overflow from character, not from pity."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "'A Plea for Captain John Brown' defends Brown's armed attack on slavery."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "'Civil Disobedience': thousands know slavery is wrong and still do nothing."
+  },
+  "E14": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Walden lets each follow a different drummer, yet the higher law is one."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Walden ('Higher Laws') counsels purity and restraint of appetite."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Walden ('Reading', 'Higher Laws'): intellectual and spiritual life far outranks comfort and appetite."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Walden ('Economy'): needless wants enslave; a man is rich by what he can do without."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Walden: the aim is to live deliberately and truly awake, with joy as a by-product."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "'Civil Disobedience' on his night in jail; Walden's conclusion on loving your life, poor as it is."
+  },
+  "L06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Serene acceptance of nature's course sits beside refusal to accept social wrongs."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Walden: he went to the woods to learn what life had to teach; meaning is discovered."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Walden: desperation is self-inflicted; life rightly lived is a gift worth celebrating."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'Autumnal Tints' finds in falling leaves a lesson in dying well; he met his own death calmly."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Walden, 'Economy': a philosopher loves wisdom enough to live by it, not merely to have subtle thoughts."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Walden's praise of hardiness, voluntary poverty, and self-trial."
+  },
+  "L12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Walden: 'Simplicity, simplicity, simplicity!'"
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Walden's conclusion on the different drummer; 'Civil Disobedience' throughout."
+  },
+  "L14": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He renounces possessions and social ambition but is passionately attached to the natural world."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Walden ('Solitude') prefers solitude; A Week idealizes friendship but in a lofty, impersonal form."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'Life Without Principle': do what you love rather than work for wages; drudgery wastes life."
+  },
+  "P01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "'Civil Disobedience': that government is best which governs not at all."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Civil Disobedience': the state should let the individual alone and treat him as a neighbor."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Walden ('Economy') notes one class's luxury is paid for by another's want; he proposes no program."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He distrusts schemes of social arrangement and offers no principle of distribution."
+  },
+  "P05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "'Civil Disobedience': refused the poll tax over slavery and war, but gladly paid the highway tax."
+  },
+  "P06": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "Walden: possessions enslave their owners and unequal holdings breed theft; yet he traces the evil to our wants and never attacks ownership itself."
+  },
+  "P07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "'Civil Disobedience': majorities have no moral authority; one person more right than neighbors is a majority of one."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Walden, 'Economy': he has yet to hear valuable advice from his seniors; old deeds for old people."
+  },
+  "P09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "'Civil Disobedience' affirms the right of revolution; 'A Plea for Captain John Brown' accepts force against slavery."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from 'Civil Disobedience': expediency never excuses injustice, whatever it costs the nation."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "'Civil Disobedience': government does not educate or improve character; at best it gets out of the way."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "'Civil Disobedience': we should be men first and subjects afterward; his loyalty is to conscience, and to Concord's woods."
+  },
+  "P13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Distrusts government interference, but Walden says trade curses everything it handles."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of history in these terms."
+  },
+  "P15": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "'Civil Disobedience': government has no pure right over my person and property but what I concede to it."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies an answer."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Civil Disobedience': ordinary Northerners sustain slavery through taxes and trade without seeing it."
+  },
+  "C01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "'Civil Disobedience' sees progress toward respect for the individual; Walden sees improved means to an unimproved end."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled view on a goal of history; scattered remarks pull different ways."
+  },
+  "C03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Walden: 'We do not ride on the railroad; it rides upon us'; the telegraph has nothing important to say."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from Walden and the Journal: poetry and the perception of beauty reach what science cannot."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his essays on Carlyle and John Brown: reform begins with heroic individuals acting from principle."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Walden ('Economy'): his neighbors are slave-drivers of themselves, bound to work, property, and opinion."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Walden, 'Reading': villages should be universities, 'uncommon schools'; but reform begins with the individual."
+  },
+  "C08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "'Walking' and The Maine Woods: wildness is to be preserved for itself; a pine is no more lumber than a man is."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Walden, 'Economy': solve the problems of life practically, not only theoretically; change begins with one's own life."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Walden: philosophy is a way of living that wakes people from desperation."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He wrote journals, excursions, and essays, never a system, and distrusted abstract schemes."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Walden ('Economy'): no way of thinking or doing, however ancient, can be trusted without proof."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Walden ('Higher Laws'): he reveres both the wild and the good without reconciling them."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he scorns mere theorizing, but being intellectually awake is the heart of living well."
+  }
+ }
+}

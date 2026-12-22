@@ -1,0 +1,598 @@
+{
+ "id": "antonio-gramsci",
+ "profile": {
+  "displayName": "Antonio Gramsci",
+  "dates": "1891–1937",
+  "blurb": "Rulers hold power less by force than by shaping what ordinary people take for common sense. Lasting change comes when working people build their own culture, their own thinkers, and their own way of seeing the world.",
+  "primaryWork": {
+   "title": "Selections from the Prison Notebooks",
+   "note": "The standard English selection, covering hegemony, intellectuals, the party, and the state."
+  },
+  "introBook": {
+   "title": "Antonio Gramsci",
+   "author": "Steven Jones"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Prison Notebooks: attacks Bukharin's metaphysical materialism; matter matters only as historically organized by human practice."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: philosophy of praxis is absolute immanence and earthliness of thought; no reality behind history."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: absolute historicism; man and society are a process of becoming, not fixed essences."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his historicism: reality is concrete, conflict-ridden social relations, not a hidden undivided One."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Prison Notebooks: objective always means humanly objective; no truths standing outside history and human practice."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: criticizes teleology in Bukharin's Popular Manual and treats finalism as a religious residue."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: rejects Croce's speculative idealism while keeping its historicism; reality is human practice, not spirit."
+  },
+  "R08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Prison Notebooks repeatedly attack mechanical determinism and fatalism in Marxism; outcomes depend on organised will."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from absolute historicism: rationality is made historically through human practice, not a pre-given cosmic order."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: man is the ensemble of social relations; even matter is considered only within social relations of production."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: belief in a world objective apart from man is a religious residue; objective means humanly objective."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Atheist Marxist; the philosophy of praxis excludes all transcendence."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of religious language altogether; his immanence centres on human history, not on a divinized nature."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Prison Notebooks treat religion as a historical ideology and conception of the world, not a demonstrable truth."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: mass 'faith' is a sociological fact to be raised into critical understanding, not a source of higher truth."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: morality is a historical human creation tied to social groups; an entirely secular ethics is his aim."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Atheist immanentism of the Prison Notebooks leaves no place for personal survival."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Clear implication of his secular historical materialism; rebirth has no place in it."
+  },
+  "G08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his atheism; he would accept the point, though his own critique of religion is historical, not theodicy."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: the Church is a hegemonic apparatus keeping the masses passive, yet religion meets real needs and shows organizing skill."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his demand for critical, coherent, communicable conceptions of the world."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Prison Notebooks: rejects positivism and Bukharin's sociology; knowledge arises from historical practice, not passive observation."
+  },
+  "K02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Human nature and consciousness are wholly historical products."
+  },
+  "K03": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Prison Notebooks: science is always developing, never definitive, and every philosophy, Marxism included, is historically provisional; still, he is no sceptic."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Truth is verified in practice and historical effectiveness, though he distanced himself from pragmatism."
+  },
+  "K05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: absolute historicism; every truth has historical origins, though humanity may become culturally unified."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: criticizes scientism and the transfer of natural-science method to history; science too is a superstructure."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: science is a historical category bound to human needs; rejects a reality 'in itself' it would unveil."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He agrees reality is known only in relation to humans, but rejects the thing-in-itself as metaphysics."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Notebooks: intellectuals must pass from knowing to feeling, but popular feeling without knowledge is blind."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Prison Notebooks: common sense is fragmentary, incoherent and conservative; it must be criticized into 'good sense'."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Prison Notebooks: hegemony; ruling groups present their own outlook as the common sense of all society."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Prison Notebooks: language carries a conception of the world, but philosophical problems reflect real historical contradictions."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "M01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Historical materialism of the Prison Notebooks: thought is activity of embodied, socially situated humans."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Prison Notebooks: man is a process, the series of his active relationships, not a fixed inner essence."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Against fatalism he stresses will and initiative, always within objective historical conditions."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from 'I Hate the Indifferent': he blames people for passivity while holding a materialist view of history."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks, 'What is man?': man makes himself by transforming his relations, though collectively and under given conditions."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of self-discipline and intellectual order, balanced by his insistence on passion in politics."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Notebooks on contradictory consciousness: people act on conceptions they have absorbed uncritically and cannot articulate."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular historicism; there is no cosmic absolute for a self to be identical with."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: rejects the framing; there is no fixed human nature, good or bad, only historical social relations."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Notebooks: groups can rise from the economic-corporate to the ethico-political level and solidarity."
+  },
+  "H03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: human nature is the totality of historically determined social relations; education and environment form the person."
+  },
+  "H04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Marxist view he shares: humans alone make history through labour and conscious transformation of nature."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Notebooks: individuality is the ensemble of relations one enters; the isolated individual is an abstraction."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks, 'Americanism and Fordism': industrial civilization is progressive; opposes nostalgic and spontaneist ideals."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Prison Notebooks: coercion and discipline matter now, but the aim is a self-regulated society."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Prison Notebooks on the sexual question: women's independence requires a new personality formed by changed social relations."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: rulers and ruled exist in fact, but the aim is to end that division; all men are intellectuals."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Prison Notebooks: 'human nature' is the totality of historically determined social relations, hence it changes."
+  },
+  "E01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: morality is historical, bound to social groups and epochs; no ethics stands outside history."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Prison Notebooks: historicist but not relativist; some cultures and conceptions are more advanced, coherent and universal."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'The Modern Prince': acts are judged good or bad as they help or hinder the collective emancipatory project."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his defence of Machiavelli's realism, despite his maxim that telling the truth is revolutionary."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Prison Notebooks: morality comes from historical social practice and conscious direction, not from sentiment alone."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly; his internationalism and his national-popular emphasis pull in different directions."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his writings implies an answer."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from hegemony theory: conventional morality holds subaltern classes in place, not exceptional individuals."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His life and writings centre on disciplined commitment to a collective cause; egoism is the corporate stage to overcome."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'I Hate the Indifferent' and the Notebooks: solidarity and partisanship, not compassion, ground his ethics."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: politics combines force and consent; he was a revolutionary communist leader."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Prison Notebooks: wrong social arrangements rest on class interest and power, not only on ignorance."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his goal of a unified, coherent culture for all humanity; value conflict is historical, not permanent."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethic of discipline, work and commitment; pleasure is never his measure of the good."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his demand that workers gain access to high culture and philosophy, not just folklore."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on historical task, discipline and emancipation over personal happiness."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His prison letters show stoic discipline and real suffering; no stated view."
+  },
+  "L06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He attacked fatalism and passivity; pessimism of the intellect must be joined to optimism of the will."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Absolute humanism of history: there is no transcendent purpose; people collectively make their world."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general claim about life."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in a philosophical way."
+  },
+  "L10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Prison Notebooks: unity of theory and practice; attacks the detached traditional intellectual."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Prison Notebooks on education: study is hard, painful apprenticeship; discipline forms personality."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from 'Americanism and Fordism': he welcomes productive development; austerity is discipline, not an ideal."
+  },
+  "L13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Notebooks: we are all conformists of some kind; the task is critical choice of which collective to belong to."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: absolute earthliness of thought; the task is to transform this world."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No philosophical position."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks on the unitary school: work is the educational principle linking humans to nature and society."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The state is class coercion armoured with hegemony; the goal is its absorption into a regulated society."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Prison Notebooks: the state has an ethical, educative role in raising the population to a new level of civilization."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Communist commitment to abolishing classes."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his commitment to subaltern classes; but he seeks to abolish classes, not improve the bottom position."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Clear implication of his Marxism: private appropriation, not taxation, is the injustice."
+  },
+  "P06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Marxist premise of all his work: private ownership of production underlies class rule."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ordine Nuovo writings on factory councils and the Notebooks: self-government of producers, though led by a party."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: tradition and folklore are sediments of past ruling ideas to be criticized, though studied seriously."
+  },
+  "P09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: revolution remains the aim; in the West a long war of position must come before any assault."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks, 'The Modern Prince': defends Machiavelli's realism about politics, though mass politics needs truth."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: the 'ethical state' is an educator that raises the mass of people culturally and morally."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Prison Notebooks: the perspective is international, but the point of departure is national and national-popular."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Prison Notebooks: laissez-faire is itself a state policy maintained by law and coercion, serving a class."
+  },
+  "P14": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: history as class struggle; ruling groups and subaltern groups."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Prison Notebooks: consent is central to legitimacy yet is manufactured; he also accepts party discipline and leadership."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Prison Notebooks: law and punishment have an educative, civilizing function, not a retributive one."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: hegemony works through common sense and daily life; 'Southern Question' adds regional prejudice."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks, 'Progress and Becoming': progress is a historically grounded idea, real but neither automatic nor guaranteed."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: rejects teleology and inevitability; one can foresee only the struggle, though he aims at a regulated society."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks, 'Americanism and Fordism': rationalized industry can form a new, higher type of human."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Prison Notebooks: art matters as part of a people's culture and history, not as a separate higher truth."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Prison Notebooks: the modern prince cannot be an individual hero, only a collective organism, the party."
+  },
+  "C06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from hegemony theory and life under fascism: bourgeois freedom is formal and consent is engineered."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: every relationship of hegemony is educational; but education works only within political struggle."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Marxist view of nature as mastered and transformed through human labour."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Prison Notebooks: 'philosophy of praxis', built on Marx's Theses on Feuerbach."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Prison Notebooks: philosophy is a conception of the world that guides collective action."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: philosophy of praxis should be an integral, self-sufficient conception of the world, though not speculative."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: begin by taking a critical inventory of the traces history has left in you."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: dialectic; contradictions are historical and are overcome in practice."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Prison Notebooks: everyone is a philosopher, and should become a more critical and coherent one."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "abu-bakr-al-razi",
+ "profile": {
+  "displayName": "Abū Bakr al-Rāzī",
+  "dates": "c. 865–925",
+  "blurb": "Reason is God's gift to every person alike, and it is enough to find truth without prophets or inherited authority. The soul is trapped in a world where pain outweighs pleasure, and philosophy, practised with moderation and mercy, sets it free.",
+  "primaryWork": {
+   "title": "The Spiritual Medicine",
+   "note": "A short, practical guide to mastering passions through reason, by a working physician."
+  },
+  "introBook": {
+   "title": "Al-Rāzī",
+   "author": "Peter Adamson"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His five eternals include God and Soul alongside matter, as reported by later sources and reconstructed in Adamson's SEP entry."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his myth of the Soul's fall: this world is exile and the soul's true home lies elsewhere; yet matter is real."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the five eternals: God, Soul, atoms, absolute time and space never change, though composite things do."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Five distinct eternal principles (God, Soul, matter, time, space): an irreducible pluralism."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed mathematical objects; his absolute space and time do not settle it."
+  },
+  "R06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "God ordered the world wisely to help the Soul, yet he denied 'nature' as an inner purposive principle in things."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Matter, as eternal atoms, is an independent principle not derived from God or Soul."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the creation myth: the Soul's desire for matter was its own, not compelled, and ethics presupposes self-mastery."
+  },
+  "R09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Spiritual Medicine ch. 1: reason is God's greatest gift, by which we grasp hidden things and even know the Creator."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Atomism with absolute time and space existing independently of bodies, against Aristotle's relational accounts."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: matter, absolute space and time exist independently of perceivers, though the ordered cosmos required Soul and God."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Philosophical Life and reports of the five eternals: a wise, merciful Creator exists."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God is one of five eternals, distinct from matter and the world he fashions."
+  },
+  "G03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Spiritual Medicine and reported debates with Abu Hatim: reason alone suffices to know the Creator, without revelation."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Abu Hatim's Proofs of Prophecy reports his denial of prophecy; Spiritual Medicine makes reason the final authority."
+  },
+  "G05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Philosophical Life grounds justice and mercy in imitating God; Spiritual Medicine argues from reason and prudence alone."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Soul is eternal and returns to its own world; Spiritual Medicine also argues hypothetically in case it perishes."
+  },
+  "G07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophical Life: souls are freed only from human bodies; reports attribute transmigration to him, though scholars debate details."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he took worldly pain so seriously that he blamed creation on the Soul's folly rather than God's free choice."
+  },
+  "G09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Abu Hatim reports him saying revealed religions contradict each other, rest on imitation and cause bloodshed; SEP notes dispute."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Liberation comes through reasoned philosophy and study, not wordless experience."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Doubts about Galen relies on his own clinical observation, but his metaphysics rests on rational argument and intuition."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reported debates: God inspires all people with reason, and absolute space and time are grasped by untaught intuition."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Doubts about Galen: knowledge is fallible and improvable, but reason does attain truth."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reported debates: reason is common to all, and contradictory religious traditions cannot all be true."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Reading 'science' as rational and empirical inquiry: he held it sufficient, against revelation and authority."
+  },
+  "K07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Doubts about Galen: later inquirers build on and surpass their predecessors, so knowledge advances."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his realist confidence that reason and observation reveal things as they are."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Spiritual Medicine ch. 1-2: reason must govern and never be subordinated to passion or inclination."
+  },
+  "K10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He appealed to ordinary people's intuitions about space and time, yet attacked received opinion in religion and medicine."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from reports: religious leaders keep beliefs in place by custom, forbidding inquiry and threatening dissenters."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "K13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Doubts about Galen and reported debates: rejects blind imitation of any authority, prophet or physician."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Soul is an eternal principle distinct from matter; Spiritual Medicine uses Plato's account of the soul."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The soul is eternal and survives its embodiment."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Spiritual Medicine: we can choose to restrain passion by reason; the Soul's fall was its own choice."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any answer would be a guess."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any answer would be a guess."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Spiritual Medicine: character can be reformed by reason and habit, though temperament matters to a physician."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Spiritual Medicine: the central task is suppressing passion and subjecting it to reason."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Spiritual Medicine notes we are blind to our own faults, but that falls short of this thesis."
+  },
+  "M10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the soul's passing between bodies without memory while remaining the same soul."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Soul and God are distinct eternal principles; the soul returns to its own world, not into God."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Spiritual Medicine: everyone has reason, yet passion naturally pulls toward immediate pleasure until trained."
+  },
+  "H02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No egoist psychology stated."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reported debates: people are equal in native reason and differ through effort and application; innate reason is not blank."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Spiritual Medicine ch. 1: reason raises us above the beasts; only from human bodies can souls be freed."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Spiritual Medicine: humans need cooperation to live well; yet liberation is each soul's own rational achievement."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Philosophical Life rejects asceticism and withdrawal; he prized the progress of knowledge."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his denial that a revealed law is needed: reason given to all can guide conduct."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Reported debates: God's wisdom would not privilege some people over others; all share reason equally."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophical Life: justice, knowledge and mercy are what the Creator wants, and reason can discover them."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He judges religious customs, such as harsh ascetic practices, by one rational standard."
+  },
+  "E03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Philosophical Life: pain may be caused only to prevent greater pain; Spiritual Medicine weighs pleasures against later pains."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Spiritual Medicine's chapter on lying condemns the habit but allows falsehood for a good end, such as saving a life."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Spiritual Medicine is a treatise on reforming character traits such as envy, anger and greed."
+  },
+  "E06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Spiritual Medicine: reason, not passion or inclination, determines what should be done."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his egalitarianism about reason does not settle it."
+  },
+  "E08": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Philosophical Life forbids needless cruelty to animals, but permits using and sometimes killing them where human need is greater."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he rejects religious convention, not morality; reason's rules of justice and moderation bind everyone."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Rejects self-mortification as pointless, but Philosophical Life demands justice, mercy and benefiting others."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Philosophical Life: God is merciful and hates our pain, so we must not hurt any sentient being needlessly."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophical Life permits killing dangerous animals and inflicting pain when it prevents greater pain."
+  },
+  "E13": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Spiritual Medicine: passion can overpower reason, so people need restraint and training as well as knowledge."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his single rational standard for conduct and belief."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He treats pleasure as mere relief from pain; the aim is knowledge and justice, per The Philosophical Life."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Spiritual Medicine ranks the rational soul's pursuits above bodily pleasures."
+  },
+  "L03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Spiritual Medicine: passion is the source of harms; in his myth the Soul's desire for matter began all suffering."
+  },
+  "L04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The aim is the soul's release through knowledge and justice; pleasure itself is merely relief from pain."
+  },
+  "L05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Reason brings tranquillity and bare sufficiency is enough, but pain is a real evil and needless hardship is wrong."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Spiritual Medicine on grief: expect the loss of what must perish and do not mourn the inevitable."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Human life has a given purpose: freeing the soul through philosophy, as the Creator intends."
+  },
+  "L08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Maimonides' Guide reports his claim that evils outweigh goods; pleasure is only release from pain."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Spiritual Medicine's final chapter argues death is not to be feared whether or not the soul survives."
+  },
+  "L10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Philosophical Life: philosophy, as knowledge and justice, is the only path to the soul's liberation."
+  },
+  "L11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Philosophical Life: self-imposed hardship has no value, though study demands effort."
+  },
+  "L12": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Philosophical Life: live moderately between indulgence and extreme asceticism, content with what suffices."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he followed reason against religious consensus and medical authority, though not in the name of selfhood."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The goal is the soul's release from matter, though pursued through moderation rather than asceticism."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Spiritual Medicine treats passionate love as an affliction and advises limiting attachments that bring grief."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Spiritual Medicine on earning a living; Philosophical Life defends his own life by his medical and scholarly work."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he left no political theory."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he left no political theory."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he left no political theory."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he left no political theory."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he left no political theory."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he left no political theory."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His egalitarianism concerns reason and religious authority; extending it to government would be a guess."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Doubts about Galen and reported debates: tradition and imitation entrench error; later thinkers surpass earlier ones."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he left no political theory."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he left no political theory."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he left no political theory."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; universal reason is not a claim about citizenship."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he left no political or economic theory."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he left no theory of history."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejects prophets' and imams' authority, but not on grounds of consent."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Philosophical Life: pain may be inflicted only to prevent greater pain."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He affirms progress in knowledge but says nothing about moral progress."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his cosmology: the world exists so souls may learn and return, after which it ends."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any answer would be a guess."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing implies an answer."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he denies anyone special standing, and knowledge grows through many inquirers; yet he honours Socrates and Plato."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any answer would be a guess."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: everyone can and should pursue rational inquiry as far as able, since it frees the soul."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Animals matter because they feel pain; he says nothing about nature's value as such."
+  },
+  "S01": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from The Philosophical Life: knowledge and just conduct both matter, but their goal is the soul's release from this world."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Spiritual Medicine presents philosophy as medicine for the soul, parallel to bodily medicine; it also frees the soul through knowledge."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his five-eternals cosmology, which explains creation, evil and salvation together."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Doubts about Galen: even the greatest authority must be tested by one's own reasoning and observation."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his use of contradictions among religions as proof that they cannot all be true."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy is the soul's salvation, though Spiritual Medicine does warn against overtaxing the mind with excessive thought."
+  }
+ }
+}

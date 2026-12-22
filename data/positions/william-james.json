@@ -1,0 +1,598 @@
+{
+ "id": "william-james",
+ "profile": {
+  "displayName": "William James",
+  "dates": "1842–1910",
+  "blurb": "James sees an open, unfinished, plural world in which our choices and beliefs help decide how things turn out. Ideas are tools to be judged by the difference they make in lived experience, religious experience included.",
+  "primaryWork": {
+   "title": "Pragmatism",
+   "note": "Lively public lectures setting out his whole outlook in plain, vivid language."
+  },
+  "introBook": {
+   "title": "William James: In the Maelstrom of American Modernism",
+   "author": "Robert D. Richardson"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Pragmatism and The Varieties of Religious Experience reject materialism; experience, not matter, is the basic stuff."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Varieties: the visible world is part of a wider unseen order, but radical empiricism holds experience fully real, not a copy."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principles of Psychology on the stream of thought; A Pluralistic Universe on reality as flux, unfinished and still in the making."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "A Pluralistic Universe argues at length against monism and the Absolute; things are really many and loosely connected."
+  },
+  "R05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Principles of Psychology, final chapter, and Pragmatism: mathematical truths concern relations among ideas our minds have framed."
+  },
+  "R06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Pragmatism's lecture on metaphysical problems: Darwin undid the design argument; purpose belongs to minds, not to everything in nature."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Essays in Radical Empiricism: reality is pure experience, neither mental nor material; A Pluralistic Universe leans toward panpsychism."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Dilemma of Determinism: the future is genuinely open and chance is real."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Sentiment of Rationality and A Pluralistic Universe: reality overflows logic, and rationalism falsifies it."
+  },
+  "R10": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "A Pluralistic Universe: relations are real but often external, so things are not wholly constituted by their relations."
+  },
+  "R11": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Pragmatism: the trail of the human serpent is over everything; we help make reality, though something resists us."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Varieties, postscript, and A Pluralistic Universe: he believes in a finite, superhuman consciousness that co-works with us."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "A Pluralistic Universe: God is a finite conscious power within the universe, not nature as a whole, though not wholly external either."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Varieties, lecture on philosophy: the traditional proofs convince only those who already believe."
+  },
+  "G04": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "The Will to Believe: where a question is live and evidence cannot settle it, faith may rightly decide and even find truth."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Moral Philosopher and the Moral Life: obligation arises from the claims of sentient beings, though God sustains the strenuous mood."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Human Immortality defends its possibility through the transmission theory; he hoped for it without claiming knowledge."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not take a position on rebirth."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pragmatism and A Pluralistic Universe: real evil rules out an all-powerful Absolute; hence his finite God."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Varieties, lectures on the value of saintliness and conclusions: religion is on the whole among humanity's most important functions."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Varieties: mystical states are noetic and ineffable, and feeling is religion's deeper source, though not authoritative for outsiders."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Radical empiricism: philosophy may admit nothing not drawn from experience, though experience includes relations and religious feeling."
+  },
+  "K02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Principles of Psychology, chapter on necessary truths: some mental structures are native, not products of individual experience."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "The Will to Believe: objective certitude is never available; we must hold our beliefs as fallible."
+  },
+  "K04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Pragmatism: the true is what proves itself good in the way of belief; truth happens to an idea."
+  },
+  "K05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pragmatism and The Meaning of Truth: truths are plural, made, and relative to human purposes, though he denied crude relativism."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Will to Believe and Varieties attack scientism; personal and religious experience are also sources of knowledge."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Pragmatism: scientific theories are instruments and conceptual shorthand, not transcripts of reality."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Pragmatism says we carve reality by our interests, but radical empiricism holds pure experience is reality had directly."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Varieties: feeling is the deeper source of religion; The Sentiment of Rationality grounds philosophy in temperament."
+  },
+  "K10": {
+   "score": 0.0,
+   "confidence": 3,
+   "basis": "Pragmatism, lecture on common sense: it is one useful stage of thought, no more final than science or philosophy."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Held that interests shape truth but did not analyse knowledge in terms of social power."
+  },
+  "K12": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Pragmatism: the method dissolves merely verbal disputes, but the great questions carry real practical stakes."
+  },
+  "K13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Will to Believe is written against Clifford's rule."
+  },
+  "M01": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Does Consciousness Exist? denies that consciousness is a separate entity, though Human Immortality allows that the brain may transmit rather than produce it."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Principles of Psychology, chapter on the self: no soul-substance is needed; the passing thought is the thinker."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Dilemma of Determinism; his recovery began with choosing to believe in free will."
+  },
+  "M04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Pragmatism: instinct and utility can carry on punishment and praise whatever the truth of free will; yet he rejected soft determinism."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his rejection of the automaton theory does not settle it."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principles of Psychology: the relation of brain states to consciousness remains an unbridged mystery for natural science."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principles on effort of will and habit: we shape our characters by what we attend to and choose."
+  },
+  "M08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Will to Believe: our passional nature lawfully decides; reason works in the service of interests."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Varieties calls the discovery of the subliminal self psychology's most important step; much of our life flows from it."
+  },
+  "M10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles of Psychology: personal identity is felt continuity and appropriation of past experience through memory."
+  },
+  "M11": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Varieties: our higher part is continuous with a wider More, but his pluralism denies identity with one ultimate reality."
+  },
+  "H01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Principles and The Moral Equivalent of War: humans have sympathetic and pugnacious instincts alike."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Principles of Psychology rejects psychological hedonism; instincts and ideas move us directly, including sympathy."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Principles of Psychology, chapter on instinct: humans have more instincts than any other animal."
+  },
+  "H04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Principles of Psychology: humans far surpass animals in reasoning, but their powers evolved and rest on shared instincts and associations."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Principles describes the social self, yet he championed the individual against institutions and bigness."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "What Makes a Life Significant worries about tame modern comfort, but he wants new strenuousness, not a return to nature."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled mature view; an early review of Mill's Subjection of Women is not decisive."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Social Value of the College-Bred and Great Men and Their Environment: societies advance by following better individuals."
+  },
+  "H10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Moral Equivalent of War: martial instincts persist, yet habit and ideals can redirect them."
+  },
+  "E01": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Moral Philosopher and the Moral Life: obligation exists only where sentient beings make demands, though a final ethical truth remains an ideal."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Moral Philosopher: more inclusive ideals are better and moral experiments progress; On a Certain Blindness urges tolerance."
+  },
+  "E03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "\"The Moral Philosopher and the Moral Life\": act to satisfy as many demands as possible, sacrificing the fewest."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Moral Philosopher: there are no absolute rules made up in advance; every case weighs competing claims."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Talks to Teachers and Principles stress habit and character, but outcomes in satisfied demands define right."
+  },
+  "E06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Moral Philosopher: goodness and obligation exist only through felt demands; moral perceptions spring from native sensibility."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address the relative weight of strangers and family."
+  },
+  "E08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his qualified defence of vivisection, though any sentient creature's demand counts for something."
+  },
+  "E09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Moral Philosopher: a presumption favours conventional morality, though innovators may break rules at their own risk."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Varieties on saintliness and The Moral Equivalent of War praise heroism, service and self-surrender."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On a Certain Blindness in Human Beings: moral insight starts from sympathy with the inner lives of others."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Moral Equivalent of War: he opposes war and imperialism but prizes martial virtues and honoured the Civil War dead."
+  },
+  "E13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Principles of Psychology, chapter on will: we often see the better course and fail for want of effort."
+  },
+  "E14": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Moral Philosopher and the Moral Life: goods share no common essence and conflict; some part of the ideal is always sacrificed."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Principles and The Moral Philosopher reject hedonism: many things are demanded and good besides pleasure."
+  },
+  "L02": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "The Moral Philosopher and the Moral Life: some ideals are preferred directly, not for comfort; yet On a Certain Blindness defends humble joys."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Moral Philosopher: desires create goods, and the aim is to satisfy as many as possible."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Varieties calls happiness mankind's chief concern; What Makes a Life Significant puts ideals and struggle above contentment."
+  },
+  "L05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Varieties documents saints' joy in poverty and persecution; inner attitude and zest can transform hardship."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Varieties on self-surrender and The Gospel of Relaxation, balanced by his meliorist call to fight evil."
+  },
+  "L07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Is Life Worth Living?: life's worth is partly what we make it by faith, yet he believes in an unseen order."
+  },
+  "L08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Varieties treats the sick soul's pessimism as seeing something real, but his own outlook is meliorism."
+  },
+  "L09": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Varieties of Religious Experience: death is a real evil that healthy-mindedness wrongly ignores, though faith and courage can meet it."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pragmatism: thought is for the sake of action; he prized the strenuous life over detached contemplation."
+  },
+  "L11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Moral Equivalent of War, The Energies of Men and What Makes a Life Significant: hardship calls out our higher powers."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Varieties praises voluntary poverty as the strenuous life and deplores the worship of material success."
+  },
+  "L13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Championed the individual's own inner vocation against institutions and conventional judgment; On a Certain Blindness."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Pragmatism, final lecture: meliorism asks us to work to improve the world, not withdraw from it."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "\"On a Certain Blindness\" and \"What Makes a Life Significant\" honour the lover's insight, but other ideals also give worth."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "What Makes a Life Significant: significance comes from an ideal joined to effortful labour."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his letters declaring himself against bigness in all forms, and his anti-imperialism."
+  },
+  "P02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Pragmatism's dedication to Mill and the hands-off tolerance urged in On a Certain Blindness."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Condemned worship of wealth and expected gradual change toward a more equal distribution (\"What Makes a Life Significant\")."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No developed position on distributive justice."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address taxation or property rights."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Varieties criticises wealth-getting's corruptions, but no general case against property; evils have many sources."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Social Value of the College-Bred: a democrat who thinks democracy works only if it follows its best-educated members."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Pragmatism: we revise old beliefs as little as possible, yet he welcomes novelty and experiment."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general doctrine of revolution."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His anti-imperialist letters condemn the Philippine war as national betrayal of principle for power."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "\"The Moral Equivalent of War\" proposes state conscription of youth in civic work to form character and discipline."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Opposed jingoism and hoped for pacific world order, but also valued civic pride and loyalty to nation."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Moral Equivalent of War, which expects and accepts a more socialistic future."
+  },
+  "P14": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Great Men and Their Environment: social change comes from individual initiative and social selection, not chiefly from struggles over power."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his anti-imperialist case that ruling Filipinos without their consent was wrong."
+  },
+  "P16": {
+   "score": 2,
+   "confidence": 2,
+   "basis": "Pragmatism: instinct and utility can carry on the business of punishment; quarrelling over deserved merit is pitiful."
+  },
+  "P17": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred from On a Certain Blindness: people routinely miss the inner lives of others unlike them, though he offers no theory of structural oppression."
+  },
+  "C01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Meliorism: moral improvement is possible and has occurred through more inclusive ideals, but is not guaranteed."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pragmatism and The Dilemma of Determinism: the universe is open; improvement is possible but not guaranteed or destined."
+  },
+  "C03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his worry about soft comfort rather than machinery, together with his respect for science."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Principles and \"On a Certain Blindness\" credit poets such as Wordsworth and Whitman with insight that abstract thought misses."
+  },
+  "C05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Great Men and Their Environment: social change comes from individual geniuses whose initiatives society adopts."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address this."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Talks to Teachers and \"The Social Value of the College-Bred\" put great hope in education forming habits and judgment."
+  },
+  "C08": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Moral Philosopher and the Moral Life: a world without sentient beings would contain no good or evil."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pragmatism: ideas are instruments for action, and philosophy should make a concrete difference to life."
+  },
+  "S02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Philosophy answers temperament and helped his own despair, but it also seeks truth and pragmatic consequences."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "A Pluralistic Universe and Pragmatism reject the block universe and all closed systems; something always escapes."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Will to Believe: universal doubt is itself a passional choice, and we may rightly believe ahead of proof."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Pluralistic Universe gives up the logic of identity before living reality; his pluralism accepts real loss and conflict."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Gospel of Relaxation and his attacks on vicious intellectualism: over-deliberation cramps action and life."
+  }
+ }
+}

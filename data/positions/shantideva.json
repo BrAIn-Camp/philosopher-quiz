@@ -1,0 +1,598 @@
+{
+ "id": "shantideva",
+ "profile": {
+  "displayName": "Śāntideva",
+  "dates": "c. 685–763 CE",
+  "blurb": "Śāntideva holds that since no self truly exists, suffering has no owner and everyone's pain matters equally. The best life is the bodhisattva's: training the mind in patience, compassion and wisdom to free all beings.",
+  "primaryWork": {
+   "title": "The Way of the Bodhisattva (Bodhicaryāvatāra)",
+   "note": "A vivid, personal verse guide to living for the sake of others."
+  },
+  "introBook": {
+   "title": "No Time to Lose: A Timely Guide to the Way of the Bodhisattva",
+   "author": "Pema Chödrön"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapter 9: body and matter dissolve under analysis; nothing exists ultimately; mind and rebirth are accepted conventionally."
+  },
+  "R02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Bodhicaryāvatāra ch. 9: the world is illusion-like, but the ultimate truth is its emptiness, not a truer realm that it copies."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara dwells on impermanence of life, body and possessions as conventional fact."
+  },
+  "R04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 8: the boundary of self and other is merely conventional; but as a Madhyamika he rejects ultimate oneness."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryavatara chapter 9: nothing has independent existence."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryavatara chapter 9, which rejects a creator and purposive primal nature."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapter 9 explicitly refutes the mind-only school and self-aware consciousness."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 6: everything arises by the power of conditions; nothing acts independently."
+  },
+  "R09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara 9.2: the ultimate is not within the range of the intellect."
+  },
+  "R10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Core Madhyamaka thesis defended in Bodhicaryāvatāra ch. 9: all things lack intrinsic nature and exist dependently."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ch. 5 says the hells and their torments are produced by mind; conventional reality depends on designation."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapter 9 argues against Ishvara as creator."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapter 9 offers arguments that a creator God is incoherent."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Siksasamuccaya stresses faith as root of practice; Bodhicaryavatara 9.2 puts the ultimate beyond intellect, reached by wisdom."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara: right and wrong follow from karma and the suffering of beings, with no God."
+  },
+  "G06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara assumes rebirth throughout while denying any self that passes on."
+  },
+  "G07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Bodhicaryavatara: karma, hells and future lives pervade the text and motivate practice."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 9: pleasure and pain come from karma, leaving a creator nothing to do."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara calls the Buddha's teaching the sole medicine for the world's suffering."
+  },
+  "G10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapter 9: when neither thing nor non-thing stands before the mind, it rests in objectless peace."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 9: ordinary perception is overruled by the insight of yogis; scripture also counts."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: emptiness can be ascertained and Buddhas know all, though ordinary means of knowledge lack ultimate standing."
+  },
+  "K04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryāvatāra ch. 9: teachings are useful means to end suffering, but truth is divided into conventional and ultimate, not defined by usefulness."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 9: views are ranked, higher insight refuting lower; emptiness holds for all."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: scripture and meditative insight are essential sources."
+  },
+  "K07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryavatara chapter 9: there is no intrinsic way things are."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 9: ordinary people take what appears as truly real instead of illusion-like; yogis see otherwise."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He argues carefully in chapter 9, though final wisdom is non-conceptual."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapter 9: the ordinary world's view is refuted by the view of yogis."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed directly."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "M01": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "Bodhicaryāvatāra ch. 6 calls the mind immaterial, unlike the body, and he accepts rebirth; but ch. 9 finds no independently existing mind."
+  },
+  "M02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Bodhicaryavatara chapters 8 and 9: no self among the parts; continuum and collection are fictions like an army."
+  },
+  "M03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 6: nobody chooses to become angry; all acts arise from conditions (Goodman's determinist reading)."
+  },
+  "M04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 6: causal dependence removes grounds for blame and anger, yet karma and restraint still apply."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryavatara: the bodhisattva vow and habituation remake a person."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapters 4 and 5: guard the mind with mindfulness and wage war on the afflictions."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryavatara chapter 4: afflictions lodge in the mind and rule us through long habit."
+  },
+  "M10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: there is no real \"me\" either way; only a conventionally designated continuum."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapter 9 denies any self and any ultimate substance."
+  },
+  "H01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryavatara chapter 4: afflictions are removable intruders, and every being can awaken."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 8: ordinary beings seek their own good, but self-cherishing can be reversed by training."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Beings arrive with karma and habits from countless former lives."
+  },
+  "H04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara: human birth is a rare opportunity, but all sentient beings equally seek happiness."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara: awakening depends on other beings (chapter 6), yet chapter 8 praises solitude away from worldly company."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about civilisation."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a social claim."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "H10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 6: there is nothing that does not grow easier with practice."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Karma holds whatever anyone believes; harmful acts bring suffering. Ultimately, though, morality too is conventional."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara presents the bodhisattva path and karma as valid for all beings."
+  },
+  "E03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapters 5 and 8: one's suffering is right if it ends many's; Goodman reads him as consequentialist, disputed."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapter 5: even what is forbidden is permitted to the compassionate who see benefit."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The path is the cultivation of the perfections; ch. 5 defines generosity and morality as states of mind."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 8 argues for altruism from no-self, while also cultivating compassion."
+  },
+  "E07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Bodhicaryavatara chapter 8: meditate on the equality of self and others; all want happiness alike."
+  },
+  "E08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapter 8: suffering is to be prevented whoever's it is; the vow covers all sentient beings."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: morality is the bodhisattva's own training, not a constraint on the great."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Bodhicaryavatara 8.129: all the world's suffering comes from desiring one's own happiness."
+  },
+  "E11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Bodhicaryavatara: the awakening mind, born of compassion for all beings, is the root of everything good."
+  },
+  "E12": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Bodhicaryāvatāra ch. 6 rejects retaliation even against attackers; yet ch. 5 lets the compassionate do what is normally forbidden."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara: beings want happiness yet destroy it through delusion; wrongdoers are driven by afflictions."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: the welfare and awakening of all beings is the single measure."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara: sense pleasures are honey on a razor's edge, yet happiness and suffering are what finally matter."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 7: the joy of the Dharma surpasses the pleasures of distraction."
+  },
+  "L03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapter 8: craving brings misery, but self-grasping and ignorance are the deeper root."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara: all beings want happiness, and the bodhisattva works for everyone's, culminating in awakening."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapters 6 and 8: the trained mind stays joyful in hardship, even entering hell gladly for others."
+  },
+  "L06": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Bodhicaryavatara 6.10: if there is a remedy, why be unhappy; if none, what use is unhappiness?"
+  },
+  "L07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryavatara: human life is a precious opportunity, made fruitful by the awakening mind."
+  },
+  "L08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara portrays samsara as pervaded by suffering, its pleasures brief and costly."
+  },
+  "L09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapters 2 and 7 use the terror of approaching death to spur practice."
+  },
+  "L10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara 9.1: all the practices are for the sake of wisdom, yet wisdom serves compassionate action."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapter 6: suffering has benefits, dispelling arrogance and arousing compassion; endurance is trained by hardship."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapter 8 praises solitude in the forest with a bowl and rags, free of wants."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart: he denies a self to be true to."
+  },
+  "L14": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 8: abandon attachment; yet the bodhisattva stays in the world for others."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara chapter 8: attachment to loved ones obscures reality and ends in grief."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryavatara chapter 7: delight in the work of benefiting beings."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about justice."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as social design."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryavatara chapter 3: one should give away possessions, body and merit to others."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryavatara chapter 6: meet harm with patience, not force."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addresses statecraft."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryavatara: identify with all beings as one body; no special tie to country."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryavatara chapter 6: wrongdoers are driven by conditions and merit compassion, not retribution."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from beginningless samsara: no overall goal of history."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Bodhicaryavatara 9.1: wisdom is sought in order to end the suffering of all beings."
+  },
+  "S02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Bodhicaryavatara: the Buddha is the physician and the Dharma the medicine for the mind's afflictions."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 9: as a Madhyamika he dismantles views; emptiness is the antidote to all positions."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara opens saying it contains nothing new; relies on the Buddha's word and scriptures."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 9 resolves the paradox of saving non-existent beings via the two truths."
+  },
+  "S06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Bodhicaryavatara chapter 8: discursive distraction must be stilled, though analysis is also required."
+  }
+ }
+}

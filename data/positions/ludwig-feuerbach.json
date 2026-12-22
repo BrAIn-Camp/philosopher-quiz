@@ -1,0 +1,598 @@
+{
+ "id": "ludwig-feuerbach",
+ "profile": {
+  "displayName": "Ludwig Feuerbach",
+  "dates": "1804–1872",
+  "blurb": "God is humanity's own best qualities projected onto the sky, and religion is the dream in which we worship them. What is real is nature and living, bodily human beings who need and love one another.",
+  "primaryWork": {
+   "title": "The Essence of Christianity",
+   "note": "His famous argument that theology is really anthropology, vividly written."
+  },
+  "introBook": {
+   "title": "Feuerbach and the Interpretation of Religion",
+   "author": "Van A. Harvey"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principles of the Philosophy of the Future: only the sensuous is real; he sided with materialism while disliking the reductive label."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Principles of the Philosophy of the Future: the sensuous world is the true reality; the 'beyond' is a projection."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Stresses finitude and temporality against Hegel, but has no doctrine of flux."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles: against Hegel's Absolute, reality is the sensuous particular; the distinction of I and Thou is real."
+  },
+  "R05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Principles: abstractions are derived from sensuous being and have no independent existence."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Lectures on the Essence of Religion: purposiveness in nature is read in by humans; nature works by necessity."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Preliminary Theses and Principles: being precedes thought; Hegel's idealism is theology rationalised."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Lectures on the Essence of Religion and Spiritualism and Materialism: nature and the will operate by natural necessity."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Lectures: nature is lawful and knowable through the senses, but reason is not its core."
+  },
+  "R10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Essence of Christianity: a being is defined through its object and through I-Thou relations, yet humans have a species-essence."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Lectures on the Essence of Religion: nature existed before humans and does not depend on consciousness."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Essence of Christianity: God is the projected essence of man."
+  },
+  "G02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Lectures on the Essence of Religion: nature is religion's first object, but he refuses to deify nature; the 'divine' is human essence."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Essence of Christianity: the proofs only objectify human reason and wishes."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Essence of Christianity: faith contradicts reason and love; its 'truths' are wishes."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Essence of Christianity: morality grounded in God is corrupted; its true ground is human love."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Thoughts on Death and Immortality: personal immortality is an illusion; death is complete."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Thoughts on Death and Immortality: no survival of any kind."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Lectures on the Essence of Religion: rejects theodicy; nature's indifference refutes providence."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Essence of Christianity: religion holds true human content but alienates and impoverishes man; theology is harmful."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Principles: truth is sensuous, public, and confirmed in dialogue between I and Thou."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Principles of the Philosophy of the Future: sensuousness is the criterion of truth and reality."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles: thought derives from sensuous perception; nothing is given prior to it."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles: only the sensuous is clear as daylight; sense perception gives immediate certainty."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Truth is agreement with sensuous reality confirmed by others; Marx's Theses fault him for a contemplative view."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Essence of Christianity: the species is the measure of truth; universal for humans, though human-relative."
+  },
+  "K06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Preliminary Theses: philosophy must ally itself with natural science; though feeling and love also disclose reality."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Lectures on the Essence of Religion: natural science replaces religious fantasy with knowledge of real nature."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles: against Kant, the senses give us things themselves."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Principles: sensuous intuition, feeling, and love are organs of truth that correct abstract thought."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Principles: the new philosophy affirms what ordinary sensuous consciousness already knows against speculation."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He traces belief to human wishes and needs, not to power; no clear implication."
+  },
+  "K12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Speculative problems are pseudo-problems, but arising from projection and inverted subject and predicate, not language."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Essence of Christianity: faith is wish-fulfilment, and believing on wishes is self-deception."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Against the Dualism of Body and Soul, Flesh and Spirit: thinking belongs to the embodied human."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Principles: the self is the whole living body in relation to a Thou, not a bundle."
+  },
+  "M03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Spiritualism and Materialism: the will is conditioned by nature and the drive to happiness."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Spiritualism and Materialism: accountability is kept, tied to natural conditions of willing."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; any answer would be a guess."
+  },
+  "M06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: thought is the brain's activity seen from within; he saw no supernatural residue, yet resisted crude reduction."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essence of Christianity: humans have a given species-essence; later, 'man is what he eats'."
+  },
+  "M08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Essence of Christianity and Principles: heart and senses are equal to reason; abstract reason must not rule."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Essence of Christianity: religion is unconscious self-projection; later the drive to happiness underlies all willing."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; identifying the self with the living body does not settle it."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "God is human essence, but ultimate reality is nature, which precedes and exceeds us."
+  },
+  "H01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essence of Christianity: the divine perfections are really those of human nature."
+  },
+  "H02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Late ethics makes the drive to happiness basic, yet insists it includes others; I and Thou are bound by love."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: a given species-essence, though bodily conditions and diet shape individuals."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Essence of Christianity: species-consciousness distinguishes man from animals; yet man is wholly a natural being."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Principles: the essence of man is contained only in community, the unity of I and Thou."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Lectures on the Essence of Religion: culture frees humans from the helpless dependence on nature that breeds religion."
+  },
+  "H07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Essence of Christianity: morality springs from love and fellow-feeling, not fear of punishment."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essence of Christianity: sexual difference is natural and penetrates the whole personality."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; his republicanism does not settle it."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Essence of Christianity: a constant species-essence, which Marx criticised as unhistorical; its self-knowledge develops."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: morality is grounded in human nature and need, so objective for humans but not transcendent."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Essence of Christianity: a common human essence grounds a humanist morality better than religious ones."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Late eudaemonist ethics: morality aims at the happiness of oneself and others."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Essence of Christianity: love, not law, is the substance of morality."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essence of Christianity and late ethics: morality rests on love, fellow-feeling, and the shared drive to happiness."
+  },
+  "E07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Essence of Christianity: love should be universal, unlike faith; yet real love is for the concrete Thou."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: his ethics is humanist, with man the highest being for man."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he faults Christian morality as life-denying for everyone, not as a brake on the exceptional."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Late ethics: one's own happiness is legitimate but bound up with the Thou's; rejects ascetic self-denial."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essence of Christianity: love of man for man is the highest law; suffering for others is divine."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his sympathy with the 1848 revolution; not a pacifist doctrine."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; no clear implication."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He stresses the plurality of human gifts but does not discuss conflict of values."
+  },
+  "L01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Late eudaemonism: the drive to happiness is fundamental, but happiness includes love, health, and community."
+  },
+  "L02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he defends the dignity of bodily needs such as food against spiritual hierarchies."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Essence of Christianity: wishes and drives express human nature; he rejects ascetic renunciation."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Late ethical writings on eudaemonism: the drive to happiness is the drive of all drives."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Late ethics: where the necessities of life are lacking, moral necessity is lacking too."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Thoughts on Death and Immortality: accept finitude and natural limits instead of wishing them away."
+  },
+  "L07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: no transcendent meaning, but human nature supplies ends in love, happiness, and community."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He affirms earthly life against Christian otherworldliness and, late on, against Schopenhauer's pessimism."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Thoughts on Death and Immortality: death is natural completion, though a real end."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Principles: do not be a philosopher as distinct from a human being; think as a living person."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a theme of his; no clear implication."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Lived simply but affirmed sensuous needs; no stated doctrine."
+  },
+  "L13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not thematised; no clear implication."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Essence of Christianity: detachment from the world is alienation; the task is to affirm this world."
+  },
+  "L15": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Essence of Christianity and Principles: love of the concrete Thou is where human essence is realised."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Essence of Christianity: activity and making are joyful and sanctify ordinary life."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Sees the state positively as humanity's self-provision, but not in these Hobbesian terms."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on the limits of liberty."
+  },
+  "P03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from late ethics and his joining the Social Democrats: want destroys the conditions of morality."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from late eudaemonism: everyone's happiness counts, and material need comes first."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Sympathised with socialism late, but located alienation in religion, not property."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Lectures on the Essence of Religion: links monarchy to theism and declares for the democratic republic."
+  },
+  "P08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Essence of Christianity: inherited religion is an illusion to be dissolved by criticism."
+  },
+  "P09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Sympathised with 1848 but stayed aloof, holding that minds must change first."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Necessity of a Reform of Philosophy: the state realises the whole human being."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Essence of Christianity: the human species, not nation or creed, is the highest community."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed economics."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essence of Christianity: historical epochs are marked by changes in religion and human self-understanding."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his republicanism and rejection of church authority."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his determinism and eudaemonism in Spiritualism and Materialism."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He analyses unnoticed religious alienation, not class, race, or gender oppression."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essence of Christianity: humanity progressively recovers its own essence from religion."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Essence of Christianity: religion's history moves toward anthropology; a tendency, not a fixed plan."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Lectures: science and culture replace prayer and dependence with real power over nature."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Principles: art expresses the truth of the sensuous."
+  },
+  "C05": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from his 1839 critique of Hegel and The Essence of Christianity: no single individual embodies the species; humanity is realised collectively."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing clearly implies an answer."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Lectures on the Essence of Religion: his aim is to turn believers into thinkers and students of this world."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Lectures: nature is the independent ground of human life, owed acknowledgement, though not worship."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Lectures: wants to turn worshippers into workers; yet Marx's Theses fault him for mere contemplation."
+  },
+  "S02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Essence of Christianity preface: describes his aim as therapeutic, curing the illusions of religious consciousness."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Towards a Critique of Hegel's Philosophy: rejects the closed speculative system."
+  },
+  "S04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: criticises inherited belief radically, but appeals to the senses rather than proof."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Essence of Christianity: theology's contradictions dissolve once reduced to anthropology."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Principles: abstract speculation estranges us from life; be a human being first."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "simone-de-beauvoir",
+ "profile": {
+  "displayName": "Simone de Beauvoir",
+  "dates": "1908–1986",
+  "blurb": "We are free beings who make ourselves within situations we did not choose, and no God or nature fixes what we must be. Our freedom is real only when we also will the freedom of others.",
+  "primaryWork": {
+   "title": "The Second Sex",
+   "note": "Her landmark study of how women are made, not born."
+  },
+  "introBook": {
+   "title": "Becoming Beauvoir: A Life",
+   "author": "Kate Kirkpatrick"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Second Sex rejects reductive materialism; consciousness is transcendence, not a thing, though she posits no immaterial substance."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Existential phenomenology: there is no hidden truer world behind the one we live in and disclose."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ethics of Ambiguity: human existence is becoming, never fixed being; she makes no cosmological claim."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity insists on the irreducible separation of individual existents against Hegelian absorption into a whole."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the philosophy of mathematics; nothing in her work implies an answer."
+  },
+  "R06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity: no ends are given by nature; ends exist only through human projects."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Not an idealist; consciousness is always embodied and situated in a world it did not make."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Ethics of Ambiguity and The Second Sex: freedom is the defining fact of human existence; biology and history are not destiny."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity: the world has no pregiven rational meaning; existence is ambiguous and meaning must be won."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Second Sex: woman is defined as Other in relation to man; human identities are relational, not essences."
+  },
+  "R11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ethics of Ambiguity: man discloses being; brute being exists but the meaningful world depends on consciousness."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Memoirs of a Dutiful Daughter recounts her loss of faith; lifelong atheism underlies The Ethics of Ambiguity."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her atheism: nothing deserves to be called divine; nature is brute facticity, not sacred."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Atheist from adolescence; treats belief in God as an evasion, never as a rational conclusion."
+  },
+  "G04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Second Sex treats religious faith and mysticism as mystification or flight, not as a source of truth."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Ethics of Ambiguity: God's absence does not permit everything; it makes humans wholly responsible for values."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "A Very Easy Death and her memoirs: death is final annihilation with no survival."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from her atheism and denial of any afterlife."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her atheism and her writing on her mother's death; not an argument she developed systematically."
+  },
+  "G09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Second Sex: religion sanctifies women's subordination and consoles the oppressed into accepting their lot."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Second Sex criticises the mystic's path as a flight from action; truth is disclosed through engaged projects and expression."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Phenomenological method grounds knowledge in lived experience, though she is not a classical empiricist."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "No human nature or innate content: existence precedes essence in The Ethics of Ambiguity."
+  },
+  "K03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Ethics of Ambiguity: action is always a wager without guarantees, yet she is no sceptic about lived facts."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her demand for lucidity against comforting, useful mystifications."
+  },
+  "K05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Second Sex: men describe the world from their own viewpoint and confuse it with absolute truth; knowledge is situated."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Second Sex: biological and scientific facts have no meaning in themselves; philosophy and literature disclose existence."
+  },
+  "K07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "She uses biology and social science seriously in The Second Sex but denies that facts settle human meaning."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from phenomenology: consciousness discloses the world itself; she rejects a hidden thing-in-itself."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her insistence on lucidity and argument; lived experience matters but feeling is not privileged over reasoning."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Second Sex and The Ethics of Ambiguity: common sense carries myths and the ready-made values of the serious man."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Second Sex: myths and supposed knowledge about woman were made by men to justify their dominance."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophical problems arise from the human condition and its ambiguity, not from language."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her attack on mystification and bad faith; lucidity is an ethical demand."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Second Sex: the body is our grasp on the world and our situation; consciousness is embodied."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Existentialist view: no fixed ego or essence; the self is an ongoing project, though not a Humean bundle."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Ethics of Ambiguity: ontological freedom is the foundation of human existence and of ethics."
+  },
+  "M04": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity: if acts were merely mechanical results, praise and blame would lose their meaning; responsibility presupposes freedom."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed machine thought."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from phenomenology: consciousness is lived subjectivity, not an object that science can exhaust."
+  },
+  "M07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Second Sex: one is not born but becomes a woman; humans make themselves, within situations."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ethics of Ambiguity: it praises genuine passion and criticises detached reason, though she prizes lucidity."
+  },
+  "M09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Second Sex criticises psychoanalysis for replacing choice with unconscious drives; she prefers the notion of bad faith."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed this thought experiment; her view of the self as project and past does not settle it."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Atheist existentialism: no ultimate reality with which the self could be identical; individuals are separate."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Rejects the framing: there is no fixed human nature, good or bad; people make themselves."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pyrrhus and Cineas and The Ethics of Ambiguity: genuine freedom wills the freedom of others; generosity is possible."
+  },
+  "H03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Second Sex: upbringing and social situation form women; nothing is fixed by nature, though freedom remains."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Second Sex: humanity is not a natural species; humans transcend mere life through projects, unlike animals."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pyrrhus and Cineas and The Ethics of Ambiguity: my freedom needs other freedoms; no one is free alone."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Second Sex values transcendence through culture and work; no nostalgia for a natural state."
+  },
+  "H07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her view that evil stems from bad faith and oppression, not from a nature needing restraint."
+  },
+  "H08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The central thesis of The Second Sex: femininity is produced by upbringing and social situation, not nature."
+  },
+  "H09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Second Sex and The Ethics of Ambiguity: natural hierarchies are myths that justify oppression."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "No fixed human nature; The Second Sex treats humanity as a historical becoming."
+  },
+  "E01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity: no absolute values exist apart from human freedom, though freedom grounds a universal demand."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "She condemns oppression everywhere by the standard of freedom; The Ethics of Ambiguity is not relativist."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity rejects utilitarian calculation and sacrificing people to future ends, while weighing means and ends."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity offers no absolute rules; action must be judged in its concrete situation."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Ethics of Ambiguity: ethics gives no recipes; it concerns an authentic way of existing rather than rules or sums."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects the framing: morality arises from freedom, not from feeling or abstract reason."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Pyrrhus and Cineas: we make others our neighbours through concrete projects; abstract love of humanity is empty."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her sharp human and animal distinction in The Second Sex; values arise from human freedom."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "She attacks conventional 'serious' morality but criticises the adventurer and Nietzschean elitism in The Ethics of Ambiguity."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity: to will oneself free is also to will others free; egoism is rejected."
+  },
+  "E11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Freedom, not compassion, is the heart of her ethics, though she values generosity."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity: violence against oppressors can be necessary; she supported the Resistance and Algerian independence."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "An Eye for an Eye and The Ethics of Ambiguity: evil will and bad faith are real, not mere ignorance."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity: action involves genuine antinomies and no formula ranks competing claims."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Freedom, not pleasure, is the supreme value in The Ethics of Ambiguity."
+  },
+  "L02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Second Sex: creative transcendence is worth more than the comforts and repetitions of immanence."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pyrrhus and Cineas rejects renunciation; desire and projects are what human existence is."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The introduction to The Second Sex judges situations by freedom, explicitly not by happiness."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity rejects the Stoic inner citadel; material situations can crush freedom."
+  },
+  "L06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity treats resignation as a flight; the oppressed should refuse their lot."
+  },
+  "L07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Ethics of Ambiguity: existence has no pregiven justification; humans give it meaning by their projects."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her memoirs' evident love of life, despite attention to oppression and old age."
+  },
+  "L09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Very Easy Death calls every death an unjustifiable violation; her memoirs record a lasting dread of death."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Her ideal is engagement in the world through action, not withdrawn contemplation."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ethics of Ambiguity: freedom is achieved through resistance and risk; she does not glorify suffering."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her ethic of expansive projects and transcendence rather than restricting wants."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Authenticity against the ready-made values of the 'serious' is central to The Ethics of Ambiguity and her life."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Pyrrhus and Cineas and The Ethics of Ambiguity: detachment is an evasion; we must engage in the world."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Second Sex praises authentic love between free equals but warns against making love one's whole existence."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Second Sex: productive, creative work is the route to transcendence and to women's independence."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her libertarian-left politics; harm comes from oppression more than from absent authority."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Ethics of Ambiguity: only a freedom bent on denying freedom may be denied; close to the harm principle."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Lifelong socialist; The Second Sex and The Coming of Age indict economic inequality."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her socialism and from The Coming of Age, which judges society by its treatment of the old poor."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from her socialism and rejection of bourgeois property rights."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Socialist, but The Second Sex finds Engels's property-based account of women's oppression insufficient."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her democratic socialism and opposition to elites; not a theme she developed."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Second Sex: tradition and custom are the main vehicles of women's oppression."
+  },
+  "P09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity justifies revolt by the oppressed, including violence; she backed Algerian independence."
+  },
+  "P10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Ethics of Ambiguity accepts that action dirties hands but condemns sacrificing individuals to the State."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ethics of Ambiguity's critique of paternalism: one cannot will another's good for them."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from her internationalism and anti-colonial stands; not an explicit doctrine."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Committed socialist; saw capitalism as a system of exploitation."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Accepts the Marxist view of class struggle and adds the oppression of women in The Second Sex."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her ethics of freedom: authority imposed on unconsenting subjects is oppression."
+  },
+  "P16": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "An Eye for an Eye defends a retributive meaning in punishing grave crimes, while admitting punishment ultimately fails."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Second Sex shows women's subordination woven into ordinary upbringing, myth, and daily life; she draws parallels to race and class."
+  },
+  "C01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Ethics of Ambiguity: liberation is possible but nothing guarantees progress."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ethics of Ambiguity rejects Hegelian and deterministic Marxist views of a guaranteed historical end."
+  },
+  "C03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Second Sex sees technology as freeing women from physical disadvantage; Les Belles Images satirises technocratic consumer society."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Literature and Metaphysics: the novel discloses lived, singular truths that abstract systems cannot convey."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Second Sex: genius is made possible by situation; one is not born a genius but becomes one."
+  },
+  "C06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Second Sex: women gained legal rights yet remain unfree; modern freedom is partial."
+  },
+  "C07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Second Sex stresses how girls' education forms them, but holds economic change is also required."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Ethics of Ambiguity: value comes into the world only through human freedom."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "An engaged intellectual: The Second Sex and her activism aim at liberation, not contemplation alone."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: philosophy discloses existence and guides action; it is not a cure for mental distress."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "She refused system-building and criticised Hegel's system for swallowing the individual."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Ethics of Ambiguity: adulthood means questioning the ready-made values of childhood; proof is not her standard."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Ethics of Ambiguity: we must assume our fundamental ambiguity rather than try to dissolve it."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her lifelong demand for lucidity; unreflective living is flight into the 'serious' or immanence."
+  }
+ }
+}

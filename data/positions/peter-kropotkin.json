@@ -1,0 +1,598 @@
+{
+ "id": "peter-kropotkin",
+ "profile": {
+  "displayName": "Peter Kropotkin",
+  "dates": "1842–1921",
+  "blurb": "Kropotkin holds that cooperation, not competition, is the main force in evolution and in human history. He believes people freed from the state and private property would organise a fair and abundant life by voluntary agreement.",
+  "primaryWork": {
+   "title": "Mutual Aid: A Factor of Evolution",
+   "note": "Readable, example-rich case that cooperation runs through animal and human life."
+  },
+  "introBook": {
+   "title": "The Anarchist Prince: A Biographical Study of Peter Kropotkin",
+   "author": "George Woodcock and Ivan Avakumović"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism: all phenomena, including social life, are to be explained mechanically, as matter in motion."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism dismisses metaphysics; the observable natural world is the only reality."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Anarchism: Its Philosophy and Ideal: nature shows no fixed order, only ever-shifting temporary equilibria and evolution."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Anarchism: Its Philosophy and Ideal: harmony results from countless small independent bodies, with no governing centre."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address the status of mathematical objects."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism: nature is explained by mechanical causes; he rejects design and preordained ends."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism: a thoroughgoing materialist; mind is a product of physical and physiological processes."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Anarchist Morality: human acts are the necessary outcome of nature and circumstance, like all natural events."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Modern Science and Anarchism: nature follows discoverable laws grasped by induction, though with no plan behind them."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address this metaphysical question."
+  },
+  "R11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "A materialist and working geographer: the natural world precedes and is independent of minds; Modern Science and Anarchism."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Modern Science and Anarchism and Anarchist Morality reject God and all religious explanation."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He revered nature as the source of morality but rejected all talk of the divine; no counterpart."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejects God's existence outright and metaphysical reasoning generally; Modern Science and Anarchism."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism: only the inductive method of the natural sciences yields knowledge."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ethics: Origin and Development and Mutual Aid: morality grows from sociability in animals and humans, needing no religion."
+  },
+  "G06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "His materialism leaves no soul to survive; Modern Science and Anarchism."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "His materialism excludes rebirth; implied by Modern Science and Anarchism."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his atheism and his account of suffering as produced by social arrangements."
+  },
+  "G09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Sees churches as allies of state and capital, while Ethics credits early Christianity and Buddhism with real moral advances."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism: truth is reached by observation and induction and stated plainly."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism: the inductive-deductive method of natural science is the one way to knowledge."
+  },
+  "K02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Ethics: we inherit social instincts from animal ancestors, but knowledge itself comes from observation and inductive science."
+  },
+  "K03": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Modern Science and Anarchism: scientific laws are improvable approximations, yet science gives reliable knowledge."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address theories of truth."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism: scientific truths hold universally, for nature and society alike."
+  },
+  "K06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Modern Science and Anarchism: the scientific method is to be applied to everything, replacing metaphysics and theology."
+  },
+  "K07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism celebrates nineteenth-century science as revealing nature's real workings."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism rejects Kantian and other metaphysics for direct scientific realism."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on inductive science, though he trusted moral instinct in conduct."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Trusted popular practical sense but also science against received opinion; no clear thesis."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism and An Appeal to the Young: law, history and economics have been shaped to serve rulers."
+  },
+  "K12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Modern Science and Anarchism, which treats metaphysics and dialectics as empty verbal constructions."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism demands evidence by scientific method and rejects faith and authority."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism: mental life is a function of the body, to be studied physiologically."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Anarchism: Its Philosophy and Ideal: psychology shows the person as a federation of many partly independent faculties."
+  },
+  "M03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Anarchist Morality: our acts are determined; free will in the metaphysical sense is an illusion."
+  },
+  "M04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Prisons and Their Moral Influence on Prisoners: society makes its criminals; Anarchist Morality still allows approval and disapproval."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his materialism does not by itself settle it."
+  },
+  "M06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Modern Science and Anarchism expects physiology and psychology to explain mental life fully."
+  },
+  "M07": {
+   "score": -2,
+   "confidence": 2,
+   "basis": "In Russian and French Prisons and Mutual Aid: inherited instincts and social conditions shape character far more than free choice."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Anarchist Morality, which, following Guyau, praises overflowing passion and warns against mutilating impulses."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Anarchist Morality: most moral action is instinctive and habitual rather than consciously reasoned."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address personal identity."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his materialism, which leaves no place for an ultimate reality identical with the self."
+  },
+  "H01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mutual Aid: sociability and mutual support are natural to humans, alongside self-assertion."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Mutual Aid and Ethics oppose Hobbes and Huxley; though Anarchist Morality grants all acts answer some need of the agent."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Mutual Aid: social instincts are inherited from animal ancestors; yet environment largely decides conduct and crime."
+  },
+  "H04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mutual Aid and Ethics: human morality continues animal sociability; no gulf separates us from other species."
+  },
+  "H05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Mutual Aid: human beings developed only in society; individual isolation is a myth of Hobbesian theory."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Mutual Aid praises tribal and village solidarity and blames the state, but he embraces science, industry and abundance."
+  },
+  "H07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Law and Authority: laws and punishments are useless or harmful; people cooperate without them."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Conquest of Bread, which treats women's domestic role as imposed servitude to be abolished."
+  },
+  "H09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Anarchism rejects all rulers; The Conquest of Bread and Mutual Aid credit the creative initiative of ordinary people."
+  },
+  "H10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Social instincts are constant and ancient, but people's behaviour changes strongly with institutions."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics: Origin and Development seeks a scientific, naturalistic morality grounded in mutual aid, justice and self-sacrifice."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics: moral ideas vary in detail but share a natural core and progress toward wider solidarity and equality."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Anarchist Morality: good is what is useful to society or the species; Ethics finds utilitarianism incomplete."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Anarchist Morality praises truthfulness as respect for equals but judges acts by feeling and social benefit, not rigid command."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Anarchist Morality: morality without obligation or sanction, flowing from habit, sympathy and fullness of life, following Guyau."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Anarchist Morality follows Adam Smith: moral feeling comes from sympathy; Ethics adds that reason develops justice."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Mutual Aid: progress widens solidarity from clan to all humanity."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote much on animal sociability but did not address the weight of animal suffering."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ethics criticises Nietzsche's and Stirner's individualism; existing morality is distorted by rulers, not by solidarity."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ethics: self-sacrifice for others is the highest stage of morality; he attacks egoist individualism."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Mutual Aid: society rests on a sense of solidarity wider than love or personal sympathy, completed by justice."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Advocated social revolution, defended tyrannicide in Anarchist Morality, and supported the Allied war effort in 1914."
+  },
+  "E13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from In Russian and French Prisons: wrongdoing stems from social conditions and bodily causes more than ignorance."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his belief that science can establish one natural ethics for humanity."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Anarchist Morality: all acts seek pleasure, but he values fullness and intensity of life above mere enjoyment."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Conquest of Bread, chapter on the need for luxury: once bread is secure, art and science are the highest enjoyments."
+  },
+  "L03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Conquest of Bread: needs should be satisfied and multiplied, not suppressed; he rejects asceticism."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Conquest of Bread aims at well-being for all; Anarchist Morality prizes intensity and fullness of life."
+  },
+  "L05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his insistence that well-being requires material security, and his account of how prison damages people."
+  },
+  "L06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Spirit of Revolt and An Appeal to the Young call for resistance to injustice, not resignation."
+  },
+  "L07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from two sides: nature has no purpose, yet it supplies the basis and direction of morality."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Mutual Aid's picture of nature as full of sociability and joy of life, not only struggle."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address the fear of death."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Fields, Factories and Workshops: brain work and manual work should be combined; science must serve the people."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Anarchist Morality: struggle gives life its intensity; but poverty itself stunts people."
+  },
+  "L12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Conquest of Bread, on the need for luxury: abundance and refined enjoyment for everyone, not austerity."
+  },
+  "L13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Law and Authority and his Memoirs of a Revolutionist: follow conscience against custom, law and rank."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His whole work aims at transforming and enjoying this world; he rejects ascetic and religious withdrawal."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Emphasised wide solidarity; did not rank personal love against other values."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Conquest of Bread on agreeable work and Fields, Factories and Workshops: varied, freely chosen labour is essential to human flourishing."
+  },
+  "P01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The State: Its Historic Role and Law and Authority: the state is the main source of harm, not the remedy."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Law and Authority: rejects legal coercion generally; free agreement and social disapproval handle even harmful conduct."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Conquest of Bread: communism, with all wealth held in common and distributed by need."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Conquest of Bread: to each by need, beginning with bread and shelter for the poorest."
+  },
+  "P05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Conquest of Bread: all wealth is a collective product, so no individual's share can be measured or owned."
+  },
+  "P06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Conquest of Bread: private appropriation, together with the state, is the root of poverty and oppression."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Conquest of Bread and Representative Government: the people must act for themselves, without rulers, deputies or officials."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Mutual Aid praises customary village and guild institutions; Law and Authority attacks inherited law, church and hierarchy."
+  },
+  "P09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Spirit of Revolt and The Conquest of Bread: social revolution and expropriation, with force if resisted."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The State: Its Historic Role condemns rulers and reasons of state altogether."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Law and Authority: government corrupts character; morality grows from free association and mutual aid."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "An internationalist who opposed patriotism of states, though he backed national liberation and France in 1914."
+  },
+  "P13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Conquest of Bread rejects markets and the wage system, and equally rejects state planning."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism: history shows two tendencies in conflict, popular mutual aid and ruling minorities seeking authority."
+  },
+  "P15": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Anarchist communism rests on free agreement alone; all imposed authority is illegitimate."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "In Russian and French Prisons: punishment and prisons should go; antisocial acts call for prevention and fraternal care."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "An Appeal to the Young and The Conquest of Bread: exploitation pervades ordinary economic and domestic life."
+  },
+  "C01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics: Origin and Development traces the widening of moral ideas over history, despite reversals caused by the state."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism: evolution tends toward anarchist communism, as a trend science detects, not a preordained goal."
+  },
+  "C03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Fields, Factories and Workshops and The Conquest of Bread: modern technique can give leisure and plenty to all."
+  },
+  "C04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that science is the route to truth, though he valued art highly."
+  },
+  "C05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Mutual Aid and The Conquest of Bread: progress is the anonymous collective work of the masses."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The State: Its Historic Role: the modern state crushed communal liberties; wage labour is a new servitude."
+  },
+  "C07": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Fields, Factories and Workshops champions integral education, but The Conquest of Bread makes expropriation, not schooling, the cure for social ills."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "A naturalist who loved nature but wrote of mastering it for human needs; no clear thesis."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "An Appeal to the Young: knowledge should be put at the service of the people's emancipation."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of philosophy as a scientific synthesis serving social change."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Modern Science and Anarchism: anarchism is a synthetic philosophy covering nature and society by one method."
+  },
+  "S04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Law and Authority urges questioning every inherited law and authority; yet he relies on established science."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his belief that free association yields harmony among interests."
+  },
+  "S06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his respect for science combined with his demand that thought issue in action."
+  }
+ }
+}

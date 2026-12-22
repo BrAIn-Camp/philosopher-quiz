@@ -1,0 +1,598 @@
+{
+ "id": "michel-foucault",
+ "profile": {
+  "displayName": "Michel Foucault",
+  "dates": "1926–1984",
+  "blurb": "What we take as natural and timeless, such as madness, crime, sexuality, and even the self, was made by particular histories of power and knowledge. Seeing how it was made shows that it can be unmade.",
+  "primaryWork": {
+   "title": "Discipline and Punish",
+   "note": "Vivid history of the prison that shows how modern power shapes people."
+  },
+  "introBook": {
+   "title": "Foucault: A Very Short Introduction",
+   "author": "Gary Gutting"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He declines general metaphysics; his nominalism about bodies and practices does not settle the question."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Archaeology of Knowledge and Nietzsche, Genealogy, History: no hidden essence or depth behind practices and discourses."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nietzsche, Genealogy, History: nothing in man, not even his body, is stable enough to stand outside history."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "The Archaeology of Knowledge: dispersion, discontinuity and multiplicity, against any unifying totality."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never takes a position on mathematical objects."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nietzsche, Genealogy, History: genealogy rejects teleology and finds accident, not purpose, at the origin of things."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his attack on the sovereign subject and consciousness as foundation (The Order of Things)."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His histories stress contingency: what exists was not necessary and can be otherwise (What Is Enlightenment?)."
+  },
+  "R09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Order of Discourse: the world does not turn a legible face toward us; rationalities are plural and historical."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nominalism: madness, delinquency and sexuality exist as objects only within practices; power itself is purely relational (History of Sexuality 1)."
+  },
+  "R11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Brackets the question: objects of knowledge are formed in discursive practices, yet he denies being an idealist."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Works within Nietzsche's death of God (The Order of Things); atheist, though not a campaigner."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his historicizing of reason and his atheism."
+  },
+  "G04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred; Hermeneutics of the Subject treats spirituality as a historical practice of self-transformation, not as a source of truths."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Late interviews: an ethics as aesthetics of existence needs no God, law or science to ground it."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred; Discipline and Punish treats the soul as an effect of power on the body."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular historicism."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Critic of Christian pastoral power and confession, yet drawn to political spirituality and religious counter-conduct (Security, Territory, Population)."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Early essays on Bataille and Blanchot prize limit-experience beyond discourse, but not stillness; his mature work is historical analysis."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Order of Things and Birth of the Clinic: observation is structured by a historical a priori."
+  },
+  "K02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Debate with Chomsky: doubts innate structures and any ahistorical human nature."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: truths are real within regimes but historically contingent; Paul Veyne reads him as a skeptic."
+  },
+  "K04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Truth is produced within games of truth with real effects; he calls his books toolboxes but offers no success theory."
+  },
+  "K05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Truth and Power: each society has its regime of truth, its general politics of truth."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Society Must Be Defended: genealogies are anti-sciences that free subjugated knowledges."
+  },
+  "K07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "His critique targets the human sciences above all; he is more reserved about physics, following Canguilhem."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Order of Things: the episteme sets what can be seen and said, though it is historical, not mental."
+  },
+  "K09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His stated aim is to make what seems self-evident strange and show it was made."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Discipline and Punish and Truth and Power: power and knowledge directly imply one another."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: discourse matters, but problems are about practices and power, not linguistic muddle."
+  },
+  "K13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a norm."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discipline and Punish: the soul is produced by power around the body and is the prison of the body."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Late interviews: the subject is not a substance but a form, not always identical to itself, constituted historically."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Subject and Power, late interviews: power is exercised only over free subjects; freedom is the ontological condition of ethics."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He studies responsibility as an effect of legal and psychiatric practices and takes no stance on compatibilism."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On the Genealogy of Ethics: no given nature, so we must create ourselves as a work of art; but power also makes us."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "History of Madness: reason's mastery was won by silencing unreason."
+  },
+  "M09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Rejects Freudian depth and the repressive hypothesis, yet The Order of Things posits a positive unconscious of knowledge."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of any true self and of metaphysical totality."
+  },
+  "H01": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Rejects the question: in his debate with Chomsky he treats 'human nature' as a historical notion, not a fact that could be good or bad."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Birth of Biopolitics treats homo economicus as a historical construct of liberal government."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Discipline and Punish: individuals are fabricated by discipline; but bodies resist and blank slate is itself a dated notion."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Order of Things: man is a recent invention and may be erased; anti-humanism."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The individual is an effect of power, and care of the self is a social practice; but no communitarian ideal."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "History of Sexuality 1: there is no natural self before power waiting to be liberated."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Discipline and Punish: punishment and discipline produce the delinquency they claim to cure."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "History of Sexuality: sexuality and its identities are historical constructs; inferred for gender roles."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of hierarchy as an effect of power relations, not nature."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Debate with Chomsky and The Order of Things: human nature is a historical concept, not a constant."
+  },
+  "E01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "He distrusts all anthropological universals and treats moral codes as historical."
+  },
+  "E02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Historicist about morals, but he takes sides and never says all are equal."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Discipline and Punish links Bentham's utilitarian calculation to panoptic control."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Late lectures on parrhesia prize courageous truth-telling, but as an ethos, not an absolute rule."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Use of Pleasure distinguishes code-oriented from ethics-oriented moralities and favors the work on oneself."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Norms press on everyone and hardest on the abnormal and marginal, not on a Nietzschean elite."
+  },
+  "E10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Ethics of the Concern for Self: care of the self comes first ethically, but it is not self-interest."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: his ethics centers on freedom and self-formation, not pity."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Debate with Chomsky: one makes war to win; he supported revolts and prison uprisings."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of ideology and false consciousness as explanations of power."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his anti-universalism and agonism."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "History of Sexuality 1 appeals to bodies and pleasures, but he offers no hedonist theory of the good."
+  },
+  "L02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his refusal to rank mind over body and his interviews on intense bodily pleasure."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "History of Sexuality traces renunciation of desire as a historical Christian technology, not a truth."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: freedom and self-transformation, not happiness, are his concerns."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He studies Stoic claims sympathetically without endorsing them."
+  },
+  "L06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "What Is Critique?: the art of not being governed so much; though he admires Stoic exercises."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On the Genealogy of Ethics: with no given essence, life is to be shaped as a work of art."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "L10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Use of Pleasure preface: thinking is worthwhile as a way of becoming other than one is, not as contemplation."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a claim about greatness."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "L13": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Subject and Power: refuse what we are; but he rejects a true self to be faithful to."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his genealogy of Christian renunciation and his this-worldly ethics."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He valued friendship as a way of life but never ranks sources of value."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "History of Sexuality 1: political theory must cut off the king's head; the Hobbesian model misleads."
+  },
+  "P02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "In practice he opposed moral and medical policing of conduct, but he treats liberalism as one more art of government."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his left commitments; he gives no theory of distributive justice."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; he avoids theories of justice."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred; The Birth of Biopolitics analyzes neoliberalism without endorsing this."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Power is not reducible to ownership; he criticizes Marxist economism (Society Must Be Defended)."
+  },
+  "P07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "'Intellectuals and Power': people can speak for themselves; expert authority is a form of power, though he offers no democratic theory."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His genealogies exist to loosen the hold of inherited arrangements."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Useless to Revolt?: revolt is irreducible and deserves respect, but he doubts total Revolution."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He analyzes reason of state descriptively without endorsing it."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Omnes et Singulatim and Discipline and Punish: critique of pastoral power and normalization."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Confronting Governments: Human Rights (1981): an international citizenship of the governed."
+  },
+  "P13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Birth of Biopolitics is analytic; scholars dispute how much sympathy he had for neoliberalism."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Society Must Be Defended: politics as war continued; but power is capillary, not simply held by one class."
+  },
+  "P15": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Subject and Power: rejects consent and legitimacy as the way to analyze power, though anti-authoritarian."
+  },
+  "P16": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Discipline and Punish: corrective, preventive punishment is not gentler but a deeper hold on the person."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discipline and Punish: normalizing power runs through schools, clinics, families, unnoticed; he would add that power is productive."
+  },
+  "C01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nietzsche, Genealogy, History: humanity moves from domination to domination, not toward universal reciprocity."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Archaeology of Knowledge and Nietzsche, Genealogy, History: discontinuity and chance, no telos."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position on technology as such."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "History of Madness: in Goya, Nietzsche, Van Gogh and Artaud unreason speaks what reason silenced."
+  },
+  "C05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "What Is an Author? and Archaeology of Knowledge: anonymous rules and practices, not great subjects."
+  },
+  "C06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Discipline and Punish: the Enlightenment that discovered the liberties also invented the disciplines."
+  },
+  "C07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Discipline and Punish: the school is a disciplinary institution alongside barracks and prison."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "He writes histories of the present as tools for those who struggle, while refusing to prescribe."
+  },
+  "S02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Hermeneutics of the Subject recovers ancient philosophy as care of the self; his own practice is critique."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "He rejects totalising theory in favour of local, specific analyses."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "What Is Critique?: question what is given as self-evident; but no Cartesian proof by the lone subject."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Subject and Power: agonism, a permanent provocation, with no final reconciliation."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Use of Pleasure introduction: the effort to think differently is philosophy's point and a work on oneself."
+  }
+ }
+}

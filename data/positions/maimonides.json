@@ -1,0 +1,598 @@
+{
+ "id": "maimonides",
+ "profile": {
+  "displayName": "Maimonides",
+  "dates": "1138–1204",
+  "blurb": "God is one, bodiless and beyond all description, known only through what he is not and through the order of nature. The Law exists to perfect body and soul so that the mind can come to know and love God.",
+  "primaryWork": {
+   "title": "The Guide of the Perplexed",
+   "note": "His philosophical masterpiece on reason and scripture; an abridged edition is the easiest start."
+  },
+  "introBook": {
+   "title": "Maimonides: Life and Thought",
+   "author": "Moshe Halbertal"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Guide and Mishneh Torah (Foundations of the Torah): God and the separate intellects are incorporeal."
+  },
+  "R02": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Mishneh Torah: only God exists necessarily, but the created world is real and good, with stable natures; it is not a Platonic copy."
+  },
+  "R03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Sublunar matter constantly changes form (Guide III:8), but God is immutable and nature's order is fixed."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Guide I:72 likens the cosmos to one organism, but God is wholly other than creation and beings are really distinct."
+  },
+  "R05": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Guide III.18: universals exist only in the mind. Mathematical truths are certain and fixed, but numbers are not a separate realm."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Guide III:13 and III:25: natural things have final causes and none of God's works is futile; the whole has no knowable end."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Guide I.68 and II: God is intellect, but created matter is real and distinct from Him."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Eight Chapters 8 and Mishneh Torah, Repentance 5: human choice is free; creation itself is God's free act."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nature shows God's wisdom and sublunar physics is demonstrable, but the heavens and God's essence exceed human intellect (Guide I:31, II:24)."
+  },
+  "R10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Guide I:71–73 attacks kalam atomism and occasionalism for denying that things have stable natures."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Guide III:13: the universe does not exist for man and is what it is apart from us."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Mishneh Torah opens with it; Guide II demonstrates God's existence, unity and incorporeality."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Guide I's negative theology: God shares nothing with creatures and is utterly beyond the world."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Guide II:1–2 gives demonstrations of God's existence valid whether the world is eternal or created."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Guide II:25 and II:38: creation is accepted on prophecy since undemonstrable, and prophets grasp more; yet belief must be understood (I:50)."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Guide I:2 makes good and bad accepted opinion, not intellectual truth; binding law is divine, though its purposes are rational (III:26–27)."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Introduction to Pereq Heleq and Laws of Repentance 8: the perfected intellect survives in the world to come."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Never endorses transmigration; his account of the acquired intellect and the world to come leaves no room for it."
+  },
+  "G08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Guide III:10–12: evil is privation, mostly self-inflicted, and good far outweighs it; rebuts al-Razi's complaint."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Guide II:40 and III:27: divine law perfects body and soul; it is humanity's greatest good."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Guide I:59: silence is the truest praise of God; but that apprehension is reached through science and demonstration, not instead of it."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Letter on Astrology names three grounds of belief: demonstration, sense perception, and tradition from prophets and the righteous."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Guide I:34 and Eight Chapters: intellect is at first only a potential; knowledge is acquired by long study."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Guide II.1: some matters, such as God's existence, are demonstrated with certainty."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Guide III:28 separates true beliefs from beliefs merely necessary for social order; usefulness is not truth."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Eight Chapters, preface: accept the truth from whoever says it; draws freely on Greek and Muslim philosophers."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Letter on Astrology: demonstration and the senses are reliable, but so is tradition received from prophets."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Trusts Aristotle's sublunar physics, but Guide II:24 doubts astronomy describes the heavens as they are; notes sciences improve over time."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Guide I:68: intellect in act is one with the form it knows; imagination distorts, intellect does not."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Guide I:73 and II:36–38: imagination is unreliable; even prophecy presupposes a perfected intellect."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Guide I.31 to 36: the multitude's habitual opinions, such as divine corporeality, are false."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Guide I.31 notes habit and upbringing bias belief, but nothing on power determining knowledge."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Guide I dissolves scriptural perplexities by analysing equivocal terms, but treats questions like creation as substantive."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Letter on Astrology: accept only what demonstration, sense or prophetic tradition supports; the multitude may still believe on authority (Guide I:35)."
+  },
+  "M01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Soul is the body's form and the potential intellect a bodily disposition; only the acquired intellect is separate (Guide I:70, I:72)."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Aristotelian soul as form and the enduring acquired intellect; no bundle view."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Laws of Repentance 5 and Eight Chapters 8: free choice is a pillar of the Law; anyone can be righteous or wicked."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Laws of Repentance 5: if acts were compelled, commandments, reward and punishment would be unjust and pointless."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his account of intellect does not settle it."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The problem of subjective experience has no counterpart in his thought; his limits on knowledge concern the heavens and God."
+  },
+  "M07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Eight Chapters 8: no one is born virtuous or vicious; temperament only predisposes."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Eight Chapters and Guide III:8: intellect must govern the appetites and impulses of matter."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his psychology of faculties has no notion of hidden unconscious drives."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: memory is a bodily faculty, while a person's essence is the form, the intellect."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Guide I:52–59: there is no likeness or relation between God and any creature; the intellect conjoins with the Active Intellect only."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Eight Chapters 8: humans are born neither good nor bad; form inclines to good, matter to evil (Guide III:8)."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Laws of Repentance 10: most serve from hope and fear, but service from pure love is possible and is the ideal."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Eight Chapters 8: virtue and vice come by habit, not birth, though temperament predisposes and intellectual capacity varies (Guide I:34)."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Guide I.1: intellect is the image of God in man, setting him above animals."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Guide II:40: man is political by nature; but the final perfection is intellectual and belongs to the individual alone (III:54)."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Guide III:27: ordered society is required for bodily welfare and so for perfection; blames greed for superfluities, not civilisation."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Guide II:40 and III:41: human temperaments vary so widely that law and deterrent punishment are needed."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Mishneh Torah's fixed legal roles for women and his grouping of women with the unlearned."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Guide I:34 and II:36–40: natural capacities differ greatly; prophets and rulers need rare natural and acquired perfection."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Guide III:32: God does not change human nature by miracle, so the Law accommodates it; nature keeps its course in messianic times."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Divine law and human perfection are objective, yet Guide I:2 classes good and bad as accepted opinions, not intelligibles. Disputed."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Guide II:39–40: the Torah is the one perfect divine law, superior to human-made codes."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Commandments serve welfare of body and soul (Guide III:27), but individuals must obey them whatever the case's outcome (III:34)."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Follows rabbinic allowance to bend truth for peace, and Guide III:28 defends socially necessary beliefs that are not strictly true."
+  },
+  "E05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Both: Laws of Character Traits teach virtue as the mean, yet he codifies binding commandments, which themselves train character."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Eight Chapters: virtue is the mean set by reason and the Law; feeling is to be trained, not followed."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mishneh Torah, Gifts to the Poor: relatives come first, then one's own town's poor, then others."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Guide III:48 forbids causing animals pain and says a mother animal suffers as humans do; but man ranks higher (III:17)."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Guide III:34: the Law binds everyone and is not adjusted for exceptional individuals."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Guide III:54: perfection ends in imitating God's loving-kindness, justice and righteousness; charity is a central duty."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Guide III:54 ends in loving-kindness and many commandments teach mercy, but knowledge of God is morality's ground."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mishneh Torah, Laws of Kings and Their Wars and the law of the pursuer, permits and commands force."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Guide III:11: the harms people do one another stem from ignorance, as a blind man stumbles; yet choice and habit matter."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Guide III:54 ranks the four human perfections strictly, with knowledge of God highest."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Guide II.36 and III.8: bodily pleasure, especially touch, is a disgrace; the good is intellectual."
+  },
+  "L02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Introduction to Pereq Heleq: intellectual delight incomparably exceeds bodily pleasure; Guide III:8."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Guide III:12: most evils are self-inflicted through desire for superfluities, though some come from matter and from others."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Eight Chapters 5: life's single aim is knowledge of God, sought from love rather than for any benefit (Laws of Repentance 10)."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Guide III:23 on Job: true happiness is knowledge of God, which no misfortune can disturb."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Guide III:12 and III:23: misery comes from false expectations; Job finds peace by understanding his place."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Guide III:27 and III:54: the human end, knowing God, is set by our nature and the Law."
+  },
+  "L08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Guide III:12 explicitly refutes al-Razi's claim that evils outnumber goods."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Guide III:51: for the perfected, death is a kiss and a release into lasting apprehension; the wicked are cut off."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Guide III:51 and III:54: intellectual apprehension of God is the ultimate human perfection."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Perfection needs long study and discipline (Guide I:34), but he rejects the idea that suffering itself ennobles (III:17, III:24)."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Guide III:12: necessities are few and easy to get; but Eight Chapters 4 rejects asceticism for the mean."
+  },
+  "L13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Life is lived within the Law and community, though one should leave a corrupt society rather than conform (Laws of Character Traits)."
+  },
+  "L14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Guide III.8 and III.51: minimise bodily concerns and keep the mind with God, while living among people."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Guide III:51 and Laws of Repentance 10: love of God through knowledge is the deepest good; other ties are subordinate."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Commentary on Avot and Laws of Torah Study: scholars should support themselves by work, but work serves study."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Guide II:40: differing temperaments make a ruler and law necessary for society; Laws of Kings."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Guide III:27: law must instil true beliefs and virtue, not only prevent mutual wrongdoing; Mishneh Torah enforces religious duties."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Charity is obligatory, but he gives no doctrine on gaps in wealth."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart to this distributive principle in his thought."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mishneh Torah: courts may compel charity, and a king's lawful taxes are binding."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Mishneh Torah protects property in detail; Guide III:12 blames greed for superfluities, not ownership."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Authority lies with the Law, prophets, kings and sages; the multitude are ignorant (Guide I:31–35)."
+  },
+  "P08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Transmitted Law is authoritative, but in science he prefers demonstration to old opinion, even the sages' astronomy (Guide III:14)."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Epistle to Yemen, which counsels endurance under persecution and warns against uprisings."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Laws of Kings lets a king punish beyond ordinary law for public order; Guide III:28 allows necessary beliefs. Still bound by Torah."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Guide II:40 and III:27: a divine law is marked by aiming at the soul's perfection, not only civic order."
+  },
+  "P12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Intellectual perfection is universal, but his legal works centre on Israel's covenant, people and Law."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Guide III:29–32: history is humanity's gradual education out of idolatry under providence."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Authority derives from God's Law and prophecy, not the consent of the governed."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Guide III:41: penalties are scaled to deter, by a crime's frequency, temptation and secrecy; retaliation also retained."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Guide III:32: God weans humanity from idolatry gradually; Laws of Kings sees later religions preparing the messianic age."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Laws of Kings 11–12: history moves toward a natural messianic age when the world is filled with knowledge of God."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his works implies a view of modern technology."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Parables and imagination clothe truths for the many, but truth itself is grasped by intellect (Guide, Introduction)."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Laws of Idolatry 1: Abraham alone recovered monotheism; Moses' unique prophecy founds the Law."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought; he does not compare societies by degree of freedom."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Guide III:11: knowledge of truth removes hatred and harm; the Law is an education and Torah study a universal duty."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Guide III:13: other beings exist for their own sake, not for man; each is good in itself."
+  },
+  "S01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Knowledge of God is the end; right action and social order are means to it and flow from it (Guide III:54)."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Eight Chapters treats ethics as medicine for the soul, but philosophy's main aim is knowledge of God."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He reconciles Law and philosophy, but the Guide is deliberately unsystematic and admits undemonstrable questions."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Guide I:33–34 and III:51: demonstrated belief is the ideal, but one must start from tradition and long preparation."
+  },
+  "S05": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Guide III.15 holds real contradictions impossible, and the work resolves apparent ones; yet he accepts that divine foreknowledge and human freedom exceed our understanding."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Guide III.51 and III.54: intellectual apprehension is itself the best life."
+  }
+ }
+}

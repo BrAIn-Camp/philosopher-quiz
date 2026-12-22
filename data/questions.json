@@ -1,0 +1,1890 @@
+{
+  "domains": [
+    {
+      "code": "R",
+      "name": "Reality"
+    },
+    {
+      "code": "G",
+      "name": "God and the sacred"
+    },
+    {
+      "code": "K",
+      "name": "Knowledge and truth"
+    },
+    {
+      "code": "M",
+      "name": "Mind and self"
+    },
+    {
+      "code": "H",
+      "name": "Human nature"
+    },
+    {
+      "code": "E",
+      "name": "Right and wrong"
+    },
+    {
+      "code": "L",
+      "name": "The good life"
+    },
+    {
+      "code": "P",
+      "name": "Politics and society"
+    },
+    {
+      "code": "C",
+      "name": "History, progress, and culture"
+    },
+    {
+      "code": "S",
+      "name": "Doing philosophy"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R01",
+      "domain": "Reality",
+      "topic": "materialism",
+      "statement": "Everything that exists is ultimately physical: matter and energy, with nothing left over.",
+      "exampleAgree": [
+        "Democritus",
+        "d'Holbach",
+        "Dennett"
+      ],
+      "exampleDisagree": [
+        "Plato",
+        "Berkeley",
+        "Shankara"
+      ]
+    },
+    {
+      "id": "R02",
+      "domain": "Reality",
+      "topic": "appearance and reality",
+      "statement": "The world we see and touch is only a faint copy of a deeper, truer reality.",
+      "exampleAgree": [
+        "Plato",
+        "Plotinus",
+        "Shankara"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Hume",
+        "Nietzsche"
+      ]
+    },
+    {
+      "id": "R03",
+      "domain": "Reality",
+      "topic": "flux",
+      "statement": "Nothing stays the same; constant change is the basic fact about the world.",
+      "exampleAgree": [
+        "Heraclitus",
+        "the Buddha",
+        "Bergson"
+      ],
+      "exampleDisagree": [
+        "Parmenides",
+        "Plato"
+      ]
+    },
+    {
+      "id": "R04",
+      "domain": "Reality",
+      "topic": "monism",
+      "statement": "At the deepest level everything is one, and the separateness of things is an illusion.",
+      "exampleAgree": [
+        "Parmenides",
+        "Spinoza",
+        "Shankara"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Leibniz",
+        "William James"
+      ]
+    },
+    {
+      "id": "R05",
+      "domain": "Reality",
+      "topic": "abstract objects",
+      "statement": "Numbers and mathematical truths exist on their own, whether or not anyone ever thinks about them.",
+      "exampleAgree": [
+        "Plato",
+        "Frege"
+      ],
+      "exampleDisagree": [
+        "Ockham",
+        "Mill",
+        "late Wittgenstein"
+      ]
+    },
+    {
+      "id": "R06",
+      "domain": "Reality",
+      "topic": "purpose in nature",
+      "statement": "Everything in nature has a purpose it is aiming toward.",
+      "exampleAgree": [
+        "Aristotle",
+        "Aquinas",
+        "Zhu Xi"
+      ],
+      "exampleDisagree": [
+        "Democritus",
+        "Spinoza",
+        "Dennett"
+      ]
+    },
+    {
+      "id": "R07",
+      "domain": "Reality",
+      "topic": "idealism",
+      "statement": "The universe is fundamentally made of mind or consciousness, not matter.",
+      "exampleAgree": [
+        "Berkeley",
+        "Hegel",
+        "Vasubandhu"
+      ],
+      "exampleDisagree": [
+        "Hobbes",
+        "Marx",
+        "Quine"
+      ]
+    },
+    {
+      "id": "R08",
+      "domain": "Reality",
+      "topic": "determinism",
+      "statement": "Everything that happens was bound to happen, given what came before.",
+      "exampleAgree": [
+        "Spinoza",
+        "Zeno of Citium",
+        "d'Holbach"
+      ],
+      "exampleDisagree": [
+        "Epicurus",
+        "William James",
+        "Sartre"
+      ]
+    },
+    {
+      "id": "R09",
+      "domain": "Reality",
+      "topic": "rational order",
+      "statement": "The universe has a rational order at its core, and the human mind is able to grasp it.",
+      "exampleAgree": [
+        "Marcus Aurelius",
+        "Leibniz",
+        "Hegel"
+      ],
+      "exampleDisagree": [
+        "Schopenhauer",
+        "Camus",
+        "Zhuangzi"
+      ]
+    },
+    {
+      "id": "R10",
+      "domain": "Reality",
+      "topic": "essences",
+      "statement": "Things have no fixed nature of their own; what a thing is depends entirely on its relations to other things.",
+      "exampleAgree": [
+        "Nagarjuna",
+        "Whitehead",
+        "Derrida"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Aquinas",
+        "Kripke"
+      ]
+    },
+    {
+      "id": "R11",
+      "domain": "Reality",
+      "topic": "mind-independence",
+      "statement": "The world would be exactly as it is even if there were no minds to perceive it.",
+      "exampleAgree": [
+        "Reid",
+        "Russell",
+        "Searle"
+      ],
+      "exampleDisagree": [
+        "Berkeley",
+        "Kant",
+        "Vasubandhu"
+      ]
+    },
+    {
+      "id": "G01",
+      "domain": "God and the sacred",
+      "topic": "theism",
+      "statement": "A God or supreme being exists.",
+      "exampleAgree": [
+        "Aquinas",
+        "Avicenna",
+        "Ramanuja"
+      ],
+      "exampleDisagree": [
+        "d'Holbach",
+        "Russell",
+        "Ajita Kesakambali"
+      ]
+    },
+    {
+      "id": "G02",
+      "domain": "God and the sacred",
+      "topic": "pantheism",
+      "statement": "If anything deserves to be called divine, it is nature or the universe itself, not a being beyond it.",
+      "exampleAgree": [
+        "Spinoza",
+        "Bruno",
+        "Emerson"
+      ],
+      "exampleDisagree": [
+        "Augustine",
+        "Maimonides",
+        "Al-Ghazali"
+      ]
+    },
+    {
+      "id": "G03",
+      "domain": "God and the sacred",
+      "topic": "proofs of God",
+      "statement": "The existence of God can be proven by reasoning alone.",
+      "exampleAgree": [
+        "Anselm",
+        "Aquinas",
+        "Descartes"
+      ],
+      "exampleDisagree": [
+        "Hume",
+        "Kant",
+        "Kierkegaard"
+      ]
+    },
+    {
+      "id": "G04",
+      "domain": "God and the sacred",
+      "topic": "faith",
+      "statement": "Faith can reach truths that reason cannot.",
+      "exampleAgree": [
+        "Pascal",
+        "Kierkegaard",
+        "Al-Ghazali"
+      ],
+      "exampleDisagree": [
+        "Spinoza",
+        "Russell",
+        "Abu Bakr al-Razi"
+      ]
+    },
+    {
+      "id": "G05",
+      "domain": "God and the sacred",
+      "topic": "God and morality",
+      "statement": "Without God there would be no real right or wrong.",
+      "exampleAgree": [
+        "Ockham",
+        "Dostoevsky",
+        "Al-Ghazali"
+      ],
+      "exampleDisagree": [
+        "Socrates",
+        "Mill",
+        "Mencius"
+      ]
+    },
+    {
+      "id": "G06",
+      "domain": "God and the sacred",
+      "topic": "afterlife",
+      "statement": "Some part of us survives the death of the body.",
+      "exampleAgree": [
+        "Plato",
+        "Descartes",
+        "Mulla Sadra"
+      ],
+      "exampleDisagree": [
+        "Epicurus",
+        "Hume",
+        "Wang Chong"
+      ]
+    },
+    {
+      "id": "G07",
+      "domain": "God and the sacred",
+      "topic": "rebirth",
+      "statement": "We live more than one life, and how we act now shapes what comes next.",
+      "exampleAgree": [
+        "the Buddha",
+        "Pythagoras",
+        "Ramanuja"
+      ],
+      "exampleDisagree": [
+        "Lucretius",
+        "Augustine",
+        "Ajita Kesakambali"
+      ]
+    },
+    {
+      "id": "G08",
+      "domain": "God and the sacred",
+      "topic": "problem of evil",
+      "statement": "The amount of suffering in the world makes it hard to believe a good, all-powerful God is in charge.",
+      "exampleAgree": [
+        "Epicurus",
+        "Hume",
+        "Mackie"
+      ],
+      "exampleDisagree": [
+        "Augustine",
+        "Leibniz",
+        "Plantinga"
+      ]
+    },
+    {
+      "id": "G09",
+      "domain": "God and the sacred",
+      "topic": "value of religion",
+      "statement": "On balance, religion does more harm than good.",
+      "exampleAgree": [
+        "Lucretius",
+        "Marx",
+        "Russell"
+      ],
+      "exampleDisagree": [
+        "Burke",
+        "Tocqueville",
+        "William James"
+      ]
+    },
+    {
+      "id": "G10",
+      "domain": "God and the sacred",
+      "topic": "the unsayable",
+      "statement": "The deepest truths can only be experienced directly, in stillness, and cannot be put into words.",
+      "exampleAgree": [
+        "Laozi",
+        "Meister Eckhart",
+        "early Wittgenstein"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Hegel",
+        "Carnap"
+      ]
+    },
+    {
+      "id": "K01",
+      "domain": "Knowledge and truth",
+      "topic": "empiricism",
+      "statement": "All real knowledge comes from experience and observation.",
+      "exampleAgree": [
+        "Locke",
+        "Hume",
+        "Mill"
+      ],
+      "exampleDisagree": [
+        "Plato",
+        "Descartes",
+        "Leibniz"
+      ]
+    },
+    {
+      "id": "K02",
+      "domain": "Knowledge and truth",
+      "topic": "innate knowledge",
+      "statement": "We are born already knowing certain things.",
+      "exampleAgree": [
+        "Plato",
+        "Leibniz",
+        "Chomsky"
+      ],
+      "exampleDisagree": [
+        "Locke",
+        "Mill"
+      ]
+    },
+    {
+      "id": "K03",
+      "domain": "Knowledge and truth",
+      "topic": "skepticism",
+      "statement": "We can never be truly certain of anything.",
+      "exampleAgree": [
+        "Pyrrho",
+        "Sextus Empiricus",
+        "Montaigne"
+      ],
+      "exampleDisagree": [
+        "Descartes",
+        "G.E. Moore",
+        "Rand"
+      ]
+    },
+    {
+      "id": "K04",
+      "domain": "Knowledge and truth",
+      "topic": "pragmatism",
+      "statement": "A belief is true if it works: if acting on it reliably gets good results.",
+      "exampleAgree": [
+        "William James",
+        "Dewey",
+        "Rorty"
+      ],
+      "exampleDisagree": [
+        "Plato",
+        "Russell",
+        "Frege"
+      ]
+    },
+    {
+      "id": "K05",
+      "domain": "Knowledge and truth",
+      "topic": "objective truth",
+      "statement": "Truth is the same for everyone; it does not depend on culture, era, or point of view.",
+      "exampleAgree": [
+        "Plato",
+        "Frege",
+        "Nagel"
+      ],
+      "exampleDisagree": [
+        "Protagoras",
+        "Nietzsche",
+        "Rorty"
+      ]
+    },
+    {
+      "id": "K06",
+      "domain": "Knowledge and truth",
+      "topic": "science as the only way",
+      "statement": "Science is the only reliable way to gain knowledge about the world.",
+      "exampleAgree": [
+        "Comte",
+        "Carnap",
+        "Quine"
+      ],
+      "exampleDisagree": [
+        "Bergson",
+        "Heidegger",
+        "Feyerabend"
+      ]
+    },
+    {
+      "id": "K07",
+      "domain": "Knowledge and truth",
+      "topic": "scientific realism",
+      "statement": "Science is gradually uncovering the world as it really is.",
+      "exampleAgree": [
+        "Popper",
+        "Searle",
+        "David Lewis"
+      ],
+      "exampleDisagree": [
+        "Kuhn",
+        "Feyerabend",
+        "Berkeley"
+      ]
+    },
+    {
+      "id": "K08",
+      "domain": "Knowledge and truth",
+      "topic": "limits of perception",
+      "statement": "Our minds shape the world we experience, so we never see things as they are in themselves.",
+      "exampleAgree": [
+        "Kant",
+        "Schopenhauer"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Reid",
+        "Rand"
+      ]
+    },
+    {
+      "id": "K09",
+      "domain": "Knowledge and truth",
+      "topic": "intuition",
+      "statement": "Intuition and feeling often get closer to the truth than careful reasoning does.",
+      "exampleAgree": [
+        "Pascal",
+        "Bergson",
+        "Zhuangzi"
+      ],
+      "exampleDisagree": [
+        "Descartes",
+        "Russell",
+        "Carnap"
+      ]
+    },
+    {
+      "id": "K10",
+      "domain": "Knowledge and truth",
+      "topic": "common sense",
+      "statement": "Common sense is a trustworthy guide, and we should distrust any theory that contradicts it.",
+      "exampleAgree": [
+        "Aristotle",
+        "Reid",
+        "G.E. Moore"
+      ],
+      "exampleDisagree": [
+        "Parmenides",
+        "Plato",
+        "Nagarjuna"
+      ]
+    },
+    {
+      "id": "K11",
+      "domain": "Knowledge and truth",
+      "topic": "knowledge and power",
+      "statement": "What a society counts as knowledge is shaped by who holds power.",
+      "exampleAgree": [
+        "Marx",
+        "Nietzsche",
+        "Foucault"
+      ],
+      "exampleDisagree": [
+        "Plato",
+        "Frege",
+        "Popper"
+      ]
+    },
+    {
+      "id": "K12",
+      "domain": "Knowledge and truth",
+      "topic": "language",
+      "statement": "Most of the big philosophical problems are really confusions about language.",
+      "exampleAgree": [
+        "late Wittgenstein",
+        "Carnap",
+        "Ryle"
+      ],
+      "exampleDisagree": [
+        "Popper",
+        "Nagel",
+        "Kripke"
+      ]
+    },
+    {
+      "id": "K13",
+      "domain": "Knowledge and truth",
+      "topic": "ethics of belief",
+      "statement": "It is wrong to believe anything without good evidence.",
+      "exampleAgree": [
+        "Locke",
+        "Hume",
+        "Russell"
+      ],
+      "exampleDisagree": [
+        "Pascal",
+        "Kierkegaard",
+        "William James"
+      ]
+    },
+    {
+      "id": "M01",
+      "domain": "Mind and self",
+      "topic": "dualism",
+      "statement": "The mind is something separate from the body and the brain.",
+      "exampleAgree": [
+        "Plato",
+        "Descartes",
+        "Avicenna"
+      ],
+      "exampleDisagree": [
+        "Hobbes",
+        "Ryle",
+        "Dennett"
+      ]
+    },
+    {
+      "id": "M02",
+      "domain": "Mind and self",
+      "topic": "no-self",
+      "statement": "There is no permanent self; what I call \"me\" is a changing bundle of thoughts, feelings, and sensations.",
+      "exampleAgree": [
+        "the Buddha",
+        "Hume",
+        "Parfit"
+      ],
+      "exampleDisagree": [
+        "Descartes",
+        "Reid",
+        "Shankara"
+      ]
+    },
+    {
+      "id": "M03",
+      "domain": "Mind and self",
+      "topic": "free will",
+      "statement": "We have real free will: at least sometimes, we truly could have chosen otherwise.",
+      "exampleAgree": [
+        "Reid",
+        "Kant",
+        "Sartre"
+      ],
+      "exampleDisagree": [
+        "Spinoza",
+        "Schopenhauer",
+        "d'Holbach"
+      ]
+    },
+    {
+      "id": "M04",
+      "domain": "Mind and self",
+      "topic": "responsibility",
+      "statement": "People can fairly be held responsible for what they do even if all their actions have prior causes.",
+      "exampleAgree": [
+        "Hobbes",
+        "Hume",
+        "Dennett"
+      ],
+      "exampleDisagree": [
+        "Epicurus",
+        "Kant",
+        "d'Holbach"
+      ]
+    },
+    {
+      "id": "M05",
+      "domain": "Mind and self",
+      "topic": "machine minds",
+      "statement": "A sufficiently advanced computer could truly think and be conscious.",
+      "exampleAgree": [
+        "Hobbes",
+        "Dennett",
+        "Chalmers"
+      ],
+      "exampleDisagree": [
+        "Descartes",
+        "Searle"
+      ]
+    },
+    {
+      "id": "M06",
+      "domain": "Mind and self",
+      "topic": "consciousness",
+      "statement": "Science will never fully explain what it feels like to be conscious.",
+      "exampleAgree": [
+        "Leibniz",
+        "Nagel",
+        "Chalmers"
+      ],
+      "exampleDisagree": [
+        "Quine",
+        "Dennett",
+        "Patricia Churchland"
+      ]
+    },
+    {
+      "id": "M07",
+      "domain": "Mind and self",
+      "topic": "self-creation",
+      "statement": "Who we are is made by our choices, not handed to us by nature.",
+      "exampleAgree": [
+        "Sartre",
+        "Beauvoir",
+        "Ortega y Gasset"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Mencius",
+        "Schopenhauer"
+      ]
+    },
+    {
+      "id": "M08",
+      "domain": "Mind and self",
+      "topic": "reason and passion",
+      "statement": "Reason should be in charge of our emotions and desires.",
+      "exampleAgree": [
+        "Plato",
+        "Epictetus",
+        "Kant"
+      ],
+      "exampleDisagree": [
+        "Hume",
+        "Rousseau",
+        "Nietzsche"
+      ]
+    },
+    {
+      "id": "M09",
+      "domain": "Mind and self",
+      "topic": "the unconscious",
+      "statement": "Most of what drives us lies below the surface, hidden from our own awareness.",
+      "exampleAgree": [
+        "Spinoza",
+        "Schopenhauer",
+        "Nietzsche"
+      ],
+      "exampleDisagree": [
+        "Descartes",
+        "Locke",
+        "Sartre"
+      ]
+    },
+    {
+      "id": "M10",
+      "domain": "Mind and self",
+      "topic": "personal identity",
+      "statement": "I would still be me even if all my memories were erased.",
+      "exampleAgree": [
+        "Aquinas",
+        "Reid",
+        "Bernard Williams"
+      ],
+      "exampleDisagree": [
+        "Locke",
+        "Parfit"
+      ]
+    },
+    {
+      "id": "M11",
+      "domain": "Mind and self",
+      "topic": "self and absolute",
+      "statement": "Your innermost self and the ultimate reality of the universe are one and the same.",
+      "exampleAgree": [
+        "Shankara",
+        "Vivekananda",
+        "Emerson"
+      ],
+      "exampleDisagree": [
+        "the Buddha",
+        "Ramanuja",
+        "Aquinas"
+      ]
+    },
+    {
+      "id": "H01",
+      "domain": "Human nature",
+      "topic": "innate goodness",
+      "statement": "People are inherently good.",
+      "exampleAgree": [
+        "Mencius",
+        "Rousseau",
+        "Wang Yangming"
+      ],
+      "exampleDisagree": [
+        "Xunzi",
+        "Augustine",
+        "Hobbes"
+      ]
+    },
+    {
+      "id": "H02",
+      "domain": "Human nature",
+      "topic": "self-interest",
+      "statement": "Deep down, everyone acts out of self-interest.",
+      "exampleAgree": [
+        "Han Feizi",
+        "Hobbes",
+        "Stirner"
+      ],
+      "exampleDisagree": [
+        "Mencius",
+        "Hume",
+        "Kropotkin"
+      ]
+    },
+    {
+      "id": "H03",
+      "domain": "Human nature",
+      "topic": "blank slate",
+      "statement": "We are born as blank slates; upbringing and environment make us who we are.",
+      "exampleAgree": [
+        "Locke",
+        "Mill",
+        "Marx"
+      ],
+      "exampleDisagree": [
+        "Plato",
+        "Schopenhauer",
+        "Chomsky"
+      ]
+    },
+    {
+      "id": "H04",
+      "domain": "Human nature",
+      "topic": "human uniqueness",
+      "statement": "Humans are fundamentally different from, and higher than, other animals.",
+      "exampleAgree": [
+        "Aristotle",
+        "Descartes",
+        "Kant"
+      ],
+      "exampleDisagree": [
+        "Zhuangzi",
+        "Montaigne",
+        "Singer"
+      ]
+    },
+    {
+      "id": "H05",
+      "domain": "Human nature",
+      "topic": "relational self",
+      "statement": "We only become fully human through our relationships and community; the self-made individual is a fiction.",
+      "exampleAgree": [
+        "Confucius",
+        "Aristotle",
+        "Mbiti"
+      ],
+      "exampleDisagree": [
+        "Stirner",
+        "Thoreau",
+        "Rand"
+      ]
+    },
+    {
+      "id": "H06",
+      "domain": "Human nature",
+      "topic": "corruption by civilization",
+      "statement": "Civilization has corrupted us; people were better off living more simply and naturally.",
+      "exampleAgree": [
+        "Laozi",
+        "Diogenes",
+        "Rousseau"
+      ],
+      "exampleDisagree": [
+        "Xunzi",
+        "Hobbes",
+        "Voltaire"
+      ]
+    },
+    {
+      "id": "H07",
+      "domain": "Human nature",
+      "topic": "need for restraint",
+      "statement": "Without firm rules and punishments, most people would behave badly.",
+      "exampleAgree": [
+        "Xunzi",
+        "Han Feizi",
+        "Hobbes"
+      ],
+      "exampleDisagree": [
+        "Mencius",
+        "Laozi",
+        "Kropotkin"
+      ]
+    },
+    {
+      "id": "H08",
+      "domain": "Human nature",
+      "topic": "gender",
+      "statement": "The different ways men and women live come mostly from upbringing and custom, not from nature.",
+      "exampleAgree": [
+        "Wollstonecraft",
+        "Mill",
+        "Beauvoir"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Rousseau",
+        "Schopenhauer"
+      ]
+    },
+    {
+      "id": "H09",
+      "domain": "Human nature",
+      "topic": "natural hierarchy",
+      "statement": "Some people are naturally fit to lead, and others to follow.",
+      "exampleAgree": [
+        "Plato",
+        "Aristotle",
+        "Nietzsche"
+      ],
+      "exampleDisagree": [
+        "Rousseau",
+        "Paine",
+        "Bakunin"
+      ]
+    },
+    {
+      "id": "H10",
+      "domain": "Human nature",
+      "topic": "fixed human nature",
+      "statement": "Human nature never really changes, whatever the era or society.",
+      "exampleAgree": [
+        "Machiavelli",
+        "Hume",
+        "Schopenhauer"
+      ],
+      "exampleDisagree": [
+        "Marx",
+        "Dewey",
+        "Sartre"
+      ]
+    },
+    {
+      "id": "E01",
+      "domain": "Right and wrong",
+      "topic": "moral truth",
+      "statement": "There are moral truths that hold no matter what anyone believes.",
+      "exampleAgree": [
+        "Plato",
+        "Kant",
+        "Parfit"
+      ],
+      "exampleDisagree": [
+        "Protagoras",
+        "Ayer",
+        "Mackie"
+      ]
+    },
+    {
+      "id": "E02",
+      "domain": "Right and wrong",
+      "topic": "moral relativism",
+      "statement": "Right and wrong differ from culture to culture, and no culture's morality is better than another's.",
+      "exampleAgree": [
+        "Protagoras",
+        "Zhuangzi",
+        "Montaigne"
+      ],
+      "exampleDisagree": [
+        "Plato",
+        "Kant",
+        "Nussbaum"
+      ]
+    },
+    {
+      "id": "E03",
+      "domain": "Right and wrong",
+      "topic": "consequences",
+      "statement": "The right thing to do is whatever produces the best overall results.",
+      "exampleAgree": [
+        "Mozi",
+        "Bentham",
+        "Singer"
+      ],
+      "exampleDisagree": [
+        "Kant",
+        "Anscombe",
+        "Nozick"
+      ]
+    },
+    {
+      "id": "E04",
+      "domain": "Right and wrong",
+      "topic": "absolute rules",
+      "statement": "It is always wrong to lie, even to protect someone.",
+      "exampleAgree": [
+        "Augustine",
+        "Kant"
+      ],
+      "exampleDisagree": [
+        "Plato",
+        "Machiavelli",
+        "Mill"
+      ]
+    },
+    {
+      "id": "E05",
+      "domain": "Right and wrong",
+      "topic": "character",
+      "statement": "Being good is about having good character, more than following rules or calculating outcomes.",
+      "exampleAgree": [
+        "Confucius",
+        "Aristotle",
+        "MacIntyre"
+      ],
+      "exampleDisagree": [
+        "Kant",
+        "Bentham"
+      ]
+    },
+    {
+      "id": "E06",
+      "domain": "Right and wrong",
+      "topic": "feeling and morality",
+      "statement": "Morality comes from feeling and sympathy, not from reason.",
+      "exampleAgree": [
+        "Hume",
+        "Adam Smith",
+        "Schopenhauer"
+      ],
+      "exampleDisagree": [
+        "Plato",
+        "Kant",
+        "Korsgaard"
+      ]
+    },
+    {
+      "id": "E07",
+      "domain": "Right and wrong",
+      "topic": "impartiality",
+      "statement": "We owe as much to a stranger on the other side of the world as to our own family.",
+      "exampleAgree": [
+        "Mozi",
+        "Bentham",
+        "Singer"
+      ],
+      "exampleDisagree": [
+        "Confucius",
+        "Mencius",
+        "Bernard Williams"
+      ]
+    },
+    {
+      "id": "E08",
+      "domain": "Right and wrong",
+      "topic": "animals",
+      "statement": "The suffering of animals matters as much as the suffering of humans.",
+      "exampleAgree": [
+        "Mahavira",
+        "Bentham",
+        "Singer"
+      ],
+      "exampleDisagree": [
+        "Aquinas",
+        "Descartes",
+        "Kant"
+      ]
+    },
+    {
+      "id": "E09",
+      "domain": "Right and wrong",
+      "topic": "morality as restraint",
+      "statement": "Conventional morality mostly serves to hold exceptional people back.",
+      "exampleAgree": [
+        "Stirner",
+        "Nietzsche",
+        "Rand"
+      ],
+      "exampleDisagree": [
+        "Kant",
+        "Mill",
+        "Rawls"
+      ]
+    },
+    {
+      "id": "E10",
+      "domain": "Right and wrong",
+      "topic": "self-interest as virtue",
+      "statement": "Pursuing your own interest is the proper purpose of your life; self-sacrifice is not a virtue.",
+      "exampleAgree": [
+        "Yang Zhu",
+        "Stirner",
+        "Rand"
+      ],
+      "exampleDisagree": [
+        "Mozi",
+        "Comte",
+        "Levinas"
+      ]
+    },
+    {
+      "id": "E11",
+      "domain": "Right and wrong",
+      "topic": "compassion",
+      "statement": "Compassion is the heart of morality.",
+      "exampleAgree": [
+        "Mencius",
+        "Shantideva",
+        "Schopenhauer"
+      ],
+      "exampleDisagree": [
+        "Spinoza",
+        "Kant",
+        "Nietzsche"
+      ]
+    },
+    {
+      "id": "E12",
+      "domain": "Right and wrong",
+      "topic": "pacifism",
+      "statement": "Violence is never justified, even in self-defense or for a just cause.",
+      "exampleAgree": [
+        "Mahavira",
+        "Tolstoy",
+        "Gandhi"
+      ],
+      "exampleDisagree": [
+        "Aquinas",
+        "Machiavelli",
+        "Fanon"
+      ]
+    },
+    {
+      "id": "E13",
+      "domain": "Right and wrong",
+      "topic": "wrongdoing as ignorance",
+      "statement": "People do wrong only out of ignorance; anyone who truly knew what was right would do it.",
+      "exampleAgree": [
+        "Socrates",
+        "Plato",
+        "Wang Yangming"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Augustine",
+        "Hume"
+      ]
+    },
+    {
+      "id": "E14",
+      "domain": "Right and wrong",
+      "topic": "conflicting values",
+      "statement": "Human values are many and can truly conflict, with no single right way to rank them.",
+      "exampleAgree": [
+        "William James",
+        "Berlin",
+        "Bernard Williams"
+      ],
+      "exampleDisagree": [
+        "Plato",
+        "Kant",
+        "Bentham"
+      ]
+    },
+    {
+      "id": "L01",
+      "domain": "The good life",
+      "topic": "pleasure",
+      "statement": "Pleasure is the only thing that is good in itself.",
+      "exampleAgree": [
+        "Aristippus",
+        "Epicurus",
+        "Bentham"
+      ],
+      "exampleDisagree": [
+        "Plato",
+        "Kant",
+        "Nozick"
+      ]
+    },
+    {
+      "id": "L02",
+      "domain": "The good life",
+      "topic": "higher pleasures",
+      "statement": "Some pleasures, like art and understanding, are simply worth more than others, like food and comfort.",
+      "exampleAgree": [
+        "Plato",
+        "Aristotle",
+        "Mill"
+      ],
+      "exampleDisagree": [
+        "Aristippus",
+        "Bentham"
+      ]
+    },
+    {
+      "id": "L03",
+      "domain": "The good life",
+      "topic": "desire",
+      "statement": "Desire is the root of all suffering.",
+      "exampleAgree": [
+        "the Buddha",
+        "Epictetus",
+        "Schopenhauer"
+      ],
+      "exampleDisagree": [
+        "Aristippus",
+        "Nietzsche",
+        "Deleuze"
+      ]
+    },
+    {
+      "id": "L04",
+      "domain": "The good life",
+      "topic": "happiness",
+      "statement": "Happiness is the whole point of life.",
+      "exampleAgree": [
+        "Epicurus",
+        "Bentham",
+        "Mill"
+      ],
+      "exampleDisagree": [
+        "Kant",
+        "Kierkegaard",
+        "Nietzsche"
+      ]
+    },
+    {
+      "id": "L05",
+      "domain": "The good life",
+      "topic": "virtue and happiness",
+      "statement": "A truly good person can be happy even in poverty, pain, or prison.",
+      "exampleAgree": [
+        "Socrates",
+        "Diogenes",
+        "Epictetus"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Hume",
+        "Mill"
+      ]
+    },
+    {
+      "id": "L06",
+      "domain": "The good life",
+      "topic": "acceptance",
+      "statement": "Peace of mind comes from accepting what we cannot control.",
+      "exampleAgree": [
+        "Zhuangzi",
+        "Epictetus",
+        "Marcus Aurelius"
+      ],
+      "exampleDisagree": [
+        "Marx",
+        "Camus",
+        "Fanon"
+      ]
+    },
+    {
+      "id": "L07",
+      "domain": "The good life",
+      "topic": "meaning",
+      "statement": "Life has no built-in meaning; any meaning it has, we must create ourselves.",
+      "exampleAgree": [
+        "Nietzsche",
+        "Sartre",
+        "Camus"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Aquinas",
+        "Tolstoy"
+      ]
+    },
+    {
+      "id": "L08",
+      "domain": "The good life",
+      "topic": "pessimism",
+      "statement": "Life contains more suffering than joy.",
+      "exampleAgree": [
+        "Schopenhauer",
+        "Zapffe",
+        "Benatar"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Leibniz",
+        "Emerson"
+      ]
+    },
+    {
+      "id": "L09",
+      "domain": "The good life",
+      "topic": "death",
+      "statement": "Death is nothing to fear.",
+      "exampleAgree": [
+        "Socrates",
+        "Zhuangzi",
+        "Epicurus"
+      ],
+      "exampleDisagree": [
+        "Unamuno",
+        "Nagel"
+      ]
+    },
+    {
+      "id": "L10",
+      "domain": "The good life",
+      "topic": "contemplation",
+      "statement": "A life devoted to thinking and understanding is the highest kind of life.",
+      "exampleAgree": [
+        "Aristotle",
+        "Plotinus",
+        "Spinoza"
+      ],
+      "exampleDisagree": [
+        "Marx",
+        "Dewey",
+        "Arendt"
+      ]
+    },
+    {
+      "id": "L11",
+      "domain": "The good life",
+      "topic": "struggle",
+      "statement": "Struggle and hardship are necessary for a person to become great.",
+      "exampleAgree": [
+        "Mencius",
+        "Seneca",
+        "Nietzsche"
+      ],
+      "exampleDisagree": [
+        "Laozi",
+        "Epicurus",
+        "Bentham"
+      ]
+    },
+    {
+      "id": "L12",
+      "domain": "The good life",
+      "topic": "simplicity",
+      "statement": "The best life is a simple one, with few possessions and few wants.",
+      "exampleAgree": [
+        "Diogenes",
+        "Thoreau",
+        "Gandhi"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Hume",
+        "Rand"
+      ]
+    },
+    {
+      "id": "L13",
+      "domain": "The good life",
+      "topic": "authenticity",
+      "statement": "We should be true to ourselves, even when it means breaking with what society expects.",
+      "exampleAgree": [
+        "Emerson",
+        "Kierkegaard",
+        "Sartre"
+      ],
+      "exampleDisagree": [
+        "Confucius",
+        "Burke",
+        "MacIntyre"
+      ]
+    },
+    {
+      "id": "L14",
+      "domain": "The good life",
+      "topic": "detachment",
+      "statement": "The highest good is to free ourselves from attachment to the world.",
+      "exampleAgree": [
+        "the Buddha",
+        "Plotinus",
+        "Shankara"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Nietzsche",
+        "Dewey"
+      ]
+    },
+    {
+      "id": "L15",
+      "domain": "The good life",
+      "topic": "love of particular people",
+      "statement": "Love for particular people (family, friends, partners) is what gives life its deepest value.",
+      "exampleAgree": [
+        "Confucius",
+        "Montaigne",
+        "Bernard Williams"
+      ],
+      "exampleDisagree": [
+        "the Buddha",
+        "Epictetus",
+        "Plotinus"
+      ]
+    },
+    {
+      "id": "L16",
+      "domain": "The good life",
+      "topic": "work",
+      "statement": "Meaningful work is central to a good life.",
+      "exampleAgree": [
+        "Hegel",
+        "Marx",
+        "Simone Weil"
+      ],
+      "exampleDisagree": [
+        "Zhuangzi",
+        "Aristotle",
+        "Russell"
+      ]
+    },
+    {
+      "id": "P01",
+      "domain": "Politics and society",
+      "topic": "strong government",
+      "statement": "People need a strong government to keep them from harming one another.",
+      "exampleAgree": [
+        "Xunzi",
+        "Han Feizi",
+        "Hobbes"
+      ],
+      "exampleDisagree": [
+        "Laozi",
+        "Bakunin",
+        "Kropotkin"
+      ]
+    },
+    {
+      "id": "P02",
+      "domain": "Politics and society",
+      "topic": "limits of freedom",
+      "statement": "The only good reason to limit someone's freedom is to prevent harm to others.",
+      "exampleAgree": [
+        "Mill",
+        "Hayek",
+        "Nozick"
+      ],
+      "exampleDisagree": [
+        "Plato",
+        "Confucius",
+        "Aquinas"
+      ]
+    },
+    {
+      "id": "P03",
+      "domain": "Politics and society",
+      "topic": "equality",
+      "statement": "A just society would have no large gaps between rich and poor.",
+      "exampleAgree": [
+        "Rousseau",
+        "Marx",
+        "Kropotkin"
+      ],
+      "exampleDisagree": [
+        "Nietzsche",
+        "Hayek",
+        "Nozick"
+      ]
+    },
+    {
+      "id": "P04",
+      "domain": "Politics and society",
+      "topic": "the worst off",
+      "statement": "Society should be arranged so that its worst-off members do as well as possible.",
+      "exampleAgree": [
+        "Mozi",
+        "Rawls",
+        "Sen"
+      ],
+      "exampleDisagree": [
+        "Nietzsche",
+        "Rand",
+        "Nozick"
+      ]
+    },
+    {
+      "id": "P05",
+      "domain": "Politics and society",
+      "topic": "earnings and tax",
+      "statement": "People have a right to keep what they earn; taxing it to give to others is a kind of theft.",
+      "exampleAgree": [
+        "Spencer",
+        "Rand",
+        "Nozick"
+      ],
+      "exampleDisagree": [
+        "Marx",
+        "Rawls",
+        "Singer"
+      ]
+    },
+    {
+      "id": "P06",
+      "domain": "Politics and society",
+      "topic": "private property",
+      "statement": "Private property is the root of most social evils.",
+      "exampleAgree": [
+        "Rousseau",
+        "Proudhon",
+        "Marx"
+      ],
+      "exampleDisagree": [
+        "Locke",
+        "Hume",
+        "Hayek"
+      ]
+    },
+    {
+      "id": "P07",
+      "domain": "Politics and society",
+      "topic": "democracy",
+      "statement": "Ordinary people, not experts or elites, should have the final say in how society is run.",
+      "exampleAgree": [
+        "Rousseau",
+        "Paine",
+        "Dewey"
+      ],
+      "exampleDisagree": [
+        "Plato",
+        "Confucius",
+        "Han Feizi"
+      ]
+    },
+    {
+      "id": "P08",
+      "domain": "Politics and society",
+      "topic": "tradition",
+      "statement": "Long-standing traditions usually hold more wisdom than any one generation's new ideas.",
+      "exampleAgree": [
+        "Confucius",
+        "Burke",
+        "Oakeshott"
+      ],
+      "exampleDisagree": [
+        "Bentham",
+        "Paine",
+        "Marx"
+      ]
+    },
+    {
+      "id": "P09",
+      "domain": "Politics and society",
+      "topic": "revolution",
+      "statement": "When a society is deeply unjust, it should be overturned, by force if necessary.",
+      "exampleAgree": [
+        "Marx",
+        "Bakunin",
+        "Fanon"
+      ],
+      "exampleDisagree": [
+        "Hobbes",
+        "Burke",
+        "Gandhi"
+      ]
+    },
+    {
+      "id": "P10",
+      "domain": "Politics and society",
+      "topic": "dirty hands",
+      "statement": "A ruler sometimes has to lie, break promises, or be cruel for the good of the state.",
+      "exampleAgree": [
+        "Han Feizi",
+        "Kautilya",
+        "Machiavelli"
+      ],
+      "exampleDisagree": [
+        "Mencius",
+        "Erasmus",
+        "Kant"
+      ]
+    },
+    {
+      "id": "P11",
+      "domain": "Politics and society",
+      "topic": "making citizens good",
+      "statement": "Government should help make its citizens good people, not just keep them safe and free.",
+      "exampleAgree": [
+        "Plato",
+        "Aristotle",
+        "Al-Farabi"
+      ],
+      "exampleDisagree": [
+        "Locke",
+        "Mill",
+        "Rawls"
+      ]
+    },
+    {
+      "id": "P12",
+      "domain": "Politics and society",
+      "topic": "world citizenship",
+      "statement": "We are citizens of the world first, and of our own country second.",
+      "exampleAgree": [
+        "Diogenes",
+        "Kant",
+        "Nussbaum"
+      ],
+      "exampleDisagree": [
+        "Rousseau",
+        "Hegel",
+        "Carl Schmitt"
+      ]
+    },
+    {
+      "id": "P13",
+      "domain": "Politics and society",
+      "topic": "free markets",
+      "statement": "Free markets, left mostly alone, do more for human well-being than government planning.",
+      "exampleAgree": [
+        "Adam Smith",
+        "Spencer",
+        "Hayek"
+      ],
+      "exampleDisagree": [
+        "Marx",
+        "Dewey",
+        "Adorno"
+      ]
+    },
+    {
+      "id": "P14",
+      "domain": "Politics and society",
+      "topic": "power struggle",
+      "statement": "The history of society is, at bottom, a struggle between the powerful and the powerless.",
+      "exampleAgree": [
+        "Marx",
+        "Gramsci",
+        "Fanon"
+      ],
+      "exampleDisagree": [
+        "Confucius",
+        "Burke",
+        "Hayek"
+      ]
+    },
+    {
+      "id": "P15",
+      "domain": "Politics and society",
+      "topic": "consent",
+      "statement": "No authority (government, employer, or church) is legitimate unless the people under it freely consent.",
+      "exampleAgree": [
+        "Locke",
+        "Bakunin",
+        "Chomsky"
+      ],
+      "exampleDisagree": [
+        "Confucius",
+        "Aquinas",
+        "Burke"
+      ]
+    },
+    {
+      "id": "P16",
+      "domain": "Politics and society",
+      "topic": "punishment",
+      "statement": "Punishment should aim to prevent future harm, not to make wrongdoers suffer what they deserve.",
+      "exampleAgree": [
+        "Plato",
+        "Bentham"
+      ],
+      "exampleDisagree": [
+        "Kant",
+        "Hegel"
+      ]
+    },
+    {
+      "id": "P17",
+      "domain": "Politics and society",
+      "topic": "hidden oppression",
+      "statement": "Oppression by class, race, and gender is built into everyday life in ways most people do not notice.",
+      "exampleAgree": [
+        "Beauvoir",
+        "Foucault",
+        "bell hooks"
+      ],
+      "exampleDisagree": [
+        "Hayek",
+        "Rand",
+        "Scruton"
+      ]
+    },
+    {
+      "id": "C01",
+      "domain": "History, progress, and culture",
+      "topic": "moral progress",
+      "statement": "Humanity is making moral progress over time.",
+      "exampleAgree": [
+        "Kant",
+        "Comte",
+        "Mill"
+      ],
+      "exampleDisagree": [
+        "Rousseau",
+        "Schopenhauer",
+        "MacIntyre"
+      ]
+    },
+    {
+      "id": "C02",
+      "domain": "History, progress, and culture",
+      "topic": "direction of history",
+      "statement": "History is heading somewhere; it has a direction and a goal.",
+      "exampleAgree": [
+        "Augustine",
+        "Hegel",
+        "Marx"
+      ],
+      "exampleDisagree": [
+        "Ibn Khaldun",
+        "Popper",
+        "Foucault"
+      ]
+    },
+    {
+      "id": "C03",
+      "domain": "History, progress, and culture",
+      "topic": "technology",
+      "statement": "Modern technology is making human life shallower, not better.",
+      "exampleAgree": [
+        "Thoreau",
+        "Heidegger",
+        "Byung-Chul Han"
+      ],
+      "exampleDisagree": [
+        "Bacon",
+        "Dewey",
+        "Dennett"
+      ]
+    },
+    {
+      "id": "C04",
+      "domain": "History, progress, and culture",
+      "topic": "art",
+      "statement": "Art and beauty reveal truths that reason and science cannot.",
+      "exampleAgree": [
+        "Schelling",
+        "Schopenhauer",
+        "Tagore"
+      ],
+      "exampleDisagree": [
+        "Plato",
+        "Bentham",
+        "Carnap"
+      ]
+    },
+    {
+      "id": "C05",
+      "domain": "History, progress, and culture",
+      "topic": "great individuals",
+      "statement": "Great individuals (geniuses, heroes, founders) are what move history forward.",
+      "exampleAgree": [
+        "Machiavelli",
+        "Emerson",
+        "Nietzsche"
+      ],
+      "exampleDisagree": [
+        "Marx",
+        "Tolstoy",
+        "Spencer"
+      ]
+    },
+    {
+      "id": "C06",
+      "domain": "History, progress, and culture",
+      "topic": "modern freedom",
+      "statement": "Modern society has made people freer than they have ever been.",
+      "exampleAgree": [
+        "Hegel",
+        "Mill",
+        "Popper"
+      ],
+      "exampleDisagree": [
+        "Rousseau",
+        "Marcuse",
+        "Foucault"
+      ]
+    },
+    {
+      "id": "C07",
+      "domain": "History, progress, and culture",
+      "topic": "education",
+      "statement": "Education is the key to solving most of society's problems.",
+      "exampleAgree": [
+        "Confucius",
+        "Wollstonecraft",
+        "Dewey"
+      ],
+      "exampleDisagree": [
+        "Han Feizi",
+        "Augustine",
+        "Schopenhauer"
+      ]
+    },
+    {
+      "id": "C08",
+      "domain": "History, progress, and culture",
+      "topic": "value of nature",
+      "statement": "The natural world has value in itself, apart from any use it has for humans.",
+      "exampleAgree": [
+        "Thoreau",
+        "Midgley",
+        "Vine Deloria Jr."
+      ],
+      "exampleDisagree": [
+        "Bacon",
+        "Descartes",
+        "Kant"
+      ]
+    },
+    {
+      "id": "S01",
+      "domain": "Doing philosophy",
+      "topic": "changing the world",
+      "statement": "The point of thinking about the world is to change it, not just to understand it.",
+      "exampleAgree": [
+        "Marx",
+        "Dewey",
+        "Freire"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Hegel",
+        "Oakeshott"
+      ]
+    },
+    {
+      "id": "S02",
+      "domain": "Doing philosophy",
+      "topic": "philosophy as therapy",
+      "statement": "Philosophy is mainly a kind of therapy: a way of healing the troubles of the mind.",
+      "exampleAgree": [
+        "Epicurus",
+        "Sextus Empiricus",
+        "late Wittgenstein"
+      ],
+      "exampleDisagree": [
+        "Hegel",
+        "Frege",
+        "Russell"
+      ]
+    },
+    {
+      "id": "S03",
+      "domain": "Doing philosophy",
+      "topic": "system",
+      "statement": "A good explanation of the world should fit together as one complete system.",
+      "exampleAgree": [
+        "Aquinas",
+        "Spinoza",
+        "Hegel"
+      ],
+      "exampleDisagree": [
+        "Montaigne",
+        "Kierkegaard",
+        "Nietzsche"
+      ]
+    },
+    {
+      "id": "S04",
+      "domain": "Doing philosophy",
+      "topic": "radical doubt",
+      "statement": "You should doubt everything you were taught until you can prove it for yourself.",
+      "exampleAgree": [
+        "Abu Bakr al-Razi",
+        "Descartes",
+        "Zera Yacob"
+      ],
+      "exampleDisagree": [
+        "Confucius",
+        "Burke",
+        "Gadamer"
+      ]
+    },
+    {
+      "id": "S05",
+      "domain": "Doing philosophy",
+      "topic": "paradox",
+      "statement": "Some contradictions can never be resolved, and wisdom means learning to live with them.",
+      "exampleAgree": [
+        "Heraclitus",
+        "Kierkegaard",
+        "Unamuno"
+      ],
+      "exampleDisagree": [
+        "Aristotle",
+        "Leibniz",
+        "Russell"
+      ]
+    },
+    {
+      "id": "S06",
+      "domain": "Doing philosophy",
+      "topic": "overthinking",
+      "statement": "Thinking too much gets in the way of living well.",
+      "exampleAgree": [
+        "Laozi",
+        "Zhuangzi",
+        "Hume"
+      ],
+      "exampleDisagree": [
+        "Socrates",
+        "Aristotle",
+        "Spinoza"
+      ]
+    }
+  ]
+}

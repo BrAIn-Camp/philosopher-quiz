@@ -1,0 +1,598 @@
+{
+ "id": "baruch-spinoza",
+ "profile": {
+  "displayName": "Baruch Spinoza",
+  "dates": "1632–1677",
+  "blurb": "There is only one substance, God or Nature, and everything, ourselves included, follows from it with strict necessity. Freedom and lasting joy come from understanding this order, which loosens the grip of the passions.",
+  "primaryWork": {
+   "title": "Ethics",
+   "note": "His whole system, from God to human freedom, set out in geometrical order."
+  },
+  "introBook": {
+   "title": "Spinoza: A Very Short Introduction",
+   "author": "Roger Scruton"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics II: thought and extension are equally basic attributes of substance; neither reduces to the other."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ethics I: God is the immanent cause of all things; finite things express God directly, and reality equals perfection."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics I: substance is eternal and immutable; only finite modes change, following fixed and eternal laws."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics I: there is one substance and all things are its modes; modes are real expressions, though, not sheer illusion."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics, where geometrical truths are eternal, against Letter 12, where number and measure are aids of the imagination."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ethics I Appendix: final causes are human fictions; nature has no ends set before it."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics II: thought and extension are parallel attributes; neither is more basic than the other."
+  },
+  "R08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ethics I, proposition 29: nothing in nature is contingent; all things are determined by the necessity of the divine nature."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ethics II: the order and connection of ideas matches that of things; reason has adequate knowledge of God's essence."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Ethics III: each thing has its own essence, its striving to persist, though finite things are determined by other finite things."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: extension is conceived through itself, not through thought; yet an idea of every body necessarily exists in God."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Ethics I: God, a substance of infinite attributes, necessarily exists. His God is not the personal God of tradition."
+  },
+  "G02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ethics IV Preface: 'God, or Nature'; God is the immanent, not the transcendent, cause of all things."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ethics I, proposition 11 offers several a priori demonstrations of God's necessary existence."
+  },
+  "G04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Theological-Political Treatise: faith aims at obedience and piety, not truth; truth belongs to reason alone."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics IV Preface: good and evil are notions we form relative to human striving, not divine commands."
+  },
+  "G06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics V, proposition 23: the mind cannot be wholly destroyed with the body; something eternal remains, though without memory."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ethics V: the mind's eternity is not continued duration, and memory depends on the body; rebirth is excluded."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics I Appendix: storms and diseases expose the providential, human-centred God as a prejudice; evil is not a real feature."
+  },
+  "G09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Theological-Political Treatise: superstition breeds strife and servitude, yet a simple religion of justice and charity serves the multitude."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics: intuitive knowledge is the highest, but it is intellectual and fully articulable, as the geometrical method shows."
+  },
+  "K01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ethics II and Emendation of the Intellect: random experience yields only confused, inadequate ideas; reason and intuition give knowledge."
+  },
+  "K02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Emendation of the Intellect: the intellect has native tools and a given true idea; common notions are present in all."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ethics II, proposition 43: whoever has a true idea knows it is true and cannot doubt it."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics II: truth is its own standard, an adequate idea agreeing with its object, not a matter of utility."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Ethics: adequate ideas are the same in every mind; truth is eternal."
+  },
+  "K06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Theological-Political Treatise: only natural reason, not revelation, gives knowledge of nature; but his science is deductive, not experimental."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics II: reason perceives things truly, as they are in themselves; nature is wholly intelligible."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics II: imagination reflects our body's state, but reason, by proposition 44, grasps things as they are in themselves."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics: affects and imagination are confused ideas; the highest knowledge is intellectual intuition built on reason."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ethics I Appendix dismantles the common prejudices of free will, purpose in nature, and a human-like God."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Theological-Political Treatise Preface: rulers and clergy cultivate superstition to keep the multitude obedient."
+  },
+  "K12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ethics II, proposition 47 scholium: most controversies arise because people do not rightly apply names to things."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics' demand for adequate ideas, tempered by the Treatise's allowance of pious beliefs that need not be true."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ethics II and III, proposition 2: mind and body are one and the same thing under two attributes."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics II: the mind is the complex idea of the body, not a substance; yet each thing has an essence."
+  },
+  "M03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ethics I Appendix and II, proposition 48: free will is an illusion born of ignorance of causes."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letter 78 to Oldenburg: wrongdoers act necessarily yet may rightly be restrained, as a rabid dog is; blame as desert is dropped."
+  },
+  "M05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Ethics II, proposition 13 scholium: every body has a mind proportioned to the body's complexity."
+  },
+  "M06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his rationalism: nothing is unintelligible, and mind follows from God's nature as necessarily as body."
+  },
+  "M07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ethics: we are modes determined by our nature and external causes; undetermined self-creation is impossible."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics IV and V: freedom is living by reason's guidance, though reason masters affects only by becoming a stronger affect."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Ethics I Appendix and III: people are conscious of their appetites but ignorant of the causes that determine them."
+  },
+  "M10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics IV, proposition 39 scholium: of the Spanish poet who lost his memory, he would hardly call him the same man."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ethics V: the mind is part of God's infinite intellect and its love is God's own; but a mode, not substance."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ethics and Political Treatise: people are by nature subject to passions and often enemies; nature itself is neither good nor evil."
+  },
+  "H02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Ethics III and IV: each thing strives to preserve its being, and virtue is seeking one's own true advantage."
+  },
+  "H03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ethics: each individual has its own nature and striving, and the intellect has inborn ideas."
+  },
+  "H04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ethics III Preface: man is not a kingdom within a kingdom but a part of nature under the same laws."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics IV: nothing is more useful to man than man; the rational person is freer in a state than in solitude."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics IV, proposition 35 scholium mocks those who praise rustic life and despise human society."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Theological-Political Treatise and Political Treatise: the multitude follow passion, not reason, so states must rule by hope and fear."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Political Treatise, final chapter: women's subordination comes from natural weakness, not from custom."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Theological-Political Treatise: democracy is the most natural regime and all share one nature; yet he excludes women and servants."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Political Treatise and Ethics III Preface: human nature and its affects are everywhere and always the same."
+  },
+  "E01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Ethics IV: good and evil are relative to us and nothing in things themselves, yet reason's dictates hold for everyone."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Outside the state nothing is sin, but Ethics IV gives one model of human nature by which all lives are measured."
+  },
+  "E03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Ethics IV: good is what truly serves one's own power and understanding, not aggregate outcomes."
+  },
+  "E04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics IV, proposition 72: the free man always acts honestly, never deceptively, even to save his life."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics IV: virtue is power of acting from one's own nature; strength of character, as tenacity and nobility."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics IV, proposition 50: pity is useless in one who lives by reason; right action follows from understanding."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; reason seeks for others the good it seeks for itself, but he ranks no obligations."
+  },
+  "E08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ethics IV, proposition 37 scholium: we may use animals as we please; objections rest on superstition and unmanly pity."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics IV: humility and repentance are not virtues for the free, yet they usefully restrain the multitude."
+  },
+  "E10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics IV, propositions 20 to 22: striving to preserve oneself is the foundation of virtue; reason shows this includes others' good."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Ethics IV, proposition 50: pity is in itself bad and useless; we should help from reason alone."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Political works: right extends as far as power, and states may use force; though Ethics says repay hatred with love."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ethics IV: evil comes from inadequate ideas, but mere true knowledge cannot restrain an affect; we see the better, follow the worse."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ethics IV, proposition 28: the mind's highest good is the knowledge of God, by which all else is ranked."
+  },
+  "L01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Ethics IV: joy is good in itself, but the good is whatever increases our power; the highest good is knowing God."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics IV and V: active joys of understanding surpass bodily titillation, which can be excessive; moderate pleasures remain good."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics III: desire is the very essence of man; bondage comes from passive affects, not from desire as such."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Emendation of the Intellect seeks a continuous, supreme joy; Ethics V names blessedness as our salvation and freedom."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ethics V, proposition 42 scholium: the wise man has true peace of mind; yet IV admits external causes far surpass our power."
+  },
+  "L06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Ethics IV Appendix and V, proposition 6: understanding things as necessary gives the mind power over affects and calm acceptance."
+  },
+  "L07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: nature has no purposes and we form our own model of human nature; yet blessedness follows from our nature."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics IV: sadness is always bad and melancholy condemned; cheerfulness is the mark of a well-ordered life."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Ethics IV, proposition 67: the free man thinks of nothing less than death; V, proposition 38: understanding lessens fear of it."
+  },
+  "L10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ethics IV and V: the mind's highest good and virtue is to understand; blessedness is the intellectual love of God."
+  },
+  "L11": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: excellence is difficult and rare, but we grow in power through joy and understanding; sadness only weakens us."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Emendation rejects wealth, honour and sensual pleasure as ends; Ethics IV still commends moderate enjoyment of good things."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: freedom is acting from one's own nature; yet the free man obeys laws and avoids needless offence."
+  },
+  "L14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Emendation and Ethics V: love of perishable things enslaves, but the cure is understanding and loving Nature, not fleeing it."
+  },
+  "L15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics V: the highest value is the intellectual love of God; friendship is useful and good but subordinate."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a component of the good life."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Theological-Political Treatise chapter 16 and Political Treatise: because people follow passion, a sovereign power is needed for security."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Theological-Political Treatise chapter 20: thought and speech must be free and vices cannot all be legislated; sovereign authority over action stays broad."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Only scattered constitutional proposals in the Political Treatise; no general view on inequality."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Ethics IV Appendix says care of the poor falls to society, but he states no distributive principle."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Political works: there is no property in the state of nature; ownership exists only by the commonwealth's decision."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Political Treatise: commerce and private wealth serve peace in republics, though monarchies should hold land publicly."
+  },
+  "P07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Theological-Political Treatise chapter 16: democracy is the most natural and freest form of state."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Theological-Political Treatise subjects Scripture and inherited authority to rational criticism; only regime change is treated cautiously."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Theological-Political Treatise chapter 18: the English revolution only replaced one tyrant with another; subjects must obey the sovereign."
+  },
+  "P10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Political Treatise: a state keeps faith only while useful; the people's welfare is supreme law; Machiavelli is praised as wise."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Theological-Political Treatise chapter 20: the state's purpose is freedom; Political Treatise names security, though peace includes strength of mind."
+  },
+  "P12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Theological-Political Treatise chapter 19: piety toward one's country is the highest piety a person can show."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Equates right with power but gives no theory of history as conflict between rulers and ruled."
+  },
+  "P15": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Political works: right is coextensive with power; sovereignty arises from the multitude's transfer yet lasts as long as power does."
+  },
+  "P16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Letter 78 and Ethics IV, proposition 51 scholium: punish to protect the public, as one kills a rabid dog, without indignation."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Notes people fight for their servitude as if for salvation, but treats gender hierarchy as natural; no clear answer."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Political Treatise: human nature and passions stay constant; he offers no story of moral advance."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ethics I Appendix: nature acts for no end at all; this excludes any goal of history."
+  },
+  "C03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Emendation of the Intellect, which counts mechanics and medicine among aids to human perfection."
+  },
+  "C04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics I Appendix: beauty and ugliness are ways of imagining, not properties of things or sources of knowledge."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed as a general claim."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Anachronistic; he praised Amsterdam's freedom but stated no such general claim."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Emendation, which includes education in its programme, against his view that most people need laws, not reasons."
+  },
+  "C08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ethics IV Appendix: besides humans, we may preserve or destroy natural things according to our use."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Political Treatise: his aim is not to mock, lament or condemn human actions but to understand them."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Emendation speaks of healing the intellect; Ethics V offers remedies for the affects, leading to blessedness."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Ethics deduces God, mind, emotion and freedom in one geometrical system."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Emendation rejects methodical doubt, since a true idea certifies itself; yet he accepts nothing on mere authority."
+  },
+  "S05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Ethics: reality is wholly intelligible; apparent contradictions belong to inadequate ideas and vanish with understanding."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Ethics IV and V: understanding is the mind's virtue, power and highest joy."
+  }
+ }
+}

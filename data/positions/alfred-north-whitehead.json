@@ -1,0 +1,598 @@
+{
+ "id": "alfred-north-whitehead",
+ "profile": {
+  "displayName": "Alfred North Whitehead",
+  "dates": "1861–1947",
+  "blurb": "The world is made of events, not things: brief moments of feeling that inherit the past and add something new. Everything is connected with everything else, and a persuasive God lures the whole toward beauty.",
+  "primaryWork": {
+   "title": "Science and the Modern World",
+   "note": "His most readable major book, from modern science's history to his own organic view."
+  },
+  "introBook": {
+   "title": "Process-Relational Philosophy: An Introduction to Alfred North Whitehead",
+   "author": "C. Robert Mesle"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Science and the Modern World: 'scientific materialism' mistakes an abstraction, vacuous matter, for concrete reality."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Process and Reality: the ontological principle locates all reasons in actual occasions; eternal objects are abstract potentials, not truer things."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Process and Reality: actuality is process, and creativity is the ultimate category, though forms and order endure within it."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Process and Reality: the many become one and are increased by one; interconnected but irreducibly plural actualities."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Science and the Modern World, Process and Reality: eternal objects are timeless, but exist only as entertained by actual entities, including God."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Process and Reality, The Function of Reason: every actual occasion has a subjective aim at satisfaction, though many are trivial."
+  },
+  "R07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Process and Reality: all actualities are drops of experience with physical and mental poles, but consciousness is rare and late."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Process and Reality: past conditions each occasion, but its final decision is self-creation; whatever is determinable is determined, freedom remains."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Science and the Modern World and Process and Reality: rational faith in an order of things, though no scheme is ever final."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Process and Reality, principle of relativity: every item is involved in others' becoming; no substance exists independently."
+  },
+  "R11": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Science and the Modern World: the world transcends our knowing it, though in Process and Reality everything real is itself some form of experience."
+  },
+  "G01": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Process and Reality, Religion in the Making: God is a real actual entity, primordial and consequent, though not omnipotent creator."
+  },
+  "G02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Process and Reality: God and World are mutually immanent and transcendent, so neither pantheism nor a wholly separate being."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Science and the Modern World and Religion in the Making: metaphysics requires a God, but strict proof is impossible and experience is needed."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Religion in the Making: religious intuition supplies evidence, but dogmas must be tested by reason and metaphysics."
+  },
+  "G05": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Religion in the Making: moral order is an aspect of aesthetic order, which derives from God's immanence, though not from divine command."
+  },
+  "G06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Religion in the Making is neutral on surviving souls; Process and Reality teaches objective immortality in God and the world."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never took a position on rebirth."
+  },
+  "G08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Religion in the Making, Process and Reality: an omnipotent God would author evil; God is the fellow-sufferer who works by persuasion."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Religion in the Making: religion has a horrifying record and is not necessarily good, but remains humanity's greatest hope."
+  },
+  "G10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Modes of Thought: philosophy resembles mysticism in seeking unspoken depths, but its task is to rationalize them in language."
+  },
+  "K01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Process and Reality: knowledge starts from and returns to experience, but widened beyond sense observation and extended by imaginative generalization."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on innate knowledge."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Process and Reality preface: the merest hint of dogmatic certainty about first things is folly; he nonetheless rejects scepticism."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Function of Reason and Adventures of Ideas: success tests ideas, but truth is conformity of appearance to reality."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Adventures of Ideas: truth is conformation of appearance to reality, though every formulation is partial and perspectival."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Science and the Modern World: poetry, religion and aesthetic experience are evidence science leaves out."
+  },
+  "K07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Science and the Modern World: science advances genuinely, but its abstractions are mistaken for concrete reality and are later overthrown."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Process and Reality inverts Kant: subject emerges from the world, and causal efficacy gives direct feeling of actual things."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Modes of Thought, Process and Reality: feeling is more basic than clear thought, but rational scrutiny must refine intuition."
+  },
+  "K10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Process and Reality: practice we cannot help presupposing must be explained by metaphysics, yet common sense contains errors about substance."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He writes of climates of opinion, not of power shaping knowledge."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Process and Reality: language misleads through subject-predicate form, yet philosophy tackles real metaphysical questions about the world."
+  },
+  "K13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Science and the Modern World: science itself rests on an instinctive faith in order that evidence cannot establish."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Science and the Modern World: Cartesian bifurcation of mind and matter is rejected; mentality is a pole of every occasion."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Process and Reality: a person is a society of successive occasions, not an enduring substance, though with inherited unity."
+  },
+  "M03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Process and Reality: each occasion decides its own final form, leaving genuine freedom beyond past conditions."
+  },
+  "M04": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Process and Reality: every act inherits prior causes, yet its final self-determination grounds responsibility; he denies that causes settle everything."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Science and the Modern World and Modes of Thought: physical science omits feeling, value and aim from its abstractions."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Process and Reality: an occasion is its own becoming and self-creation, but always out of an inherited past."
+  },
+  "M08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Function of Reason: reason disciplines and directs appetite toward better living, though feeling is primary."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Process and Reality: consciousness flickers; most experience is dim, unconscious physical and conceptual feeling."
+  },
+  "M10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Process and Reality: identity is inherited character through a chain of occasions, much of it below conscious memory."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Process and Reality: we are finite actualities distinct from God, though the same creativity runs through all."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No doctrine of innate goodness or badness."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Adventures of Ideas and Process and Reality: feeling others' feelings is basic, and aims reach beyond the present self."
+  },
+  "H03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on the blank slate."
+  },
+  "H04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Modes of Thought: humans differ from animals only in degree, but the extent of that degree makes a real difference."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Process and Reality, Adventures of Ideas: individuals arise from relations, though solitariness (Religion in the Making) also matters."
+  },
+  "H06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Adventures of Ideas: civilization is the advance toward truth, beauty, adventure, art and peace."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Adventures of Ideas: civilization is victory of persuasion over force, though some compulsion always remains necessary."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No developed position."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No developed position."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Adventures of Ideas: ideas and customs slowly transform human beings; no static species or society is maintained."
+  },
+  "E01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Religion in the Making, Modes of Thought: value and harmony are objective, though no moral code is absolute for every situation."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Adventures of Ideas, Modes of Thought: codes vary with circumstances, yet all are judged by general ideals of harmony and importance."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Modes of Thought: morality maximizes importance and value in experience, not simply happiness; includes quality and relevance to the future."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Modes of Thought, where he denies that specific codes such as the commandments hold in every situation."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Religion in the Making and Aims of Education: stresses inner character and a sense of greatness over rules."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Process and Reality: value begins in feeling and sympathy, but morality needs rational breadth of outlook."
+  },
+  "E07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "E08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Modes of Thought: destroying an animal may matter less or more by its importance; Process and Reality says life's robbery needs justification."
+  },
+  "E09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Adventures of Ideas: rigid codes can stifle adventure and novelty for everybody, but he does not exalt exceptional individuals."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Adventures of Ideas: Peace is self-forgetful, surpassing concern for personality; morality widens interest beyond the self."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Process and Reality praises tender, persuasive love, though morality's core for him is wide harmony and importance."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Adventures of Ideas prefers persuasion but admits force as necessary; he supported Britain in the First World War."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on the Socratic thesis."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Process and Reality, Adventures of Ideas: incompatible perfections exist, so finite realization always excludes other goods; harmony remains the ideal."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Adventures of Ideas: beauty, truth, adventure and peace are ends, and intensity of experience is richer than pleasure."
+  },
+  "L02": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Adventures of Ideas: grades of harmony and intensity differ; Aims of Education exalts style, art and understanding."
+  },
+  "L03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Function of Reason: appetition and the urge to live better drive all advance."
+  },
+  "L04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Adventures of Ideas: aims at beauty, adventure and Peace, which include tragedy, not mere happiness."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed directly."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Adventures of Ideas: Peace is trust in the efficacy of beauty amid tragedy, not passive resignation or anaesthesia."
+  },
+  "L07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Process and Reality, Modes of Thought: value and aim pervade the universe, though each occasion adds its own."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No tally of suffering against joy."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed directly."
+  },
+  "L10": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from The Aims of Education: thought should serve the art of living and be joined to action and beauty."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Adventures of Ideas: discord, adventure and tragedy are needed for higher perfection; he does not glorify hardship itself."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Function of Reason: life's urge is to live, live well and live better, enriching experience."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Religion in the Making: religion is what one does with solitariness; values originality above conformity."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Religion in the Making and Process and Reality affirm the world's value and perpetual advance, contrasting Buddhist escape from it."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Adventures of Ideas links Peace with love for individuals broadening to humanity; beauty, not kinship, is his deepest value."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Aims of Education, Adventures of Ideas: work should be transfused with intellectual and moral vision and enjoyment."
+  },
+  "P01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Adventures of Ideas: some coercion is needed for social coordination, but persuasion marks civilized order."
+  },
+  "P02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Adventures of Ideas: freedom means effective opportunity for purpose and needs coordination, beyond Mill's individualist liberty."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his liberal, reformist politics and Adventures of Ideas' criticism of industrial slavery; no explicit equality principle."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Adventures of Ideas: absolute individual with absolute property rights is a false abstraction; he supported moderate reform."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Adventures of Ideas criticizes outdated property notions without blaming social evils mainly on property."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Adventures of Ideas: values democratic freedom but also autonomous expert professions and wise leadership."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Symbolism, Process and Reality: societies need reverence for symbols but must revise them fearlessly; advance keeps order amid change."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Symbolism, Adventures of Ideas: revolution may be necessary at times, but gradual persuasion is the civilized way."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position on the state's moral role."
+  },
+  "P12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Adventures of Ideas: pure laissez-faire competition failed and produced industrial slavery; modern commerce needs coordination and foresight."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Adventures of Ideas: history shows ideas gradually persuading and civilizing amid senseless forces, not basically class struggle."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Adventures of Ideas: persuasion is superior to compulsion, though he discusses autonomous institutions and never makes consent absolute."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Adventures of Ideas: slavery was an unexamined presupposition of ancient society, and every age has such hidden assumptions."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Adventures of Ideas: the ideal of human dignity slowly undermined slavery, though advance is never guaranteed."
+  },
+  "C02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Adventures of Ideas, Process and Reality: a creative advance lured toward beauty, but with no final goal or endpoint."
+  },
+  "C03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Science and the Modern World: mechanized industry and professionalism impoverish aesthetic life, but technology also frees and improves."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Science and the Modern World: Wordsworth and Shelley witness to concrete value that science leaves out."
+  },
+  "C05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Adventures of Ideas: general ideas and senseless agencies drive history; individuals are their carriers."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Adventures of Ideas: modern society ended slavery and spread freedom, yet industrial conditions limited it anew."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Aims of Education: a people that does not value trained intelligence is doomed; education must be living."
+  },
+  "C08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Modes of Thought, Science and the Modern World: every actuality has value for itself, for others and for the whole."
+  },
+  "S01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Function of Reason: reason serves the art of life practically, but speculative understanding is also an end."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Process and Reality: philosophy is speculative cosmology and critic of abstractions, not healing of the mind."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Process and Reality: speculative philosophy seeks a coherent, logical, necessary system for all experience, though always provisional."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Process and Reality, Modes of Thought: rejects Cartesian doubt and proof as philosophy's method; appeal is to self-evidence and practice."
+  },
+  "S05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Process and Reality: turns oppositions into contrasts through a shift of meaning, but accepts final opposites and incompleteness."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Function of Reason: reason promotes the art of life; though Introduction to Mathematics praises operations performed without thinking."
+  }
+ }
+}

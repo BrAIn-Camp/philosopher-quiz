@@ -1,0 +1,598 @@
+{
+ "id": "g-w-f-hegel",
+ "profile": {
+  "displayName": "G. W. F. Hegel",
+  "dates": "1770–1831",
+  "blurb": "Reality is a single rational whole, Spirit, that comes to know itself through nature, human history, and thought. Every partial view breaks down in contradiction and is taken up into a fuller one, so truth is found only in the whole.",
+  "primaryWork": {
+   "title": "Introduction to the Philosophy of History",
+   "note": "His most accessible text: reason and freedom unfolding in world history."
+  },
+  "introBook": {
+   "title": "Hegel: A Very Short Introduction",
+   "author": "Peter Singer"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Encyclopaedia: nature is the Idea in its otherness; the absolute is Spirit, not matter."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Science of Logic: essence must appear; he rejects a beyond behind appearances, though sensuous immediacy is not the full truth."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Science of Logic: becoming is the first concrete thought and everything finite passes away, within an eternal Idea."
+  },
+  "R04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The true is the whole, but difference is real; Phenomenology's Preface mocks the night in which all cows are black."
+  },
+  "R05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Thought-determinations are objective, but he treats number and mathematics as external, subordinate forms of cognition."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Science of Logic on teleology and life: inner purposiveness, after Aristotle, is truer than mechanism."
+  },
+  "R07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Phenomenology and Encyclopaedia: the absolute is Spirit and the Idea, though not any finite consciousness."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Logic: causal necessity is a subordinate category; nature contains real contingency and spirit is self-determining."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Philosophy of Right, Preface: what is rational is actual; reason governs the world and thought can comprehend it."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Science of Logic: finite things are what they are through negation and relation, though the Concept gives them determinate nature."
+  },
+  "R11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Absolute idealism: nature precedes finite minds in time, but it is the Idea externalised and has its truth in spirit."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Lectures on the Philosophy of Religion: God is absolute Spirit, though conceived in a heterodox, philosophical way."
+  },
+  "G02": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "He rejects both a God beyond the world and pantheism's deified nature; God is Spirit realised in the world."
+  },
+  "G03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Lectures on the Proofs of the Existence of God defend the ontological argument against Kant."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Encyclopaedia, against Jacobi's immediate knowing: philosophy grasps in concepts what religion holds in picture-thinking."
+  },
+  "G05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Ethical life is rational Spirit actualised, which he calls divine, but not a matter of divine command."
+  },
+  "G06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He speaks of spirit's immortality as its eternal quality, not clearly personal survival; interpretation disputed."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Lectures on religion treat transmigration as a lower, pictorial notion of spirit's immortality."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Lectures on the Philosophy of History: history is a slaughter-bench, yet his philosophy of history is expressly a theodicy."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Encyclopaedia and Lectures on the Philosophy of Religion: religion is a form of absolute spirit holding the truth in images."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Phenomenology: the ineffable is the untrue; truth exists only in the articulated concept."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Encyclopaedia Logic: empiricism is a one-sided position; thought must transform what experience gives."
+  },
+  "K02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He rejects ready-made innate ideas but holds reason is implicit in mind and developed by education."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Phenomenology of Spirit ends in absolute knowing; scepticism is a stage that is overcome."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Phenomenology criticises utility as the standpoint of Enlightenment; truth is the agreement of a thing with its concept."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Truth is absolute and one, yet it unfolds historically; each philosophy is its own time grasped in thought."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Encyclopaedia: the empirical sciences work with finite categories of the understanding; speculative philosophy is the higher knowledge."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Empirical science yields real but partial truth that philosophy of nature must complete conceptually."
+  },
+  "K08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Encyclopaedia Logic and Phenomenology: Kant's unknowable thing-in-itself is an empty abstraction."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Phenomenology's Preface attacks Romantic appeals to intuition and feeling in place of the labour of the concept."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Phenomenology's Preface: common sense is the fixed understanding that speculative thought must dissolve."
+  },
+  "K11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Knowledge is shaped by the spirit of the age, but he explains this by reason's development, not power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "For Hegel philosophical oppositions are real moments of the Concept to be thought through, not verbal muddles."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Philosophy of Right: the modern subject's right to accept only what it sees as rational."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Encyclopaedia Philosophy of Spirit: soul is the ideality of the body; dualism of two things is rejected."
+  },
+  "M02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The I is not a fixed substance but self-relating activity, mediated by others; yet it is no bundle."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right: freedom is the will's essence, but arbitrary choice is only a subordinate moment of it."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Philosophy of Right: responsibility belongs to the rational will; punishment honours the criminal as rational."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; his account of spirit does not settle the question."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Phenomenology's critique of observing reason and phrenology: spirit is not a bone."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Spirit is only what it makes itself, but through history and ethical life rather than individual choice."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right: drives must be purified into a rational system; yet nothing great happens without passion."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Philosophy of History: the cunning of reason works through agents unaware of what their passions accomplish."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity through memory loss."
+  },
+  "M11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Religion and Encyclopaedia: God knows himself in human spirit's knowledge of God."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Philosophy of Religion: that man is by nature evil is deeper than natural goodness; nature must be overcome."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Particular interest drives civil society and history, but ethical life and the state transcend it."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Formation by culture is essential, yet it develops a rational nature already implicit."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Encyclopaedia: humans are thinking spirit; animals belong to nature. Thought distinguishes man from beast."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Phenomenology on recognition and Philosophy of Right on ethical life: selfhood exists only through others and institutions."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophy of History: the state of nature is one of injustice and violence; freedom is achieved through culture."
+  },
+  "H07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Law and state are necessary, but they hold through ethical disposition and trust rather than fear."
+  },
+  "H08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophy of Right, on the family: the difference of the sexes is natural and given ethical significance."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He rejects natural slavery but assigns government to a monarch and trained civil servants, history to world-historical individuals."
+  },
+  "H10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophy of History: spirit transforms itself through epochs as consciousness of freedom grows."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Philosophy of Right: the good is objective and rational, against the subjectivism of mere conviction."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Philosophy of History ranks peoples and epochs by their consciousness of freedom."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Phenomenology and Philosophy of Right criticise utility as a shallow Enlightenment standard."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his critique of Kantian formalism: abstract exceptionless rules ignore concrete ethical life."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right: virtue is rectitude within ethical life's institutions; abstract rules and utility both fall short."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right, Preface: attacks grounding ethics on feeling and the heart, as in Fries."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right: duties are concrete, arising from family, civil society, and one's own state."
+  },
+  "E08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right: animals have no rights and may be owned as things."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "World-historical individuals may trample ordinary morality, but customary ethical life is rational, not a fetter."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right: self-interest has its place in civil society, but sacrifice for the state is ethical."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics rests on rational institutions and duty, not on sentiment."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophy of Right: war is an ethical moment preserving the health of peoples."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Lectures on the History of Philosophy accept Aristotle's criticism of Socrates; evil is the will asserting its particularity."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Aesthetics and Phenomenology on Antigone: ethical powers truly collide, but conflict is resolved in a higher unity."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Freedom and spirit's self-knowledge, not pleasure, are the end."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ranking of art, religion, and philosophy as spirit's highest satisfactions."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Phenomenology: desire is a necessary moment of self-consciousness; passion is history's driving force."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Philosophy of History: history is not the soil of happiness; periods of happiness are blank pages."
+  },
+  "L05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Phenomenology: Stoic inner freedom is abstract; real freedom needs actual recognition and institutions."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right, Preface: reconciliation with actuality by comprehending its reason, not passive resignation."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Philosophy of History: the world has a rational final end, spirit's consciousness of its freedom."
+  },
+  "L08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He calls history a slaughter-bench, yet rejects lamentation because the suffering serves reason's end."
+  },
+  "L09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Phenomenology's Preface: the life of spirit does not shrink from death but endures it."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Encyclopaedia closes with Aristotle on thought thinking itself; philosophy is absolute Spirit's highest form."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Phenomenology: the labour of the negative; the bondsman's work and fear form genuine selfhood."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right: the multiplication of needs in civil society is a liberation from natural simplicity."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "He criticises the beautiful soul and Romantic self-will; duty lies in one's station, though subjective freedom has rights."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "He criticises withdrawal from the world; spirit is free by being at home in actuality."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Philosophy of Right: love grounds the family, an essential but lower sphere than the state and absolute spirit."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Phenomenology: labour forms the self; Philosophy of Right: one's estate and corporation give honour."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Philosophy of Right affirms a strong state, but as freedom's actuality, not mere protection from harm."
+  },
+  "P02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right: the state is not a device for protecting individuals; freedom is realised in ethical institutions."
+  },
+  "P03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right accepts inequality in civil society while treating poverty and the rabble as an unsolved evil."
+  },
+  "P04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Philosophy of Right: poverty is a wrong, but the state's aim is freedom's actuality, not the worst-off's maximum."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right: property is a right, but the state's higher claim, including taxation, is legitimate."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right: property is the first embodiment of free personality."
+  },
+  "P07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophy of Right rejects popular sovereignty; the people do not know what they will."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "He opposes both abstract revolutionary reason and mere reverence for the old; institutions must be rational."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "He hailed the French Revolution as a glorious dawn but analysed its terror; mature view favours reform."
+  },
+  "P10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The German Constitution praises Machiavelli; Philosophy of Right: states are not bound by private morality."
+  },
+  "P11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Right: the state is the actuality of the ethical Idea and educates its members."
+  },
+  "P12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Philosophy of Right: the individual's substance is his own state; rejects Kant's cosmopolitan federation."
+  },
+  "P13": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Philosophy of Right accepts market civil society after Smith but requires public authority and corporations to correct it."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Lordship and bondage is one moment; history as a whole is progress in consciousness of freedom."
+  },
+  "P15": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Philosophy of Right rejects social contract theory; the state is not founded on individuals' consent."
+  },
+  "P16": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophy of Right: punishment is retribution annulling the crime; deterrence treats a man like a dog."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed in these terms; his remarks on poverty and bondage do not settle it."
+  },
+  "C01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Philosophy of History: world history is progress in the consciousness of freedom, from one free to all free."
+  },
+  "C02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Philosophy of History: history is Spirit's rational development toward the realisation of freedom."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Only passing remarks on deadening machine labour; no settled view on technology."
+  },
+  "C04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Lectures on Aesthetics: art presents truth sensuously but is surpassed by religion and philosophy; a thing of the past."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Philosophy of History: world-historical individuals advance history, but as unwitting instruments of the World-Spirit."
+  },
+  "C06": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Philosophy of History: in the modern Germanic world all are known to be free."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on cultural formation, though institutions, not schooling alone, realise freedom."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Encyclopaedia: nature is Spirit's otherness and subordinate to it."
+  },
+  "S01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Philosophy of Right, Preface: philosophy comes too late to instruct; the owl of Minerva flies at dusk."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Philosophy is science of the Absolute, though its reconciliation with actuality has a consoling side."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Phenomenology's Preface: the true is the whole; truth exists only as a scientific system."
+  },
+  "S04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Phenomenology introduction: resolving to trust only one's own conviction is vanity; real doubt is the path consciousness itself undergoes."
+  },
+  "S05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Science of Logic: contradictions are real but are resolved and preserved in a higher unity."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "For Hegel thought is spirit's essence and freedom; Phenomenology preface scorns edification without the labour of the concept."
+  }
+ }
+}

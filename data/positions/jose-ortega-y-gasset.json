@@ -1,0 +1,598 @@
+{
+ "id": "jose-ortega-y-gasset",
+ "profile": {
+  "displayName": "José Ortega y Gasset",
+  "dates": "1883–1955",
+  "blurb": "The basic reality is each person's life: myself together with my circumstances, which I must make something of. Humans have no fixed nature, only a history, and each of us is a project we are forced to choose and carry out.",
+  "primaryWork": {
+   "title": "The Revolt of the Masses",
+   "note": "His most famous book: lively, readable, and still argued over."
+  },
+  "introBook": {
+   "title": "Ortega y Gasset: An Outline of His Philosophy",
+   "author": "José Ferrater Mora"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is Philosophy?: the radical reality is my life, the coexistence of self and things; matter is a later interpretation."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Modern Theme: rejects placing true reality beyond life; each perspective gives reality itself, not a copy."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "History as a System: we must free ourselves from Eleatic static being; life is happening and drama."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Modern Theme, doctrine of the point of view: reality is given in many irreducible individual perspectives."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "The Idea of Principle in Leibniz discusses mathematics, but he takes no clear stand on mathematical existence."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Human life is project and purpose, but he gives no settled doctrine of purpose throughout nature."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "What Is Philosophy?: overcoming idealism is the task of our time; reality is life, not consciousness."
+  },
+  "R08": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "History as a System: man is necessarily free; circumstance limits but never dictates what we do."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Modern Theme and History as a System: rationalism wrongly assumed reality has a rational structure; reason is a function of life."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "What Is Philosophy? and Meditations on Quixote: a thing's being is what it is within my life and circumstance."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is Philosophy?: rejects realism as well as idealism; world and self exist only in coexistence."
+  },
+  "G01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "He called himself a non-Catholic and lived as an agnostic, though the essay God in Sight treats God as a serious horizon."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on pantheism."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his agnosticism and his critique of pure reason's pretensions."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Ideas and Beliefs: faith is a historical form of belief people live in, not a superior road to truth."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethics of vocation and authenticity, grounded in life itself, not in God."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Took no clear position on survival of death."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that each life is a single unrepeatable biography."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address the problem of evil."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He criticised Spanish clericalism but respected Christianity's historical role; no overall verdict."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "What Is Philosophy?: prefers the theologian who speaks to the mystic who is silent; philosophy is the will to clarity."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Modern Theme: rejects both rationalism and plain empiricism in favour of vital reason."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from History as a System: man has no nature; beliefs are inherited historically, not inborn."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "What Is Philosophy?: life is insecurity, but my life itself is the indubitable radical datum."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ideas are instruments life needs, yet he explicitly rejected pragmatism; truth is not mere utility."
+  },
+  "K05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Modern Theme: every individual, people, and era is an irreplaceable perspective on truth; he denies this is relativism."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "History as a System: physical-mathematical reason has failed for human matters; historical reason is needed."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ideas and Beliefs: science is a construction, an exact fantasy, rather than a plain reading-off of reality."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Modern Theme: perspective is a component of reality, not a distortion of it; there is no view from nowhere to miss."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "His ratiovitalism keeps reason, rooted in life; he criticises irrationalism as much as pure rationalism."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What Is Philosophy?: philosophy is paradox, set against received opinion. The Revolt of the Masses scorns the commonplace mind."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He ties beliefs to generations and collective usages, not to power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that philosophy answers a real need to orient life."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ideas and Beliefs: we live on beliefs we never examined; they are the ground we stand on."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Rejects substance dualism: life is neither mind nor body but what I do with my circumstance."
+  },
+  "M02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "History as a System: man is a drama, not a thing or substance, yet each has an authentic self as vocation."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "History as a System: man is free by compulsion, forced at every moment to choose what he will be."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He denies that human actions are fixed by prior causes, so he never faced the compatibilist question."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "History as a System: natural science cannot grasp human life, which has no nature but only a history."
+  },
+  "M07": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "History as a System: man has no nature, only history; life is a project, though vocation and circumstance are given."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Modern Theme: pure reason must yield to vital reason; reason serves life rather than ruling it."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ideas and Beliefs: the beliefs we live by operate unnoticed; we do not have them, we are in them."
+  },
+  "M10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from History as a System: man is what has happened to him."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his pluralism of individual lives; each life is radically one's own and solitary."
+  },
+  "H01": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "History as a System: man has no nature, only history, so people are neither good nor bad by nature."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Revolt of the Masses: the noble life serves something beyond itself. The Sportive Origin of the State opposes utilitarian psychology."
+  },
+  "H03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "No fixed nature and circumstance shapes us, but I must freely make something of it, guided by a vocation."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Man and People and Man the Technician: only humans can withdraw into themselves; animals live wholly outside themselves."
+  },
+  "H05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Man and People: genuine life is radical solitude; the social is impersonal usage. Yet I am myself plus my circumstance."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Revolt of the Masses: civilisation is a fragile achievement; the danger is the primitive who takes it for granted."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Revolt of the Masses: barbarism is the absence of standards; he stresses norms and example more than punishment."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "On Love and related essays treat feminine and masculine characters as natural, distinct essences."
+  },
+  "H09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Invertebrate Spain and The Revolt of the Masses: society is always a select minority and a mass that should follow it."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "History as a System: man has no nature; what he has is history."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His 1923 essay on values, following Scheler, holds values to be objective qualities, though grasped from historical perspectives."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Modern Theme rejects relativism as suicidal; The Revolt of the Masses defends higher standards."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His ethic is fidelity to vocation and noble effort; he repeatedly attacks utilitarian accounts of life."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the ethics of lying."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Revolt of the Masses: morality is a matter of being in form, noble self-demand, not rule-following."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear position on sentiment versus reason as morality's source."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Meditations on Quixote: one must begin by saving one's own circumstance, what lies nearest."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Meditations on Hunting defends hunting as a deeply human occupation."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Revolt of the Masses: the mass crushes excellence, but the noble person is defined by self-imposed obligations."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Revolt of the Masses: the excellent life is lived in service to something transcendent, as discipline."
+  },
+  "E11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his ethics of vocation, effort, and nobility, where compassion plays little part."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Revolt of the Masses: civilisation makes force the last resort, not nothing; its epilogue criticises naive pacifism."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed."
+  },
+  "E14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his perspectivism: each era and people realises different values, though he also accepted Scheler's ranking."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The good life is fidelity to one's vocation and effort toward excellence, not pleasure."
+  },
+  "L02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Modern Theme insists vital values deserve standing beside cultural ones; he ranks by nobility, not by spirit over body."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Modern Theme criticises Buddhist denial of life; wanting and projecting are what human life is."
+  },
+  "L04": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "The Revolt of the Masses: a noble life is effort and service to something higher; happiness comes from fulfilling one's vocation."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the Stoic claim."
+  },
+  "L06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "One must accept circumstance as one's fate, but then act on it and save it, not rest in acceptance."
+  },
+  "L07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "History as a System: life is given to us empty, as a task; yet the authentic project is a vocation found, not invented."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Modern Theme: a festive, sporting sense of life, though he also calls life shipwreck."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No developed position on fear of death."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "He lived for clarity and thought, but The Modern Theme insists culture and reason exist for life, not the reverse."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revolt of the Masses: noble life is strenuous effort; ease produces the spoiled, self-satisfied mass-man."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Man the Technician: human beings need the superfluous; living well, not bare living, is the human aim."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Authenticity is his central ethical idea: be faithful to your vocation against the anonymous pressure of people in general."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Modern Theme: affirms life and its values against every ascetic or otherworldly denial."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "On Love analyses love as revealing character but does not rank it as life's deepest value."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Life is a task to be done; happiness lies in occupations that fulfil one's vocation."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Revolt of the Masses: the greatest danger is the state absorbing all spontaneous social life."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Revolt of the Masses praises liberalism as supreme generosity toward minorities; he never states Mill's principle."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled doctrine on economic equality."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never framed justice in these terms."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "A liberal, but he took no stand on taxation as theft."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his liberalism and his rejection of Marxist explanations."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Revolt of the Masses: hyperdemocracy, the mass imposing its tastes directly, is the disease of the age."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Modern Theme: each generation has its own mission, yet it must absorb the past in order to surpass it."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Modern Theme, The Sunset of Revolutions; The Revolt of the Masses condemns direct action."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Mirabeau, or the Politician: the great statesman is not to be judged by the small virtues of ordinary morality."
+  },
+  "P11": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "The Revolt of the Masses calls the state the greatest danger; his mature liberalism distrusts state direction of life, despite an early educational politics."
+  },
+  "P12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Revolt of the Masses calls for a united Europe beyond nations, but not for world citizenship."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "A liberal wary of the state, but he did not argue about markets versus planning."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Modern Theme: generations and the interplay of minorities and masses drive history, not class struggle."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Revolt of the Masses: command is never founded on force but on public opinion."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No theory of punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not analyse society in these terms; his minority and mass are not social classes."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Revolt of the Masses: progress is never guaranteed; regression and barbarism are always possible."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "History is an open drama with intelligible sequence but no fixed destination; he criticises progressivist certainty."
+  },
+  "C03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Man the Technician: technology is essential to being human, yet modern people no longer know what to wish for."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "His early Essay on Aesthetics: art shows the inwardness of things that concepts cannot; The Dehumanization of Art is cooler."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Modern Theme: neither heroes alone nor masses, but generations led by select minorities, move history."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Revolt of the Masses: life today offers more possibilities than ever, though people have lost direction."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Early writings make pedagogy the remedy for Spain; Mission of the University."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Nature appears as circumstance for human life; no position on its intrinsic value."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Thought exists to save one's circumstance and serve life, but its own job is clarity, not political action."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Philosophy is orientation for a life that feels lost, but it is rigorous theory rather than therapy."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "What Is Philosophy?: philosophy must address the universe as a whole and aim at system."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "What Is Philosophy?: the principle of autonomy admits nothing unproven; yet in life we must rest on beliefs."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He speaks of insecurity and shipwreck rather than irresolvable contradiction; no clear position."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Man and People: withdrawing into oneself to think is what makes action human; unthinking agitation is barbarism."
+  }
+ }
+}

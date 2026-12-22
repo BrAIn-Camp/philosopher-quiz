@@ -1,0 +1,598 @@
+{
+ "id": "zera-yacob",
+ "profile": {
+  "displayName": "Zera Yacob",
+  "dates": "1599–1692",
+  "blurb": "God gave every person the light of reason, and with it each of us can test what priests, kings and parents have told us. Whatever agrees with the good order of creation is true; the rest is human invention.",
+  "primaryWork": {
+   "title": "Hatata (The Inquiry)",
+   "note": "A short, personal treatise written in hiding; his whole philosophy in a few chapters."
+  },
+  "introBook": {
+   "title": "Classical Ethiopian Philosophy",
+   "author": "Claude Sumner"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Hatata: an uncreated, intelligent creator and an immortal rational soul are his two main conclusions."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Hatata: the created world is real and good as God made it; he argues from it, not away from it."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Hatata: the creator is distinct from creatures, who are many and dependent on him."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hatata: the creator ordered nature wisely, and its design (marriage, food, the body) shows what he intends."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: God is an intelligent creator, but bodies and the created world are real and not mental."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Hatata: God made humans free to choose good or evil, which is why they can deserve reward or punishment."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Hatata: creation has a wise order and God gave everyone the light of reason to discover it."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; the world depends on God's mind but not on ours, so the statement does not fit cleanly."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Hatata: he reasons from his own existence back to an uncreated creator."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Hatata: the creator is an uncreated being who made the world and stands beyond it."
+  },
+  "G03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Hatata gives a causal argument: I did not create myself, nor did my parents, so there is an uncreated creator."
+  },
+  "G04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Hatata: reason is the judge of every claimed revelation; doctrines of Moses, the Gospel and Muhammad that fail it are human."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Hatata: the moral law is the creator's will, shown in the order of creation and read by reason."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Hatata argues the soul is immortal: our desire is unsatisfied here and justice requires reward after death."
+  },
+  "G07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Hatata: our conduct shapes reward in an afterlife, but there is one earthly life, not rebirth."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Hatata: suffering tests us and wrong comes from human freedom; his trust in a good creator is unshaken."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Hatata: condemns sects for hatred, lies and false commands, while holding worship and prayer to the creator essential."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Hatata: truth is found by inquiry and argument and written down for others to examine."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Hatata: natural reason, the light in the heart, is the main source, aided by observing creation."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Hatata: the creator placed in every heart the light to distinguish good from evil, though it requires inquiry."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Hatata: reason reaches firm truths about God, the soul and the moral law."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: a doctrine is true if it agrees with reason and the creator's order, not because it serves us."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Hatata: the faiths contradict each other, so they cannot all be true; one truth is open to everyone's reason."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: knowledge of God and morals comes from reason and prayerful reflection, not natural inquiry alone."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in the Hatata."
+  },
+  "K08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: reason shows us the creator's order as it really is."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Hatata: people go wrong by believing without inquiry; only patient reasoning separates truth from falsehood."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: what most people take for granted is inherited custom, which must be tested by reason."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Hatata: religious teachers present lies as divine truth to gain wealth, honour and power, and kings enforce sects."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "K13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Hatata condemns accepting doctrines on hearsay without examining them by reason."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hatata: the rational soul outlives the body, so it is distinct from it."
+  },
+  "M02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Hatata: each person has an enduring soul that survives death and is judged."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Hatata: God gave humans freedom to be good or bad."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he grounds responsibility in free choice and does not consider determinism."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "M07": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Hatata: God leaves people free to choose to be good or wicked, though reason and natural law are given by creation."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hatata: reason is the guide of life, yet natural desires for food and marriage are good and not to be suppressed."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Hatata: the soul is a creature of God, able to know him but not identical with him."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Hatata: all that God made is good and all have reason, yet 'all men are liars', lazy in seeking truth."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: people often lie for gain and honour, but are made able to love one another."
+  },
+  "H03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Hatata: custom shapes what people believe, but reason and natural inclinations are inborn gifts of the creator."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hatata: humans alone have reason and an immortal soul able to know the creator."
+  },
+  "H05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Hatata: mutual help and marriage accord with creation, yet he found truth alone in the cave and trusts individual reason."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he enjoyed the cave's peace but rejected withdrawal from ordinary life."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed as a claim about rules and punishment."
+  },
+  "H08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Hatata: husband and wife are equals in marriage and purity laws that demean women are human inventions."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Hatata: all people are equal before God and all have intelligence."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: the same reason and the same failings appear in all peoples and faiths."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Hatata: the creator's law holds whatever any people or religion teaches."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Hatata judges the customs of Jews, Christians, Muslims and Indians alike by reason and finds some false."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Actions should fit the harmony of creation, which includes good effects, but its rational law governs rather than results alone."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Hatata: he admits passing as a believing Christian among neighbours to live in peace, while condemning liars."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; he speaks of following the creator's law by reason."
+  },
+  "E06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Hatata: reason, the light God put in us, discerns right and wrong."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Hatata: all humans are equal creatures and should be loved as oneself, though he also honours family duties."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: he rejects fasting from meat because the creator made foods for human use."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: the moral law binds everyone equally."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Hatata: God's law commands love of others, though it also permits care for one's own life and rejects ascetic self-harm."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Hatata stresses love of others and the golden rule, though reason is what grounds morality for him."
+  },
+  "E12": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the Hatata: he condemns killing and religious persecution, and fled rather than fight, but states no absolute pacifism."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Hatata: ignorance causes much error, but free people also knowingly choose evil and are accountable."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: there is one truth and one law of the creator, found by reason."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Hatata: the good is doing the creator's will; pleasures are good gifts but not the only good."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: he prized wisdom and inquiry above wealth, while defending bodily goods as God-given."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Hatata: natural desires are implanted by the creator and good; denying them, as monks do, is the error."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: life's point is to know and serve the creator; full happiness belongs to the next life."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hatata: as a fugitive in a cave he describes living contentedly in prayer and thought."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Hatata: entrusts himself to God's providence in danger, though he also flees and works for his living."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Hatata: the creator gave life its order and purpose; humans discover rather than create it."
+  },
+  "L08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Hatata's argument for immortality: this life leaves desire unsatisfied and the just unrewarded."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Hatata: he trusts God after death, where justice is completed, though he sensibly fled danger."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Hatata: prizes reflection on God and creation, but praises marriage and self-supporting work over monastic withdrawal."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Hatata: tribulation and exile led him to inquiry, and this life tests people; greatness itself is not his theme."
+  },
+  "L12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Hatata: he lived modestly and warned against greed, but rejected fasting and ascetic poverty as contrary to creation."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Hatata: he followed his own reason against every creed around him, though outwardly he conformed to stay safe."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Hatata rejects monasticism, celibacy and fasting: the world, marriage and food are the creator's good gifts."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Hatata speaks warmly of his wife and son and of marriage as the creator's law, though God comes first."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Hatata: he praises earning one's living by one's own work and lived by teaching and copying books."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; his experience of kings was of persecution."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed, though he holds all people equal before God."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Hatata: what our fathers handed down must not be believed until reason has examined it."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: he opposed killing and answered persecution by flight and private inquiry."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: he condemns the cruelty and deceit of the king and courtiers who persecuted dissenters."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Hatata: all peoples are equal creatures of one God, against sectarian claims of special election."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in general terms; he denies churches authority over belief."
+  },
+  "P16": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: he expects God to repay the wicked and the just as they deserve."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed in these terms, though he criticizes slavery and laws that demean women."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: reason is the one judge of truth, though he prays with the Psalms' poetry."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Hatata: error comes from not inquiring; he taught pupils and wrote so that others would examine things."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not clear: creation is good as God's work, but he also says it was made for human use."
+  },
+  "S01": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from the Hatata: he seeks truth about God and right living, keeps his views largely private, and does not aim at reforming society."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not addressed; inquiry brought him peace, but its purpose is truth."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed."
+  },
+  "S04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Hatata: do not accept what teachers, parents or scriptures say before examining it by reason."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Hatata: contradictions among religious teachings are signs of human falsehood to be sorted out by reason."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Hatata: the fault of most people is that they think too little and believe too easily."
+  }
+ }
+}
