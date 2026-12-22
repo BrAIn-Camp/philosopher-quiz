@@ -1,0 +1,598 @@
+{
+ "id": "julian-of-norwich",
+ "profile": {
+  "displayName": "Julian of Norwich",
+  "dates": "1343–after 1416",
+  "blurb": "Everything that exists is held in being by love, as small and safe as a hazelnut in God's hand. Sin and pain are real, but God never blames us, and all shall be well.",
+  "primaryWork": {
+   "title": "Revelations of Divine Love",
+   "note": "Her only book: sixteen visions and decades of reflection on what they meant."
+  },
+  "introBook": {
+   "title": "Julian of Norwich: A Very Brief History",
+   "author": "Janina Ramirez"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Revelations: God is uncreated spirit, and the soul's substance is made of nothing bodily."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Revelations ch. 5: all that is made is as little as a hazelnut and would fall to nothing without God."
+  },
+  "R03": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Revelations: earthly life is changeable, but God's unchanging love and keeping are the basic fact."
+  },
+  "R04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Revelations: the soul is knit and oned to God in love, yet God is God and our substance a creature."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addresses mathematics or abstract objects."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revelations: God ordains all things to their best end; everything made has being through and for his love."
+  },
+  "R07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: creation depends on God who is spirit, but bodies are truly made and good, not mental."
+  },
+  "R08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Revelations ch. 11: nothing happens by luck or chance; God's foreseeing wisdom does all things from without beginning."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Revelations: divine wisdom orders all, and reason is a gift, but much stays God's hidden secret."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: creatures have being only from God, a radical dependence, but not a network of mutual relations."
+  },
+  "R11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: creatures depend on God's keeping and love, not on created minds perceiving them."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Revelations: the triune God, maker, keeper and lover, is the centre of every showing."
+  },
+  "G02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Revelations ch. 5: made things are nothing beside God the maker, who alone gives rest."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she knows God by revelation, natural reason and church teaching together, and offers no proofs."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Revelations: faith, granted by grace, holds us where natural reason is blind, especially about how all shall be well."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Revelations: God is goodness itself and all that is good is God."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Revelations: the soul is kept for endless bliss in heaven with God."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Orthodox Christian eschatology in the Revelations: one passing life, then heaven."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Revelations: she presses the problem of sin and pain hard, but is answered that all shall be well."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Revelations: she submits to Holy Church as mother and teacher."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revelations: distinguishes bodily sight, words in understanding and ghostly sight she cannot fully tell; God is known in contemplation."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Revelations: she knows by divine showing, natural reason and church teaching, not observation alone."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Revelations: natural knowledge and love of God belong to the soul's God-given substance."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Revelations: faith is sure comfort; she is told to accept that it was no raving she saw."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: truth is God himself, seen by the soul, not usefulness."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Revelations: truth sees God, and the showings are given for all her fellow Christians equally."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from her reliance on revelation, faith and grace as knowledge."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Natural science is not a topic in her book."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Revelations: in this life we see blindly and partially; our failing sight misjudges God as wrathful."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Revelations: love and divine touching lead, though she treats reason as a gift and reflects for twenty years."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Revelations: ordinary human judgement of blame differs from God's judgement, which is truer."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She never relates knowledge to social power, beyond brief humility about being a woman teaching."
+  },
+  "K12": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred: her questions about sin and God are real and answered by revelation, not by clarifying words."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Revelations: urges trust in God's promises even where the how is deliberately kept hidden."
+  },
+  "M01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Revelations: distinguishes the soul's higher substance from sensuality, but the two are united by Christ and body is honoured."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Revelations: our substance is kept whole in God without beginning's end, beneath the changing sensual life."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Revelations: we may choose and must turn to God, but a godly will never assents to sin and God does all."
+  },
+  "M04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Revelations: the lord and servant parable removes blame before God, while the Church's teaching of blame also stands."
+  },
+  "M05": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred: the soul is directly made by God in his image, not constructible."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Revelations: we can never fully know our own soul until we know it in God."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Revelations: our being is given, kept and restored by God our mother; it is not self-made."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Revelations: reason is ground of our nature and orders us, but love and mercy matter more than control."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Revelations: our deepest self, the godly will, is hidden from our sensual awareness, though not a dark drive."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: identity lies in the soul's substance enclosed in God, not in remembered experience."
+  },
+  "M11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Revelations: she saw no difference between God and our substance, then adds that God is God and we creatures."
+  },
+  "H01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revelations: every soul to be saved has a godly will that never assented to sin; nature is good."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Revelations: at root the soul longs for God, not for itself."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Revelations: our substance is grounded in God before birth."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Revelations: mankind is the noblest thing God made, joined to Christ."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revelations: what is shown is for all; in love we are one with our fellow Christians."
+  },
+  "H06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Civilization and its effects are not discussed."
+  },
+  "H07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Revelations: fear and wrath are ours, not God's; courteous love, not punishment, turns us from sin."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She uses motherhood theologically but never addresses the origin of gender customs."
+  },
+  "H09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: accepts the Church's teaching office, but stresses equality of all who shall be saved."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: Adam's fall stands for everyone and human kind is one before God in all ages."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Revelations: God is rightfulness; good and evil are not matters of opinion, and sin is truly opposed to love."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from the Revelations: the law of God and Holy Church applies to all."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: she judges by love and God's will, not outcomes, though outcomes are God's to make well."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Truthfulness in hard cases is never discussed."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Revelations: goodness lies in charity and a will joined to God, not in rule-keeping or results."
+  },
+  "E06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Revelations: love is the meaning of everything, though reason also belongs to our nature."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Revelations: she is moved to charity for all her fellow Christians, in general rather than particular."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Notes creatures suffering with the dying Christ, but her concern is human souls."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from her humility and praise of shared Christian teaching."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Revelations: Christ's self-giving suffering is the model; she warns against setting ourselves at the center."
+  },
+  "E11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Revelations: compassion for fellow Christians is Christ in us; love was his meaning."
+  },
+  "E12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: she finds no wrath in God and sees anger as contrary to peace; war is never discussed."
+  },
+  "E13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Revelations: the servant falls through eager love and is blinded; sin is from weakness and blindness, not malice."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: God's one love ranks and reconciles all goods."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Revelations: God alone is the good; bodily pleasure is passing."
+  },
+  "L02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Revelations: spiritual joy in God far exceeds bodily comfort, though God graciously serves bodily needs too."
+  },
+  "L03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Revelations: pain comes from sin and unrest in little things; longing for God is itself good and commanded."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Revelations: we are made for endless bliss with God, but the point is God's love, not happiness as such."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Revelations: in pain she chooses Christ on the cross as her heaven and trusts through sickness."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revelations: peace comes when we trust God's doing and stop fretting over how things will be well."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Revelations last chapter: love was the Lord's meaning, given and shown, not made by us."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Revelations: life here alternates well and woe and is a penance, but joy is deeper and lasting."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revelations: she desired death as passage to God, though she confesses natural reluctance."
+  },
+  "L10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from the Revelations and her life as an anchoress: contemplative beholding of God is highest, not intellectual inquiry."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Revelations: falling and suffering are needful to know ourselves and God's love, though not for greatness."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revelations ch. 5: seeking rest in little things leaves us uneasy; she lived enclosed as an anchoress."
+  },
+  "L13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: she defers to Holy Church, though she records her vision even where it strains teaching."
+  },
+  "L14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revelations ch. 5: we must hold all created things as nothing to have the unmade God."
+  },
+  "L15": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Revelations: divine love is the ground of value; attachment to creatures alone cannot give rest."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Work is touched only through the servant-gardener image; no view on meaningful employment."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Government is not discussed."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Political liberty and its limits never arise."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She does not discuss wealth distribution."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She does not discuss how society should be arranged."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Taxes and earnings never arise."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Property as an institution is not addressed."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Popular rule is not addressed."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revelations: repeatedly submits to the ancient teaching of Holy Church as sure guide."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her patience, trust in God to right wrongs and loyalty to order in unruly times."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Statecraft never arises; no clear implication."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Civil government's moral role is not addressed."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: her primary community is all who shall be saved, not a nation."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Economics is absent from her book."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: her account of history is creation, fall and redemption by love, not social struggle."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Revelations: God's and the Church's authority holds without depending on human consent."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revelations: God assigns no blame; pain purges and heals, and the lord rewards his fallen servant."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Structural oppression is not a concept in her work."
+  },
+  "C01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She never comments on humanity's moral trend through time."
+  },
+  "C02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Revelations: God leads all to the end ordained, with a great deed on the last day making all well."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Modern technology lies outside her world, and nothing she wrote implies a view."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: images and visions of the Passion teach her what argument cannot, though the source is grace."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: God is the doer of all that is done; human heroes are not the movers."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No comparison of social freedom across ages."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No view on schooling or its social effects."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Revelations ch. 5: even the smallest thing exists because God loves it, apart from its use."
+  },
+  "S01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: her reflection aims at seeing and loving God, comforting others, not reforming society."
+  },
+  "S02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: her teaching is offered chiefly for comfort against dread, despair and sorrow."
+  },
+  "S03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Long Text weaves showings into one Trinitarian whole, yet leaves God's secrets unresolved."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Revelations: she holds to the faith she was taught and rebukes her own momentary doubt."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Revelations: holds together Church teaching on blame and her showing of no blame, trusting a hidden resolution."
+  },
+  "S06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Revelations: the more we busy ourselves with God's hidden counsels, the further we are from knowing them."
+  }
+ }
+}

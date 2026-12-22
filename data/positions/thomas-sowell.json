@@ -1,0 +1,598 @@
+{
+ "id": "thomas-sowell",
+ "profile": {
+  "displayName": "Thomas Sowell",
+  "dates": "born 1930",
+  "blurb": "Human beings are limited, and so is what anyone can know, so there are only trade-offs, never perfect solutions. Judge ideas by their results, not by their good intentions.",
+  "primaryWork": {
+   "title": "A Conflict of Visions",
+   "note": "Shows how rival views of human nature lie beneath political quarrels."
+  },
+  "introBook": {
+   "title": "Maverick: A Biography of Thomas Sowell",
+   "author": "Jason L. Riley"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not published a view on whether everything is physical."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Knowledge and Decisions and his insistence on testing visions against observed facts."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He writes about social change, not change as the basic fact of reality."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not discussed metaphysical oneness."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not published a view on the existence of numbers."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not discussed purposes in nature."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not discussed whether mind is fundamental."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He rejects some social determinisms, but has not addressed universal determinism."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Knowledge and Decisions stresses how little any mind grasps, though evidence can reveal real patterns."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not addressed the metaphysical nature of things."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his writings on facts and reality existing regardless of visions and beliefs."
+  },
+  "G01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not clearly stated a belief about God in his main published work."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not published a view on nature as divine."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not addressed proofs of God."
+  },
+  "G04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not discussed religious faith as a source of truth."
+  },
+  "G05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not addressed whether morality needs God."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not published a view on survival after death."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not discussed rebirth."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not discussed the problem of evil."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Conquests and Black Rednecks and White Liberals: Christian movements ended slavery and religion restrains conduct."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his demand for explicit evidence, though he values unspoken practical knowledge."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Knowledge and Decisions and Intellectuals and Society: experience, especially dispersed experience, tests ideas."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not addressed innate knowledge."
+  },
+  "K03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Knowledge and Decisions, where decisions are made with costly, incomplete knowledge."
+  },
+  "K04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Knowledge and Decisions: practices proved by results and survival carry authentic knowledge, but truth is not merely usefulness."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Is Reality Optional? and The Vision of the Anointed: facts do not bend to group or ideology."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Knowledge and Decisions gives great weight to unarticulated, everyday knowledge beyond formal expertise."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for empirical testing, tempered by his writing on experts' failures."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "A Conflict of Visions: visions shape what we see, yet evidence can correct them."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Vision of the Anointed criticises policies that feel right but fail the evidence."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Intellectuals and Society trusts mundane experience against theory, though Basic Economics corrects common fallacies."
+  },
+  "K11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Intellectuals and Society shows elites filtering facts, but he insists on independent empirical truth."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Quest for Cosmic Justice exposes misleading words, but A Conflict of Visions sees real disagreements beneath them."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Vision of the Anointed: demands evidence before policies and beliefs are adopted."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not discussed mind and body metaphysically."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not addressed personal identity."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his emphasis on individual choices and responsibility under constraints."
+  },
+  "M04": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Quest for Cosmic Justice: law must hold people responsible despite background causes."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not published a clear view on conscious computers."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not discussed whether science can explain consciousness."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Ethnic America and other works show choices, culture and circumstances all shaping people."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of policies ruled by emotion rather than thought."
+  },
+  "M09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from A Conflict of Visions: hidden assumptions guide opinions, but not chiefly Freudian drives."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not discussed memory and identity."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not discussed a universal self."
+  },
+  "H01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "A Conflict of Visions: he sides with the constrained vision, in which humans are morally limited."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Conflict of Visions and Basic Economics work with self-interest, while allowing moral restraint and care."
+  },
+  "H03": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Race and Culture: inherited cultures explain differences better than genes do, but people are not endlessly malleable."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not developed a view on humans' status above animals."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Knowledge and Decisions and Wealth, Poverty and Politics: families and cultures shape individuals."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Conquests and Cultures: civilization is a fragile achievement; barbarism and poverty were our original condition."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Conflict of Visions: law, incentives and tradition restrain flawed human beings."
+  },
+  "H08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Economic Facts and Fallacies stresses motherhood and choices behind sex differences, along with custom."
+  },
+  "H09": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "Intellectuals and Society: abilities differ, but no elite knows enough to run other people's lives."
+  },
+  "H10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "A Conflict of Visions: the constrained vision holds human nature essentially unchanged across ages."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his strong moral judgments of slavery and totalitarianism, though he offers no moral theory."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Race and Culture and Conquests: cultures differ in value and achievement; he rejects cultural relativism."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Judges policies by results and trade-offs, but A Conflict of Visions values rules and processes too."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He strongly values honesty, but has not addressed an exceptionless duty."
+  },
+  "E05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Values character and responsibility, but his published work focuses on incentives and consequences."
+  },
+  "E06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of compassion displayed without thought for results."
+  },
+  "E07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "A Conflict of Visions, via Smith: our concern naturally runs to those nearest and obligations follow."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not addressed animals' moral standing."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Vision of the Anointed: those who think themselves exceptional use this belief to discard needed norms."
+  },
+  "E10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Defends self-interest's social uses, but does not call sacrifice wrong."
+  },
+  "E11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Vision of the Anointed criticises compassion used as moral display without regard for effects."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Intellectuals and Society: blames interwar pacifism for war; force and deterrence are necessary."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Conflict of Visions: moral limits and incentives matter, not just ignorance."
+  },
+  "E14": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "A Conflict of Visions and Basic Economics: there are no solutions, only trade-offs."
+  },
+  "L01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his respect for duty, achievement, family and freedom beyond pleasure."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not offered a ranking of pleasures."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not discussed desire as the root of suffering."
+  },
+  "L04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not published a view on life's ultimate purpose."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not discussed whether virtue guarantees happiness under hardship."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from A Conflict of Visions, where wisdom accepts limits and makes trade-offs."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not published a view on cosmic meaning."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not weighed life's total suffering against joy."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not published a clear view on fearing death."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Intellectuals and Society: thinkers are overrated beside those whose practical work has real results."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "A Personal Odyssey and Black Education: high standards and hardship built achievement; easy help weakens."
+  },
+  "L12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Basic Economics: material abundance gives people real choices and health."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "A Personal Odyssey: he stubbornly went against fashionable opinion, though he values cultural norms."
+  },
+  "L14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not discussed spiritual detachment from the world."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his strong concern for family, without a stated account of life's deepest value."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "A Personal Odyssey and columns: productive work gives self-respect; welfare dependency destroys it."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Conflict of Visions accepts firm law and order, but his economics distrusts expansive government."
+  },
+  "P02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Values individual freedom, but A Conflict of Visions also respects traditional and institutional limits."
+  },
+  "P03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Quest for Cosmic Justice and Discrimination and Disparities reject equal outcomes as justice."
+  },
+  "P04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Quest for Cosmic Justice: criticizes Rawls directly; no category should have veto over all others' interests."
+  },
+  "P05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Criticises redistribution as confiscation in columns, while accepting taxation for core government functions."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Basic Economics and Knowledge and Decisions show property rights carrying incentives and useful knowledge."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Vision of the Anointed; Intellectuals and Society: decisions belong to people who bear costs, not elites."
+  },
+  "P08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Knowledge and Decisions: traditions distill the experience of millions tested over generations."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Conflict of Visions distrusts revolutionary schemes that overestimate human reason and goodness."
+  },
+  "P10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Accepts tragic trade-offs in war and policing, but distrusts leaders freed from ordinary limits."
+  },
+  "P11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from constrained vision: government provides a framework, and moral shaping belongs to families and culture."
+  },
+  "P12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Columns and Intellectuals and Society: defends patriotism and criticizes citizen-of-the-world posturing."
+  },
+  "P13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Basic Economics: prices and competition coordinate knowledge better than central planning."
+  },
+  "P14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Economic Facts and Fallacies and Discrimination and Disparities reject exploitation as a universal explanation."
+  },
+  "P15": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Knowledge and Decisions: authority rests on rules and process, not consent to every institution."
+  },
+  "P16": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Columns defend deterrence and safety, but also individual desert and responsibility."
+  },
+  "P17": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Discrimination and Disparities: disparities do not show hidden systemic oppression; claims lack evidence."
+  },
+  "C01": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Inferred from wider views: abolition was real progress owed to the West, but human nature is unchanged and gains reversible."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "A Conflict of Visions rejects confident plans toward a perfected historical destination."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Basic Economics: technology vastly raised living standards for ordinary people."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He has not offered a theory of truth in art."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Knowledge and Decisions stresses decentralised contributions more than solitary heroes or intellectual elites."
+  },
+  "C06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his writing on slavery and prosperity: Western societies gave unprecedented freedom, now eroded by government."
+  },
+  "C07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Inside American Education and Charter Schools and Their Enemies value good schools but warn against educational fashion."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He criticises environmental policy costs but has not clearly addressed nature's intrinsic value."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Intellectuals and Society: ideas matter, but intellectuals should first understand facts and limits."
+  },
+  "S02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his treatment of thought as analysis and evidence, not healing."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "A Conflict of Visions: visions are simplifying maps; complete knowledge and consistency are unattainable."
+  },
+  "S04": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Knowledge and Decisions: most knowledge must be inherited, though fashionable claims need evidence."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Conflict of Visions and Basic Economics accept enduring trade-offs rather than complete solutions."
+  },
+  "S06": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from Knowledge and Decisions, where careful thought matters within limits."
+  }
+ }
+}

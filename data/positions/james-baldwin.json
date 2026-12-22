@@ -1,0 +1,598 @@
+{
+ "id": "james-baldwin",
+ "profile": {
+  "displayName": "James Baldwin",
+  "dates": "1924–1987",
+  "blurb": "He believed people build lies about race, sex and history to avoid facing themselves and death. Only honest self-knowledge, and a love tough enough to tell the truth, can set anyone free.",
+  "primaryWork": {
+   "title": "The Fire Next Time",
+   "note": "Two short, burning essays holding his thoughts on race, religion and love."
+  },
+  "introBook": {
+   "title": "Begin Again: James Baldwin's America and Its Urgent Lessons for Our Own",
+   "author": "Eddie S. Glaude Jr."
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not take a position on whether everything is physical."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Writes of social illusions hiding reality, not of a higher world behind this one."
+  },
+  "R03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Nothing Personal: nothing is fixed; the earth is always shifting and generations pass."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his fiction and essays: people are bound together, yet each person remains painfully separate."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the existence of numbers."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gave no view on purpose in nature."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed whether reality is mental."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "People are trapped in history but can change it; The Fire Next Time appeals to choice."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Everybody's Protest Novel: human life is complex and resists neat rational schemes."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Fire Next Time: racial identities such as white exist only in relation to one another."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed a mind-independent world in these terms."
+  },
+  "G01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Fire Next Time: he left the church; a God who cannot make us larger and more loving should be dropped."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not suggest that nature is divine."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Fire Next Time: belief grew from fear, culture and need, not from proof."
+  },
+  "G04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Keeps faith as trust in love and life, but broke with church dogma."
+  },
+  "G05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Fire Next Time: becoming truly moral requires leaving behind the prohibitions and hypocrisies of the Christian church."
+  },
+  "G06": {
+   "score": -2,
+   "confidence": 1,
+   "basis": "The Fire Next Time calls death the only fact we have."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Reincarnation is not discussed in his works."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Fire Next Time asks why, if God loves all his children, Black people were cast down so far."
+  },
+  "G09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Fire Next Time: churches taught blindness, loneliness and terror and blessed conquest, though they also gave joy."
+  },
+  "G10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Deep truth is felt and suffered, but writer's task is to say it."
+  },
+  "K01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Autobiographical Notes: writes only from his own experience; theories must meet it."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed innate knowledge."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Distrusts certainties and ideologies: The Fire Next Time and Notes emphasise doubt and ambiguity."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Fire Next Time: comforting beliefs may work for a while but remain lies."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Truth about history does not depend on white comfort, though he stresses standpoint."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from The Creative Process: the artist uncovers truths about people that science does not reach."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed scientific realism."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "People see through myths of identity, but he insists they can face reality."
+  },
+  "K09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Fire Next Time urges trust in one's own senses and feelings over abstractions, while still thinking hard."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Racial common sense is a tissue of white myths needing scrutiny."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "A Talk to Teachers and The White Man's Guilt: official history is a flattering myth serving those in power."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Wrote on language and power but never made this claim about philosophy."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Fire Next Time: refusing to face facts about oneself and one's country is a moral failure."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Fire Next Time: urges people to be at home in their bodies and senses."
+  },
+  "M02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Devil Finds Work likens identity to a loose garment through which one's nakedness can be felt."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from The Fire Next Time: people are responsible for changing, and what is hardest is still possible."
+  },
+  "M04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Fire Next Time: people are shaped by history, yet still answerable for what they do and refuse to see."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed machine thought."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Creative Process: the inner life is mysterious ground that only honest art can explore."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "No Name in the Street and essays: we make ourselves, but only by accepting the history that made us."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Inferred from The Fire Next Time: distrusts people who fear their feelings; wants honesty, not control."
+  },
+  "M09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Fire Next Time and The Creative Process: people act from fears and longings they refuse to know."
+  },
+  "M10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: past and memory make people who they are."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Inferred from Nothing Personal and interviews: people can be miracles or disasters, and each holds both."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Love and sacrifice are possible, though self-protection and fear are common."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Talk to Teachers: society shapes what children believe they are, though each keeps something of their own."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated comparison of humans with other animals."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nothing Personal and The Fire Next Time: we live by holding one another; American self-made myths hide this."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: American civilisation is morally sick, but he had no wish to return to a simpler past."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from essays on police and prisons: punishment mostly maintains injustice."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Freaks and the American Ideal of Manhood: masculinity is an ideal imposed on people, and everyone is androgynous."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Rejects natural hierarchy as basis of racial domination."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Human fears, love and evil recur, though people can grow and history change."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Human dignity and love demand justice whatever America believes."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Condemns racist cultures' morality as false, not merely different."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Notes of a Native Son: hatred destroys the hater even in a just struggle."
+  },
+  "E04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Fire Next Time: lies, even comforting ones, trap people; he did not set out an absolute rule."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Notes: aim to be honest man; integrity counts more than code."
+  },
+  "E06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Inferred from Everybody's Protest Novel: real moral insight needs deep feeling, but sentimentality is false and cruel."
+  },
+  "E07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from An Open Letter to My Sister, Angela Davis: we are bound to fight for one another's lives."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on animal suffering."
+  },
+  "E09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: conventional morality represses desire and truth in everyone, not only exceptional people."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Love, risk and responsibility for others are essential to achieving self."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Fire Next Time: love, as tough daring and growth, is the way to moral and political change."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "No Name in the Street understands armed self-defence; earlier essays warn that violence and hatred corrode the soul."
+  },
+  "E13": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Fire Next Time: they do not know it and do not want to know it; the innocence is itself the crime."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Novels and essays portray tangled loyalties, love and hate with no neat order."
+  },
+  "L01": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from The Fire Next Time: joy, honesty and love go far beyond pleasure."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Creative Process: art has a special task, though he also praises the joy of the senses."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Giovanni's Room: denying desire, not having it, ruins lives."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his interviews and essays: growth and truth matter more than happiness."
+  },
+  "L05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Dignity can survive oppression, but he refuses to romanticise poverty or prison."
+  },
+  "L06": {
+   "score": 0.5,
+   "confidence": 3,
+   "basis": "Notes of a Native Son: accept life as it is without rancour, yet never accept injustice as commonplace."
+  },
+  "L07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Fire Next Time: earn one's death by confronting life passionately; meaning is made."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Life is tragic and suffering unavoidable, with moments of real joy."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Fire Next Time: we ought to rejoice in the fact of death and earn it by living with passion."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Fire Next Time: love and honest living rank above intellectual life."
+  },
+  "L11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Fire Next Time: people who cannot suffer can never grow up or discover who they are."
+  },
+  "L12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: mistrusted American materialism but never recommended having few wants."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Creative Process and his fiction: be who you are, whatever society demands."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "The Fire Next Time: be present in all one does and rejoice in life itself."
+  },
+  "L15": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Nothing Personal and his novels: love between people is what keeps us alive when the light fails."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiographical Notes and The Creative Process: his work as a writer was a vocation and a responsibility."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "A Report from Occupied Territory: police and state act as an occupying army in Harlem."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of sexual freedom and privacy in his essays and novels."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "No Name in the Street and later interviews favour a socialism suited to American life."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: said justice is judged by asking the unprotected how the law treats them."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his criticism in No Name in the Street of American wealth built on others' unpaid labour."
+  },
+  "P06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Fire Next Time and No Name in the Street: wealth built on theft and exploitation feeds racism."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Trusts people's struggle over official leaders, but fears American majority's delusions."
+  },
+  "P08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Fire Next Time and A Talk to Teachers: inherited myths must be examined and often discarded."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "No Name in the Street sympathises with revolution, while The Fire Next Time hopes to change the country without vengeance."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Attacks American leaders' lies and moral evasions."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated theory of government's role in making people good."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His life in France and Turkey and his essays reach past nation, yet he insisted he was an American."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "No Name in the Street criticises capitalism and calls for socialism on American terms."
+  },
+  "P14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "No Name in the Street: the powerful keep power at the cost of the powerless, though fear and love also matter."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from A Report from Occupied Territory: respect for law cannot be asked of people it does not protect."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from his open letter to Angela Davis and prison essays: American punishment is cruelty and control."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Fire Next Time and Freaks and the American Ideal of Manhood show race and gender myths hidden within daily life."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Inferred from No Name in the Street: much claimed racial progress is an illusion, though change remains possible."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "History is carried within us, with no assured destination; people must choose."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Nothing Personal: television and advertising feed American emptiness and loneliness."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Creative Process: artists reveal truths about life that society and other disciplines avoid."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Respects King and Malcolm, but movements of ordinary people and children carry change."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Fire Next Time: Americans are not free, and few people truly want freedom."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Talk to Teachers: true education teaches people to question society, but society resists it."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not discuss nature's worth apart from people."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "As Much Truth As One Can Bear: nothing can be changed until it is faced."
+  },
+  "S02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Self-knowledge heals, but private healing is not enough without justice."
+  },
+  "S03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Everybody's Protest Novel: people are more complex than any theory or category."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "A Talk to Teachers: the purpose of education is to look at the world for oneself and question it."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Notes of a Native Son: hold two seemingly opposed ideas in mind forever, acceptance and the fight against injustice."
+  },
+  "S06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: distrusts abstraction that avoids feeling, but thinks unexamined living is the greater danger."
+  }
+ }
+}

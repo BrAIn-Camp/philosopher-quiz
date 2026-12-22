@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageOps
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 HOME = ROOT / "data" / "portraits"
-FREE = ("Public domain", "CC0", "No restrictions", "PD-US")
+FREE = ("Public domain", "PDM-owner", "CC0", "No restrictions", "PD-US")
 
 
 def load(path, default=None):
@@ -58,7 +58,7 @@ def maker(s):
     text = re.sub(r"https?://\S*/(?:User:|Users/)?(\w+)", r"\1", s["author"])
     text = re.sub(r"^(photographer|copyright holder|user) ?: ?|^The original uploader was |^\S+\.jpe?g : ?", "", text, flags=re.I)
     text = re.split(r" \(| at (?:en\.|English )[Ww]ikipedia| , |, (?:photographer|represented|retouched)| from ", text)[0].strip(" .")
-    return "" if re.match(r"unknown|anonym|self-created|auto-|own work", text, re.I) else text[:60]
+    return "" if re.match(r"unknown|unbekannt|anonym|self-created|auto-|own work", text, re.I) else text[:60]
 
 
 def main():
@@ -96,7 +96,7 @@ def main():
         by, free = maker(s), s["licence"] in FREE
         if not free:
             faces[pid]["credit"] = f"Picture: {by or 'Wikimedia Commons'}, {s['licence']}"
-        licence = html.escape(s["licence"])
+        licence = html.escape("Public domain" if s["licence"] == "PDM-owner" else s["licence"])
         if s.get("licenceUrl") and not free:
             licence = f'<a href="{html.escape(s["licenceUrl"])}">{licence}</a>'
         title = html.escape(s["file"].replace("_", " ").rsplit(".", 1)[0])

@@ -1,0 +1,598 @@
+{
+ "id": "alan-watts",
+ "profile": {
+  "displayName": "Alan Watts",
+  "dates": "1915–1973",
+  "blurb": "You are not a stranger locked inside your skin but something the whole universe is doing. Life is a dance to be enjoyed now, not a problem to be solved.",
+  "primaryWork": {
+   "title": "The Book: On the Taboo Against Knowing Who You Are",
+   "note": "His clearest short statement of the self as the whole universe."
+  },
+  "introBook": {
+   "title": "Zen Effects: The Life of Alan Watts",
+   "author": "Monica Furlong"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Book: rejects both the dead mechanical universe and a separate spiritual substance."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Way of Zen: the everyday world is itself the reality; only our conceptual divisions mislead."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Wisdom of Insecurity: life is flowing change, and we suffer by trying to hold it still."
+  },
+  "R04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Book: separate selves are a trick of perception within one universal process."
+  },
+  "R05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Wisdom of Insecurity and The Way of Zen: numbers and laws are human measures, not the world itself."
+  },
+  "R06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Book and lectures: the universe is playful, like music or dancing, not travelling to a goal."
+  },
+  "R07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Book: the world is one intelligent process, but mind and matter are two abstract descriptions."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Way of Zen: events arise together; there is no separate self pushed by a chain of causes."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Way of Zen: nature has organic pattern, but its living whole cannot be captured in linear thought."
+  },
+  "R10": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Book and The Way of Zen: organism and environment, self and other, arise only together."
+  },
+  "R11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Book: sights and sounds arise through the relation of organisms and surroundings."
+  },
+  "G01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Book: accepts the divine Self hiding in all beings, but rejects a separate supreme ruler."
+  },
+  "G02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Book and Behold the Spirit: the divine is not outside the world but playing as everything."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Way of Zen: awakening is direct experience, not a conclusion from argument."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Wisdom of Insecurity: faith is openness to truth, unlike belief clinging to ideas."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Book: morality needs no divine ruler giving orders from outside."
+  },
+  "G06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Book: the individual ego does not persist, but what you fundamentally are never dies."
+  },
+  "G07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Interprets rebirth symbolically as continual reappearance of the one Self, not a lasting soul's migration."
+  },
+  "G08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Rejects the ruler God behind the question; The Book treats light and dark as one play."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Behold the Spirit and The Book criticise authoritarian religion but value mystical insight and ritual."
+  },
+  "G10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Way of Zen: direct awakening cannot be grasped by words and concepts."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Wisdom of Insecurity prizes immediate experience, though not only outward scientific observation."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never clearly treated innate knowledge as opposed to spontaneous bodily intelligence."
+  },
+  "K03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Wisdom of Insecurity: certainty about the future is impossible, but immediate reality can be directly known."
+  },
+  "K04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his pragmatic use of spiritual methods, with truth finally found in direct experience."
+  },
+  "K05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Mystical insight recurs across cultures, though concepts and maps are conventional."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Way of Zen: scientific analysis is useful but cannot reach the whole living experience."
+  },
+  "K07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Book finds science increasingly relational, yet warns that measurement and models are not the world."
+  },
+  "K08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Book: human senses and social habits divide a continuous world into seeming things."
+  },
+  "K09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Way of Zen: spontaneous awareness often sees what deliberate analysis blocks."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Book: common sense mistakes the skin-bound ego and separate things for reality."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Psychotherapy East and West: societies' conventions define what is real, for social control."
+  },
+  "K12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Way of Zen: many philosophical troubles come from mistaking grammar and symbols for things."
+  },
+  "K13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Wisdom of Insecurity rejects clinging belief, but his alternative is experience, not proof of everything."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nature, Man and Woman and The Book: rejects the separation of mind, body and world."
+  },
+  "M02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Wisdom of Insecurity and The Way of Zen: the separate enduring ego is an abstraction."
+  },
+  "M03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Way of Zen: the split between chooser and choice is false; action happens as one process."
+  },
+  "M04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his denial of a separate doer together with acceptance of ordinary social consequences."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He discussed computers and calculation, but his view of possible machine consciousness is not clear."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Way of Zen: experience cannot be captured completely by objective description."
+  },
+  "M07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Book: we are expressions of the whole universe, not self-made separate egos."
+  },
+  "M08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Wisdom of Insecurity and Nature, Man and Woman: forced inner control worsens division; trust natural feeling."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The conscious mind is a narrow spotlight; organismic intelligence does most of living."
+  },
+  "M10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Book: the deeper Self is not the remembered biography."
+  },
+  "M11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Book: beneath the social role you are the Self of the universe."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Way of Zen trusts spontaneous human nature, but he sees good and bad as mutual opposites."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Book: the isolated self assumed by egoism is itself an illusion."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Psychotherapy East and West stresses conditioning, but a natural Self lies beneath social roles."
+  },
+  "H04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Nature, Man and Woman and The Book: humans belong wholly to nature, without special separation."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Book: no isolated self exists; person, society and environment arise together."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Nature, Man and Woman criticises civilization's war on nature, but he enjoyed modern culture too."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Way of Zen and Psychotherapy East and West: forced virtue creates conflict; natural order needs less control."
+  },
+  "H08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Nature, Man and Woman: gender roles are social masks, yet male and female are natural polarities."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of gurus, authority and fixed social roles."
+  },
+  "H10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He discusses awakening beneath social habit, but gives no clear view of unchanging human nature across eras."
+  },
+  "E01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Book and The Way of Zen: good and evil are mutually defining human distinctions within a larger whole."
+  },
+  "E02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Moral rules are conventions, yet he criticises Western guilt and violent morality."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his preference for spontaneous awareness over calculated moral projects."
+  },
+  "E04": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of rigid moral rules and enjoyment of spiritual trickery."
+  },
+  "E05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Way of Zen: natural skill and awakened presence matter more than forced obedience."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Book: felt unity leads to care without commands or calculations."
+  },
+  "E07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Book: strangers are ultimately yourself, though he did not demand equal duties."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "All life is one, though he accepted eating animals as mutual feeding and wanted respectful cooking."
+  },
+  "E09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Psychotherapy East and West and The Book see conventional roles as limiting liberation, not only exceptional people."
+  },
+  "E10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Book: once the separate ego is seen through, self-interest and sacrifice lose their simple opposition."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Book and Zen writings: compassion follows from unity, but spontaneity, not morality, is central."
+  },
+  "E12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of war along with rejection of absolute moral rules."
+  },
+  "E13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Basic error is ignorance of who we are, avidya, not wickedness."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Way of Zen: opposites cannot be finally separated, though deeper experience unifies them."
+  },
+  "L01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Wisdom of Insecurity: enjoys pleasure but shows it inseparable from pain; clinging spoils it."
+  },
+  "L02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Delights in food, sex and material things as equally spiritual."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Way of Zen accepts craving as suffering, but warns that trying to abolish desire is another craving."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Wisdom of Insecurity: life is its own point, and chasing happiness defeats it."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that awareness can accept pain, though he did not idealise poverty."
+  },
+  "L06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Wisdom of Insecurity: peace comes when we stop demanding permanent security."
+  },
+  "L07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Life needs no meaning beyond its present dance, but The Book does not make meaning a private invention."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Book: pleasure and pain imply each other within a cosmic game worth playing."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Book: death is the other half of life and needs no fear."
+  },
+  "L10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Wisdom of Insecurity and The Way of Zen: living awareness matters more than intellectual life."
+  },
+  "L11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The way is effortless; discipline and striving are often egoic."
+  },
+  "L12": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Does It Matter? prefers sensual appreciation to accumulation, but he disliked puritan plainness."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Book challenges social identity, although the true Self is not an individual rebel."
+  },
+  "L14": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Way of Zen: release means full participation without clinging, not withdrawal from the world."
+  },
+  "L15": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Nature, Man and Woman honours love, but deepest value is union with the whole."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Lectures and Does It Matter? urge work that is play and worth doing now."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Tao: The Watercourse Way: distrusts imposed government, favouring natural self-order."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of personal, religious and drug freedom against puritan law."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Does It Matter?: technology could end poverty through a guaranteed income."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Does It Matter?, which favours sharing abundance and basic income."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Does It Matter? proposes distributing money freely, since money is only bookkeeping."
+  },
+  "P06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Blames confusion of money and wealth, not property as such."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his anti-authoritarian outlook, though political participation was not a major theme."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Way of Zen values old contemplative traditions but criticises inherited Western habits."
+  },
+  "P09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Psychotherapy East and West: change begins with awakening; violent revolution repeats the ego game."
+  },
+  "P10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his distrust of rulers and control, despite his playful view of trickery."
+  },
+  "P11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Way of Zen and Psychotherapy East and West: forced virtue makes people divided."
+  },
+  "P12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Book: your body belongs to the whole world, beyond national identity."
+  },
+  "P13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Does It Matter? criticises money-driven production without simply favouring central planning."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "History is a play of opposites, not basically class conflict."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of gurus, churches and imposed roles."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of blame, retribution and the myth of a separate wicked ego."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Psychotherapy East and West shows hidden social conditioning, but he rarely centred class, race or gender."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Wisdom of Insecurity and lectures distrust progress stories that place life always in the future."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Life is music or dance, not a journey with destination."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Does It Matter? and The Book criticise technology used against nature, not technology itself."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Way of Zen: art can show immediate reality beyond explanation."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Book: supposed separate heroes are activities of a larger field."
+  },
+  "C06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "People are still controlled by ego, clocks, money and conformity."
+  },
+  "C07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Schooling breeds future-chasing and conformity; needed is awakening, not more instruction."
+  },
+  "C08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Nature, Man and Woman and The Book: nature is our larger body, not a stock of resources."
+  },
+  "S01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Wisdom of Insecurity: awakening is present understanding, not another project for controlling the world."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Psychotherapy East and West: Eastern ways are closer to therapy than philosophy."
+  },
+  "S03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Way of Zen: living reality cannot be fixed in one conceptual system."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Book invites questioning social myths, though proof cannot give awakening."
+  },
+  "S05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Way of Zen and The Book: opposites belong together, and life need not resolve them logically."
+  },
+  "S06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Wisdom of Insecurity: constant thinking about life prevents living it."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "george-orwell",
+ "profile": {
+  "displayName": "George Orwell",
+  "dates": "1903–1950",
+  "blurb": "Truth is real, power tries to bury it, and plain language helps us see it. Socialism is worth fighting for when it means liberty, equality and common decency.",
+  "primaryWork": {
+   "title": "Nineteen Eighty-Four",
+   "note": "His fears about power, language and truth in one gripping story."
+  },
+  "introBook": {
+   "title": "Why Orwell Matters",
+   "author": "Christopher Hitchens"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular essays and love of solid objects in Why I Write: this-worldly, without a developed metaphysical materialism."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Why I Write and Reflections on Gandhi: attachment to the surface of the earth and solid objects."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Lion and the Unicorn: nations change greatly yet keep a recognisable identity."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Nineteen Eighty-Four: O'Brien's collective solipsism is a nightmare; individuals and facts are separate."
+  },
+  "R05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Nineteen Eighty-Four: two and two make four whatever the Party says."
+  },
+  "R06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his secular essays, which treat life after religious belief as without cosmic guarantee."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nineteen Eighty-Four: O'Brien's claim that reality exists only in the mind is the tyrant's doctrine."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of James Burnham's predictions of inevitable power politics and his stress on political choice."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Trusted plain facts and reason, but offered no view of a rational cosmic order."
+  },
+  "R10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Nineteen Eighty-Four's insistence that stones, water and facts have their own nature."
+  },
+  "R11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Nineteen Eighty-Four and Looking Back on the Spanish War: facts exist independently of opinion or power."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essays and letters show an unbeliever attached to Anglican culture; Reflections on Gandhi rejects otherworldly aims."
+  },
+  "G02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Some Thoughts on the Common Toad delights in nature, but he does not call it divine."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his unbelief and mockery of Catholic apologetics in reviews and essays."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from wider views: he treats Catholic and Communist orthodoxies as belief against evidence."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essays argue that decency must survive the loss of belief in God and immortality."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Looking Back on the Spanish War and other essays say belief in personal immortality has decayed and is untrue."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his denial of an afterlife and rejection of otherworldly religion."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Such, Such Were the Joys and essays: he disliked God for injustice; life's cruelty undercuts benevolent Providence."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Attacked political Catholicism and hypocrisy, but recognised religion's moral role and feared the hole its loss left."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Politics and the English Language and Reflections on Gandhi: clarity and earthly life over mystical silence."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essays trust observation, documented fact and plain evidence over theory."
+  },
+  "K02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Suggested an innate human attachment to liberty or decency, without claiming inborn knowledge."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Nineteen Eighty-Four and Looking Back on the Spanish War: some facts are plain even if history is uncertain."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nineteen Eighty-Four: a lie that serves power remains a lie."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Looking Back on the Spanish War: objective truth must survive propaganda and party viewpoint."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "What Is Science?: scientific training does not guarantee political judgment; ordinary rational method extends beyond laboratories."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his respect for objective fact, with little faith that scientific progress brings wisdom."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Notes on Nationalism: emotions distort what we see, but effort can correct it; facts stay independent."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Trusted decent instinct against theory, but insisted on facing unpleasant facts."
+  },
+  "K10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nineteen Eighty-Four and Notes on Nationalism defend ordinary sense against absurdities intellectuals accept."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nineteen Eighty-Four and Looking Back on the Spanish War show power fabricating accepted history, though truth remains."
+  },
+  "K12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Politics and the English Language: vague words corrupt thought, but political problems are real."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Notes on Nationalism condemns believing or disbelieving atrocities by political preference."
+  },
+  "M01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his secular outlook and the bodily basis of character in Nineteen Eighty-Four."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Lion and the Unicorn says you remain the same person as the childhood photograph, despite change."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his constant appeals to personal choice and resistance under pressure."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from essays that explain people by class while still judging their conduct."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Died in 1950 without addressing machine thought; his views imply no clear answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never discussed whether science could explain consciousness."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Why I Write: writers are formed by age and early upbringing, yet must discipline temperament by choice."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Notes on Nationalism: we must recognize our emotions and keep them from contaminating mental processes, not remove them."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Road to Wigan Pier and Such, Such Were the Joys show buried class feeling and resentment."
+  },
+  "M10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Nineteen Eighty-Four, where destroying memory helps destroy the person."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Reflections on Gandhi: human beings belong to earth, not mystical union."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Charles Dickens and other essays trust ordinary decency, but he also saw cruelty and power-hunger."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Why I Write admits egoism, yet essays stress patriotism, decency and self-sacrifice."
+  },
+  "H03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Road to Wigan Pier stresses class conditioning, while essays appeal to lasting instincts and needs."
+  },
+  "H04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Values human solidarity highly, but Animal Farm and animal essays show respect rather than metaphysical superiority."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Road to Wigan Pier and Nineteen Eighty-Four: private loyalty and common life make us human."
+  },
+  "H06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Road to Wigan Pier regrets machine softness but rejects retreat to a primitive past."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Homage to Catalonia: militias worked without harsh discipline; he trusted common decency but knew bullies need curbing."
+  },
+  "H08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "A few remarks notice women's social position, but he often assumes conventional sex differences."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Lion and the Unicorn attacks inherited leadership, though Animal Farm recognises unequal abilities."
+  },
+  "H10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Nineteen Eighty-Four asks whether human nature can be remade; essays hope not, but do not insist."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essays treat decency, truthfulness and cruelty as real moral matters beyond party loyalty."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Notes on Nationalism rejects judging the same act by who commits it."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Politics sometimes requires choosing lesser evils, but Nineteen Eighty-Four condemns ends that justify cruelty and lies."
+  },
+  "E04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Hated political lying, but Reflections on Gandhi rejects moral absolutism and sainthood."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Charles Dickens: decent behaviour and character matter more than doctrine."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Charles Dickens essay: morality as generous anger and decency, not theory; intellectuals reason themselves into cruelty."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reflections on Gandhi: love means preferring some people to others."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Reflections on Gandhi: human life matters more than abstaining from animal food; still he disliked cruelty."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from Raffles and Miss Blandish and Animal Farm: power worship beyond morality is his enemy."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Charles Dickens and wartime essays value loyalty, courage and sacrifice over self-interest."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Charles Dickens praises generous anger and decency, though politics also needs truth and justice."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Pacifism and the War: refusing to fight Fascism objectively helped it."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from Nineteen Eighty-Four: O'Brien understands fully and pursues power for its own sake."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Reflections on Gandhi and Lear, Tolstoy and the Fool: we must choose between human goods and saintly ideals."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Review of Mein Kampf and essays: people want struggle, loyalty and sacrifice, not only comfort."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Values literature highly, but essays also defend tea, pubs and popular pleasures."
+  },
+  "L03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Reflections on Gandhi rejects non-attachment; pain is part of loving particular people."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Can Socialists Be Happy?: the real aim of Socialism is human brotherhood, not happiness."
+  },
+  "L05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Down and Out in Paris and London and Wigan Pier show poverty damaging mind and hope."
+  },
+  "L06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Inside the Whale, where he criticises passive acceptance even while understanding it."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Notes on the Way: with heaven gone, meaning must be found in human brotherhood on earth."
+  },
+  "L08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Lear, Tolstoy and the Fool: ordinary life contains more suffering, yet most people still choose life."
+  },
+  "L09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "How the Poor Die and Lear, Tolstoy and the Fool: death is fearful and life worth clinging to."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from wider views: he distrusts detached intellectuals and values politics, craft and ordinary life."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Road to Wigan Pier: machine comfort makes humans soft; effort and difficulty preserve human qualities."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Some Thoughts on the Common Toad and Wigan Pier favour simple pleasures, but not imposed poverty."
+  },
+  "L13": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "The Prevention of Literature and Nineteen Eighty-Four: the free writer must be a heretic and say unwelcome things."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Reflections on Gandhi: rejects non-attachment as inhuman."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reflections on Gandhi: one should be prepared to be broken up by fastening love on others."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Road to Wigan Pier and Pleasure Spots: humans need work, not only leisure; creative effort sustains them."
+  },
+  "P01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Nineteen Eighty-Four: strong state is the chief danger, though he backs law and socialist ownership."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Freedom of the Press: speech should be free unless it demonstrably harms the community."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Lion and the Unicorn proposes sharply limiting income inequality."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Road to Wigan Pier makes the condition of the poor central to socialism."
+  },
+  "P05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Lion and the Unicorn: supports nationalization, steep taxation and limits on inherited privilege."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Lion and the Unicorn attacks major private ownership, but he feared oligarchy more than property alone."
+  },
+  "P07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Lion and the Unicorn and Animal Farm support democratic control and distrust elites."
+  },
+  "P08": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "England Your England loves settled national habits and attacks inherited privilege and worn-out ideas."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Lion and the Unicorn accepts revolution, but Animal Farm warns that violent leaders may betray it."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Nineteen Eighty-Four and Politics and the English Language attack lies and cruelty excused by politics."
+  },
+  "P11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Wanted a decent socialist society, but feared state control of thought."
+  },
+  "P12": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Lion and the Unicorn joins patriotism to international socialism and opposition to empire."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Lion and the Unicorn and Wigan Pier: capitalism fails; planned socialism is needed."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Nineteen Eighty-Four and essays describe recurring struggle between upper, middle and lower groups."
+  },
+  "P15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from democratic socialism and opposition to empire and totalitarianism."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Revenge Is Sour and A Hanging: revenge is childish, and execution is unspeakably wrong."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Road to Wigan Pier and Marrakech show unnoticed class and racial domination; gender gets less attention."
+  },
+  "C01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Rejects cheap optimism and despair alike; progress is possible but often disappointing."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Second Thoughts on James Burnham rejects confident laws predicting history's destination."
+  },
+  "C03": {
+   "score": 1.5,
+   "confidence": 3,
+   "basis": "The Road to Wigan Pier: machinery relieves drudgery but threatens effort and taste."
+  },
+  "C04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inside the Whale and essays: art is partly propaganda, shows true feelings, but he trusts prose facts more."
+  },
+  "C05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Second Thoughts on James Burnham attacks power-worship and overconfidence in elites."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Nineteen Eighty-Four and Literature and Totalitarianism warn that modern states can destroy older freedoms."
+  },
+  "C07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Education can help, but Wigan Pier and Animal Farm show class and power need political change."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Some Thoughts on the Common Toad: spring and toads give joy for themselves, untaxed by capitalism."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Why I Write: his serious work was written against totalitarianism and for democratic socialism."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his political purpose in writing rather than personal consolation."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Charles Dickens and Notes on Nationalism distrust smelly little orthodoxies and total explanations."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "What Is Science: a skeptical habit is needed, though he defends common decency and tradition."
+  },
+  "S05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Reflections on Gandhi and essays accept lasting tension between moral ideals and political reality."
+  },
+  "S06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Lion and the Unicorn mocks clever people's follies, but unexamined feeling is just as dangerous."
+  }
+ }
+}

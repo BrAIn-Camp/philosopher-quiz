@@ -1,0 +1,598 @@
+{
+ "id": "c-s-lewis",
+ "profile": {
+  "displayName": "C. S. Lewis",
+  "dates": "1898–1963",
+  "blurb": "Reason, conscience and our deepest longings all point beyond nature to a good God. We become fully ourselves only by giving ourselves up to him and to others.",
+  "primaryWork": {
+   "title": "Mere Christianity",
+   "note": "Plain wartime radio talks that build his case step by step."
+  },
+  "introBook": {
+   "title": "C. S. Lewis: A Very Short Introduction",
+   "author": "James Como"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Miracles: naturalism is self-defeating because it undermines reasoning itself."
+  },
+  "R02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Last Battle and The Great Divorce: this world is a shadow of the more solid heavenly reality."
+  },
+  "R03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Miracles and Mere Christianity: an eternal, unchanging God and moral law underlie changing nature."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mere Christianity and The Problem of Pain: rejects pantheism; God made creatures truly distinct from himself."
+  },
+  "R05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Miracles, where rational insight grasps necessary truths independent of our psychology."
+  },
+  "R06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Discarded Image and Miracles: sympathetic to a purposive creation, though he does not literally defend medieval physics."
+  },
+  "R07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Miracles: a divine Mind is the basic fact, but created matter is real and good."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Miracles: rejects the closed total system of nature; reason, free will and God's action enter it."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Miracles: human reason shares in the eternal Reason that made nature orderly."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Problem of Pain and Miracles: creatures have definite natures given by God."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Affirms objective nature independent of human minds, but holds that it depends on God's mind."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Mere Christianity: explicit Christian theism."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mere Christianity and Miracles: rejects pantheism for a Creator distinct from nature."
+  },
+  "G03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Mere Christianity and Miracles argue from morality and reason, though he admits they give strong grounds rather than compulsion."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Mere Christianity: revelation teaches doctrines like the Trinity we could not have guessed; faith holds to what reason accepted."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Mere Christianity: the moral law needs something behind it; he denies that it is merely God's arbitrary command."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Weight of Glory: there are no ordinary people; you have never talked to a mere mortal."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Christian view in Mere Christianity: one earthly life leading to eternal destiny, not rebirth."
+  },
+  "G08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Problem of Pain: says suffering once supported his atheism, but answers it with free will and formation."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mere Christianity commends Christianity, while Reflections on the Psalms warns that corrupted religion makes the worst people."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Miracles and Letters to Malcolm: experience of God exceeds words, but doctrine and reason are indispensable maps."
+  },
+  "K01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Miracles: reason has non-empirical first principles; authority and revelation also provide knowledge."
+  },
+  "K02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Abolition of Man and Mere Christianity: basic moral principles are self-evident to human reason."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Miracles: total scepticism about reason refutes itself; first moral principles are plainly seen."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "\"Man or Rabbit?\": the question is whether Christianity is true, not whether it helps you."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Poison of Subjectivism and The Abolition of Man: truth and value are objective."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Miracles and Mere Christianity: science cannot answer whether there is something behind the facts."
+  },
+  "K07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Discarded Image: scientific models capture phenomena but partly reflect the changing questions of an age."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Miracles insists reason reaches reality, though A Grief Observed warns that our images distort persons and God."
+  },
+  "K09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Miracles defends reason; imagination and longing are clues that must be tested."
+  },
+  "K10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Uses ordinary moral experience, but says reality and Christianity are odder than we would have guessed."
+  },
+  "K11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Abolition of Man warns conditioners may shape minds, but truth itself is not made by power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Studies in Words: careful language matters, but questions on God and morality are genuine."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Mere Christianity asks no one to believe against evidence; On Obstinacy in Belief defends trusting beyond it once committed."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Miracles: rational thought and spirit are not products of nature, although body and spirit belong together."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Mere Christianity and The Screwtape Letters: each person is a distinct lasting self made for God."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Mere Christianity: God gave free will because it alone makes love and goodness worth having."
+  },
+  "M04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Miracles and Mere Christianity: responsibility seems to need real choice, not mere prior causes."
+  },
+  "M05": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Miracles: genuine reasoning cannot be produced by blind physical causes."
+  },
+  "M06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Meditation in a Toolshed and Miracles: looking at brain events misses the experience seen from inside."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Mere Christianity: each choice turns the central part of you into something heavenly or hellish, within a given nature."
+  },
+  "M08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Abolition of Man: the head rules the belly through the chest, meaning trained sentiments."
+  },
+  "M09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Mere Christianity accepts unconscious raw material but insists moral choice is distinct and decisive."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his belief in a soul known to God beyond our own self-knowledge."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Problem of Pain and Mere Christianity: creatures are not God; union keeps persons distinct."
+  },
+  "H01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Mere Christianity and Problem of Pain: people know the law and break it; we are fallen though made good."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Four Loves and Mere Christianity: pride is powerful but genuine duty and charity exist."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Mere Christianity and The Abolition of Man: moral law is known by human nature, not only taught."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Mere Christianity and The Problem of Pain: humans are rational, immortal and made in God's image."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Membership and The Four Loves: persons flourish as different members of one body."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Rejects chronological snobbery and loves older ways, but attributes corruption to the Fall, not civilization."
+  },
+  "H07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Mere Christianity: humans are fallen and need moral discipline; punishment alone cannot make them good."
+  },
+  "H08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "That Hideous Strength and Mere Christianity: sexual difference and headship express something deeper than custom."
+  },
+  "H09": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Equality: he is a democrat because no one can be trusted with unchecked power, not because all are wise."
+  },
+  "H10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Abolition of Man and Mere Christianity: the same moral law and fallen nature appear across eras."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Abolition of Man: the Tao is the sole source of value judgments."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mere Christianity: moral teachings are strikingly similar and some moralities are truly better."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Abolition of Man: benefit to the community cannot found value; means are bound by moral law."
+  },
+  "E04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Letters and essays treat truthfulness as weighty, but he allowed exceptional protective lies."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Mere Christianity on cardinal virtues: God wants people of a certain sort, not mere obedience; right rules still bind."
+  },
+  "E06": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "The Abolition of Man and Miracles: moral judgments are rational perceptions, not mere feelings."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Abolition of Man lists special duties to parents and kin beside general beneficence."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Vivisection and The Problem of Pain take animal pain seriously but keep a human difference."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Abolition of Man: innovators who reject the shared moral Tao destroy value rather than liberate greatness."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mere Christianity: give up yourself and you will find your real self."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Mere Christianity: charity is the central virtue, though love must be guided by objective moral law."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Why I Am Not a Pacifist: war can sometimes be the lesser evil."
+  },
+  "E13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Mere Christianity: people know the moral law and still break it, so defective will matters."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Abolition of Man: one Tao gives a common order; instincts must be judged by it."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Problem of Pain: the highest good is conforming the soul to God, not pleasure alone."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "An Experiment in Criticism and essays value good reading, but warn against cultural snobbery."
+  },
+  "L03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Weight of Glory: our desires are too weak, not too strong."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Mere Christianity: God himself is the end; happiness sought apart from him fails."
+  },
+  "L05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Problem of Pain and The Screwtape Letters: faithful obedience can continue in suffering, though pain is real."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Screwtape Letters: accept present trials as given; Christianity also calls for active duty."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Mere Christianity: a universe with no meaning could never have let us find that out."
+  },
+  "L08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Problem of Pain resists adding up suffering; joy is final in Christian hope."
+  },
+  "L09": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "A Grief Observed and Miracles: death is a real enemy, yet conquered by Christ."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Learning in War-Time: scholarship is one honourable calling, no more spiritual than a charwoman's work."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Problem of Pain: pain is God's megaphone and shapes souls."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Mere Christianity's demand for sacrificial giving and warnings about riches."
+  },
+  "L13": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Mere Christianity: self-expression is not the aim; resist society where God or conscience demands."
+  },
+  "L14": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Four Loves: earthly loves should be ordered under God, not simply avoided."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 3,
+   "basis": "The Four Loves: human loves are glorious but become demons when made into gods."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Good Work and Good Works: work should be worth doing in itself."
+  },
+  "P01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "\"Equality\" supports democratic checks because humans are fallen; government is needed but must be limited."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Distrusted theocracy and moral busybodies; argued Christians should not force their marriage rules on all by law."
+  },
+  "P03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Mere Christianity says a Christian society would have a leftish economy, but he offers no programme."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Mere Christianity's stress on charity to the poor."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "\"Willing Slaves of the Welfare State\" fears tax and dependence, yet Mere Christianity defends giving and shared provision."
+  },
+  "P06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Problem of Pain and Willing Slaves see sin at the root and value economic independence."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Equality and Willing Slaves of the Welfare State: supports democracy and distrusts rule by experts."
+  },
+  "P08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "On the Reading of Old Books and Surprised by Joy: old books correct the blind spots of our age."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Abolition of Man and postwar essays: distrusts revolutionary cures and tyranny, though accepts just resistance."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Abolition of Man and That Hideous Strength condemn power that treats morality as disposable."
+  },
+  "P11": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Mere Christianity and Willing Slaves: the state exists for ordinary happiness, not to manage souls."
+  },
+  "P12": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Four Loves praises humble love of home and warns against nationalism; all peoples stand under God."
+  },
+  "P13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "\"Willing Slaves\" distrusts planners, but Mere Christianity questions interest and finds charity demands sharing."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mere Christianity: the basic human struggle is moral and spiritual, not class conflict."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Mere Christianity: moral and divine authority do not depend on consent, though earthly power needs limits."
+  },
+  "P16": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Humanitarian Theory of Punishment: desert must govern punishment, or cure becomes unlimited tyranny."
+  },
+  "P17": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from essays on class snobbery and imperialism: injustice exists, but he defended some traditional gender hierarchy."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "\"The World's Last Night\" and Mere Christianity: rejects automatic moral evolution and chronological snobbery."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Mere Christianity: history moves toward Christ's return, but The World's Last Night rejects evolutionary optimism."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Abolition of Man and De Descriptione Temporum: conquest of nature risks becoming power over people."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Myth Became Fact and essays on stories: myth and imagination give meaning that abstract reason misses."
+  },
+  "C05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Learning in War-Time and Christian essays, where ordinary faithfulness matters more than famous achievement."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Willing Slaves of the Welfare State: modern bureaucracy and conditioning threaten freedom."
+  },
+  "C07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Abolition of Man: moral education matters enormously, but cannot remove sin."
+  },
+  "C08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Four Loves and Reflections on the Psalms: nature is God's work, not raw material for our use."
+  },
+  "S01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Abolition of Man: wisdom conforms the soul to reality; not control and transformation."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Christian Apologetics: Christianity is offered as truth, not comfort or mental hygiene."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Miracles seeks a coherent whole, but he expected mystery beyond our systems."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Mere Christianity: most of what we believe rests rightly on authority."
+  },
+  "S05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "A Grief Observed and Mere Christianity: reality may be beyond our categories, but not truly contradictory."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Learning in War-Time defends serious thought, while warning against self-absorbed introspection."
+  }
+ }
+}

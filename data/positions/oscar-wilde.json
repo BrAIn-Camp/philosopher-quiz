@@ -1,0 +1,598 @@
+{
+ "id": "oscar-wilde",
+ "profile": {
+  "displayName": "Oscar Wilde",
+  "dates": "1854–1900",
+  "blurb": "Life is raw material and art is what makes it worth having. Become fully yourself, distrust respectable morality, and want a society where nobody is too poor or too bullied to develop.",
+  "primaryWork": {
+   "title": "The Soul of Man under Socialism",
+   "note": "His liveliest direct argument for individualism, art, and freedom from drudgery."
+  },
+  "introBook": {
+   "title": "Oscar Wilde",
+   "author": "Richard Ellmann"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Oxford notebooks weigh materialism and idealism together; De Profundis treats soul and imagination as realities."
+  },
+  "R02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Preface to Dorian Gray and Critic as Artist prize appearance and surface; mocks those who look past the visible."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Soul of Man under Socialism: the only thing one really knows about human nature is that it changes."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on distinct, irreplaceable personalities."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No discussion of mathematical existence."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Decay of Lying: nature has no design, only crudities and an unfinished condition, which art supplies."
+  },
+  "R07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Critic as Artist and De Profundis: it is in the brain that everything happens; more play than metaphysics."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Critic as Artist embraces heredity and scientific necessity as freeing us from moral burden, yet his work exalts self-creation."
+  },
+  "R09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he prizes imagination over rational order and calls nature unfinished."
+  },
+  "R10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Decay of Lying: things are because we see them, and what we see depends on the arts."
+  },
+  "R11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Decay of Lying: London fogs did not exist until art invented them; nature is our creation."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "De Profundis says faith for the unseen he gives to what can be touched; drawn to Christ and Rome throughout."
+  },
+  "G02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "De Profundis turns to sea and earth for cleansing, but Christ as artist holds his reverence."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: religions interest him as beauty; he says they die when proved true."
+  },
+  "G04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "De Profundis treats Christ's imaginative sympathy as insight, though he says faith does not help him."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he grounds conduct in personality and imagination, not divine command."
+  },
+  "G06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Uses soul constantly and died received into the Church, but gives no firm teaching."
+  },
+  "G07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Critic as Artist speaks of ancestral lives within us by heredity, not of personal rebirth."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De Profundis: once thought one child's sorrow proved God did not love man; later saw love behind suffering."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Mocks churches and respectable piety, yet reveres Christ as supreme individualist and loved Catholic ritual."
+  },
+  "G10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "De Profundis: silence and sorrow reveal, but he thinks art's language best expresses truth."
+  },
+  "K01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Intentions: imagination and art shape experience; mere fact and observation are dull."
+  },
+  "K02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Critic as Artist: heredity gives us memories and moods we did not acquire, but he states no doctrine."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Phrases and Philosophies and The Critic as Artist: truth is one's last mood; certainty is dull."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he scorns usefulness, and truth in his essays is about style and mood."
+  },
+  "K05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Truth of Masks: a truth in art is that whose contradictory is also true; Dorian Gray preface kindred."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Critic as Artist and The Decay of Lying: art shows more than careful fact."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Oxford notebooks admire science, but the essays say facts usurp fancy's kingdom."
+  },
+  "K08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Decay of Lying: what we see, and how we see it, depends on the arts that influenced us."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "De Profundis and Intentions: imagination and mood know more than argument, which he calls vulgar."
+  },
+  "K10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Critic as Artist and his paradoxes: common sense is the enemy of thought and beauty."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Soul of Man: public opinion and journalism govern minds; authority corrupts what is taught."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he plays with words, but thinks problems lie in life, authority and taste."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Decay of Lying: man can believe the impossible, never the improbable; defends beautiful untrue things."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Dorian Gray: soul and body, how mysterious they are; there is animalism in the soul and spirituality in the body."
+  },
+  "M02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dorian Gray and The Critic as Artist: the ego is not simple; a person is a being of myriad lives and sensations."
+  },
+  "M03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Critic as Artist says heredity leaves no free will, while The Soul of Man urges self-realisation."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "De Profundis: takes responsibility for his ruin, saying nobody great or small is ruined except by his own hand."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No basis for inference."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from De Profundis: the final mystery is oneself; the soul cannot be weighed."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Phrases and Philosophies and Dorian Gray: life can be made an art; but heredity and temperament remain."
+  },
+  "M08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dorian Gray and De Profundis: he resists mastery by reason; self-development uses passion and sensation."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dorian Gray and The Critic as Artist: ancestral passions and hidden moods move us beneath awareness."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Memory loss and identity are not discussed clearly enough."
+  },
+  "M11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: the self is individual and unique, not a cosmic absolute, though he likes Christ's oneness with all."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Soul of Man: people become good when free of poverty and authority; crime comes from starvation."
+  },
+  "H02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He enjoys exposing vanity and cant, but calls unselfishness letting others alone, not a mask."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Soul of Man blames conditions for crime, but individuality and temperament are inborn."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: humans make art and personality; nature without art is crude."
+  },
+  "H05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Soul of Man prizes individual self-realisation, though it needs cooperative society to free it."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Decay of Lying prefers art, houses and artifice to nature; The Soul of Man uses machines for leisure."
+  },
+  "H07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Soul of Man: punishment produces crime; the less punishment, the less crime."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Edited The Woman's World and argued for serious topics, though his plays also joke about natural sex differences."
+  },
+  "H09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Soul of Man rejects rule over others; artists are exceptional but should not command."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Soul of Man: systems relying on human nature's permanence are the ones that fail; it will change."
+  },
+  "E01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Critic as Artist calls moral judgment lower than aesthetics, though cruelty and injustice genuinely outrage him."
+  },
+  "E02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Phrases and paradoxes suggest moral taste varies, but he condemns poverty, prison cruelty and tyranny."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he puts individual realisation and beauty above calculation of consequences."
+  },
+  "E04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Decay of Lying praises lying for its own sake as art's proper aim."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Soul of Man: it matters what one is, not what one has or does; but rejects conventional character."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "De Profundis bases Christ's morality on imaginative sympathy; Soul of Man warns that sympathy with pain is limited."
+  },
+  "E07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Universal human sympathy appears in The Soul of Man, but he gives no equal claim to strangers."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Animal suffering appears in tales but no comparative view is given."
+  },
+  "E09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Critic as Artist and The Soul of Man: public morality crushes individual growth and artists."
+  },
+  "E10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Soul of Man: charity and self-sacrifice degrade; selfishness is rather demanding others live as you do."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De Profundis and The Ballad of Reading Gaol centre pity, but The Soul of Man warns against sentimental sympathy."
+  },
+  "E12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Soul of Man admires rebellion and disobedience but hopes for peaceful association without force."
+  },
+  "E13": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "De Profundis blames cruelty on want of imagination, yet his plays show people wrecking what they love with open eyes."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Dorian Gray and the plays stage conflicting values without ranking; he defends contradiction."
+  },
+  "L01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Dorian Gray tests new hedonism and shows ruin; De Profundis adds sorrow as equal revelation."
+  },
+  "L02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Critic as Artist: aesthetic contemplation ranks above action and ordinary use."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dorian Gray: resist a temptation and the soul grows sick with longing; desire is not the enemy."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "De Profundis: pleasure or happiness alone missed the other half of the garden; self-realisation is the aim."
+  },
+  "L05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "De Profundis found meaning in prison, but Soul of Man insists poverty degrades and most need decent conditions."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De Profundis: humility and acceptance of his experience are the last thing left, and best."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from The Critic as Artist: we make our lives and meanings as artists make forms."
+  },
+  "L08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "De Profundis: sorrow is the supreme emotion, yet beauty, wit and joy also fill life."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He writes beautifully about death but offers no settled view on fearing it."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Critic as Artist: to do nothing at all is the most difficult thing; contemplation is highest."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De Profundis: suffering deepened him, though The Soul of Man denies pain is the ultimate perfection."
+  },
+  "L12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Known for love of beautiful things; The Soul of Man wants everyone to have leisure and lovely surroundings."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Soul of Man: be thyself shall be written over the portal of the new world."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his celebration of senses, dress, art and visible beauty."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "De Profundis: love is what keeps one alive in prison, though self-realisation comes first."
+  },
+  "L16": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Soul of Man: there is nothing necessarily dignified about manual labour; art, yes, drudgery, no."
+  },
+  "P01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Soul of Man: all modes of government are failures; authority degrades both sides."
+  },
+  "P02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Soul of Man: individuals should do as they choose as long as they do not interfere with others."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Soul of Man: abolishing private property ends starvation beside vast fortunes."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reconstruct society so poverty is impossible, but the aim is individualism for everyone, not the worst-off first."
+  },
+  "P05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Soul of Man: private property should be converted to public wealth."
+  },
+  "P06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Soul of Man: private property crushes true individualism and harms both rich and poor."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Soul of Man: democracy means bludgeoning of the people by the people for the people."
+  },
+  "P08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Soul of Man: disobedience is man's original virtue and progress comes through it."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Soul of Man praises agitators and rebellion, but prefers voluntary change over compulsion."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he rejects authority and force over persons altogether."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Soul of Man: people cannot be made good by the State; it should make useful things only."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Critic as Artist: criticism makes us cosmopolitan and peace will follow intellectual sympathy."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Soul of Man blames competition and property for poverty; wants cooperation and shared production."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Soul of Man describes masters and slaves, but his key struggle is individual versus authority."
+  },
+  "P15": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Soul of Man: all association must be voluntary and all authority is bad."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Soul of Man and prison letters to the Daily Chronicle: punishment breeds crime and prison is cruel."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Soul of Man: the poor are so degraded they are not conscious of their suffering; race is little addressed."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Soul of Man hopes for a new individualism, though he rejects ordinary moral improvement."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Soul of Man: evolution always tends toward individualism; progress is the realization of Utopias."
+  },
+  "C03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Soul of Man: machinery enslaves now but can free all people when publicly owned."
+  },
+  "C04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Decay of Lying and The Critic as Artist: art reveals what fact and life cannot."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Critic as Artist and The Soul of Man: exceptional personalities and artists lead culture; crowds follow."
+  },
+  "C06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Soul of Man: property, public opinion and government still rob nearly everyone of freedom."
+  },
+  "C07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Critic as Artist: nothing worth knowing can be taught; schools and journalists damage minds."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Decay of Lying: nature is unfinished and gains worth through art, though later letters love sea and flowers."
+  },
+  "S01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Critic as Artist puts contemplation above action, while The Soul of Man seeks real social change."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never characterized the purpose of philosophy this way."
+  },
+  "S03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Critic as Artist: consistency is the refuge of the unimaginative; hold many moods."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Soul of Man: distrust received opinion and authority; though proof is not his standard."
+  },
+  "S05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Truth of Masks and paradoxical method: opposite truths may both stand."
+  },
+  "S06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Epigrams joke that thought is unhealthy, but Critic as Artist esteems thinking over doing."
+  }
+ }
+}

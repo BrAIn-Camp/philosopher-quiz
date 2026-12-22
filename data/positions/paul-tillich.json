@@ -1,0 +1,598 @@
+{
+ "id": "paul-tillich",
+ "profile": {
+  "displayName": "Paul Tillich",
+  "dates": "1886–1965",
+  "blurb": "God is not one being among others but the depth and ground of everything that is. Anxiety, doubt and meaninglessness are real, and faith is the courage to accept life, and yourself, in spite of them.",
+  "primaryWork": {
+   "title": "The Courage to Be",
+   "note": "A readable answer to anxiety and doubt, written for a general audience."
+  },
+  "introBook": {
+   "title": "Tillich: A Guide for the Perplexed",
+   "author": "Andrew O'Neill"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Systematic Theology: being-itself and the spiritual dimension cannot be reduced to matter."
+  },
+  "R02": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Systematic Theology criticises supranaturalism's second world; depth lies within reality, though existence is estranged from essence."
+  },
+  "R03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Systematic Theology pairs dynamics with form; change is real but always joined to structure."
+  },
+  "R04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "All participates in being-itself, but individualization is a true pole of being, not an illusion."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Systematic Theology's lasting essences and logos structure; he says little on mathematics itself."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Systematic Theology: life drives toward self-integration, creativity and transcendence, but he rejects mechanical design or fixed ends."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Systematic Theology's multidimensional unity of life rejects idealism as well as materialism."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Systematic Theology: freedom and destiny are polar; determinism undermines itself."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Systematic Theology: the logos structure of reality matches the logos structure of the mind."
+  },
+  "R10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Polarity of individualization and participation: things exist in relation yet have a centred self."
+  },
+  "R11": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Systematic Theology makes self and world correlated; neither pole can be derived from the other."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Systematic Theology: God is being-itself, not a being; to say God exists is to deny him."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Agrees God is no being beyond the world, but the ground of being infinitely transcends nature."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Systematic Theology: arguments for God pose the question of God but prove nothing."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dynamics of Faith: ultimate concern grasps depth through symbols, though faith is not extra information against reason."
+  },
+  "G05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Morality and Beyond: morality has a religious depth, yet the moral imperative is our own essential nature, not divine command."
+  },
+  "G06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Systematic Theology rejects immortal souls but affirms eternal life as participation in the eternal now."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Systematic Theology treats reincarnation as an inadequate symbol; he is not committed to it."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Theology of Culture and Systematic Theology reject the all-arranging theistic God that suffering refutes; providence is courage."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Systematic Theology exposes religion's demonic distortions, but religion is the depth of all culture."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Courage to Be values mystical participation, yet ultimate concern lives in symbols and words of revelation."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Systematic Theology: ontological structures and ultimate concern are known by reason and participation, not observation only."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Augustinian view that awareness of the unconditional is present before any inference."
+  },
+  "K03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Dynamics of Faith: doubt belongs to faith, but awareness of the unconditional itself is certain."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Systematic Theology credits pragmatic experience with risk, but calls controlling knowledge alone insufficient."
+  },
+  "K05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Protestant Era: truth has an unconditional root, but every concrete grasp is tied to its kairos."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Dynamics of Faith limits science to its own dimension; other truths are met by participation."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Science truthfully describes the structures of reality, preliminarily and always open to correction."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Accepts Kant on finite reason but holds mind and reality share one logos."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Ontological reason includes participation and eros, yet he resists irrationalism."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that the ordinary subject-object outlook hides the depth of being."
+  },
+  "K11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Socialist Decision and The Protestant Era accept Marx's critique of ideology in part."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Criticises logical positivism's limits; ontology's questions arise from existence itself, though semantics must be cleaned up."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Dynamics of Faith: faith is ultimate concern with risk, not belief on low evidence; yet facts need evidence."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Systematic Theology's multidimensional unity rejects body-soul dualism."
+  },
+  "M02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Systematic Theology: the centred self is a basic structure, though threatened by disintegration and nonbeing."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Systematic Theology: freedom means deliberation, decision and responsibility, always within destiny."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Systematic Theology: responsibility belongs to our centred act though destiny shapes it."
+  },
+  "M05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that spirit requires a living centred self; a machine is a thing made of parts."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Centered selfhood is not an object for controlling knowledge, so scientific treatment misses it."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Courage to Be: man makes himself within finite freedom, limited by destiny and essence."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Love, Power, and Justice: reason needs eros; mature selves unite drives rather than suppress them."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Courage to Be and essays on psychoanalysis welcome Freud's discovery of unconscious drives, limiting freedom."
+  },
+  "M10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: identity is a centred self, but memory helps constitute the self's continuity."
+  },
+  "M11": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The self is grounded in being-itself, but remains individualized and presently estranged; not simply identical."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Systematic Theology: essentially good but existentially estranged."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Love, Power, and Justice: self-affirmation is basic, but love reunites the separated and need not be selfish."
+  },
+  "H03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Systematic Theology: destiny includes nature, environment and freedom; there is an essential structure."
+  },
+  "H04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Humans have spirit and world, yet every dimension of life is potentially present in others."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Systematic Theology: persons become persons only in meeting other persons."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Systematic Theology interprets Eden as symbol, not a past golden age; culture is spirit's creation."
+  },
+  "H07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Morality and Beyond: law alone brings compulsion or rebellion; grace and love enable the good."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He said too little on the origin of gender roles for a fair score."
+  },
+  "H09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Love, Power, and Justice accepts that communities form ruling centres and gifted leaders."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Systematic Theology: essential nature stays, but humanity's historical existence changes it."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Morality and Beyond: the moral imperative is unconditional, though its content changes with history."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Morality and Beyond rejects relativism by the principle of love, while admitting changing moral contents."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Morality and Beyond bases right action on love and justice, not calculated outcomes."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Morality and Beyond: love listens to the concrete situation and may override rules."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Morality is self-actualization of the person as centered self, beyond law."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Morality and Beyond: love unites emotion, will and reason; it is not mere feeling."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Agape is universal and unconditional, but he does not deny nearer bonds of eros and philia."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from multidimensional view: animals share life, but only humans have spirit and moral responsibility."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Learns from Nietzsche's attack on moralism, but the target is legalism for all, not limits on the exceptional."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Courage to Be affirms the self, and Love, Power, and Justice warns against false self-sacrifice, but love reunites."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Agape is morality's root, but it is more than compassion and includes justice."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Love, Power, and Justice: compulsion can serve love; he backed resistance to Nazism in wartime broadcasts."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Systematic Theology: sin is estrangement of the whole person, including unbelief, pride and concupiscence, not ignorance."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Morality and Beyond: moral decisions carry risk and tragic conflict, with love as the final principle."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Love, Power, and Justice: life seeks fulfilment and reunion, not pleasure as such."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that eros for truth and beauty participates in deeper dimensions of life."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Systematic Theology distinguishes eros and concupiscence; desire for reunion is love, not the root of suffering."
+  },
+  "L04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Life aims at fulfilment and blessedness in being, not at mere happiness."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Courage to Be: joy and courage are possible despite fate, guilt and suffering."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Courage to Be: Stoic acceptance is noble, but courage takes anxiety into itself through acceptance."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Courage to Be: meaning is found by courage accepting the power of being, not made."
+  },
+  "L08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he stresses tragic estrangement but also joy and an accepting ground beneath it."
+  },
+  "L09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Courage to Be: anxiety about death is basic to finitude; courage takes it on without abolishing it."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: existential participation and love outrank detached contemplation."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Courage must take anxiety and nonbeing into itself to grow, but hardship itself is no ideal."
+  },
+  "L12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not set out a view on possessions or simplicity as a personal ideal."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Courage to Be: courage to be as oneself against conformism, balanced by being as a part."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Dynamics of Faith: ultimate concern relativises finite goods but involves full participation in the world."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Love, Power, and Justice: love as reunion gives life meaning, but it is rooted in ultimate love."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Courage to Be and The Socialist Decision lament labour that turns people into things; creativity affirms spirit."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Love, Power, and Justice: law needs power and coercion, but power must serve justice."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he defines freedom as meaningful self-realisation in community, not only as absence of harm."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Socialist Decision and Religious Socialism demand a society beyond class domination."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Religious socialism calls for creative justice that lifts the dehumanised proletariat."
+  },
+  "P05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from The Socialist Decision, which attacks bourgeois economic individualism."
+  },
+  "P06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Socialist Decision blames capitalist property and class division for much alienation, but estrangement is deeper than economics."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Protestant Era values democracy as a limit on power, but says it needs leaders and shared spiritual substance."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Socialist Decision values the powers of origin, but Protestant principle criticises all tradition."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Socialist Decision welcomes radical transformation; Love, Power, and Justice allows force, with warnings about new demonries."
+  },
+  "P10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Love, Power, and Justice accepts tragic compulsion by power but only as an instrument of justice."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Theonomous culture needs spiritual substance, but he feared states claiming ultimate concern."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Socialist Decision and wartime broadcasts condemn nationalism as idolatry and look to humanity."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Socialist Decision: free market harmony is a failed bourgeois belief."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Socialist Decision accepts class struggle, but history also has religious and cultural meaning."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Rejects heteronomy; authority is legitimate when autonomous persons recognise its depth."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Creative justice transforms and reunites; proportional justice alone falls short, though retribution has a place."
+  },
+  "P17": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Socialist Decision exposes hidden class domination and dehumanisation; race and gender appear less."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Systematic Theology rejects steady moral progress; each gain brings new demonic possibilities, though kairoi are real."
+  },
+  "C02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "History runs ambiguously towards the Kingdom of God, its aim, realised in fragments."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Courage to Be and Theology of Culture: technical reason turns persons into things, but technology is not evil itself."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Theology of Culture and On Art and Architecture: style reveals ultimate concern and the depth of reality."
+  },
+  "C05": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "History is carried by groups, with individuals representing them."
+  },
+  "C06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Protestant Era: autonomy freed people but left emptiness that new authorities exploit."
+  },
+  "C07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Theology of Culture values humanistic and inducting education, but estrangement cannot be educated away."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Shaking of the Foundations sermon Nature, Also, Mourns for a Lost Good: nature shares in glory and tragedy."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Knowledge and commitment belong together; his religious socialism changes the world, but contemplation counts too."
+  },
+  "S02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Courage to Be and essays link theology with healing, though it is more than therapy."
+  },
+  "S03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Wrote a Systematic Theology and defended system as consistency, while warning no system is final."
+  },
+  "S04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Honours radical doubt, but Dynamics of Faith holds that ultimate concern does not rest on proof."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dynamics of Faith and The Courage to Be: courage accepts paradox and doubt; polar tensions remain in existence."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Courage to Be warns of detached knowing, but he prized thought as participation."
+  }
+ }
+}

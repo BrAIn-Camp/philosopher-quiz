@@ -1,0 +1,598 @@
+{
+ "id": "erich-fromm",
+ "profile": {
+  "displayName": "Erich Fromm",
+  "dates": "1900–1980",
+  "blurb": "Modern freedom leaves many people lonely, so they escape into conformity, authority or shopping. The answer is not to have more but to be more: to love, think and work as a whole, awake person.",
+  "primaryWork": {
+   "title": "The Art of Loving",
+   "note": "A short, warm book arguing that love is a skill you practise."
+  },
+  "introBook": {
+   "title": "The Lives of Erich Fromm: Love's Prophet",
+   "author": "Lawrence J. Friedman"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Man for Himself and Marx's Concept of Man: nontheistic naturalism, though human spirit is not explained by crude matter."
+  },
+  "R02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Beyond the Chains of Illusion: social illusions hide reality, but reality is this world seen awake."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "To Have or to Be?: living being is process and becoming, citing Heraclitus and Buddha."
+  },
+  "R04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Art of Loving and Zen Buddhism and Psychoanalysis seek at-onement, but without losing individuality."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss the status of numbers."
+  },
+  "R06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Man for Himself: living things tend to unfold their powers, but the cosmos has no assigned purpose."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his humanist naturalism."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Heart of Man: strong inclinations limit us, but alternatives remain until choice narrows."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Man for Himself trusts reason to grasp human nature and reality, without a cosmic design."
+  },
+  "R10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: humans exist in relatedness, but have shared needs and nature of their own."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from naturalism; he studies how consciousness is distorted rather than whether reality needs it."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "You Shall Be as Gods: he calls himself nontheistic; God symbolises humanity's highest values."
+  },
+  "G02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Art of Loving and You Shall Be as Gods: God stands for unity and human powers, not a being beyond."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his nontheistic reading of God as a poetic expression of values."
+  },
+  "G04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Art of Loving defends rational faith rooted in experience, while rejecting belief in dogma or authority."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Man for Himself: ethics can be grounded in human nature without God."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from nontheistic humanism; dying is part of living in To Have or to Be?."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his humanist reading of Buddhism without literal rebirth."
+  },
+  "G08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He rejects theism on humanist grounds and does not press the problem of evil."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 3,
+   "basis": "Psychoanalysis and Religion: authoritarian religion cripples people, humanistic religion helps them grow."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Zen Buddhism and Psychoanalysis: enlightenment is full direct experience that words point to but cannot contain."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Emphasizes productive thinking and insight penetrating beneath observed surface, though grounded in clinical observation."
+  },
+  "K02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Man for Himself: humans share inborn needs and dispositions, but not ready-made knowledge."
+  },
+  "K03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "To Have or to Be? welcomes uncertainty and calls certainty-seeking having, yet trusts reason."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Man for Himself distinguishes reason, which seeks truth, from manipulating intelligence that seeks success."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Man for Himself: norms rooted in human nature hold across cultures, unlike social fashions."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Marx's Concept of Man and Zen Buddhism and Psychoanalysis value insight beyond natural science."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Man for Himself: knowledge moves by successive approximations toward the truth."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Beyond the Chains of Illusion: social filters limit awareness, but awakening lets us see more truly."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "He joins reason with love and intuition and rejects setting them against each other."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Sane Society: shared common sense can be a socially patterned defect."
+  },
+  "K11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Beyond the Chains of Illusion: societies filter what can become conscious to protect ruling interests."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he sees human contradictions as existential, though language does block awareness."
+  },
+  "K13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Distinguishes rational from irrational faith, demanding grounding in one's own experience and reason."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his naturalistic view of the whole person."
+  },
+  "M02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "To Have or to Be? rejects a fixed ego one possesses, but values an authentic self and individuality."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Heart of Man: freedom is the power to choose between real alternatives, and it can shrink or grow."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Heart of Man: people remain responsible while a real alternative exists."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Revolution of Hope: computers lack human feeling and conscience; fears people becoming machinelike."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Art of Loving: the secret of man is never fully grasped by ordinary knowledge."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Man for Himself: we give birth to ourselves through productive choices, within a given human condition."
+  },
+  "M08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Man for Himself values productive reason, but joined with love and passion, not repression."
+  },
+  "M09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Beyond the Chains of Illusion: individual and social unconscious drive much of life."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never raised identity after memory loss, and his self theory gives no clear answer."
+  },
+  "M11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Zen Buddhism and Psychoanalysis values experiencing the universal human in oneself; not metaphysical identity."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Heart of Man: biophilia is the primary potential, but necrophilia and destructiveness can win."
+  },
+  "H02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Man for Himself: self-love and love of others go together; selfishness is a sign of lack."
+  },
+  "H03": {
+   "score": -1,
+   "confidence": 3,
+   "basis": "Man for Himself: man is not a blank sheet on which culture writes its text."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Sane Society: reason and self-awareness set humans apart as life aware of itself."
+  },
+  "H05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Art of Loving: relatedness is a basic human need, though it must keep one's integrity."
+  },
+  "H06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Anatomy of Human Destructiveness praises early hunter-gatherers and Neolithic life over later power-based civilisation."
+  },
+  "H07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Anatomy of Human Destructiveness: malignant aggression is mainly created by social conditions."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Art of Loving says male and female principles exist, but stresses patriarchy's social shaping."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Escape from Freedom critiques submission to leaders; rational authority based on competence is allowed."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Man for Himself: basic human needs endure, but character changes with society."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Man for Himself: objective norms follow from human nature and the conditions for flourishing."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Man for Himself and The Sane Society reject relativism; whole societies can be insane."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Man for Himself judges by the unfolding of human powers, not best totals."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his humanistic conscience over rigid authority; he prizes truth but not a rigid rule."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Man for Himself: character, productive orientation, is the subject of ethics rather than single acts."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Art of Loving and Man for Himself join reason with love as the ground of ethics."
+  },
+  "E07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Art of Loving: brotherly love is for all human beings, especially the helpless stranger."
+  },
+  "E08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Love of life extends to animals and plants, but his ethics centres on human unfolding."
+  },
+  "E09": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Escape from Freedom and Man for Himself: authoritarian morality stunts everyone's growth, not only that of exceptional people."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Man for Himself: self-affirmation is a virtue, but isolated selfishness is not; love gives."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Art of Loving: care, responsibility, respect and knowledge; compassion belongs to productive love."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Anatomy of Human Destructiveness defends reactive aggression in protecting life, but he worked against nuclear war."
+  },
+  "E13": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Heart of Man: awareness opens choices, but character and hardened habits can still choose evil."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Man for Himself ranks goods by productive living, while admitting existential contradictions."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Man for Himself: pleasure is not the measure of value; productive joy is a sign of living well."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Man for Himself separates joy and happiness of productive activity from satisfaction of need."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "To Have or to Be? echoes Buddha and Eckhart: craving to have causes suffering, but active wanting does not."
+  },
+  "L04": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Man for Himself: happiness is the criterion of a well-lived life, yet the aim is unfolding one's powers."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Man for Himself: joy comes from inner productiveness, though social misery damages people."
+  },
+  "L06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: he accepts mortality but fights social conditions rather than adapting to them."
+  },
+  "L07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Man for Himself: there is no meaning to life except the meaning people give it by unfolding their powers."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: existence has unavoidable suffering, but he stresses joy in living productively."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "To Have or to Be?: fear of death shrinks as one stops clinging to life as a possession."
+  },
+  "L10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Praises Aristotle and Spinoza's activity of reason, but love and productive living share the place."
+  },
+  "L11": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Sane Society: crisis and conflict drive growth, but needless hardship cripples."
+  },
+  "L12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "To Have or to Be? favours being over having and limits consumption, not strict poverty."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Escape from Freedom and On Disobedience: refuse automaton conformity and follow humanistic conscience."
+  },
+  "L14": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "To Have or to Be?: free ourselves from craving and possession, but stay lovingly engaged with the world."
+  },
+  "L15": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "Art of Loving: love answers the problem of existence, but love must extend beyond a few."
+  },
+  "L16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Sane Society: work can be alienating or an active expression of human powers."
+  },
+  "P01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Escape from Freedom warns that strong authority is a flight from freedom; social planning needs democracy."
+  },
+  "P02": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Sane Society: freedom also needs social conditions; he stresses freedom for growth, not only freedom from harm."
+  },
+  "P03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Sane Society and To Have or to Be? seek humanistic communitarian socialism with no exploitative wealth."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "To Have or to Be?: guaranteed yearly income and priority for human needs."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from The Sane Society's socialist critique of capitalism."
+  },
+  "P06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "To Have or to Be? sees the having mode and private property society as deeply damaging, though character matters too."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Sane Society and To Have or to Be?: participatory democracy in work and politics."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "He draws on Bible, Buddha and Eckhart, but rejects obedience to tradition; On Disobedience."
+  },
+  "P09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "He was a Marxist humanist who wanted deep change but distrusted violent revolution and dictatorship."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Escape from Freedom and essays on foreign policy criticise the cold cunning of power."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Sane Society: society should enable people to become fully human, but not by authoritarian training."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Heart of Man and essays call for a universal humanism above tribal nationalism."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Sane Society: market capitalism creates alienated, marketing characters."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Marx's Concept of Man accepts class conflict, but history is also humanity's birth to freedom."
+  },
+  "P15": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Escape from Freedom accepts only rational authority that competence and shared purpose justify."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Early criminology essays argue punishment serves state authority more than prevention or justice."
+  },
+  "P17": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Sane Society and Beyond the Chains of Illusion: oppression becomes invisible as a socially shared pattern."
+  },
+  "C01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Beyond the Chains of Illusion sees growing human awareness, but The Sane Society sees modern moral danger."
+  },
+  "C02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Marx's Concept of Man hopes for a more human future, but no guaranteed end."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Revolution of Hope and To Have or to Be?: technological society makes people passive, but technology can be humanised."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Forgotten Language: dreams and symbols express truths missed by daytime intellect."
+  },
+  "C05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Escape from Freedom: leaders succeed because social character makes masses ready, though prophets matter."
+  },
+  "C06": {
+   "score": 0.5,
+   "confidence": 3,
+   "basis": "Escape from Freedom: people gained freedom from old bonds but often lost positive freedom."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Sane Society: education is necessary but cannot cure an unhealthy society without structural change."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "To Have or to Be? urges respect for nature and love of life instead of exploitation."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Marx's Concept of Man and To Have or to Be?: understanding should lead to human liberation."
+  },
+  "S02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Zen Buddhism and Psychoanalysis links insight and healing, though philosophy also aims at a sane society."
+  },
+  "S03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He builds a wide human science but distrusts dogmatic closed systems and Freud's rigidity."
+  },
+  "S04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Beyond the Chains of Illusion and On Disobedience urge doubt of received belief, but rational faith remains."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Man for Himself: existential dichotomies cannot be solved, only answered; historical ones can be changed."
+  },
+  "S06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "To Have or to Be? opposes empty intellectualising but defends clear thinking as part of being."
+  }
+ }
+}

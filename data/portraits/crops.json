@@ -111,5 +111,21 @@
  "anton-wilhelm-amo": null,
  "rudolf-carnap": [0.52, 0.27, 0.6],
  "laozi": [0.5, 0.27, 0.62],
- "han-feizi": [0.5, 0.24, 0.6]
+ "han-feizi": [0.5, 0.24, 0.6],
+ "julian-of-norwich": [0.53, 0.25, 0.65],
+ "charles-darwin": [0.62, 0.22, 0.62],
+ "oscar-wilde": [0.64, 0.27, 0.65],
+ "sigmund-freud": [0.5, 0.24, 0.62],
+ "carl-jung": [0.55, 0.36, 0.62],
+ "emma-goldman": [0.44, 0.28, 0.7],
+ "c-s-lewis": [0.6, 0.3, 0.68],
+ "dietrich-bonhoeffer": [0.45, 0.2, 0.65],
+ "milton-friedman": [0.56, 0.25, 0.5],
+ "steven-pinker": [0.48, 0.23, 0.55],
+ "dorothy-day": [0.5, 0.22, 0.62],
+ "robin-wall-kimmerer": [0.45, 0.33, 0.7],
+ "erich-fromm": [0.4, 0.33, 0.72],
+ "nick-bostrom": [0.48, 0.32, 0.65],
+ "albert-einstein": [0.45, 0.3, 0.75],
+ "benjamin-franklin": [0.52, 0.3, 0.75]
 }

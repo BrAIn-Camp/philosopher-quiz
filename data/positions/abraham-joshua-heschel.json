@@ -1,0 +1,598 @@
+{
+ "id": "abraham-joshua-heschel",
+ "profile": {
+  "displayName": "Abraham Joshua Heschel",
+  "dates": "1907–1972",
+  "blurb": "Wonder is the beginning of wisdom: to exist at all is astonishing, and it means something is asked of us. God is not remote but grieves over injustice, and faith must march in the streets.",
+  "primaryWork": {
+   "title": "The Sabbath",
+   "note": "Brief and lyrical; shows holiness found in time rather than in things."
+  },
+  "introBook": {
+   "title": "Abraham Joshua Heschel: A Life of Radical Amazement",
+   "author": "Julian E. Zelizer"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Man Is Not Alone: the ineffable and the living God exceed anything matter or natural law accounts for."
+  },
+  "R02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "God in Search of Man: the world alludes to something beyond itself, but it is real, created and good."
+  },
+  "R03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Sabbath: things perish within time while time itself is everlasting; God's concern abides through change."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Man Is Not Alone: God means the togetherness of all beings, but Creator, person and world stay really distinct."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss the status of mathematical objects, and his theology implies no clear answer."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "God in Search of Man: creation carries divine meaning and purpose, though he resists reading fixed ends off nature."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his creation theology: reality depends on God's concern, but the world is not mind-stuff."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God in Search of Man: freedom is an event that breaks natural and social process; history is open to human response."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Man Is Not Alone: the world's grandeur is partly intelligible, but the ineffable forever outruns our categories."
+  },
+  "R10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his view of persons as unique and precious, though existence is always being-with and being-commanded."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: mystery and grandeur are facts out there, not projections of the mind."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Man Is Not Alone and God in Search of Man: God's reality is the ontological presupposition of all awareness."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "God in Search of Man: nature is sister not mother, an object of wonder; worshipping nature is idolatry."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "God in Search of Man: proofs cannot reach the living God; certainty comes from wonder and response, not syllogism."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Man Is Not Alone: faith responds to what lies beyond reason's reach, though it must not contradict reason."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God in Search of Man: moral obligation is a divine demand; without God's concern ethics loses its ultimate ground."
+  },
+  "G06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Essay \"Death as Homecoming\": hopes for life with God beyond death but refuses detailed claims."
+  },
+  "G07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from standard Jewish focus on this one life; Hasidic reincarnation lore is not something he taught."
+  },
+  "G08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Man Is Not Alone: the hiding of God answers human hiding; after Auschwitz the question is where man was."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "God in Search of Man: blames religion for becoming dull and oppressive, yet holds humanity lost without it."
+  },
+  "G10": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Man Is Not Alone: awareness of the ineffable precedes concepts; words only allude to it."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God in Search of Man: insight comes also through wonder, revelation and the sense of the ineffable."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Man Is Not Alone: preconceptual awareness of the ineffable and of being asked is given with human existence."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Man Is Not Alone: certainty of God's realness is firmer than our ideas about Him, which stay tentative."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God in Search of Man: faith must not be valued for usefulness; religion is not an expedient to satisfy needs."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Prophets: God's word claims all, though God's voice reaches many languages in No Religion Is an Island."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Who Is Man? and Man Is Not Alone: science knows aspects; wonder, revelation and self-understanding know more."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "God in Search of Man: science enlarges knowledge of the world yet only deepens its mystery."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Man Is Not Alone: concepts stand between us and reality; wonder meets it before the mind's labels."
+  },
+  "K09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Man Is Not Alone: radical amazement and moments of insight reach further than discursive reason, which remains indispensable."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God in Search of Man: taking things for granted is the root of blindness; wonder breaks conventional notions."
+  },
+  "K11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Prophets, where prophets expose kings' and priests' self-serving certainties."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Who Is Man? and God in Search of Man: philosophy answers ultimate human questions, not verbal puzzles."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "God in Search of Man: faith is a leap of action resting on insight and memory, not on prior proof."
+  },
+  "M01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Earth Is the Lord's and Who Is Man?: affirms soul and spirit but opposes splitting body from spirit in biblical man."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Who Is Man?: each person is a unique, irreplaceable someone addressed by God, not a passing bundle."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "God in Search of Man: human freedom to answer or refuse God is a central tenet, against determinism."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "God in Search of Man: man is a being held accountable; responsibility stands despite necessities and conditioning."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Who Is Man?, which attacks the definition of man as an ingenious machine."
+  },
+  "M06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Who Is Man?: being human exceeds every scientific description; the self remains a mystery to itself."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Who Is Man?: human being is given, but being human is made through decisions and deeds."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Prophets: criticises Greek subjection of passion to reason; emotion can be holy, though the evil drive needs discipline."
+  },
+  "M09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "God in Search of Man: motives are opaque and rarely pure, but he resists psychological reduction of the person."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: personal worth rests on God's concern, though he prizes memory as the core of faith."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Man Is Not Alone and The Prophets: God and man are partners in relation, never identical, even in inspiration."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Insecurity of Freedom: man has power for evil as well as the divine image; confusion of good and evil pervades history."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Man Is Not Alone: man has transitive concern and can make others' needs his own; the ego is not the whole."
+  },
+  "H03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Who Is Man?: the person is a creature with inherent dignity, needs and calling, not shaped by environment alone."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Who Is Man?: criticizes defining man as an animal; the human being alone bears God's image and is asked a question."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Man Is Not Alone: for man to be is to be with others; solidarity is constitutive of human existence."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Sabbath: technical civilization is not to be renounced but surpassed; no nostalgia for a primitive state."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "God in Search of Man: good will is not enough; law, commandment and discipline are needed against callousness."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wrote little on sex differences; his support for some women's religious education settles nothing about their origin."
+  },
+  "H09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Prophets are singled out by call, and he reveres rebbes, yet every person bears the same image."
+  },
+  "H10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: moral perplexity recurs in all ages, but repentance and history can truly change us."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Prophets: justice is God's own demand on all nations, independent of human opinion."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Prophets and \"Religion and Race\": prophetic justice judges every society; racism is absolute evil, not a local custom."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "God in Search of Man: a mitzvah is response to God, with the deed and kavanah both mattering, not calculation."
+  },
+  "E04": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "A Passion for Truth: the Kotzker's intolerance of any falsehood moves him, balanced by the Baal Shem's love."
+  },
+  "E05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "God in Search of Man: insists on both law and inwardness; neither pure intention nor bare rule-keeping is enough."
+  },
+  "E06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Prophets: morality is grounded in pathos and sympathy with God, though as command, not mere feeling."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Prophets and his Vietnam protest: God's concern embraces all; indifference to distant victims is guilt."
+  },
+  "E08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: Jewish law forbids cruelty and God cares for creatures, but humans uniquely bear the divine image."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from God in Search of Man: moral law elevates human beings; he fears callousness, not fettered genius."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Man Is Not Alone: needs are not ends; man is a need of God and finds himself in self-transcendence."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Prophets: divine compassion and sensitivity to suffering stand behind justice, though justice is a demand too."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Opposed Vietnam as evil, but defended the fight against Hitler and Israel's survival in Israel: An Echo of Eternity."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Prophets: sin comes from callousness and hardness of heart, not simply from missing knowledge."
+  },
+  "E14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he embraces polarity in Jewish thought, but God's demand gives values one source."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Man Is Not Alone and Who Is Man?: life measured by pleasure and satisfied needs is emptied of meaning."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Who Is Man? contrasts celebration with entertainment: reverence and appreciation stand far above being amused."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Man Is Not Alone: needs should be sanctified and converted into opportunities, not extinguished."
+  },
+  "L04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Man Is Not Alone: happiness is not satisfaction or life's goal; what matters is being needed and holiness."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his accounts of Hasidic piety in The Earth Is the Lord's: spiritual richness amid poverty."
+  },
+  "L06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Insecurity of Freedom: he distrusts peace of mind; the prophet's task is holy disquiet at evil."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Who Is Man?: meaning is not invented but discovered as a demand; we ask what is asked of us."
+  },
+  "L08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He knew the Holocaust yet taught that just to be is a blessing; no tally offered."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "\"Death as Homecoming\": for the pious man it is a privilege to die, reciprocity for the gift of life."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "God in Search of Man: study is worship, but deeds rank above contemplation in a leap of action."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A Passion for Truth on the Kotzker: spiritual greatness costs inner struggle and suffering."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Sabbath: detachment from things and acquisition one day a week; owning is not the goal, yet not asceticism."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Prophets: the prophet stands alone against society, but loyal to God rather than himself."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Sabbath and God in Search of Man: Judaism sanctifies this world through deeds instead of escaping it."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from I Asked for Wonder themes: being needed by others gives significance, though God's need is deepest."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Sabbath: labour is dignified and commanded six days, though its crown is rest and holiness."
+  },
+  "P01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: law restrains evil, but the prophets distrust kings and state power above all."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that society owes obedience to positive moral and divine obligations, beyond avoiding harm."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Prophets: Amos and Isaiah denounce luxury beside poverty; he joined campaigns against poverty."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Prophets: treatment of widow, orphan and poor is God's measure of a society."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Prophets: giving to the poor is justice owed, since the earth belongs to God."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Sabbath: the craving for things enslaves, but property itself is not condemned."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Civil rights activism and Insecurity of Freedom: equal human dignity demands participation; majority opinion is not truth though."
+  },
+  "P08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "God in Search of Man: a Jew stands on generations' memory, yet tradition must not become a stale museum piece."
+  },
+  "P09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Marched at Selma and praised radical change, but through nonviolent moral protest rather than armed overthrow."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Prophets: attacks reason of state and trust in power; denounced government deceit over Vietnam."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Insecurity of Freedom: a society must foster reverence and responsibility, not just supply comfort and safety."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "No Religion Is an Island: humanity is one family under God, though he cherished particular Jewish peoplehood."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of commerce, exploitation and callous affluence; he gave no economic theory."
+  },
+  "P14": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Prophets: history has been the story of might crushing the weak, but its core is God's search for man."
+  },
+  "P15": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "God in Search of Man: God's and Torah's authority bind as commandment, though human rulers are never absolute."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No developed position on the aims of punishment that would settle the question."
+  },
+  "P17": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "\"Religion and Race\": racism is an unnoticed evil of indifference; some are guilty, all are responsible."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Man Is Not Alone and post-Holocaust essays: technical power grew while conscience shrank; no automatic moral advance."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Prophets: history moves toward messianic redemption, though through human failure and freedom."
+  },
+  "C03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Sabbath and Who Is Man?: technical civilization breeds manipulation and loss of wonder, though tools are not evil."
+  },
+  "C04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "God in Search of Man: the sublime opens what concepts miss, though beauty is not the final truth."
+  },
+  "C05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Prophets: individual prophets broke history open, but conquering heroes are denounced and God acts."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Insecurity of Freedom: modern people confuse freedom with doing as they please and are enslaved to needs."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Insecurity of Freedom: education toward reverence is decisive; what we need is text-people, not only textbooks."
+  },
+  "C08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "God in Search of Man: nature is not merely to be used; the world is an object of awe before God."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Life and writings on Selma: legs praying; the prophets seek to change people, not only explain."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "God in Search of Man: philosophy of religion recovers ultimate questions and disturbs; religion is not solace or therapy."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "God in Search of Man: biblical thinking resists closed system; situational thinking over conceptual completeness."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "God in Search of Man: the beginning of knowledge is wonder, not Cartesian doubt."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "God in Search of Man: Jewish thinking is polar; halacha and aggadah, law and love, stay in tension."
+  },
+  "S06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Values wonder over conceptual thinking, yet insists that shunning thought about ultimate questions deadens life."
+  }
+ }
+}

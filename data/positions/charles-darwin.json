@@ -1,0 +1,598 @@
+{
+ "id": "charles-darwin",
+ "profile": {
+  "displayName": "Charles Darwin",
+  "dates": "1809–1882",
+  "blurb": "All living things are kin, shaped over vast ages by variation and selection rather than design. Our conscience grew from the social instincts we share with other animals, and patient observation is how we learn.",
+  "primaryWork": {
+   "title": "On the Origin of Species",
+   "note": "Clear, patient argument that changed how we see life and ourselves."
+  },
+  "introBook": {
+   "title": "Darwin: A Very Short Introduction",
+   "author": "Jonathan Howard"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Notebooks call thought a secretion of brain; publicly agnostic about ultimate origins, so only a leaning."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism: observed organisms and processes are the real subject, not copies."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Origin: species, landforms and instincts are slowly and continually modified, though under fixed laws."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Common descent unites all life, but individuals and species are real enough to struggle and vary."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He regretted his poor mathematics and offered no view on its status."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Autobiography: no more design in variation and selection than in the course the wind blows."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Notebooks and Descent: mind is a product of organized brains, a late result of evolution."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Notebooks and Autobiography: everything in nature is the result of fixed laws; chance names our ignorance."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Autobiography: nature is lawful, but can a mind descended from lowly animals be trusted on ultimate questions?"
+  },
+  "R10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Origin: species are not fixed essences; structure depends on relations to other organisms, though inheritance matters."
+  },
+  "R11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Inferred from Origin's vast ages of life and rock before human minds."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 3,
+   "basis": "Letters to Fordyce and Autobiography: agnostic; the beginning of all things is insoluble by us."
+  },
+  "G02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Awe at nature in Origin's close, but he did not call nature divine or adopt pantheism."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Autobiography and letters to Asa Gray: design and first-cause arguments fail to give certainty."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Autobiography: came to distrust inward convictions as evidence; revelation is unsupported."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Descent: the moral sense arises from social instincts, sympathy and reflection without needing God."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Autobiography and letters: no revelation, each must judge between vague probabilities; found belief fading."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred: nothing in heredity or his agnosticism supports personal rebirth."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letter to Asa Gray on the Ichneumonidae and Autobiography: suffering argues strongly against an intelligent first cause."
+  },
+  "G09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Autobiography calls hell a damnable doctrine; Descent grants belief in God aided morality; avoided attacks."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he works by public evidence; recalled sublime feelings in Brazil but denied they prove anything."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography and Origin: facts collected and generalised, though he insisted observation needs a hypothesis."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Notebooks: Plato's necessary ideas come from monkeys' preexistence; instincts are inherited."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters: he doubts whether convictions of an evolved mind are trustworthy, yet treats well-supported theories as established."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he judges theories by the classes of facts explained, not by practical payoff."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his scientific realism: facts hold regardless of culture."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: relies on observation and reasoning; doubts metaphysics and revelation, but does not preach scientism."
+  },
+  "K07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Origin's conclusion foresees open fields; science advances by killing errors and finding laws."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: his work takes the observed world as real, though he doubts the mind's reach."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Autobiography: strong inward feelings are not evidence; patient reflection on facts is."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Origin: the eye seems absurd to common sense, yet reason must conquer imagination."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not analyze knowledge in terms of social power."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in his work implies a view on language and philosophy."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography: he could not believe Christianity without the clearest evidence; gave up hypotheses contradicted by facts."
+  },
+  "M01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Notebooks and Expression of the Emotions: mental states are tied to brain and inheritance."
+  },
+  "M02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: mind is a gradual natural development, but he does not analyse the self."
+  },
+  "M03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Notebooks: free will is to mind as chance is to matter, a delusion of not seeing causes."
+  },
+  "M04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Notebooks: nobody deserves credit or blame, yet praise and punishment are useful to society."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never considers thinking machines."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Descent: how mental powers first developed is as hopeless an inquiry as how life originated."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Descent and notebooks: character is chiefly inheritance plus habit and circumstances."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Descent: highest moral culture is controlling our thoughts, though morality springs from social instincts."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Descent and Expression: instincts and inherited habits move us without conscious purpose."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Personal identity without memory is not something he discusses."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from agnostic naturalism: no such ultimate self is claimed."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Descent: social instincts and sympathy are natural, but we also carry the indelible stamp of lowly origin."
+  },
+  "H02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Descent of Man: rejects the view that morality is selfishness; social instincts act without pleasure in view."
+  },
+  "H03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Autobiography agrees with Galton that education and environment have small effect; most qualities are innate."
+  },
+  "H04": {
+   "score": -1.5,
+   "confidence": 3,
+   "basis": "Descent of Man: mental difference from higher animals is one of degree, not kind, though man stands at the summit."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Descent: man is a social animal; conscience and speech develop in community."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Voyage of the Beagle and Descent rank civilised life above savage life, while condemning slavery."
+  },
+  "H07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Descent: sympathy, habit and love of praise mostly guide people, with fear of punishment a lesser aid."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Descent: men and women differ mentally through sexual selection, though education could narrow the gap."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Descent: people vary by inherited ability, and tribes with better leaders succeed."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Descent: human faculties and moral sense have slowly changed by natural selection and continue to do so."
+  },
+  "E01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Descent: with bee-like habits, our conscience would differ; moral sense is relative to social nature."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Descent ranks moral sense as improving from tribal limits to universal sympathy."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Descent: moral standard is the general good or welfare of the community, not greatest happiness."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Descent praises truthfulness highly, but notes utility and circumstances underlie the rule."
+  },
+  "E05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Descent grounds goodness in social instincts and habit, neither rule theory nor virtue theory."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Descent: morality is founded on social instincts and sympathy, later guided by reason and experience."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Descent: reason tells us to extend sympathy to all nations and races, though kin instincts start nearer."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Descent: humanity to lower animals is among the noblest virtues; supported kindness but defended vivisection research."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Descent: moral rules serve the community's good and he honors them."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Descent: moral greatness includes sacrificing oneself for others' good; self-interest is a lower motive."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Descent: sympathy is the foundation of the social instincts, the noblest part of our nature."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from wider views: he supported the Union war against slavery in letters to Gray and praised patriotic courage in Descent."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Descent: people often do wrong when stronger momentary passions beat social instincts, then feel remorse."
+  },
+  "E14": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Descent notes conflicts of instincts, yet the social ones should win upon reflection."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Descent argues against pleasure as every action's motive and standard; welfare is the better measure."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Autobiography: losing taste for poetry and music is a loss of happiness and possibly of character."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: desires serve life, though strong sensual impulses can bring regret."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Descent: general good rather than happiness is the standard; Autobiography values following social instincts."
+  },
+  "L05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Autobiography: following social impulses and conscience gives the highest satisfaction, despite others' disapproval."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters on ill health and his daughter's death show resigned endurance, and he values absorbing work."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Autobiography: without a settled creed, one follows the best impulses; he does not celebrate self-created meaning."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Autobiography: happiness decidedly prevails over misery, though this would be hard to prove."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reported last days and letters: not the least afraid of death; no afterlife claims."
+  },
+  "L10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Autobiography: his chief enjoyment and sole employment was scientific work, but goodness ranks higher."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Descent and Origin: struggle produces higher forms; adaptation, not a personal recipe for greatness."
+  },
+  "L12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Lived quietly at Down House by choice and disliked show, without a doctrine of few wants."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Autobiography: follow one's innermost conscience even against others, though he avoided public offense."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred: his world is this natural one, with family and work as goods."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography on Emma and letters on Annie: family affection was his greatest happiness."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Autobiography: work alone made life endurable and enjoyable; a man who wastes an hour has not discovered life's value."
+  },
+  "P01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Descent assumes law and public opinion support morals, but he wrote little on government."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: liberal Whig sympathies and hatred of slavery, without a theory of liberty."
+  },
+  "P03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Descent: accumulated wealth and inheritance help civilised progress, moderately unequal shares being acceptable."
+  },
+  "P04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Descent: neglecting the weak would deteriorate the noblest part of our nature; no system is offered."
+  },
+  "P05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Descent defends inherited property, but he supported charities and never treated tax as theft."
+  },
+  "P06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Descent: accumulation of property has been necessary for arts and progress."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Liberal voter, but Descent also stresses leadership by superior abilities."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Descent notes customs both useful and absurd; his work overturned ancient belief."
+  },
+  "P09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: gradualist and reformer; yet he approved the American war to end slavery."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never discussed the ethics of rulers' deception or cruelty."
+  },
+  "P11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Descent says public opinion and education form morality; government's part is not stated."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Descent: only an artificial barrier prevents sympathies reaching all nations and races."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Descent and a letter: open competition is good, and he criticized unions excluding it."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Life is a struggle for existence, but he does not read society as powerful against powerless."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offered no theory of political legitimacy."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Notebooks: punishment is justified solely to deter others, since action has causes."
+  },
+  "P17": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Voyage condemns slavery's hidden brutality, yet Descent treats sex and race hierarchies as partly natural."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Descent: sympathies widen from tribe to nation to all people and animals; virtue may be inherited and triumph."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Origin and letters: evolution has no fixed law of necessary development, though he hoped for improvement."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he admired Victorian industry, medicine and progress in the useful arts."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Autobiography laments lost love for art, but he gives truth-finding to science."
+  },
+  "C05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Descent credits gifted men, but gradual selection and communities do most of the work."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Descent and Voyage: civilised nations have advanced and slavery is being abolished."
+  },
+  "C07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Descent: education and high public standards help morals, but innate character limits it."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Origin: nature selects for each being's own good, endless forms most beautiful; no being exists for another species."
+  },
+  "S01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Autobiography: his aim was understanding for its own sake, with humane application welcome."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: inquiry is for explaining facts; he sought no philosophy as cure."
+  },
+  "S03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Origin seeks one unified explanation for many facts, but he distrusts deductive speculative systems."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Autobiography: give up any hypothesis when facts oppose it, though much scepticism wastes time."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters: he remained in a hopeless muddle over design and chance and was content to be agnostic."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: thinking and observation were his chief delight, though he regretted atrophy of aesthetic tastes."
+  }
+ }
+}

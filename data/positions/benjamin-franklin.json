@@ -1,0 +1,598 @@
+{
+ "id": "benjamin-franklin",
+ "profile": {
+  "displayName": "Benjamin Franklin",
+  "dates": "1706–1790",
+  "blurb": "Virtue is a practical skill, built by habit and tested by its use to others. Work hard, stay curious, doubt your own infallibility, and serve God best by doing good to people.",
+  "primaryWork": {
+   "title": "The Autobiography of Benjamin Franklin",
+   "note": "Funny and candid; includes his famous project of practising thirteen virtues."
+  },
+  "introBook": {
+   "title": "Benjamin Franklin: An American Life",
+   "author": "Walter Isaacson"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Letter to Ezra Stiles: believes in one creator God and an immortal soul, beyond matter."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Autobiography: abandoned metaphysics as unsatisfying and dealt with the tangible world as real."
+  },
+  "R03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: he expects continual change and improvement in affairs, but nature follows stable laws set by Providence."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he treats persons, things and their Creator as distinct."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Enjoyed magic squares but gave no view on the status of numbers."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters and \"On the Providence of God\" see wise design in nature, often half jokingly, as about wine and elbows."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his physical approach to electricity, heat and weather."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The early Dissertation on Liberty and Necessity argued yes, but he later disowned it and \"On the Providence of God\" affirms freedom."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Experiments and Observations on Electricity and his religious papers: a wise Creator's lawful order is open to inquiry."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he gives things stable properties discoverable by experiment."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his practical realism in science."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letter to Ezra Stiles: I believe in one God, creator of the universe, who governs by his providence."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letter to Stiles: God is creator and governor, distinct from the universe."
+  },
+  "G03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "\"On the Providence of God in the Government of the World\" argues from creation's wisdom; he later distrusted metaphysical proofs."
+  },
+  "G04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Autobiography: revelation had no weight with him as such; doubtful dogmas he leaves unsettled."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Autobiography: acts are commanded because they are good, not good because commanded; religion mainly motivates."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Letter to Stiles: the soul of man is immortal and will be treated justly in another life."
+  },
+  "G07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "His mock epitaph and letter to George Whatley playfully expect a new, corrected edition; more hope than doctrine of rebirth."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "\"On the Providence of God\" and late letters: gratitude for a good Providence outweighs his complaints about evil."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Letter urging a sceptic not to unchain the tiger: if people are wicked with religion, what without it?"
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his plain, sociable, public style of inquiry."
+  },
+  "K01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Letters on electricity and Autobiography: experiment and experience teach; metaphysical reasonings misled him."
+  },
+  "K02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Lockean reading and stress on education and habit."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Constitutional Convention closing speech: the older I grow, the more apt I am to doubt my own judgment."
+  },
+  "K04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography: abandoned his determinist doctrine because, though it might be true, it was not very useful."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his science and common creed of all religions, though he stresses fallible opinions."
+  },
+  "K06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he trusts experiment above dogma, though practical experience and history also teach."
+  },
+  "K07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Letter to Joseph Priestley: rapid progress of true science will raise human power over matter."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he takes observation as knowledge of real things, warning only of prejudice."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Autobiography: prudential algebra and self-examination show trust in calculation, though he joked reason rationalizes inclination."
+  },
+  "K10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Poor Richard's practical wisdom relies on ordinary experience, though his experiments overturned received ideas."
+  },
+  "K11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Printing career and Silence Dogood pieces attack official control of opinion, without theorising truth as power."
+  },
+  "K12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Thought metaphysics uncertain and urged modest expression, but not that problems are linguistic."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Autobiography: valued modest, evidence-based assertion; still accepts religious beliefs as probable and useful."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letter to Stiles and epitaph: an immortal soul outlasts the body, though he avoided theories of their relation."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: his moral project assumes a lasting self that improves, and a soul that survives."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "\"On the Providence of God\" holds God gave us freedom; the Autobiography disowns his youthful necessitarianism."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he practises and expects accountability regardless of the metaphysics he set aside."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No basis for a view on thinking machines, though he was amused by the chess automaton."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss explaining conscious experience."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography: his thirteen virtues project shows character made by deliberate habit, against some stubborn natural faults."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Poor Richard and Autobiography: temperance and self-command; reason and habit must curb appetite."
+  },
+  "M09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Autobiography on pride, which disguises itself, shows awareness of hidden motives, without a theory of an unconscious."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He speculated on self after death without addressing memory loss in a settled way."
+  },
+  "M11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred: God is the infinitely higher Creator, not our inner self."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Letters show both love of doing good and doubts whether the species is worth producing."
+  },
+  "H02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Appeals constantly to interest, yet thinks benevolence brings real pleasure and people can love public good."
+  },
+  "H03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Proposals Relating to the Education of Youth: habit, schooling and circumstance form people; revised views on Black children's capacities."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "He thinks humans rational and higher but teases that vanity, and calls man a tool-making animal."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Autobiography and civic projects: improvement came through the Junto, friends and associations; property itself is society's creature."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Remarks Concerning the Savages admires Indian life and simplicity, but he devoted himself to improving civil society."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Thought religion and law needed to restrain weak people, while preferring example, habit and mild laws."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Silence Dogood and Polly Baker satirise women's treatment; urged women's learning, though he assumed domestic roles."
+  },
+  "H09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Supports merit and talent, but attacks hereditary honours and trusts common people."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters and Convention speech expect lasting ambition and avarice in every age, while hoping for moral improvement."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography: some actions are bad in their own nature, not merely because forbidden."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Remarks Concerning the Savages relativises manners, not basic virtue and goodness."
+  },
+  "E03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Autobiography: vicious actions are hurtful by nature; usefulness is his usual moral test."
+  },
+  "E04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Sincerity is one of his thirteen virtues, no hurtful deceit, yet he practised hoaxes and pseudonyms."
+  },
+  "E05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Autobiography: moral perfection sought through habits of thirteen virtues."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: virtue rests on prudence, habit and usefulness, though benevolence matters."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Broad philanthropy, but his energies start with family, town and country."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Autobiography: once a vegetarian calling fish-eating murder, he reasoned himself out at the smell of fish."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from the Autobiography: ordinary virtues such as industry and honesty are the road to success, not a fetter."
+  },
+  "E10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Autobiography: virtue and interest coincide; but doing good to others is the best service to God."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His creed makes doing good to man central, though industry, justice and prudence weigh equally."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Plain Truth and leading the Revolution: supported defensive war, though he called no war good and no peace bad."
+  },
+  "E13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Autobiography: vice harms the vicious even in this life, so clear insight helps; but habit is also required."
+  },
+  "E14": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he expects usefulness and prudence to reconcile most aims, as in his moral algebra."
+  },
+  "L01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Dissertation had a pleasure theory; mature writings place virtue and usefulness higher."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Poor Richard and Autobiography prefer reading and conversation to tavern pleasures, without despising food and comfort."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Poor Richard and \"Way to Wealth\" warn against excessive wants, but ambition for improvement is good."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letters and creed treat human happiness as God's wish, gained through virtue and doing good."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Autobiography links virtue to happiness, but Way to Wealth says it is hard for an empty bag to stand upright."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tranquility virtue: be not disturbed at trifles, or at accidents common or unavoidable."
+  },
+  "L07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his belief in Providence and duty of doing good to God's children."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Autobiography opens by saying he would gladly live his life over again."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letters to Elizabeth Hubbart (1756) and Whatley: death is being born to a new life, no cause for grief."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Letter to Cadwallader Colden: public service outranks philosophical amusement."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Poor Richard and Autobiography: industry and adversity build character, though he sought comfort without glorifying hardship."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Poor Richard and the virtue of frugality; in later life he enjoyed comfort and Paris society."
+  },
+  "L13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Ran away and dissented in youth, but Autobiography values good reputation, tact and even appearances."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from a life of trade, politics, science and pleasure."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Friendship and family letters are warm, though he gives greatest honour to public usefulness."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Way to Wealth and the virtue of Industry: lose no time, be always employed in something useful."
+  },
+  "P01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Backed a stronger union, but thought good laws and habits work with light government."
+  },
+  "P02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Defended liberty of speech and conscience, though he favoured civic improvement and some regulation."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letter to Benjamin Vaughan and proposed Pennsylvania clause: enormous property in few hands endangers common happiness."
+  },
+  "P04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Wanted general happiness, yet On the Price of Corn argues relief makes the poor idle."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Letter to Robert Morris: superfluous property is the creature of the public, which may tax it."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Calls property beyond necessities a creation of society, but encourages earning and owning it."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Queries and Remarks on Pennsylvania's constitution: opposes property qualifications and a second house for the rich."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Inventor and reformer, though he valued prudence and proven sayings."
+  },
+  "P09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Signed the Declaration after long seeking reconciliation; force was a last resort."
+  },
+  "P10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Skilled diplomat who used secrecy and propaganda, but publicly praised honesty and hated cruelty."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Education proposals: forming virtuous, useful citizens is a public concern; only virtuous people are capable of freedom."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letter to David Hartley hopes a philosopher may set foot anywhere and say this is my country."
+  },
+  "P13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Annotations on trade and On the Price of Corn: favour letting trade alone, with exceptions."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Observed the struggle of rulers and ruled over pay and taxes, but usually expects mutual interests."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Argued against taxation without representation and that rulers are servants of the people."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letter to Benjamin Vaughan on criminal laws: punishment must be proportionate and death for theft is unjust."
+  },
+  "P17": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "His last writings attack slavery and Polly Baker mocks unfair laws on women, though he thought America open to anyone industrious."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letter to Priestley wishes moral science would improve as fast as natural science; cautiously hopeful overall."
+  },
+  "C02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: Providence governs human affairs and America advances, without a fixed final goal."
+  },
+  "C03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letter to Priestley (1780) and his own inventions: technology will prolong life and lighten labor."
+  },
+  "C04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he values useful arts first and never treats art as higher truth."
+  },
+  "C05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Great persons matter, but clubs, associations and useful projects do more in his account."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from pride in American liberty, though slavery and imperial rule tempered it."
+  },
+  "C07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Proposals Relating to the Education of Youth calls good education the surest foundation of happiness."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he delights in nature but looks for its uses to humankind."
+  },
+  "S01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Colden and Banks letters: philosophy is worth little if it does not serve some use."
+  },
+  "S02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: moral practice brings tranquility, but philosophy is chiefly for useful improvement."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Autobiography and electrical letters: gave up systems, offered hypotheses freely and changed them."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Autobiography: questioned dogmas early and checked by experience, but accepted many beliefs provisionally."
+  },
+  "S05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his good-humoured compromise at the Convention, consenting to a constitution with faults."
+  },
+  "S06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Quit metaphysical reasonings as disgusting; action and sociable good humour serve better."
+  }
+ }
+}

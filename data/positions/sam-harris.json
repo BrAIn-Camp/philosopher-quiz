@@ -1,0 +1,595 @@
+{
+ "id": "sam-harris",
+ "profile": {
+  "displayName": "Sam Harris",
+  "dates": "born 1967",
+  "blurb": "He holds that right and wrong are facts about the wellbeing of conscious creatures, open to scientific study. Free will and the solid inner self are illusions that reason and meditation can see through.",
+  "primaryWork": {
+   "title": "Waking Up",
+   "note": "Joins his views on consciousness, the self and living well without religion."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Waking Up: ties mind closely to brain but says how consciousness relates to the physical world remains an open mystery."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Waking Up: spiritual insight changes how experience is seen; it does not license claims of a truer hidden realm."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Waking Up: every experience is impermanent, and this is key to seeing why satisfaction slips away."
+  },
+  "R04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Waking Up: selflessness is a fact about consciousness and does not license claims that the whole cosmos is one."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No settled published position on mathematical objects."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Letter to a Christian Nation: evolution shows no design or purpose in nature."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Waking Up leaves the origin of consciousness open but does not claim the universe is made of mind."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Free Will: decisions arise from prior causes, or causes plus randomness, neither chosen by us."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Moral Landscape: reality, including morality, is open to rational inquiry, though some matters may stay mysterious."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Applies emptiness to the self but has not defended it as a theory of all things."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Moral Landscape: facts hold whether or not anyone knows them; consciousness depends on a prior physical universe."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The End of Faith and Letter to a Christian Nation argue there is no good reason to believe in God."
+  },
+  "G02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Waking Up: awe at the cosmos is fine, but it needs no language of divinity."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Letter to a Christian Nation dismisses arguments for God, asking who made the creator."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The End of Faith: faith is unjustified belief and a danger, not a way of knowing."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Moral Landscape and Letter to a Christian Nation ground morality in wellbeing, not God."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Waking Up examines near-death reports and finds them unconvincing, while leaving consciousness somewhat mysterious."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Waking Up separates Buddhist practice from belief in rebirth, which lacks good evidence."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letter to a Christian Nation: disasters and dying children show God is impotent, evil or imaginary."
+  },
+  "G09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The End of Faith: religious belief is a leading source of conflict and irrationality."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Waking Up: selflessness must be found directly in meditation, though it can be described and rationally discussed."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Moral Landscape and Waking Up rest on observation, including first-person observation, though he grants basic intuitions."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published stand on innate knowledge as such."
+  },
+  "K03": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "The End of Faith: beliefs stay open to revision, though the existence of consciousness cannot be an illusion."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The End of Faith rejects Rorty's pragmatism: beliefs must represent how the world really is."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The End of Faith and The Moral Landscape defend realism against relativism."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Moral Landscape uses science broadly to mean honest, evidence-based reasoning, and sees no rival way of knowing."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from The Moral Landscape: science gives real, if incomplete, knowledge of reality."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The End of Faith: experience is always mediated by the nervous system, yet realism about facts still holds."
+  },
+  "K09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Moral Landscape and The End of Faith: some basic intuitions are unavoidable, but feeling is unreliable about facts."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Free Will and Waking Up: common-sense beliefs about choice and self are mistaken."
+  },
+  "K11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Moral Landscape and podcast essays: rejects postmodern accounts reducing knowledge to power; bias is correctable."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his practice: treats consciousness, morality and free will as real questions with factual answers."
+  },
+  "K13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The End of Faith: beliefs should answer to evidence, and unjustified belief is dangerous."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Waking Up: split-brain and brain injury evidence shows mind depends on the brain, though consciousness is still unexplained."
+  },
+  "M02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Waking Up: the feeling of being a self behind the eyes is an illusion that disappears under scrutiny."
+  },
+  "M03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Free Will: we could not have done otherwise, and thoughts simply arise in us."
+  },
+  "M04": {
+   "score": 0.0,
+   "confidence": 3,
+   "basis": "Free Will: people may be restrained and judged by their intentions, but no one ultimately deserves blame; rejects compatibilism."
+  },
+  "M05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "In talks on AI he says intelligence is substrate-independent, but whether machines would be conscious is unknown."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Waking Up sides with the hard problem: an explanation of consciousness in physical terms may never make sense to us."
+  },
+  "M07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Free Will: we choose neither our genes, our upbringing nor the thoughts that drive our choices."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The End of Faith wants reason to govern belief, though Waking Up works by observing emotions rather than commanding them."
+  },
+  "M09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Free Will: choices arise from unconscious brain events before we are aware of them."
+  },
+  "M10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Waking Up: consciousness would remain without memories, but there was never a fixed me to preserve."
+  },
+  "M11": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Waking Up rejects Hindu-style claims that individual awareness is a cosmic self."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from The Moral Landscape: we have both compassionate and brutal tendencies, shaped by causes we did not choose."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Moral Landscape: caring about others is a genuine part of our own wellbeing, not disguised selfishness."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Free Will and The Moral Landscape: genes and brain as well as environment make us who we are."
+  },
+  "H04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Moral Landscape: humans can have deeper wellbeing and suffering, but we are continuous with other animals."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published claim that the self-made person is a fiction because of community."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Moral Landscape: life under lawless or superstitious societies is far worse than life in modern ones."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Inferred from The Riddle of the Gun: without policing, the violent would rule, so force is needed."
+  },
+  "H08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Blog and podcast discussions: culture matters, but average sex differences are partly biological."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not claimed some people are born to rule."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Moral Landscape: science and culture can change what minds are like and what we value."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Moral Landscape: there are objectively right and wrong answers about the wellbeing of conscious creatures."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Moral Landscape attacks moral relativism, using the forced veiling of women as an example."
+  },
+  "E03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Moral Landscape: morality concerns consequences for the wellbeing of conscious creatures."
+  },
+  "E04": {
+   "score": 2,
+   "confidence": 3,
+   "basis": "Lying argues against even white lies, but allows lying to those who threaten violence, as in self-defence."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Moral Landscape treats character and rules as mattering through their effects on wellbeing."
+  },
+  "E06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Moral Landscape answers Hume and Haidt: moral questions have answers that reason and science can find."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Moral Landscape finds preference for one's own hard to justify impartially, but accepts it as part of flourishing."
+  },
+  "E08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Moral Landscape: animal suffering matters, but creatures with richer minds matter more."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from The Moral Landscape: morality exists to advance everyone's wellbeing."
+  },
+  "E10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Moral Landscape and his essay on Ayn Rand and wealth reject selfishness as an ideal."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The End of Faith makes love and concern for others' happiness central, but says compassion must be guided by reason."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The End of Faith calls pacifism immoral because it leaves victims to the violent."
+  },
+  "E13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Moral Landscape: many wrongs come from false beliefs, but psychopaths show brains can lack concern."
+  },
+  "E14": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Moral Landscape: there may be many equal peaks, but all values reduce to the wellbeing of conscious creatures."
+  },
+  "L01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Moral Landscape: only conscious wellbeing matters in itself, but that is much richer than pleasure."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Moral Landscape and Waking Up rank deep and lasting wellbeing above passing pleasures."
+  },
+  "L03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Waking Up: craving and clinging to pleasant experience keep us dissatisfied, though not every pain comes from desire."
+  },
+  "L04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Moral Landscape: wellbeing in a broad sense is the only thing we can intelligibly value."
+  },
+  "L05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Waking Up: some contemplatives stay at peace even in solitary confinement, so happiness need not depend on circumstances."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Waking Up: accepting present experience as it is brings relief from psychological suffering."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The End of Faith and Waking Up: no cosmic purpose is given, but wellbeing gives life real, not invented, value."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published balance of suffering and joy."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "In his talk Death and the Present Moment, awareness of death should wake us to the present rather than frighten us."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Waking Up prizes insight into the mind, but values the resulting wisdom and compassion over intellectual life."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published claim that hardship is necessary for greatness."
+  },
+  "L12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Waking Up: more possessions and pleasures do not secure lasting contentment."
+  },
+  "L13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Lying: honesty means refusing to hide who we are; openly challenged taboos despite social cost."
+  },
+  "L14": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Waking Up praises freedom from clinging but aims at living well in the world, not leaving it."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The End of Faith and The Moral Landscape see love as a central part of happiness, alongside other goods."
+  },
+  "L16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published position on work and the good life."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from The Riddle of the Gun and The Moral Landscape: a state monopoly on force makes flourishing possible."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The End of Faith attacks laws against private pleasures and victimless crimes."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His essay How Rich Is Too Rich? warns that extreme inequality is harmful, without demanding equal wealth."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Moral Landscape, which cites Rawls with sympathy but maximises overall wellbeing."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "\"How Rich Is Too Rich?\": rejects libertarian outrage at taxation; success depends on luck and public goods."
+  },
+  "P06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from essays defending wealth creation while criticizing excess inequality."
+  },
+  "P07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Moral Landscape: some people are moral experts, and majority opinion does not settle moral or factual truth."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The End of Faith: ancient traditions deserve no respect just for their age."
+  },
+  "P09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The End of Faith: force against tyrannical regimes can be justified, with worry about consequences."
+  },
+  "P10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The End of Faith argues torture may sometimes be justified to prevent mass killing; Lying permits deceit in war and espionage."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Moral Landscape: institutions should be designed to bring out better behaviour and wellbeing."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The End of Faith hopes for a world civilisation and even world government beyond tribal loyalties."
+  },
+  "P13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Values capitalism's wealth creation, yet essays on inequality call for taxation and public investment."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The End of Faith: beliefs and ideas drive conflict more than power or class."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published theory of legitimate authority."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Free Will: retribution makes no sense, and punishment should deter, contain and rehabilitate."
+  },
+  "P17": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His published podcast essay Can We Pull Back from the Brink? criticises claims of pervasive systemic racism."
+  },
+  "C01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Moral Landscape: slavery and racism's decline shows real moral progress, though it can be reversed."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Moral Landscape: progress is possible but fragile, with no destined outcome."
+  },
+  "C03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Has criticised social media's effect on attention and public life, while valuing science and technology generally."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Moral Landscape: insights about life belong in one space of facts open to reason."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published view on great individuals driving history."
+  },
+  "C06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Moral Landscape and End of Faith: modern secular societies are freer than theocratic or premodern ones."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The End of Faith: educating children in reason rather than dogma is essential, though policy and institutions matter too."
+  },
+  "C08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Moral Landscape: nothing has value except through effects on conscious experience, actual or possible."
+  },
+  "S01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Moral Landscape: understanding should guide how we live and what societies do."
+  },
+  "S02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Waking Up treats insight as relief from suffering, but his other work treats philosophy as a search for facts."
+  },
+  "S03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Moral Landscape: facts and values, science and philosophy, belong to one connected body of knowledge."
+  },
+  "S04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The End of Faith: inherited beliefs, especially religious ones, should be held to the test of evidence."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The End of Faith: logical coherence is a demand on belief; contradictions signal error, not wisdom."
+  },
+  "S06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Waking Up: being constantly lost in thought is a main source of unhappiness, though reasoning remains vital."
+  }
+ }
+}

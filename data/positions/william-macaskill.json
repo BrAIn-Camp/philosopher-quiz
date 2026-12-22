@@ -1,0 +1,595 @@
+{
+ "id": "william-macaskill",
+ "profile": {
+  "displayName": "William MacAskill",
+  "dates": "born 1987",
+  "blurb": "He holds that everyone's wellbeing counts, wherever or whenever they live, including the vast number of people yet to be born. We should use evidence and careful reasoning to do the most good we can.",
+  "primaryWork": {
+   "title": "What We Owe the Future",
+   "note": "A clear, readable case for caring about people thousands of years from now."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on physicalism."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Does not discuss a deeper reality behind appearances."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Does not treat change as a metaphysical principle."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on ultimate oneness."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published account of mathematical objects."
+  },
+  "R06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from What We Owe the Future: evolution and history are contingent processes with no aim built into them."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on idealism or panpsychism."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "His claims of historical contingency concern sensitivity to small changes, not determinism."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from interviews: moral and scientific progress come through simple, explanatorily powerful theories that reason can find."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on relational ontology."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed whether the world depends on minds."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from interviews: gives God a non-zero probability but does not reason from belief in one."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not discussed whether nature is divine."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his probabilistic treatment of God as a small possibility, not something proven."
+  },
+  "G04": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Doing Good Better: evidence and reason should guide us."
+  },
+  "G05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from What We Owe the Future and interviews: grounds moral claims in wellbeing, without reference to God."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on life after death."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "What We Owe the Future uses living every life in turn only as a thought experiment."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not published on the problem of evil."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "What We Owe the Future credits Quakers with driving abolition while noting religions can also entrench bad values."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed mystical or wordless knowledge."
+  },
+  "K01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "In interviews says moral knowledge draws on the same capacity as mathematics and abstract reasoning, beyond observation."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on innate knowledge."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Moral Uncertainty: we should spread our credence across competing views, moral as well as empirical, rather than claim certainty."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his treatment of moral and empirical beliefs as true or false whatever their usefulness."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Works with objective probabilities of truth and takes moral realism seriously; warns against locking in one era's errors."
+  },
+  "K06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Moral Uncertainty relies on philosophical argument to gain knowledge that science alone cannot supply."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from What We Owe the Future: science steadily adds to our knowledge, and stagnation would be a grave loss."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed whether things in themselves are knowable."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Doing Good Better: good intentions and gut feelings mislead; evidence and careful reasoning do more good."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Doing Good Better and What We Owe the Future defend surprising conclusions and warn that past common sense included grave errors."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from What We Owe the Future: dominant values often won because of who held power."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Moral Uncertainty: ethical questions are substantive, not mere verbal confusion."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Doing Good Better: claims about what helps should be tested, and belief proportioned to evidence."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on mind-body dualism."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Uses Parfit's population ethics but has not published his own theory of the self."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on free will."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on responsibility and determinism."
+  },
+  "M05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "What We Owe the Future and later AI essays take conscious digital beings seriously as future moral patients."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on explaining consciousness."
+  },
+  "M07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Stresses culture's effect on values but not self-creation by choice."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Doing Good Better: combine the heart and the head, letting evidence direct compassion."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published account of unconscious motivation."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published view on identity through memory loss."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his published thought."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "What We Owe the Future suggests people more often act altruistically than sadistically, but great moral failures are common."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What We Owe the Future says far more people are deliberately altruistic than deliberately malicious."
+  },
+  "H03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "In interviews calls humans homo culturalis; What We Owe the Future stresses how far culture shapes values."
+  },
+  "H04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "What We Owe the Future gives moral weight to farmed and wild animals, though humans usually have greater capacity for wellbeing."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed whether persons are made by community."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What We Owe the Future: growth and innovation have made people far better off, though early farming may have harmed them."
+  },
+  "H07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published claim about how people would act without punishment."
+  },
+  "H08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "What We Owe the Future reports evidence that plough farming shaped lasting gender norms, a cultural origin."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed natural leaders and followers."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What We Owe the Future: moral outlooks such as acceptance of slavery changed greatly and could have gone otherwise."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "In a 2018 interview splits credence between robust moral realism and error theory; in practice reasons as if moral truths exist."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "What We Owe the Future treats slavery and factory farming as real moral mistakes, not local customs."
+  },
+  "E03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Calls utilitarianism the view he most argues for, but tempers it with side constraints and moral uncertainty."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Stresses honesty and integrity as firm guidelines for altruists, but his framework leaves room for exceptions."
+  },
+  "E05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Outcomes are central, but he urges cooperative, honest character and rule-following as safeguards."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Doing Good Better: sympathy alone misdirects us; impartial reasoning should guide moral judgement."
+  },
+  "E07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Doing Good Better argues for helping the global poor impartially; What We Owe the Future allows some extra weight to close ties."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "What We Owe the Future counts animal suffering seriously but weights species by capacity for wellbeing."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from What We Owe the Future: moral change such as abolition is one of history's great goods."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Giving What We Can and Doing Good Better: a good life includes using one's income and career to help others."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Doing Good Better starts from concern for others but insists compassion be guided by evidence."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his mix of consequentialist reasoning and strong side constraints against harm."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed whether wrongdoing is only ignorance."
+  },
+  "E14": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Moral Uncertainty weighs rival theories, yet he argues there are better and worse ways to do so and suspects the truth is simple."
+  },
+  "L01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Says in interviews that the arguments for hedonism are strong, but hedges among theories of wellbeing in What We Owe the Future."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published ranking of higher and lower pleasures."
+  },
+  "L03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed desire as the root of suffering."
+  },
+  "L04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "What We Owe the Future aims at a world with as much wellbeing as possible, while hedging about other goods."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed happiness through virtue in hardship."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published view on acceptance and peace of mind."
+  },
+  "L07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on whether life has built-in meaning."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "What We Owe the Future reviews survey evidence and finds most human lives probably contain more good than bad; animals are less certain."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published view on fearing death."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "80,000 Hours values careers by impact; research matters when it helps."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed whether hardship is needed for greatness."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Lives modestly and gives most income away, but as a means to helping others."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from What We Owe the Future: praises moral outsiders such as Benjamin Lay who defied their society."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his whole programme: engagement to improve the world, not withdrawal from it."
+  },
+  "L15": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "What We Owe the Future accepts special relationships matter, but his central stress is impartial concern."
+  },
+  "L16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Doing Good Better and 80,000 Hours: work that helps others is a main route to a fulfilling, useful life."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from What We Owe the Future: preventing war, engineered pandemics and dangerous AI needs capable institutions."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "What We Owe the Future favours a morally exploratory, liberal society with freedom to try different ways of living."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Doing Good Better highlights extreme global inequality, though mainly for the poor's wellbeing."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Doing Good Better: a given sum does far more good for the poorest, so they come first in practice."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that affluent people have strong duties to give and hold wealth largely through luck of birth."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Works within markets, credits growth, and defended earning to give."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Favors democratic deliberation and a long reflection, but relies heavily on expertise."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What We Owe the Future: past generations accepted slavery, and we should avoid locking in present values."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Praises persuasion and activism but has no stated position on revolution by force."
+  },
+  "P10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "What We Owe the Future warns against ends-justify-means harm and deception."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on state promotion of virtue."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Doing Good Better and What We Owe the Future: concern should cross borders and generations."
+  },
+  "P13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Doing Good Better defends trade and even sweatshop jobs over boycotts, but also backs government health programmes and aid."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Does not explain history as class struggle."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published theory of legitimate authority."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his consequentialist sympathies: harm is only justified by the good it brings."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Holds that society overlooks grave wrongs; mentions racial and gender injustice as past blind spots."
+  },
+  "C01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "What We Owe the Future: there has been real progress such as abolition, but it was contingent and could be lost."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "What We Owe the Future: history is contingent, like molten glass that can set into many shapes."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What We Owe the Future: technological progress has greatly raised living standards, though some technologies threaten catastrophe."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published claim about art and truth."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "What We Owe the Future: thoughtful individuals and small groups, such as early abolitionists, can shift history's course."
+  },
+  "C06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from What We Owe the Future: abolition and liberal democracy brought unusual freedom by historical standards."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not singled out education as the main solution."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Says in interviews that value lies in conscious experience, though he is cautious about destroying wild nature."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Doing Good Better and the effective altruism movement he co-founded turn philosophical argument into practical action."
+  },
+  "S02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his practice: philosophy should find how to do the most good, not mainly soothe us."
+  },
+  "S03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "In interviews he favours simple, powerful unifying moral theories, but acts on a mixture of views."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from What We Owe the Future: we should question inherited values, though he asks for credences rather than proof."
+  },
+  "S05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Moral Uncertainty accepts lasting disagreement among theories but offers a rational procedure for deciding anyway."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Doing Good Better: careful thought makes our good intentions far more effective."
+  }
+ }
+}

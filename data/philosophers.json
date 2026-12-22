@@ -1812,6 +1812,287 @@
       "knownFor": "Postcolonial theory",
       "tradition": "African, Africana, Latin American and Indigenous",
       "fragmentary": false
+    },
+    {
+      "id": "julian-of-norwich",
+      "name": "Julian of Norwich",
+      "dates": "1343–after 1416",
+      "knownFor": "\"All shall be well\"",
+      "tradition": "Christian late antique and medieval"
+    },
+    {
+      "id": "martin-luther",
+      "name": "Martin Luther",
+      "dates": "1483–1546",
+      "knownFor": "Faith alone; the Reformation",
+      "tradition": "Renaissance and early modern"
+    },
+    {
+      "id": "john-calvin",
+      "name": "John Calvin",
+      "dates": "1509–1564",
+      "knownFor": "God's sovereignty and predestination",
+      "tradition": "Renaissance and early modern"
+    },
+    {
+      "id": "benjamin-franklin",
+      "name": "Benjamin Franklin",
+      "dates": "1706–1790",
+      "knownFor": "Practical virtue and self-improvement",
+      "tradition": "Renaissance and early modern"
+    },
+    {
+      "id": "charles-darwin",
+      "name": "Charles Darwin",
+      "dates": "1809–1882",
+      "knownFor": "Evolution by natural selection",
+      "tradition": "Nineteenth century"
+    },
+    {
+      "id": "oscar-wilde",
+      "name": "Oscar Wilde",
+      "dates": "1854–1900",
+      "knownFor": "Art for art's sake; individualism",
+      "tradition": "Nineteenth century"
+    },
+    {
+      "id": "sigmund-freud",
+      "name": "Sigmund Freud",
+      "dates": "1856–1939",
+      "knownFor": "The unconscious; psychoanalysis",
+      "tradition": "Continental, 1900 to today"
+    },
+    {
+      "id": "carl-jung",
+      "name": "Carl Jung",
+      "dates": "1875–1961",
+      "knownFor": "Archetypes and the collective unconscious",
+      "tradition": "Continental, 1900 to today"
+    },
+    {
+      "id": "rosa-luxemburg",
+      "name": "Rosa Luxemburg",
+      "dates": "1871–1919",
+      "knownFor": "Revolutionary socialism and mass democracy",
+      "tradition": "Continental, 1900 to today"
+    },
+    {
+      "id": "emma-goldman",
+      "name": "Emma Goldman",
+      "dates": "1869–1940",
+      "knownFor": "Anarchism and free love",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "albert-einstein",
+      "name": "Albert Einstein",
+      "dates": "1879–1955",
+      "knownFor": "Relativity; the cosmic religious feeling",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "john-maynard-keynes",
+      "name": "John Maynard Keynes",
+      "dates": "1883–1946",
+      "knownFor": "Managed capitalism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "g-k-chesterton",
+      "name": "G. K. Chesterton",
+      "dates": "1874–1936",
+      "knownFor": "Paradox and Christian common sense",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "c-s-lewis",
+      "name": "C. S. Lewis",
+      "dates": "1898–1963",
+      "knownFor": "Mere Christianity",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "dietrich-bonhoeffer",
+      "name": "Dietrich Bonhoeffer",
+      "dates": "1906–1945",
+      "knownFor": "Costly grace; resistance to Hitler",
+      "tradition": "Continental, 1900 to today"
+    },
+    {
+      "id": "paul-tillich",
+      "name": "Paul Tillich",
+      "dates": "1886–1965",
+      "knownFor": "God as the ground of being",
+      "tradition": "Continental, 1900 to today"
+    },
+    {
+      "id": "teilhard-de-chardin",
+      "name": "Pierre Teilhard de Chardin",
+      "dates": "1881–1955",
+      "knownFor": "Evolution toward the Omega Point",
+      "tradition": "Continental, 1900 to today"
+    },
+    {
+      "id": "albert-schweitzer",
+      "name": "Albert Schweitzer",
+      "dates": "1875–1965",
+      "knownFor": "Reverence for life",
+      "tradition": "Continental, 1900 to today"
+    },
+    {
+      "id": "abraham-joshua-heschel",
+      "name": "Abraham Joshua Heschel",
+      "dates": "1907–1972",
+      "knownFor": "Radical amazement; prophetic Judaism",
+      "tradition": "Islamic and Jewish"
+    },
+    {
+      "id": "erich-fromm",
+      "name": "Erich Fromm",
+      "dates": "1900–1980",
+      "knownFor": "The Art of Loving; having and being",
+      "tradition": "Continental, 1900 to today"
+    },
+    {
+      "id": "viktor-frankl",
+      "name": "Viktor Frankl",
+      "dates": "1905–1997",
+      "knownFor": "Man's search for meaning",
+      "tradition": "Continental, 1900 to today"
+    },
+    {
+      "id": "george-orwell",
+      "name": "George Orwell",
+      "dates": "1903–1950",
+      "knownFor": "Decency, plain speech, anti-totalitarianism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "dorothy-day",
+      "name": "Dorothy Day",
+      "dates": "1897–1980",
+      "knownFor": "The Catholic Worker movement",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "thich-nhat-hanh",
+      "name": "Thich Nhat Hanh",
+      "dates": "1926–2022",
+      "knownFor": "Interbeing and engaged Buddhism",
+      "tradition": "Indian and Buddhist"
+    },
+    {
+      "id": "alan-watts",
+      "name": "Alan Watts",
+      "dates": "1915–1973",
+      "knownFor": "Zen and Vedanta for the West",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "martin-luther-king-jr",
+      "name": "Martin Luther King Jr.",
+      "dates": "1929–1968",
+      "knownFor": "Nonviolence and the beloved community",
+      "tradition": "African, Africana, Latin American and Indigenous"
+    },
+    {
+      "id": "malcolm-x",
+      "name": "Malcolm X",
+      "dates": "1925–1965",
+      "knownFor": "Black self-determination",
+      "tradition": "African, Africana, Latin American and Indigenous"
+    },
+    {
+      "id": "james-baldwin",
+      "name": "James Baldwin",
+      "dates": "1924–1987",
+      "knownFor": "Race, love and honest self-knowledge",
+      "tradition": "African, Africana, Latin American and Indigenous"
+    },
+    {
+      "id": "audre-lorde",
+      "name": "Audre Lorde",
+      "dates": "1934–1992",
+      "knownFor": "Difference as strength; the uses of anger",
+      "tradition": "African, Africana, Latin American and Indigenous"
+    },
+    {
+      "id": "desmond-tutu",
+      "name": "Desmond Tutu",
+      "dates": "1931–2021",
+      "knownFor": "Ubuntu and forgiveness",
+      "tradition": "African, Africana, Latin American and Indigenous"
+    },
+    {
+      "id": "milton-friedman",
+      "name": "Milton Friedman",
+      "dates": "1912–2006",
+      "knownFor": "Free markets and free choice",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "thomas-sowell",
+      "name": "Thomas Sowell",
+      "dates": "born 1930",
+      "knownFor": "Trade-offs and the constrained vision",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "carl-sagan",
+      "name": "Carl Sagan",
+      "dates": "1934–1996",
+      "knownFor": "Science, wonder and skepticism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "arne-naess",
+      "name": "Arne Naess",
+      "dates": "1912–2009",
+      "knownFor": "Deep ecology",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today",
+      "wikipedia": "Arne Næss"
+    },
+    {
+      "id": "david-graeber",
+      "name": "David Graeber",
+      "dates": "1961–2020",
+      "knownFor": "Debt, direct democracy and pointless jobs",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "nick-bostrom",
+      "name": "Nick Bostrom",
+      "dates": "born 1973",
+      "knownFor": "Existential risk and superintelligence",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "william-macaskill",
+      "name": "William MacAskill",
+      "dates": "born 1987",
+      "knownFor": "Effective altruism and longtermism",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "steven-pinker",
+      "name": "Steven Pinker",
+      "dates": "born 1954",
+      "knownFor": "Human nature and the case for progress",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "sam-harris",
+      "name": "Sam Harris",
+      "dates": "born 1967",
+      "knownFor": "Moral facts from science; no free will",
+      "tradition": "Analytic, pragmatist and Anglo-American, 1900 to today"
+    },
+    {
+      "id": "robin-wall-kimmerer",
+      "name": "Robin Wall Kimmerer",
+      "dates": "born 1953",
+      "knownFor": "Braiding Sweetgrass; reciprocity with nature",
+      "tradition": "African, Africana, Latin American and Indigenous"
     }
   ]
 }

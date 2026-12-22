@@ -1,0 +1,598 @@
+{
+ "id": "viktor-frankl",
+ "profile": {
+  "displayName": "Viktor Frankl",
+  "dates": "1905–1997",
+  "blurb": "What people need most is not pleasure or power but meaning. Life asks each of us a question in every situation, and even in terrible suffering we remain free to choose how we answer.",
+  "primaryWork": {
+   "title": "Man's Search for Meaning",
+   "note": "His concentration camp memoir and a short introduction to his ideas."
+  },
+  "introBook": {
+   "title": "When Life Calls Out to Us: The Love and Lifework of Viktor and Elly Frankl",
+   "author": "Haddon Klingberg Jr."
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Will to Meaning and The Unconscious God: the spiritual dimension of humans cannot be reduced to body or drives."
+  },
+  "R02": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "Suggests a suprameaning dimension beyond our world, as our world is beyond an ape's; no copy theory."
+  },
+  "R03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Man's Search for Meaning: possibilities pass, but what has been done is safely kept in the past."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Each person is unique and distinct; he defends individuality and transcendence of the self to others."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Scheler-influenced view that values and meanings are objective and discovered."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Man's Search for Meaning: every life has meaning, and ultimate meaning exceeds us; nature's aims are not stressed."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: body and mind have reality too; the spiritual dimension is not all there is."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Man's Search for Meaning attacks pan-determinism: people decide what they become."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Will to Meaning: the world has ultimate meaning, but our finite mind cannot fully grasp it."
+  },
+  "R10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on each person's unique essence."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Rejects subjectivism; world and meanings exist objectively beyond the perceiving self."
+  },
+  "G01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Unconscious God: God is the partner of our most intimate talk; he kept personal faith separate from his therapy."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Unconscious God: the divine is a transcendent Thou, not nature."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Man's Search for Ultimate Meaning: ultimate meaning is reached by trust, not by proof."
+  },
+  "G04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Will to Meaning: faith in ultimate meaning goes beyond rational knowledge."
+  },
+  "G05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Logotherapy works for believers and nonbelievers; conscience guides even those who doubt God, though its source is transcendent."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Doctor and the Soul: what we have done and been is preserved in the past; personal immortality is left open."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Doctor and the Soul stresses one unique life; pretend to live twice only as an ethical exercise."
+  },
+  "G08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Man's Search for Meaning: suffering can hold a meaning we cannot see, like an ape in an experiment."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Unconscious God: religion can give people deep security, though it must not be forced."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Will to Meaning: ultimate meaning is beyond words, yet meanings are often found in action."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Phenomenological experience matters, but conscience intuits meaning and values beyond facts."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Unconscious God: conscience intuits meaning before reasoning, though each meaning is unique."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Will to Meaning: conscience can err, so we must act in humility without complete certainty."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Meaning and truth are discovered, not made by usefulness."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Meanings are objective, but differ from person to person and moment to moment in Man's Search for Meaning."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Will to Meaning criticises reductionism and the claim that one science sees the whole person."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Will to Meaning: sciences give true projections of reality, each showing only one dimension."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Will to Meaning: we see from a perspective, but the object seen is still real."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Unconscious God: conscience intuits meaning beneath conscious reasoning."
+  },
+  "K10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Praises the plain man's prelogical self-understanding against reductionist theorising."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He discussed totalitarianism but no theory of power shaping knowledge."
+  },
+  "K12": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred: meaning and suffering are real life questions, not language tangles."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Man's Search for Ultimate Meaning: we may trust in ultimate meaning without proof."
+  },
+  "M01": {
+   "score": 0.5,
+   "confidence": 3,
+   "basis": "The Will to Meaning: body, mind and spirit are different dimensions of one human being, not separate parts."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Doctor and the Soul: the spiritual person is more than drives or conditions."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Man's Search for Meaning: the last human freedom is to choose one's attitude in any circumstance."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Will to Meaning: people are conditioned but not fully determined, so responsibility remains."
+  },
+  "M05": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred: his spiritual dimension of the person cannot come from a mechanism."
+  },
+  "M06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Will to Meaning: scientific projections cannot capture the human whole."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Man's Search for Meaning: man decides what his existence will be, within conditions he did not choose."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Doctor and the Soul: the spiritual self can take a stand toward feelings and drives."
+  },
+  "M09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Unconscious God accepts a spiritual unconscious but rejects Freud's claim that drives determine us."
+  },
+  "M10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: a unique person exists beyond changing mental contents, though the lived past matters."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Self and transcendent Thou remain distinct; fulfilment lies in self-transcendence toward another."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 3,
+   "basis": "Man's Search for Meaning: two races, decent and indecent; everyone is capable of both."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Will to Meaning: self-transcendence, reaching for meaning or another person, is basic."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Man's Search for Meaning rejects environmental determinism; even camp prisoners chose differently."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Only the human reaches the noetic dimension of freedom, conscience and meaning."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Doctor and the Soul: meaning lies beyond self, often in community, but each person is unique."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Loss of traditions caused the existential vacuum, but the answer is responsibility, not going back."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Man's Search for Meaning shows decency under terror and trusts responsibility, while seeing human evil."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gave no clear position on nature versus custom in gender roles."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: every person has a unique vocation and must answer for himself."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Freedom, will to meaning, and the two human types appear in every group and society."
+  },
+  "E01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Values and meanings are objective, found and not invented."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his belief in conscience, human dignity and the unconditional meaning of every life."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: the demand of a unique situation cannot be reduced to maximising outcomes."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Man's Search for Meaning recounts strategic deception to survive and help others in camps."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Man's Search for Meaning admires inner attitude and character in camps, though meaning also demands concrete deeds."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Conscience intuits, but values are objective meanings, not emotions."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Champions monanthropism, the knowledge of one humanity, but devotion is to particular persons."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: only humans can find meaning in unavoidable suffering, though animals may suffer."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: his ethics centres on responsibility, not freeing the exceptional."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Man's Search for Meaning: self-actualisation comes only through self-transcendence."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Love and responsibility are central, though conscience before meaning matters most."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he opposed hatred and collective guilt but did not state absolute nonviolence."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Man's Search for Meaning: camp guards and prisoners chose cruelty or kindness."
+  },
+  "E14": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Value conflicts are seeming; conscience finds the one meaning of the situation."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Man's Search for Meaning: aiming at pleasure defeats itself; meaning is primary."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Doctor and the Soul lists experiences of beauty and love as value, above mere comfort."
+  },
+  "L03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred: striving for meaning is healthy tension, not the source of suffering."
+  },
+  "L04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Man's Search for Meaning: happiness cannot be pursued; it follows from serving a cause or loving someone."
+  },
+  "L05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Man's Search for Meaning: meaning, love and inner freedom can survive in Auschwitz, though happiness may not."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Man's Search for Meaning: when we cannot change a situation, we are challenged to change ourselves."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Man's Search for Meaning: meaning is discovered, not invented; life questions us."
+  },
+  "L08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Yes to Life: suffering is real, but life remains meaningful in spite of everything."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Doctor and the Soul: death gives urgency and preserves completed acts, so it need not make life meaningless."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Man's Search for Meaning: work, love and courage in suffering are open to everyone."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Man's Search for Meaning: some tension and trials can bring achievement, but suffering is not necessary for meaning."
+  },
+  "L12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: affluence does not cure emptiness, but he does not make simplicity the aim."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Doctor and the Soul: follow conscience against crowd pressure and totalitarian conformity."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred: meaning is found through engagement with work, people and tasks in the world."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Man's Search for Meaning: love is the highest goal to which a person can aspire, though not the only meaning."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Man's Search for Meaning: creative work or deed is one of three ways to find meaning."
+  },
+  "P01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: he rejects totalitarian force, but gives little theory of the state's proper strength."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never treated the limits of law on personal liberty as a principle."
+  },
+  "P03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not set out a view on wealth gaps."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not offer a principle of distributive justice."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss taxation or ownership in enough detail."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: emptiness, hatred and denied responsibility matter more to him than property."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: he defended democratic freedom but did not analyse experts versus popular rule."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Will to Meaning: traditions carry shared values, though they are crumbling and conscience must find meanings."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss revolutionary force as a political principle."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He rejected politicians who believe the end justifies the means."
+  },
+  "P11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: societies should support meaning, but conscience cannot be commanded by the state."
+  },
+  "P12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Man's Search for Meaning and his talk of monanthropism: one humanity across nations and races."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address the economics of markets versus planning."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Two races only, decent and indecent, across every group; he rejects collective class or race blame."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of authoritarian control over conscience."
+  },
+  "P16": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "At San Quentin he upheld prisoners' guilt as responsibility, with the task of becoming better."
+  },
+  "P17": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Resists explaining persons as victims of social conditions; responsibility remains individual."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Yes to Life and Man's Search for Meaning show moral possibilities, but the camps end easy faith in progress."
+  },
+  "C02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He hopes in ultimate meaning but declines to predict history's course."
+  },
+  "C03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Will to Meaning: modern affluence and automation can leave an existential vacuum, but technology is not evil."
+  },
+  "C04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Doctor and the Soul: beauty in art and nature gives experience of value beyond analysis."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: history depends on responsible individuals in every station, not just great ones."
+  },
+  "C06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "People gained freedom but often lack responsibility and purpose, in Man's Search for Meaning."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Will to Meaning: education should refine conscience, but cannot guarantee meaning."
+  },
+  "C08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his love of mountains and beauty, though he rarely discusses nature's independent worth."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Logotherapy asks for responsible action, though reflection also reveals meaning."
+  },
+  "S02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Doctor and the Soul brings philosophy into therapy, though meaning is more than treatment."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Will to Meaning treats sciences as different projections and leaves ultimate meaning beyond any system."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Youth may question meaning, but proof is not demanded before commitment."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Man's Search for Meaning: suffering, guilt and death cannot be removed, but we can meet them responsibly."
+  },
+  "S06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Dereflection in his therapy: too much self-observation worsens problems; turn toward tasks and people."
+  }
+ }
+}

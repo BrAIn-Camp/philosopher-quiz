@@ -1,0 +1,598 @@
+{
+ "id": "rosa-luxemburg",
+ "profile": {
+  "displayName": "Rosa Luxemburg",
+  "dates": "1871–1919",
+  "blurb": "History moves through class struggle, and capitalism's crises force a choice between socialism and barbarism. Freedom cannot be handed down by a party or an elite; working people learn it by acting together.",
+  "primaryWork": {
+   "title": "Reform or Revolution",
+   "note": "A short, sharp case for why reforms alone cannot replace capitalism."
+  },
+  "introBook": {
+   "title": "Red Rosa: A Graphic Biography of Rosa Luxemburg",
+   "author": "Kate Evans"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from her commitment to Marx's historical materialism; she never argues for any immaterial reality."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her materialism; the social and natural world is the real one, though appearances of the market can mislead."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reform or Revolution and Anti-Critique: dialectical method treats every social form as historical and passing."
+  },
+  "R04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her materialism; prison letters voice felt unity with nature and animals, but not metaphysical monism."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the status of mathematical objects."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her scientific materialism; purposes belong to human action, not to nature at large."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from historical materialism: consciousness grows out of social and material life."
+  },
+  "R08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Junius Pamphlet: laws of history constrain us, yet people make their own history and may end in socialism or barbarism."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reform or Revolution: capitalism has discoverable laws of motion that scientific socialism can grasp."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her dialectical view that economic categories exist only within historical social relations."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her materialism, which takes nature to precede and outlast consciousness."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "An atheist Marxist; Socialism and the Churches criticises clergy but declines to attack private belief."
+  },
+  "G02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from prison letters: she feels at home among birds, plants and clouds, a near-reverent love of nature without God."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from her materialist atheism; she gives no credit to theological proofs."
+  },
+  "G04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her reliance on scientific socialism and criticism rather than faith."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from her passionate secular moral language of justice and humanity, which never leans on God."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her materialism; letters face death without expecting survival."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from her materialism; rebirth has no place in her thought."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her atheism and acute sense of suffering; she did not argue from evil directly."
+  },
+  "G09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Socialism and the Churches: the clergy serve the exploiters, though early Christianity spoke for the poor."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her trust in public argument and mass experience; prison letters value quiet joy but not ineffable truth."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Mass Strike: tactics are learned from living historical experience, though theory is needed to interpret it."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that consciousness is formed in historical struggle."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Marxism must always seek new discoveries, but she speaks of historical laws with great assurance."
+  },
+  "K04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Practice tests tactics and theory for her, yet she attacks opportunism that values only immediate results."
+  },
+  "K05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from her claim that scientific socialism is objectively valid, while bourgeois economics reflects its class and era."
+  },
+  "K06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Reform or Revolution defends scientific socialism; theory and research, not belief, reveal society."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reform or Revolution and Anti-Critique: Marxist science uncovers the real structure beneath economic appearances."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her materialist realism about society and nature."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "She prizes feeling and mass spontaneity, but her major works rest on rigorous economic argument."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Reform or Revolution: everyday surface views of the economy, such as those of vulgar economics, mislead."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Reform or Revolution and her economics lectures: bourgeois scholarship expresses the interests of the ruling class."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that ideas and disputes are rooted in material conflict, not in words."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her insistence on ruthless self-criticism and evidence in theory."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her materialism."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Junius Pamphlet: people make history, though not under chosen conditions; decisive will tips the scale."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Junius Pamphlet holds Social Democratic leaders to blame for betrayal while explaining it historically."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing in her work implies an answer."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the explanation of consciousness."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Russian Revolution: people remake themselves through free public life and struggle, though within social conditions."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Letters praise warmth, passion and staying human, along with firm self-command; neither simply rules."
+  },
+  "M09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "She calls the unconscious logic of history prior to conscious human logic, but this is about society rather than psychology."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity and memory."
+  },
+  "M11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her materialism, despite letters that feel kinship with all nature."
+  },
+  "H01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Letters and Russian Revolution: deep trust in the masses' creative powers and idealism, despite disappointments."
+  },
+  "H02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Celebrates workers' idealism and self-sacrifice in The Mass Strike; egoism belongs to capitalist conditions."
+  },
+  "H03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Historical materialism: social conditions form consciousness, and a new society will form new people."
+  },
+  "H04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Prison letters treat beaten buffaloes and birds as brothers and sisters, though only humans make history consciously."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Her Marxism sees human powers as social and developed in collective struggle."
+  },
+  "H06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Accumulation and Introduction: admires primitive communism destroyed by capital, yet sees socialism as going forward, not back."
+  },
+  "H07": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "The Russian Revolution: decrees, prison and terror demoralise; free public life is the source of renewal."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Women's Suffrage and Class Struggle: women's exclusion is a relic of outdated social relations."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Organizational Questions: opposes a central committee leading passive followers; masses must lead themselves."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from her historicism: human wants and conduct change with the mode of production."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her unconditional appeals to justice and humanity, though Marxism makes morality historical."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Accumulation of Capital condemns colonial destruction; she respects other peoples but judges oppression by one standard."
+  },
+  "E03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Socialism is the goal, but she refuses to accept any means, as her critique of terror shows."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She prized saying what is, a political motto; she did not discuss protective lies."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters: to be human, firm, clear and cheerful, is the main thing."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Letters show morality alive in sympathy, but her politics rests socialism on historical analysis."
+  },
+  "E07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letter to Mathilde Wurm: victims in Putumayo and Africa are as near to her as her own people."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Prison letter about the beaten buffalo: she weeps with the animal as a suffering brother."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Bourgeois morality serves the ruling class, not to restrain geniuses; her concern is the masses."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "She gave her life to the cause and praised self-sacrificing idealism as essential to socialism."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters and Against Capital Punishment show deep compassion, but justice comes through struggle, not pity."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "What Does the Spartacus League Want? hates murder but accepts force against armed counter-revolution."
+  },
+  "E13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from class analysis: exploiters act from interest and position, not mere ignorance."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her confidence that socialism and democracy fit together; she sees apparent conflicts as class conflicts."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from a life and letters valuing solidarity, freedom and beauty beyond pleasure."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Letters treasure Goethe, music, botany and painting as nourishment above comfort."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her view that suffering stems largely from exploitation and war, and from her love of living fully."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letters claim joy in life, but she puts the great cause above personal happiness."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Prison letters to Sophie Liebknecht: in a dark cell she feels an inexplicable joy in life."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters urge calm acceptance of life as it is, though never passivity toward injustice."
+  },
+  "L07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from her atheism; she finds meaning in struggle and in life itself, and thinks history has direction."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letters: life is beautiful despite its cruelty; take it all bravely and smile."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letters say she hopes to die at her post, in a street fight or prison, without dread."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from wider views: thinking matters, but it belongs with action and struggle."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Mass Strike and Order Prevails in Berlin: the class matures only through struggle and defeats."
+  },
+  "L12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Personally content with books and nature, but socialism means abundance and culture for all."
+  },
+  "L13": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Letters urge staying human and firm; she broke with party majorities rather than conform."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letters embrace the world with all its joy and pain; her politics is this-worldly."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letters to Leo Jogiches long for private happiness and love, though the cause often comes first."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "What Does the Spartacus League Want? imagines work done freely for the common good with dignity."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The state is chiefly an instrument of class rule in Reform or Revolution."
+  },
+  "P02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Russian Revolution defends freedom for those who think differently, but allows firm measures against capitalist resistance."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Her whole programme abolishes class inequality through social ownership."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from socialism serving the exploited majority; she would remove the bottom class, not just raise it."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Reform or Revolution: capitalist profit is itself appropriated unpaid labour."
+  },
+  "P06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Private ownership of the means of production underlies exploitation, imperialism and war in all her major works."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Russian Revolution: socialism must be made by the whole mass of the people, not by a dozen intellectuals."
+  },
+  "P08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from her revolutionary politics and scorn for inherited dogma."
+  },
+  "P09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Reform or Revolution and Our Program: capitalism must be overthrown by mass revolutionary seizure of power."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Russian Revolution rejects rule by terror and suppression as corrupting socialism."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Socialist public life educates and transforms the masses, but through their own activity rather than state tutelage."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Junius Pamphlet: the workers' fatherland is the socialist International, above national duty."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Accumulation of Capital: capitalist markets bring crisis, imperialism and ruin."
+  },
+  "P14": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Accepts Marx's class struggle as the engine of history throughout her work."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Russian Revolution: no socialist rule without free elections, press and the active participation of the masses."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Against Capital Punishment calls the penal system brutal class justice and demands humane reform."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Class domination works through ordinary wage relations; also exposes colonial and women's oppression, though ranked under class."
+  },
+  "C01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Expects a higher humanity through socialism, but Junius Pamphlet warns of relapse into barbarism."
+  },
+  "C02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Reform or Revolution stresses the necessity of socialism; Junius Pamphlet leaves the outcome open."
+  },
+  "C03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Technology under capital harms workers, but it is the basis for a freer socialist society."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Essays on Tolstoy and Korolenko value art's insight into social suffering beyond an artist's theory."
+  },
+  "C05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Mass Strike: masses, not leaders, make revolutions; leaders are their mouthpiece."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Bourgeois freedom hides wage slavery and imperial domination, though democratic gains matter."
+  },
+  "C07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "She taught at the party school and prized education, but the masses learn chiefly through struggle for power."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Prison letters: deep love of birds, plants and landscapes, mourning vanishing songbirds for their own sake."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Her theory always serves revolutionary practice, following Marx."
+  },
+  "S02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from her view of theory as analysis and guide to struggle."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reform or Revolution treats Marxism as a whole, but Stagnation and Accumulation insist it is unfinished."
+  },
+  "S04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Junius Pamphlet and Accumulation: ruthless self-criticism, even of Marx; doubt received formulas."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Reform or Revolution: capitalism's contradictions are to be overcome by revolution, not lived with."
+  },
+  "S06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Letters warn against bookish coldness, yet she lived by thinking as well as acting."
+  }
+ }
+}

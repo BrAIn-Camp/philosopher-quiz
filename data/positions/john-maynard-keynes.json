@@ -1,0 +1,598 @@
+{
+ "id": "john-maynard-keynes",
+ "profile": {
+  "displayName": "John Maynard Keynes",
+  "dates": "1883–1946",
+  "blurb": "The future is uncertain, and markets left alone can stay broken while people suffer. Clear thinking and wise government can fix this, so that we can get on with what matters: friendship, beauty and knowledge.",
+  "primaryWork": {
+   "title": "Essays in Persuasion",
+   "note": "Witty, readable pieces on money, politics and the world our grandchildren might enjoy."
+  },
+  "introBook": {
+   "title": "Keynes: A Very Short Introduction",
+   "author": "Robert Skidelsky"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from A Treatise on Probability and My Early Beliefs: logical relations and goodness are real but not physical."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he works with ordinary reality, not a second, truer world."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The General Theory stresses change and uncertainty, but does not make flux a metaphysical doctrine."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: G. E. Moore's realism, which shaped him, holds separate things and relations real."
+  },
+  "R05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "A Treatise on Probability treats logical relations as objective, not merely personal opinions."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular economics and lack of cosmic design in nature."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Moorean realism against idealism."
+  },
+  "R08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The General Theory stresses uncertain futures and expectations, though he does not settle metaphysical determinism."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "A Treatise on Probability sees rational relations, but his economics warns that the future is not calculable."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he studies social connections but accepts individual states and goods as real."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the realism he learned from Moore."
+  },
+  "G01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs and letters show an unbeliever's outlook, though he took religious questions seriously."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he did not replace God with nature as an object of worship."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his lack of religious belief and careful view of rational proof in A Treatise on Probability."
+  },
+  "G04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Inferred: A Treatise on Probability makes belief answer to rational evidence, not faith."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs follows Moore in finding goodness real and knowable without God."
+  },
+  "G06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his unbelief; he gave no sustained argument about survival."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his unbelief and lack of any rebirth doctrine."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He left no discussion of evil as an argument about God."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs rejects doctrine yet later credits religion's social order and moral training."
+  },
+  "G10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs values intense contemplation, but his work trusts clear language and public reason."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "A Treatise on Probability: some rational relations are known by intuition as well as experience."
+  },
+  "K02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: we can directly see some logical and moral truths, but he does not say we are born knowing facts."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Treatise on Probability: much reasonable belief is only probable, though certain logical knowledge is possible."
+  },
+  "K04": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "He judges policy by results, but A Treatise on Probability treats truth and rational support as distinct from success."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs and A Treatise on Probability treat goodness and logical relations as objective."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Treatise on Probability includes logical insight; economics also needs judgement beyond natural science."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Essay on Newton and general confidence in scientific progress, with awareness of intuition's role."
+  },
+  "K08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Moorean realism, though conventions and expectations shape economic judgments."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "A Treatise on Probability values intuition, while his economic writing demands disciplined argument."
+  },
+  "K10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "He mixes practical judgement with bold theory; The General Theory breaks a common sense view of saving."
+  },
+  "K11": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The General Theory notes how old economic ideas serve influential interests, but ideas also change politics."
+  },
+  "K12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Moore's method of asking exactly what you mean mattered, but he did not dissolve philosophy into language."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "A Treatise on Probability ties rational belief to evidence, though one must often act without enough of it."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not set out a view on whether mind and brain are separate."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address the permanent self in enough detail."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he stresses deliberate policy and human choice amid uncertain futures, without a full free will theory."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he praises and blames statesmen while explaining the economic causes of events."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss computer consciousness."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address science's limits on explaining experience."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: he believes institutions and choices matter, but does not claim full self-creation."
+  },
+  "M08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "My Early Beliefs later criticizes his youthful trust in rationality and values spontaneous feeling."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs and The General Theory's animal spirits stress irrational motives and unspoken expectations."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address identity after memory loss."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular realism; he rejects cosmic identity of the self."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs rejects his youthful faith that people are reliably rational and good."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The End of Laissez-Faire denies that private self-interest always serves the public or explains good conduct."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: social conditions matter greatly, but My Early Beliefs also sees deep human passions."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: his highest goods are reflective states and relationships humans can enjoy."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he values friendship and social stability but also strong personal freedom and individuality."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs: civilisation is a thin, precious crust, not a corruption to escape."
+  },
+  "H07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "My Early Beliefs says rules and conventions guard civilisation, while reason and prosperity can improve people."
+  },
+  "H08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his support for women's rights and birth control in Am I a Liberal?, though he says little on causes."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essays in Persuasion and his career trust educated elites to manage hard public questions."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "My Early Beliefs doubts reform can remove deep passions; Economic Possibilities expects changing habits."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs, following Moore, treats good states of mind as objectively valuable."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his Moorean belief in objective goods and judgement of better and worse states."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs judges acts by good states of mind, but A Treatise on Probability warns against simple calculation."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "My Early Beliefs: rejected obligation to obey general rules; judges cases on merits."
+  },
+  "E05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "My Early Beliefs values states of mind and judgement; later he sees rules as needed for civilisation."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs follows Moore's rational intuition of good, though later gives feelings more weight."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Burke essay: prefers near and certain goods over remote ones; personal affection ranks highest."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address animal suffering enough to give a fair score."
+  },
+  "E09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs says his circle rejected conventional rules for themselves, but he later saw their social value."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "My Early Beliefs makes personal good central, but his public service and economics include duties to others."
+  },
+  "E11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: he sought relief from unemployment, but his Moorean ideals put beauty and friendship beside compassion."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He objected to conscription in the First World War but worked for Britain's armed struggle in the Second."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs says passion and unreason often beat what people know to be good."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "A Treatise on Probability rejects one numerical measure for every good, though Moore gives a rational ranking of many goods."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs: pleasure has no place, Benthamism is the worm gnawing at civilization."
+  },
+  "L02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs prizes loving contemplation and beauty over ordinary bodily pleasure or comfort."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: Economic Possibilities sees desire as a force progress can satisfy, though love of money is pathological."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs prizes good states of mind, not happiness alone; economic comfort is a means."
+  },
+  "L05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: friendship and beauty can sustain a person, but he stresses that poverty and jobs matter."
+  },
+  "L06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Attacks resignation to the long run; act now on what can be managed."
+  },
+  "L07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: no cosmic meaning is claimed, yet valuable experiences are real, not made up at will."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he sees economic hardship but expects rising possibilities for good lives."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not give a clear view about fear of death."
+  },
+  "L10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "My Early Beliefs celebrates reflective contemplation and love, though he also led an active public life."
+  },
+  "L11": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Economic Possibilities hopes humanity will escape needless economic struggle, though making good policy takes effort."
+  },
+  "L12": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Economic Possibilities scorns avarice yet values enjoyment, consumption and art."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs: refused to accept general rules or convention, judging each case."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs and Economic Possibilities seek worldly friendship, art and pleasure, not detachment."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs: love and friendship among the highest goods, with beauty and truth."
+  },
+  "L16": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The General Theory values employment, but Economic Possibilities hopes for less work and more art and leisure."
+  },
+  "P01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The End of Laissez-Faire supports capable public institutions for economic stability, not fear of citizens as such."
+  },
+  "P02": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "He protects personal liberty but supports wider government action to prevent economic waste and unemployment."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The General Theory criticises arbitrary, unfair wealth gaps but accepts some meaningful inequality."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Wanted full employment and social justice, and supported Beveridge; no maximin principle."
+  },
+  "P05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The General Theory backs taxes and investment policy to reduce unjust wealth and unemployment."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The End of Laissez-Faire criticises finance and ownership's failures but wants managed capitalism, not abolition."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "He trusted educated experts and careful institutions over direct mass rule, while remaining a Liberal democrat."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs grew to respect conventions, but The General Theory attacks harmful old economic ideas."
+  },
+  "P09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "He seeks reform to save liberal society, rejecting violent revolution in Essays in Persuasion."
+  },
+  "P10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Burke essay allows prudence over principle; Economic Consequences condemns deceit and Carthaginian cruelty."
+  },
+  "P11": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The End of Laissez-Faire and his arts work support public goods that improve civilisation, without a state moral code."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "National Self-Sufficiency wants shared ideas and peace but allows countries to shape their own economies."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The End of Laissez-Faire and The General Theory reject the view that markets naturally secure full employment."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "He notices class interests, but thinks economic ideas and policy failures drive history too."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his Liberal democracy, though he lets expert institutions act for public ends."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from forward-looking policy and his criticism of vindictive reparations."
+  },
+  "P17": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He sees unemployment and economic privilege, but says less about hidden race or gender oppression."
+  },
+  "C01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Economic Possibilities hopes prosperity will improve life, but My Early Beliefs warns civilisation is fragile."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Economic Possibilities predicts growing wealth, not one assured historical goal."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Economic Possibilities expects technology to free people from want and let them live better."
+  },
+  "C04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "My Early Beliefs treats beauty as one of the highest goods, not merely decoration."
+  },
+  "C05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The General Theory says economists' ideas shape rulers, though social forces matter too."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Economic Possibilities sees greater chances from wealth, while The General Theory notes unemployment and insecurity."
+  },
+  "C07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "He values wise public education and expertise, but policy and institutions are needed too."
+  },
+  "C08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: his ideal includes beauty, but he does not give an ethical theory of nature."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The General Theory and Essays in Persuasion use thought to change economic policy, though truth and beauty matter too."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he values contemplation, but his philosophy mainly clarifies judgement and public action."
+  },
+  "S03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The General Theory seeks a general framework, yet his probability and economics make room for uncertainty."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "My Early Beliefs praises testing received rules; his later view sees value in some conventions."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "A Treatise on Probability accepts uncertainty and nonnumerical comparisons rather than perfect solutions."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "My Early Beliefs prizes contemplation and careful thought, while Economic Possibilities also values living well."
+  }
+ }
+}

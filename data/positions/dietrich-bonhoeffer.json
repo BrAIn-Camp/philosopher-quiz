@@ -1,0 +1,598 @@
+{
+ "id": "dietrich-bonhoeffer",
+ "profile": {
+  "displayName": "Dietrich Bonhoeffer",
+  "dates": "1906–1945",
+  "blurb": "God meets us in Christ, in the middle of ordinary life and in other people's need. Real faith is costly: it means following, taking responsibility, and sometimes acting with guilt rather than keeping your own hands clean.",
+  "primaryWork": {
+   "title": "Letters and Papers from Prison",
+   "note": "Moving, personal, and full of his boldest ideas about faith in a secular world."
+  },
+  "introBook": {
+   "title": "Strange Glory: A Life of Dietrich Bonhoeffer",
+   "author": "Charles Marsh"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Creation and Fall: the world is God's creation, held in being by a God who is not part of it."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ethics rejects two-realm thinking: there is one reality, God's and the world's, united in Christ."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his trust in a faithful God and in divine mandates enduring through historical change."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Creation and Fall and Act and Being keep creator and creature, and I and Thou, genuinely distinct."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed mathematical objects; nothing clear follows from his theology."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics: natural life is directed toward Christ, but he avoids general natural teleology."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Act and Being criticises idealism; creation is bodily and earthly, not mind."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Ethics and After Ten Years: free responsible action answers God; fate must be both resisted and submitted to."
+  },
+  "R09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Act and Being and Christology lectures: autonomous reason is turned in on itself and cannot grasp ultimate reality."
+  },
+  "R10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Creation and Fall: God's image is a relation, not a possession; persons exist only in relation."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Act and Being's rejection of idealism; the world depends on God, not on human perceivers."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Central to every work, from Discipleship to the prison letters."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Creation and Fall: God is free Creator, not identical with nature."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letters and Papers from Prison and Act and Being: God is not a hypothesis or object reached by reasoning."
+  },
+  "G04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Act and Being and Christology lectures: revelation gives what human thought cannot provide for itself."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics grounds good in God's reality in Christ, yet praises secular people who act rightly."
+  },
+  "G06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Affirms resurrection hope, not a naturally immortal soul; his last recorded words called death the beginning of life."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his Christian belief in one life, judgement and resurrection."
+  },
+  "G08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Letters: only the suffering God can help; suffering overturns ideas of a rescuing power god, not faith."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Letters criticise religion as an escape and call for religionless Christianity, but he treasures church and prayer."
+  },
+  "G10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Christology lectures begin in silence before the Word, but God speaks in Christ, scripture and preaching."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his stress on revelation as a source of knowledge beyond observation."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Act and Being: knowledge of God comes from outside us, not from within."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Faith gives assurance, but Ethics denies that we can be certain our own action is right."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics attacks worship of success as a standard of the good and the true."
+  },
+  "K05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Christ is truth for all, yet What Is Meant by Telling the Truth makes truthful speech depend on context."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letters accept science fully in its field, but reality in Christ exceeds it."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letters: science makes the world intelligible without God as a stopgap, and this is welcome."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Act and Being weighs Kantian limits seriously but holds that revelation breaks through the self-enclosed mind."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "After Ten Years praises clear judgment over fervor; truth is God's word, not feeling."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "After Ten Years values clear-sighted simplicity, but sees reasonable people fail before evil."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "After Ten Years: power's rise makes people stupid and robs them of independent judgment."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his existential and theological questions, though he worried about how to speak of God."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Discipleship: faith obeys Christ's call before securing proof."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Creation and Fall: humans do not have a body, they are body and soul together."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The poem Who Am I? shows a fractured self, but finds identity held by God."
+  },
+  "M03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics makes free responsibility central, although Creation and Fall sees the will as captive to sin."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics: we are accountable, even take on guilt, within given historical circumstances."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed; nothing firm follows."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that persons are known in encounter, not as objects of science."
+  },
+  "M07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Ethics rejects self-formation; Christ takes form in us, though decision and action matter."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Stations on the Road to Freedom praises discipline of senses and soul; yet he affirms earthly passion as good."
+  },
+  "M09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Letters scorn psychotherapy's prying into inner secrets and stress the whole person at their strength."
+  },
+  "M10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Who Am I?: identity rests in being known by God, not in self-knowledge."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Act and Being rejects any identity between the human self and God."
+  },
+  "H01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Creation and Fall and Sanctorum Communio: humanity shares in sin, though it is God's good creation."
+  },
+  "H02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Adopts Luther's heart turned in on itself in Act and Being, but love for others becomes possible in Christ."
+  },
+  "H03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his view of humans as created and fallen, though communities form character."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Creation and Fall: humans bear God's image and are free for others, yet share bodily earth with animals."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Sanctorum Communio and Life Together: a person exists only in relation to others and community."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Letters welcome the world's coming of age and oppose nostalgia for an earlier state."
+  },
+  "H07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ethics: government as a divine mandate restrains evil with the sword in a sinful world."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "A Wedding Sermon from a Prison Cell gives husband and wife God-given different roles."
+  },
+  "H09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "After Ten Years and Ethics defend quality, rank and natural above and below against levelling."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of enduring createdness and sin, though modern humanity has come of age."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics: God's will is binding, but it is concrete command, not timeless principle."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his absolute condemnation of Nazi crimes and grounding of ethics in Christ."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ethics rejects judging by success; still, responsible action must weigh consequences."
+  },
+  "E04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "What Is Meant by Telling the Truth? defends a child's lie to protect family and criticises Kant's rigour."
+  },
+  "E05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Ethics replaces both rules and virtue with conformation to Christ and responsible action."
+  },
+  "E06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Morality is obedient response to God's reality, not feeling; though he praises sympathy joined to action."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Discipleship makes everyone in need my neighbour, though Ethics gives special mandates of family."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from human-centred theology, though he hoped for the redemption of all creation."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ethics attacks contempt for humanity and the worship of great men."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Discipleship: when Christ calls someone, he bids them come and die."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letters: Jesus is the man for others; but obedience and responsibility matter as much as feeling."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 3,
+   "basis": "Drawn to pacifism in Discipleship, yet Ethics accepts guilt and he joined the plot against Hitler."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Creation and Fall: evil comes from the will's turning from God, not mere ignorance."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics: duties conflict and responsible action may incur guilt, yet Christ gives unity rather than plural values."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Discipleship; he enjoys earthly good as gift, not as sole end."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters love music, literature and friendship highly, while defending bodily pleasure against snobbish spirituality."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letters defend longing and earthly desire, and reject deadening desire to avoid pain."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Letters: blessing includes the cross; following Christ, not happiness, is the point."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letters from prison and the poem By Gracious Powers show peace and gratitude amid captivity."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Letters on resistance and submission: submit to God in what must be, but first resist."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letters: what we call meaning is, in biblical terms, promise given by God."
+  },
+  "L08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Letters stress gratitude and earthly joy within suffering; hilaritas is a virtue for him."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Stations on the Road to Freedom greets death as the last feast on the way to freedom."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "After Ten Years and Ethics: action from readiness for responsibility outranks mere thought."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Stations on the Road to Freedom: discipline, action and suffering are the path to freedom."
+  },
+  "L12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Discipleship commends simplicity and trust over possessions; Letters affirm cultured, full, bourgeois goods."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Defied church and state, but for obedience to Christ rather than self-fulfilment."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letters: only by living fully in this world does one learn to believe; profound this-worldliness."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Letters on friendship with Bethge and love for Maria: earthly love is a rich counterpoint to love of God."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics makes work one of the four divine mandates of human life."
+  },
+  "P01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics: government is a mandate that preserves the world from chaos, under God's limits."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Ethics: freedom is bound by responsibility and the divine mandates, not only by harm."
+  },
+  "P03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Discipleship and early work with the poor show concern, but he accepted social rank."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "After Ten Years: learn to see history from below, from the outcast and suffering; the church stands with victims."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Letters say the church should give its property to the needy; Inferred from responsibility for others."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ethics treats property as belonging to natural life and work; sin lies deeper."
+  },
+  "P07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Ethics and letters distrust mass rule and hope for a new responsible elite."
+  },
+  "P08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics on heritage and decay and letters to his godson value inherited tradition against rootlessness."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Took part in overthrowing Hitler, but Ethics rejects revolution as general programme; a last resort bearing guilt."
+  },
+  "P10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Ethics accepts guilt in extreme necessity but condemns making it a normal rule of statecraft."
+  },
+  "P11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Ethics: government protects and orders; it cannot create goodness, though it should leave space for the church."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His ecumenical peace work and Fanø address place Christ's church above nations, though he loved Germany."
+  },
+  "P13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from American notes and the church's social concern; he offers no economic theory."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "View from below notes power's cost, but history's core is God's dealing with humanity in Christ."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Ethics: government's authority comes from above, from God, not from the people's consent."
+  },
+  "P16": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Ethics keeps punishment as retribution for guilt under God's order, alongside preservation."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "After his Harlem year he wrote of white blindness to racism; class and gender are less noticed."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Letters see humanity coming of age, but not morally better; Nazism shows deep decay."
+  },
+  "C02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ethics: history moves toward Christ, the ultimate that gives meaning to the penultimate."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ethics on heritage and decay: technology freed from service becomes a master and brings emptiness."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Letters find polyphony and Bach's Art of Fugue illuminating for faith and broken lives."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ethics warns against idolising successful men; God guides history through ordinary obedience."
+  },
+  "C06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Letters welcome autonomy and maturity, but Ethics sees liberation turn into self-enslavement."
+  },
+  "C07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "After Ten Years: teaching cannot cure stupidity; it takes liberation and responsible life before God."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Ethics on natural life: it is not a means only; creation is good because God made it."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Discipleship and Stations on the Road to Freedom: faith and freedom exist in action, not thought alone."
+  },
+  "S02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Letters attack existential philosophy and psychotherapy that make people feel sick to be healed."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Act and Being: closed systems trap the self; Letters value fragments of life."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Letters prize intellectual honesty, but faith answers a call without prior proof."
+  },
+  "S05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Letters: life is polyphonic and multidimensional, with joy and sorrow held together."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "After Ten Years: too much weighing paralyses; action comes from readiness for responsibility."
+  }
+ }
+}

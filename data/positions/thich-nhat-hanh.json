@@ -1,0 +1,595 @@
+{
+ "id": "thich-nhat-hanh",
+ "profile": {
+  "displayName": "Thich Nhat Hanh",
+  "dates": "1926–2022",
+  "blurb": "Nothing exists by itself: a sheet of paper contains the cloud, the forest, and the logger. Peace begins in mindful breathing, and that same awareness naturally becomes compassion and action for others.",
+  "primaryWork": {
+   "title": "Peace Is Every Step",
+   "note": "Short, practical chapters that carry mindfulness from breathing to interbeing and social action."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Understanding Our Mind: matter and mind are two manifestations of one ground; neither reduces to the other."
+  },
+  "R02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Heart of the Buddha's Teaching: the ultimate dimension is not elsewhere but touched within the historical one, like water in the wave."
+  },
+  "R03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Heart of the Buddha's Teaching: impermanence is the first of the Three Dharma Seals, and he calls it good news."
+  },
+  "R04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Heart of Understanding: a separate self is illusion and all things inter-are, though he says neither one nor many."
+  },
+  "R05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from interbeing and store-consciousness: no thing or concept has independent existence outside conditions."
+  },
+  "R06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "The Heart of the Buddha's Teaching: aimlessness, nothing to attain; the rose does not strive to become something else."
+  },
+  "R07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Understanding Our Mind uses Yogacara manifestation-only teaching, but he denies that consciousness is a substance prior to matter."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Everything arises from many causes and conditions, yet mindfulness opens real freedom; he rejects single-cause fatalism."
+  },
+  "R09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Zen Keys and Interbeing: reality cannot be grasped by concepts, only by direct insight; causal order exists though."
+  },
+  "R10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Heart of Understanding: a flower is made only of non-flower elements; empty of a separate self."
+  },
+  "R11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Understanding Our Mind: perceiver and perceived arise together; there is no object of perception independent of a subject."
+  },
+  "G01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Living Buddha, Living Christ: accepts God as ground of being or ultimate dimension, not as a creator person; declines the debate."
+  },
+  "G02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Love Letter to the Earth: the Earth is a great bodhisattva, sacred, with the divine not outside creation."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Living Buddha, Living Christ: God, like nirvana, is beyond notions and reached by practice, not theological argument."
+  },
+  "G04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Living Buddha, Living Christ: faith grounded in direct experience reaches beyond concepts, though blind faith is rejected."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "For a Future to Be Possible: ethics rests on mindfulness of suffering, needing no divine lawgiver."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "No Death, No Fear: nothing is born or dies, our actions continue, but no unchanging soul passes on."
+  },
+  "G07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "No Death, No Fear and The Art of Living: we continue through karma of thought, speech and action, without a transmigrating self."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his nontheism and Vietnam War experience: suffering is from causes, not a creator's plan; he seldom argues this."
+  },
+  "G09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Living Buddha, Living Christ: living traditions are treasures, though dogmatism causes wars."
+  },
+  "G10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Zen Keys and Being Peace: teachings are a finger pointing to the moon; insight comes through mindful silence."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Heart of the Buddha's Teaching: understanding comes from direct experience, though this includes meditation, not only sense observation."
+  },
+  "K02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Understanding Our Mind: store consciousness carries ancestral seeds, including the seed of awakening, from before birth."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Interbeing, First and Second Trainings: present knowledge is not absolute truth; ask yourself, are you sure?"
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Heart of the Buddha's Teaching: teachings are rafts and medicine, judged by whether they relieve suffering."
+  },
+  "K05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Interbeing: truth is found in life and no view is absolute, though impermanence and interbeing hold for all."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Meditation gives direct insight into reality; he praises science as a partner but not the sole way."
+  },
+  "K07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Art of Living: physics confirms interbeing, but scientists stay caught in dualistic notions of observer and observed."
+  },
+  "K08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Understanding Our Mind: we mostly live in representations and mental images, yet mindfulness can touch suchness."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Heart of the Buddha's Teaching: prajna is non-conceptual insight, deeper than intellect."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Heart of Understanding: ordinary notions of birth, death and separate self are wrong perceptions."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Not a theme in his teaching; any score would be a guess."
+  },
+  "K12": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "Notions and words mislead us, but the problem is attachment and wrong perception, not mere linguistic confusion."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Old Path White Clouds retells the Kalama teaching: accept only what your own experience confirms."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Understanding Our Mind: body and mind are two sides of one formation; dualism is a wrong view."
+  },
+  "M02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Heart of the Buddha's Teaching: the self is a river of five skandhas, always changing."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Art of Power and Understanding Our Mind: habit energy drives us, but mindfulness gives genuine freedom to choose."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Five Remembrances: my actions are my only true belongings; consequences are mine though conditions shape me."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on machine consciousness that settles the question."
+  },
+  "M06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his view that consciousness must be known from within by meditation, not by an outside observer."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "We are formed by ancestors, society and seeds, yet choose which seeds to water."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Anger: do not suppress or rule emotions; embrace them with mindfulness like a mother holding a crying baby."
+  },
+  "M09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Understanding Our Mind: most mental life happens in store consciousness as seeds and habit energies."
+  },
+  "M10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from no-self: no fixed me to persist, yet continuation does not depend on memory."
+  },
+  "M11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "No Death, No Fear: the wave is water; our true nature is the ground of no birth and no death."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Being Peace: everyone has Buddha nature, but store consciousness holds both wholesome and unwholesome seeds."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Teachings on Love: true love without discrimination is possible, and self-interest itself rests on illusion of separateness."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Understanding Our Mind: we are born with seeds from ancestors, then watered by environment."
+  },
+  "H04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Diamond Sutra commentary: remove the notion that humans are a separate, superior species."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Heart of Understanding: to be is to inter-be; Sangha is essential and the separate individual is a fiction."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Peace Is Every Step: consumer civilization pulls us from ourselves; Plum Village models simplicity, but he does not idealise the past."
+  },
+  "H07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Calming the Fearful Mind: wrongdoing comes from suffering and wrong perception and calls for understanding rather than punishment."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He kept monastic gender forms yet stressed equality; no clear view on the causes of difference."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from sangha-based collective insight and equal Buddha nature; he does accept the guidance of teachers."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from impermanence: nature consists of seeds that change, and collective awakening is possible."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Presents the Five Mindfulness Trainings as a global ethic, though not as absolute truths."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Good Citizens: proposes a shared global ethic valid across cultures, while respecting many traditions."
+  },
+  "E03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Right action is what reduces suffering, but means and ends inter-are; no maximising calculus."
+  },
+  "E04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Fourth Mindfulness Training stresses truthful speech, though skilful means and compassion temper blunt truth-telling."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Heart of the Buddha's Teaching: ethics flows from cultivated mindfulness and insight, not imposed rules."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Compassion grounds ethics, but it springs from understanding rather than from bare feeling."
+  },
+  "E07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Interbeing and Please Call Me by My True Names: no stranger is separate from us; love without discrimination."
+  },
+  "E08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "First Mindfulness Training protects all lives of people, animals, plants and minerals; he advocated veganism."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his trainings for everyone; no elite is held back by shared precepts."
+  },
+  "E10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Interbeing: happiness is not an individual matter; still, he warns one must care for oneself first."
+  },
+  "E11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Teachings on Love and Peace Is Every Step: understanding and compassion are the ground of all right action."
+  },
+  "E12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Lotus in a Sea of Fire and Love in Action: nonviolence even in war, though absolute nonviolence is impossible."
+  },
+  "E13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Calming the Fearful Mind: those who harm act from wrong perceptions and suffering; understanding brings love."
+  },
+  "E14": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Accepts many traditions and opposes dogmatic views, yet thinks deep understanding dissolves conflict."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Heart of the Buddha's Teaching: distinguishes pleasure and craving from joy, peace and understanding."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "You Are Here: distinguishes sensual excitement and consumption from true joy of mindfulness and understanding."
+  },
+  "L03": {
+   "score": 0.5,
+   "confidence": 3,
+   "basis": "The Heart of the Buddha's Teaching: explicitly says craving is not the only cause; wrong perceptions, anger and others also."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "No Mud, No Lotus: happiness here and now for oneself and others, inseparable from transforming suffering."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Be Free Where You Are, a talk to prisoners: freedom and happiness are possible in prison through mindfulness."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "No Death, No Fear: accept impermanence, ageing and loss, as in the Five Remembrances; yet act socially."
+  },
+  "L07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The wonders of life are already present; aimlessness rejects both an assigned purpose and invented projects."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Being Peace opens that life is filled with suffering but also with many wonders like blue sky."
+  },
+  "L09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "No Death, No Fear: birth and death are only notions; a cloud never dies."
+  },
+  "L10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Peace Is Every Step: mindful living and washing dishes matter, not intellectual life; insight does count."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "No Mud, No Lotus: without suffering there is no compassion or happiness, though he does not prize greatness."
+  },
+  "L12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Fifth Interbeing Training: live simply and share time, energy and resources; you already have enough to be happy."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "To be beautiful means to be yourself; he defied both warring sides, though no separate self exists."
+  },
+  "L14": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Release attachment to views and cravings, but he denies fleeing the world; nirvana is here on Earth."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "True Love: loving presence for dear ones is precious, but love should grow to include all beings."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Work and Interbeing: right livelihood, a vocation that helps realise compassion, is essential."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his nonviolence and stress on collective awakening rather than state force."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He spoke of responsibility balancing liberty, but gave no principle on the limits of law."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Interbeing training: do not accumulate wealth while millions are hungry; share resources."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from engaged Buddhism's care for the poor and hungry; he offers no theory of distribution."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from trainings on generosity: possess nothing that should belong to others, prevent profiting from suffering."
+  },
+  "P06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Blames craving and wrong perception, not property as an institution, though greed and exploitation are condemned."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from sangha consensus and grassroots School of Youth for Social Service; no democratic theory."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Reveres ancestors and Buddhist tradition, yet insists Buddhism must be renewed and not idolised."
+  },
+  "P09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Vietnam: Lotus in a Sea of Fire: seeks social change only by nonviolent means."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Love in Action: means are ends; political cruelty for a cause was exactly what he condemned in Vietnam."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Good Citizens and talks to Congress: leaders should practise mindfulness and restrain toxic media and consumption."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Good Citizens and Love Letter to the Earth: we are children of one Earth beyond nation and ideology."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Art of Power: criticises profit-driven economy and unlimited growth that destroys people and the Earth."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Being Peace and Lotus in a Sea of Fire: refused friend-enemy framing; both oppressor and oppressed are victims."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Interbeing: do not force others by authority to adopt views; respect the right to choose."
+  },
+  "P16": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Peace Is Every Step and Calming the Fearful Mind: wrongdoers need help and transformation, not punishment."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Trainings speak of unseen exploitation and social injustice; class or gender structure is not his frame."
+  },
+  "C01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Calls for collective awakening as possible, but warns civilization may collapse; no belief in steady progress."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Teaches aimlessness and arrival in the present: \"I have arrived, I am home\"."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Art of Living and Silence: devices and media are used to run from ourselves, though mindful use is fine."
+  },
+  "C04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Peace Is Every Step: poetry and a flower can reveal interbeing; he was himself a poet."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The next Buddha may take the form of a sangha, a community, not an individual."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "You Are Here: modern people feel free but are carried by craving, hurry and habit energy."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Happy Teachers Change the World and his Wake Up Schools: mindful education can transform society."
+  },
+  "C08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Love Letter to the Earth: Earth is a living being, not a resource; protect it for itself."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Peace Is Every Step: mindfulness must be engaged; once there is seeing, there must be acting."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Heart of the Buddha's Teaching: the Buddha is a doctor and the Four Truths a diagnosis and cure."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "First Interbeing training: do not be bound to any doctrine, theory or ideology."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Old Path White Clouds and Interbeing: verify teachings in life; not Cartesian doubt but releasing attachment to views."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Zen koans exceed logic; nondual insight dissolves opposites rather than leaving them painfully unresolved."
+  },
+  "S06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Peace Is Every Step: Descartes reversed, we think too much and so miss being present."
+  }
+ }
+}

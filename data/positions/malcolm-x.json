@@ -1,0 +1,598 @@
+{
+ "id": "malcolm-x",
+ "profile": {
+  "displayName": "Malcolm X",
+  "dates": "1925–1965",
+  "blurb": "He held that oppressed people must know their own history, think for themselves and claim their human rights by any means necessary. His final year joined Black self-determination to Sunni Islam's vision of human brotherhood.",
+  "primaryWork": {
+   "title": "The Autobiography of Malcolm X",
+   "note": "Written with Alex Haley; his ideas told through his changing life."
+  },
+  "introBook": {
+   "title": "Malcolm X: A Life of Reinvention",
+   "author": "Manning Marable"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his Sunni Muslim faith in the Autobiography: Allah and the spiritual are real."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not discuss whether the visible world copies a truer one."
+  },
+  "R03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Autobiography stresses how completely his life and views changed, but not as a claim about all reality."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Autobiography: affirms the oneness of God and mankind, not that separate things are illusions."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the existence of numbers."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Muslim belief that Allah created the world with purpose."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed whether reality is mental."
+  },
+  "R08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Autobiography often says events in his life were written by Allah, though he urges people to act."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Islamic faith and confidence in study: the world is ordered by God and open to reason."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No position on whether things lack their own nature."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed a mind-independent world in these terms."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Autobiography and letters from Mecca affirm the one God, Allah."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his Muslim monotheism: God is the creator, not nature itself."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Affirmed God by faith and testimony; no stated view on proof by reason."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography: his conversion in prison and pilgrimage gave him truths that argument alone had not."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Autobiography: true morality comes with submission to Allah, though he worked with non-believers on justice."
+  },
+  "G06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his 1964 embrace of Sunni Islam, which affirms life after death."
+  },
+  "G07": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Sunni Islam: one earthly life, then judgement, though deeds do shape what follows."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Autobiography: blames human oppressors, not God, for the suffering he saw."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Autobiography says Christianity was used to pacify Black people but credits Islam with saving him and healing racism."
+  },
+  "G10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Describes powerful prayer at Mecca but no doctrine of wordless truth."
+  },
+  "K01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Urged people to see for themselves, but also relied on books and revealed religion."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed innate knowledge."
+  },
+  "K03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Autobiography: he kept revising his views but believed he was reaching firm truth."
+  },
+  "K04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his interest in what gets results, alongside his insistence on truth whoever tells it."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography, letters from 1964: he is for truth no matter who tells it."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from the Autobiography: religious faith gives real knowledge too."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed scientific realism."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed this question."
+  },
+  "K09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from late speeches urging listeners to think, study and weigh things up for themselves."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position on common sense against theory."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Autobiography: history was whitened in schoolbooks to keep Black people ignorant of their past."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Though alert to loaded words, he never made this claim about philosophy."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Malcolm X Speaks: told young people to see, listen and think for themselves before believing."
+  },
+  "M01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Muslim belief in a soul answerable to God."
+  },
+  "M02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his faith in a personal soul, though he stressed how far a person can change."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography: people can wake up, reform themselves and choose a new path."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his speeches: conditions explain racism and crime, yet oppressors and individuals still answer for their acts."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed machine thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the science of consciousness."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography: he remade himself from hustler to minister through study, discipline and choice."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography praises strict self-discipline over drugs, crime and appetite."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Speeches and Autobiography: Black people were taught to hate themselves without realising it."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed personal identity in this sense."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from Islamic monotheism: a creature is never identical with God."
+  },
+  "H01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Late interviews: whites are not inherently evil; American racist society makes them act so."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Autobiography: sees self-interest in politics but also real devotion and sacrifice."
+  },
+  "H03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Autobiography and 1965 interviews: racism and crime are produced by the society people grow up in."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Muslim faith and his constant demand that Black people be treated as human beings, not animals."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His Organization of Afro-American Unity speeches: freedom and dignity come through collective identity and unity."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from speeches praising African civilisations and modern African nations, while condemning Western corruption."
+  },
+  "H07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: praised strict moral codes, but blamed bad conditions rather than bad people."
+  },
+  "H08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Early sermons called gender roles natural; late interviews praised educated women's leadership and moved toward custom as the cause."
+  },
+  "H09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from late speeches: ordinary Black people can think and organise for themselves."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Autobiography: Mecca convinced him that attitudes such as racism can be unlearned."
+  },
+  "E01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Inferred from late speeches: human rights belong to everyone by birth and are not granted by governments."
+  },
+  "E02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his appeals to human rights and Islam as standards for judging America."
+  },
+  "E03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "By any means necessary: results in winning freedom matter more than approved methods, within justice."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He prized sincerity and straight talk but gave no view on lies told to protect someone."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Autobiography makes moral reform and sincerity central, but Islam also has rules."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from speeches: appeals to justice, rights and intelligence more than sympathy."
+  },
+  "E07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Late speeches claim kinship with oppressed people worldwide, but put Black people's own liberation first."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on the suffering of animals."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he said conventional morality pacifies the oppressed, not that it holds back exceptional people."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Autobiography: he expected to give his life for his people's cause."
+  },
+  "E11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from speeches: justice and self-respect come before compassion, which must be mutual."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Ballot or the Bullet: people have the right to defend themselves when government will not."
+  },
+  "E13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Autobiography thinks white youth may change through truth, but others knowingly oppress."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his firm single priority of human rights and justice."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Autobiography condemns the pleasure-seeking of his hustling years as slavery to vice."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Autobiography: reading in prison opened a richer life than any earlier pleasure."
+  },
+  "L03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: saw vice as enslaving, but blamed most suffering on oppression."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from the Autobiography: life is for serving Allah and one's people, not personal happiness."
+  },
+  "L05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Autobiography: absorbed in books, he had never felt so truly free as in prison."
+  },
+  "L06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: trusted Allah about his death but refused to accept injustice."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Muslim faith that life's purpose is given by God."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his accounts of Black life in America as a nightmare rather than a dream."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography: he expected a violent death and faced it calmly."
+  },
+  "L10": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Autobiography: he loved study and wished for more schooling, but wanted learning to serve the struggle."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography: his hardest falls and prison taught him most."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Autobiography: he owned almost nothing and cared little for money."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Autobiography and late speeches: think for yourself, know who you are and reject society's image of you."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: his religion demanded action in the world, not withdrawal."
+  },
+  "L15": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Autobiography shows love for his wife and children, but his cause came first."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from the Autobiography: devoted work for a cause gave his life meaning."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Ballot or the Bullet: government itself takes part in oppression and fails to protect Black people."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general principle on the limits of liberty."
+  },
+  "P03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Late speeches attack an economy that keeps Black people poor and look with interest at socialism."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from late speeches: justice means ending the exploitation of the most oppressed."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his late criticism of capitalism; earlier he stressed Black ownership and self-help."
+  },
+  "P06": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Late speeches tie capitalism to racism, though he also urged Black people to own their own businesses."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Ballot or the Bullet and the Organization of Afro-American Unity: communities should control their own politics and schools."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Recover African and Islamic heritage, while rejecting traditions of white supremacy and Uncle Tom leadership."
+  },
+  "P09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Message to the Grass Roots: real revolution overturns the system and is not bloodless."
+  },
+  "P10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from speeches condemning American leaders' lies and hypocrisy."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Autobiography favors government guided by true religion and moral reform."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Late speeches appeal past American civil rights to world human rights, with strong Pan-African loyalty."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Late speeches call capitalism a vulture that needs blood to suck."
+  },
+  "P14": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Late speeches: foresaw a global clash between the oppressed and their oppressors."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Ballot or the Bullet: Black people owe little to a government that denies them a voice."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the Autobiography: prison degrades, and former convicts can be reformed."
+  },
+  "P17": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Autobiography and speeches: racism is built into America's whole political, economic and social atmosphere."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Speeches: a knife pulled out partway is not progress; America had not healed the wound."
+  },
+  "C02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: thought history and God's justice were moving toward the end of white supremacy."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on technology making life shallow."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Organization of Afro-American Unity speeches praising Black musicians' freedom to create from within."
+  },
+  "C05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Admired Garvey, Nat Turner and John Brown, but masses must act."
+  },
+  "C06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Speeches say Black Americans remain victims of democracy, not free."
+  },
+  "C07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "His Organization of Afro-American Unity address calls education a passport to the future and vital to freedom."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on nature's own worth."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Speeches: knowledge of the world exists to win freedom, and people should act on what they learn."
+  },
+  "S02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: ideas are weapons for liberation, though self-knowledge also heals self-hatred."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never expressed a view on philosophical systems."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiography and Malcolm X Speaks: question what you were taught and examine it for yourself."
+  },
+  "S05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: faced contradictions by changing his mind and pressing for justice, not by living with them."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Autobiography: serious reading and thought gave him his life back."
+  }
+ }
+}

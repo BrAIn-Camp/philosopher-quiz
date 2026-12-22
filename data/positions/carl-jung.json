@@ -1,0 +1,598 @@
+{
+ "id": "carl-jung",
+ "profile": {
+  "displayName": "Carl Jung",
+  "dates": "1875–1961",
+  "blurb": "Beneath each personal mind lies a shared, ancient layer that speaks in dreams, myths and symbols. Our life's task is to face the shadow and become the whole person we are meant to be.",
+  "primaryWork": {
+   "title": "Modern Man in Search of a Soul",
+   "note": "Accessible essays on dreams, stages of life, and the modern spiritual crisis."
+  },
+  "introBook": {
+   "title": "Jung: A Very Short Introduction",
+   "author": "Anthony Stevens"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Modern Man in Search of a Soul, on basic postulates: attacks psychology without the psyche and materialist prejudice."
+  },
+  "R02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Memories, Dreams, Reflections and Mysterium: a hidden unitary world lies behind appearances, though it is not merely faint copy."
+  },
+  "R03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Symbols of Transformation and essays on enantiodromia: psychic life runs through opposites changing into each other."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Mysterium Coniunctionis: unus mundus underlies matter and psyche, yet individuation keeps distinction important."
+  },
+  "R05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Synchronicity: natural numbers are discovered as well as invented, archetypes of order that pre-exist consciousness."
+  },
+  "R06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "On Psychic Energy and Two Essays: the psyche is purposive and teleological; nature beyond mind more cautiously."
+  },
+  "R07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "On the Nature of the Psyche: psyche and matter are likely two aspects of one unknown thing."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Synchronicity essay: causality is only statistical and acausal meaningful connections occur."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Finds archetypal order behind nature, but insists unconscious irrational reality exceeds rational grasp."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: archetypes give lasting structure even though meanings need context and opposites."
+  },
+  "R11": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Memories, Dreams, Reflections: human consciousness gives the world objective existence and completes creation."
+  },
+  "G01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Face to Face interview: I don't believe, I know; as scientist he claims only a God-image in the psyche."
+  },
+  "G02": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "Answer to Job and letters: God is immanent in psyche and nature, though not simply equal with nature."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Psychology and Religion: metaphysical proofs fail; God is known only as inner experience, not by reasoning."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Memories and Psychology and Religion: experience of the numinous reaches what reason cannot; mere belief is weaker."
+  },
+  "G05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Answer to Job shows moral conscience can surpass God; conscience is archetypal and human."
+  },
+  "G06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Memories, On Life after Death: hints psyche is partly beyond space and time, but no proof."
+  },
+  "G07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Memories: finds karma and rebirth interesting and dream-supported, but leaves the matter open."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Answer to Job: a wholly good, all-powerful God cannot be squared with evil; God has a dark side."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Psychology and Religion; Modern Man in Search of a Soul: religion protects psychic balance, and its loss brings neurosis."
+  },
+  "G10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Memories and The Red Book: primary inner experience exceeds speech, though symbols and images can carry it."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Psychology and Religion calls himself an empiricist, though inner psychic facts count as experience."
+  },
+  "K02": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Archetypes of the Collective Unconscious: we inherit archetypal forms and are not born blank, though not finished images."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Inferred from his Kantian caution: we know only psychic images, but experience can compel."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Psychology and Religion: what heals and gives meaning is called true and useful; he admits it is psychological truth."
+  },
+  "K05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Psychological Types: personal equation colours every truth, though archetypes are common to all."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "\"Basic Postulates\" and Synchronicity essay: scientific rationalism is one-sided; intuition, myth and experience also reveal."
+  },
+  "K07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from On the Nature of the Psyche: science progresses but remains conditioned by psyche and works statistically."
+  },
+  "K08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Modern Man and letters: all we directly know is psychic; following Kant the thing itself eludes us."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Psychological Types: intuition and feeling are functions equal to thinking, each partial alone."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from archetypes and synchronicity: ordinary rational consciousness is a narrow surface."
+  },
+  "K11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Undiscovered Self: state and mass opinion shape minds, but the deeper source is psychic."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his symbolic psychology: basic questions spring from archetypal needs, not words' misuse."
+  },
+  "K13": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Memories: people may hold a myth of afterlife without proof if it enriches life; but claims must be honest."
+  },
+  "M01": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "On the Nature of the Psyche: the psyche cannot be reduced to the brain, though mind and matter may be two sides of one thing."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Two Essays: the ego is partial and the persona unreal, but the Self is a lasting centre."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Undiscovered Self: consciousness allows relative freedom and moral decisions, although complexes possess us."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Aion: we must own the shadow even when unconscious forces drove the act."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never considered computer consciousness; his view of psyche gives only an uncertain hint."
+  },
+  "M06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Modern Man: psyche is not explained by physical science; its nature remains a mystery."
+  },
+  "M07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Memories and individuation essays: we become what we are meant to be; choice cooperates with the Self."
+  },
+  "M08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Two Essays: the one-sided rule of reason breeds trouble; conscious must cooperate with the unconscious."
+  },
+  "M09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Two Essays: personal and collective unconscious drive and compensate consciousness."
+  },
+  "M10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: the Self and collective layer exceed the memories of ego consciousness."
+  },
+  "M11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Memories and Commentary on Golden Flower: Self as God-image resembles Atman, though he declines identity claims."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Aion and Undiscovered Self: everyone carries a shadow; evil is real, not merely absence of good."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Two Essays against Adler: power is one drive among many, and self-realisation can serve the whole."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Archetypes: the infant psyche is no tabula rasa but has inherited patterns."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Memories: human consciousness is unique in completing creation, though we share animal instinct."
+  },
+  "H05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Two Essays: individuation requires relationship and community, but mass-mindedness dissolves the person."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Memories on Taos and Africa, and Undiscovered Self: modern civilization uproots us, but going back is impossible."
+  },
+  "H07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Undiscovered Self: external order holds shadow in check, but moral change must come from self-knowledge."
+  },
+  "H08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Two Essays and Aion: anima and animus express natural masculine and feminine principles beneath custom."
+  },
+  "H09": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from talk of outstanding personalities and gifted few, balanced by fear of leaders."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Archetypes: the deep psychic pattern is ancient and universal, though consciousness changes."
+  },
+  "E01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "A Psychological View of Conscience: conscience can speak like the voice of God beyond custom, though subjective in form."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Cultures differ in moral codes, but archetypal conscience runs under them and genuine evil exists."
+  },
+  "E03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: right action follows inner obligation and conflict rather than calculation of results."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "\"A Psychological View of Conscience\" and case work accept situations where breaking moral rules is right."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Undiscovered Self and Aion: wholeness of personality matters more than moral code, but not goodness as perfection."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Feeling is a rational valuing function in Psychological Types, not opposed to reason."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he works through concrete relation and warns against abstract humanity."
+  },
+  "E08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Memories shows sympathy with animals and rejects vivisection as needless, but equality is not argued."
+  },
+  "E09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Two Essays and New Paths: collective morality stifles individuals, though they must answer to conscience."
+  },
+  "E10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Individuation is not selfishness; the ego must serve the Self and others."
+  },
+  "E11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: accepting one's own dark side and others matters, but not compassion as sole principle."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he deplored war but thought evil must be faced, and accepted Swiss defence."
+  },
+  "E13": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Aion and Undiscovered Self: evil has its own power and shadow resists good intention, although unconsciousness magnifies it."
+  },
+  "E14": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Memories and Conscience essay: duties conflict and only the individual can bear the decision."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Modern Man against Freud: meaning, not pleasure alone, heals and moves us."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Modern Man in Search of a Soul: culture and spirit concerns surpass natural satisfactions in life's second half."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Golden Flower commentary: desire is energy to integrate, not a mere cause to abolish."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Modern Man: meaning and wholeness matter more than being happy; suffering is inherent."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Memories: meaning makes great hardship endurable; meaninglessness is what is unbearable, though happiness needs balance and health."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Psychology and Religion: one must accept what lies in the self and fate, not mere passive resignation."
+  },
+  "L07": {
+   "score": -1.0,
+   "confidence": 3,
+   "basis": "Memories: life may be both meaning and meaninglessness; hopes meaning wins, and humans help create it."
+  },
+  "L08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Memories: life is both meaning and meaninglessness; he hoped meaning would win, balancing light and dark."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Soul and Death: from midlife, death is a goal to prepare for rather than an abrupt end to dread."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Psychological Types: thinking is only one function; wholeness needs feeling, sensation and intuition too."
+  },
+  "L11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Psychology and Alchemy, Memories: no coming to consciousness without pain; growth demands suffering and shadow confrontation."
+  },
+  "L12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Bollingen life in Memories: simple living without electricity brings one closer to oneself."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Development of Personality: fidelity to the law of one's own being against convention."
+  },
+  "L14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Golden Flower commentary: Westerners should not flee into Eastern detachment; stay related to life."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Memories calls love incomprehensible mystery, but inner development is the deeper goal."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Psychology practice: work and vocation support health, as his own work did; inner development is primary."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Undiscovered Self: the state is needed, yet its power over souls is a chief danger."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of the individual against state and mass control."
+  },
+  "P03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: suspicious of levelling social schemes, though no economic analysis."
+  },
+  "P04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No view on how social goods should be distributed."
+  },
+  "P05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Resents the welfare state's power over people, but does not judge taxation as theft."
+  },
+  "P06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Undiscovered Self: evil comes from the psyche; communism's economic diagnosis is a projection."
+  },
+  "P07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Defends the individual against experts and state, but fears mass psychology and mob judgment."
+  },
+  "P08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Memories and Undiscovered Self: modern people lose ancestral roots at peril, though tradition must be lived afresh."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Undiscovered Self: revolution projects the shadow; lasting change begins in the individual."
+  },
+  "P10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he deplores state deception and disregard for persons, while evil's reality is acknowledged."
+  },
+  "P11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Undiscovered Self: goodness cannot be decreed by the State; the individual must do inner work."
+  },
+  "P12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Collective unconscious unites humanity, but he stresses national and ancestral roots."
+  },
+  "P13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: anti-collectivist and wary of planners, but indifferent to economics."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Undiscovered Self: psychic projections, not class struggle, are what move history."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his insistence on personal conscience against church and state authority."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not take a clear position on the purpose of legal punishment."
+  },
+  "P17": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: focuses on projection and shadow, seldom on structural class, race or gender injustice."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Undiscovered Self and After the Catastrophe: technical progress far outran moral development."
+  },
+  "C02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Memories and Aion: consciousness expands through aeons, but outcomes depend on individuals and may fail."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Memories: new gadgets speed up life, bring loss of rest and rootlessness; benefits come dearly."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Psychology and Literature: great art speaks archetypal truths that compensate for the age."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Undiscovered Self: great changes begin with individuals, though archetypes move whole peoples."
+  },
+  "C06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Undiscovered Self: modern individuals are swallowed by mass state and statistics."
+  },
+  "C07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Development of Personality: education helps, but educators must first develop themselves; intellect alone is insufficient."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Memories and letters: nature, stones and animals possess soulful, numinous meaning beyond use."
+  },
+  "S01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Undiscovered Self: transformation is first of oneself; social action follows from inner understanding."
+  },
+  "S02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Psychotherapy and a Philosophy of Life: therapists are really philosophic doctors, or should be."
+  },
+  "S03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Memories and letters: disclaims a rounded theory; the psyche and its opposites defy one formula."
+  },
+  "S04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Questions his father's creed and authorities, but wants experience rather than proof and values tradition."
+  },
+  "S05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Two Essays: opposites and serious problems are outgrown and held in tension, never simply solved."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Modern Man: excessive intellect cuts people off from instinct and soul, though thinking is a real function."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "sigmund-freud",
+ "profile": {
+  "displayName": "Sigmund Freud",
+  "dates": "1856–1939",
+  "blurb": "We are not masters in our own house: buried wishes, love and aggression steer us. Civilization asks painful sacrifices, and honest self-knowledge, not comforting illusion, is the best help we have.",
+  "primaryWork": {
+   "title": "Civilization and Its Discontents",
+   "note": "Short late essay on why society and happiness are always at odds."
+  },
+  "introBook": {
+   "title": "Freud: A Very Short Introduction",
+   "author": "Anthony Storr"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Project for a Scientific Psychology and Outline of Psycho-Analysis: mental life rests on bodily and energetic processes."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Future of an Illusion: rejects a truer world beyond; there is hidden mind beneath appearances, not a higher reality."
+  },
+  "R03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Beyond the Pleasure Principle stresses repetition and return as much as change."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: the oceanic feeling of oneness is a remnant of infantile ego."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never discusses mathematical objects."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Helmholtzian causal outlook; drives have aims, but nature as a whole has none."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "New Introductory Lectures: attacks spiritualist and idealist world-views in favour of science."
+  },
+  "R08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Introductory Lectures and Psychopathology of Everyday Life: strict determinism; no slip or dream is accidental."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Future of an Illusion: our mind is adapted to investigate the world, though there is no cosmic rational purpose."
+  },
+  "R10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: drives and organisms have their own constitution, even though character forms in relations."
+  },
+  "R11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Future of an Illusion: science aims at a reality existing independently of us."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Future of an Illusion: God is an exalted father wished for by helpless humans."
+  },
+  "G02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Rejects Romain Rolland's oceanic religion and philosophers' impersonal substitutes for God."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Future of an Illusion: religious claims lack proof; arguments for God rest on wish."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Future of an Illusion: there is no appeal beyond reason; faith is credulous and unverifiable."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Future of an Illusion: morality should rest on social necessity, not on God."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Our Attitude Towards Death: belief in survival denies death; the unconscious cannot conceive its own."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Our Attitude Towards Death: reincarnation is among inventions denying death's annihilation."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: the devil excuse fails and suffering makes the providential Father incredible."
+  },
+  "G09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Future of an Illusion: religion cripples thought and is an infantile neurosis, though it tamed asocial drives."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: he cannot find mystical feeling in himself and traces it to infancy."
+  },
+  "K01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "New Introductory Lectures: only careful observation and research give knowledge, not intuition or revelation."
+  },
+  "K02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Moses and Monotheism and Wolf Man case: inherits archaic memory traces and primal fantasies, not knowledge proper."
+  },
+  "K03": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Science gives provisional answers that can be corrected, he held, and he scorned those who conclude that anything goes (New Introductory Lectures)."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Future of an Illusion: usefulness or comfort of a belief does not make it true."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "New Introductory Lectures: truth cannot be tolerant; attacks intellectual anarchists and relativists."
+  },
+  "K06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Future of an Illusion: science is no illusion, and no other source can give what it cannot."
+  },
+  "K07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "New Introductory Lectures: science approaches correspondence with the real external world slowly, by approximation."
+  },
+  "K08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Unconscious invokes Kant: both inner and outer perception are conditioned, though science corrects perception."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "New Introductory Lectures: intuition and divination are wish fulfilment, not sources of knowledge."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Introductory Lectures: psychoanalysis offends common prejudice about consciousness and sexuality."
+  },
+  "K11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He exposes social hypocrisy and resistance, but rejects the idea that science is merely power."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Philosophical puzzles hide wishes and mental processes, not linguistic errors."
+  },
+  "K13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Future of an Illusion: ignorance is ignorance; no right to believe anything can be derived from it."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Outline of Psycho-Analysis: mind is tied to brain, though psychology is described in its own terms."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Ego and the Id: the ego is an altered part of id, formed by abandoned identifications, not an indivisible master."
+  },
+  "M03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Introductory Lectures: belief in undetermined psychic events is unscientific and must yield to determinism."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Moral Responsibility for the Content of Dreams: one must own even evil dream impulses as part of oneself."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never addressed thinking machines, and his materialism alone does not settle it."
+  },
+  "M06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Outline of Psycho-Analysis: consciousness is a unique fact defying explanation or description, while brain links are sought."
+  },
+  "M07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Three Essays: early drives, identifications and constitution shape us; choices follow hidden causes."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "New Introductory Lectures: where id was, there ego shall be; future hope is dictatorship of reason."
+  },
+  "M09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Introductory Lectures: the ego is not master in its own house; the unconscious is the true psychical reality."
+  },
+  "M10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: repressed traces and drives remain active without memory, though erasing all memory is another matter."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "The oceanic sense of union is an infantile survival, not a truth."
+  },
+  "H01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Civilization and Its Discontents: humans are not gentle creatures; aggression is instinctual endowment."
+  },
+  "H02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "On Narcissism and Group Psychology: libidinal and ego interests drive us, though identification and love bind."
+  },
+  "H03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Three Essays: constitutional and accidental factors work together; childhood is formative but drives are innate."
+  },
+  "H04": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Introductory Lectures: Darwin ended human descent from higher rank; culture gives no essential separation."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Group Psychology: in the individual's mental life someone else is always involved as model or helper."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: civilization costs happiness, but simple life is no solution and its gains are essential."
+  },
+  "H07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Future of an Illusion: without coercion, asocial and destructive impulses would break out."
+  },
+  "H08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "New Introductory Lectures on femininity: anatomy and Oedipal development shape women, though social custom contributes."
+  },
+  "H09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Why War?: people divide innately into leaders and followers, and most need authority."
+  },
+  "H10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: drives remain the same beneath civilization; only sublimation and institutions alter."
+  },
+  "E01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Totem and Taboo: moral norms come from guilt, father and society, not objective commandments."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Morals arise from culture, yet he ranks cultures and calls some moralities pathological."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he judges moral rules by reducing suffering and maintaining communal life, without a formal theory."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he preached honesty and rejected most lies, but noted social and kindly deceptions."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He offers no normative theory comparing character, rules and outcomes."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Morality comes from fear of losing love, guilt and identification, not from reason alone."
+  },
+  "E07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Civilization and Its Discontents: love thy neighbour is unjust to one's own and impossible."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He loved dogs, but no comparative ethics of animals appears."
+  },
+  "E09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "\"Civilized\" Sexual Morality says demands harm gifted and ordinary alike; he still thinks restraint is necessary."
+  },
+  "E10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "On Narcissism and Why War?: self-interest is natural but love and renunciation are valuable."
+  },
+  "E11": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: ethics is chiefly restraint of aggression, not universal love."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Why War?: we are pacifists on organic grounds, but force underlies law and not all wars are equally condemnable."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Ego and the Id: moral knowledge and even conscience do not overcome drive and unconscious guilt."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Civilization and Its Discontents: individual happiness, love, aggression and communal demands conflict without neat solution."
+  },
+  "L01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Civilization and Its Discontents: the pleasure principle sets life's purpose, though he describes rather than endorses it."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: sublimated pleasures of art and science seem finer, but are milder and rarely enough."
+  },
+  "L03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Unsatisfied drives cause suffering, but so do body, world and other people; killing desire is a poor cure."
+  },
+  "L04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: people strive for happiness, yet creation seems not to intend it."
+  },
+  "L05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: inner techniques help little against real pain, poverty and external frustration."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Future of an Illusion: endure with resignation the great necessities against which there is no help."
+  },
+  "L07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Letter to Marie Bonaparte: asking the meaning of life is a sign of illness; love and work suffice."
+  },
+  "L08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: life is too hard for us; unhappiness is much easier to experience than happiness."
+  },
+  "L09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Thoughts for the Times on War and Death: if you would endure life, prepare for death; he faced it stoically."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Scientific work was his ideal and gives fine satisfaction, though only to the few."
+  },
+  "L11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Frustration can produce culture and character, though it also makes neurosis."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Ascetic killing of drives sacrifices life; he recommends no single rule."
+  },
+  "L13": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Civilized Sexual Morality criticises social hypocrisy, but unrestrained self-expression is impossible."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: detachment like the yogi's sacrifices life for quietness."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: love gives greatest joy but also greatest vulnerability."
+  },
+  "L16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: work attaches us firmly to reality and community."
+  },
+  "P01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Future of an Illusion and Why War?: a strong central authority is needed to restrain aggression."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gave no principle for the legal limits of liberty."
+  },
+  "P03": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Future of an Illusion says a culture that leaves most people unsatisfied deserves to fall; he doubted that equality could be complete."
+  },
+  "P04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Sympathised with the underprivileged, but offered no maximin principle and doubted social solutions."
+  },
+  "P05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not treat redistributive taxation as theft or otherwise."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Civilization and Its Discontents: abolishing property will not abolish aggression, which existed before it."
+  },
+  "P07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Future of an Illusion and Why War?: masses are lazy and unintelligent; educated leaders should guide them."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Future of an Illusion: ancestors were more ignorant; old beliefs deserve criticism."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "New Introductory Lectures: understands resentment but doubts the Bolshevik experiment and violent new order."
+  },
+  "P10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Thoughts for the Times on War and Death deplores states' lies, while realism about force remains."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Future of an Illusion: culture must educate people to internalise restraint and reason."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Thoughts for the Times: a cosmopolitan European's grief at war; yet he stayed attached to Jewish identity."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He disclaimed economic expertise and gave no view on markets."
+  },
+  "P14": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Marxism is too narrow; drives, the primal father and superego also shape history."
+  },
+  "P15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Group Psychology: authority rests on libidinal ties and coercion; he seldom demands consent."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: justice partly satisfies aggressive retaliation, but causal understanding favours prevention."
+  },
+  "P17": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He exposes hidden sexual and class deprivation, yet treats patriarchy and gender as largely natural."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Thoughts for the Times on War and Death: war shows moral improvement was thin; intellect may slowly gain."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: a struggle between Eros and death whose outcome nobody can foresee."
+  },
+  "C03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: man is a prosthetic god, more powerful but not happier; he does not reject science."
+  },
+  "C04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Dostoevsky and The Uncanny essays: poets knew the unconscious first, but science verifies and explains."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Moses and Monotheism: great men like Moses shape a people through father-like authority."
+  },
+  "C06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Civilization and Its Discontents: freedom was greatest before civilization, though then mostly worthless."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Future of an Illusion: rational education may help, but drives and helplessness limit it."
+  },
+  "C08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: nature is powerful and indifferent; its value is mainly human benefit and enjoyment."
+  },
+  "S01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "He wanted truth first, yet hoped insight would relieve suffering and improve upbringing."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "New Introductory Lectures: philosophy is mostly illusory world-view; therapy is psychoanalysis, a science."
+  },
+  "S03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "New Introductory Lectures: science needs no complete Weltanschauung; philosophical systems pretend to seamlessness."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Future of an Illusion: inherited teachings need testing, though not by private doubt alone."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Civilization and Its Discontents: conflict between instinct and culture is permanent and must be borne."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Future of an Illusion: the voice of intellect is soft but persists; reason is our best resource."
+  }
+ }
+}

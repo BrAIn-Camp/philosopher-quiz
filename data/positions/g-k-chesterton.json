@@ -1,0 +1,598 @@
+{
+ "id": "g-k-chesterton",
+ "profile": {
+  "displayName": "G. K. Chesterton",
+  "dates": "1874–1936",
+  "blurb": "The world is a strange and undeserved gift, best met with gratitude and laughter. Ordinary people, old traditions and Christian doctrine are saner than the fashionable theories of clever people.",
+  "primaryWork": {
+   "title": "Orthodoxy",
+   "note": "A short, funny account of how he argued himself into Christianity."
+  },
+  "introBook": {
+   "title": "G. K. Chesterton: The Apostle of Common Sense",
+   "author": "Dale Ahlquist"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Orthodoxy, 'The Maniac': materialism is a cramped, insane simplicity that denies spirit, will and miracle."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Orthodoxy and St. Thomas Aquinas: created things are solid and real, not shadows, though they point to their Creator."
+  },
+  "R03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "St. Thomas Aquinas and Orthodoxy attack the philosophy of flux: without things that stay themselves, thought is impossible."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Orthodoxy: rejects pantheism and theosophic oneness; God made separate things, and love needs separate persons."
+  },
+  "R05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Orthodoxy, 'The Ethics of Elfland': arithmetic and logic are truly necessary, even in fairyland, unlike the 'laws' of nature."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Orthodoxy: the world is like a story with a storyteller and purpose behind it."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "St. Thomas Aquinas and Orthodoxy: matter is real and good; he had rejected his youthful solipsism."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Orthodoxy: determinism is the chain of the madman; free will and miracle are real."
+  },
+  "R09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "St. Thomas Aquinas defends reason's grip on real being, though Orthodoxy says the world is not quite logical."
+  },
+  "R10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "St. Thomas Aquinas: things have real being and natures; 'there is an Is'."
+  },
+  "R11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "St. Thomas Aquinas: common-sense realism about external objects; his Autobiography recoils from thinking all is projected by mind."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Orthodoxy and The Everlasting Man: explicit Christian theism."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Orthodoxy: Nature is not our mother but our sister; rejects pantheism for a transcendent Creator."
+  },
+  "G03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "St. Thomas Aquinas approves reasoning to God; Orthodoxy rests his own belief on accumulated evidence and imagination, not strict proof."
+  },
+  "G04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Orthodoxy: accepting mystery keeps men sane, though faith and reason support each other."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Holds morality needs dogma in the end, though ordinary people know decency by natural sense."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Everlasting Man and Orthodoxy: Christian immortality of the soul and resurrection."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Orthodoxy and The Everlasting Man contrast Christianity with Eastern recurrence and reincarnation, which he rejects."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Introduction to the Book of Job and The Man Who Was Thursday: suffering is a riddle that does not refute God."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Everlasting Man and Orthodoxy: the Church preserved sanity, joy and civilization."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Orthodoxy: criticises the inner light and Buddhist inwardness; Heretics insists that truth be put in definite dogmas."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "St. Thomas Aquinas affirms knowledge beginning in the senses, but Orthodoxy adds logic, authority and revelation."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Orthodoxy treats basic convictions about sanity, reason and wonder as given before argument."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Orthodoxy, 'The Suicide of Thought': attacks scepticism that doubts reason and the multiplication table."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Orthodoxy: pragmatism is right that man needs more than pragmatism, namely belief in objective truth."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Heretics and Orthodoxy: mocks the idea that a creed can be true in one century and not another."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Orthodoxy and Heretics: science describes repetitions; testimony, tradition, reason and revelation also give knowledge."
+  },
+  "K07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Values real science, but thinks theories shift and are inflated into philosophies."
+  },
+  "K08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "St. Thomas Aquinas: rejects Kantian and subjectivist views; the mind truly meets real objects."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Orthodoxy praises imagination and mysticism over logic alone, yet defends reason fiercely."
+  },
+  "K10": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Orthodoxy and St. Thomas Aquinas: common sense is the test against modern philosophies."
+  },
+  "K11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Criticises press, plutocrats and experts shaping opinion, while keeping truth objective."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Heretics: a man's view of the universe is the most practical and real question about him."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Orthodoxy: he claims evidence for miracles but says reason itself rests on an act of faith."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Christian belief in a spiritual soul, but St. Thomas Aquinas stresses that man is body and soul together."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Orthodoxy: affirms distinct personality against Buddhist and sceptical denial of self."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Orthodoxy: free will is central, and the reason stories and morals make sense."
+  },
+  "M04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Orthodoxy: determinism makes praise, blame, thanks and forgiveness meaningless."
+  },
+  "M05": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Orthodoxy's rejection of materialism and its claim that mind and will are spiritual gifts."
+  },
+  "M06": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Inferred from Orthodoxy: the materialist's explanation leaves out what is most important in human life."
+  },
+  "M07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Orthodoxy: choices make the story of a soul, but human nature and existence are given to us."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Reason and will should discipline passions, yet passions should run fully in their place."
+  },
+  "M09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Essays mock psychoanalysis and the subconscious as excuses for evading conscious responsibility."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his belief in an enduring God-given soul."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Orthodoxy: rejects the theosophist's God within; the worshipper and the worshipped are separate."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Orthodoxy: original sin is the plainly provable doctrine, though creation and ordinary people are fundamentally good."
+  },
+  "H02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Heretics and Orthodoxy: ordinary people act from loyalty, romance and honour as well as appetite."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What's Wrong with the World: people share a fixed human type; rejects environmental determinism."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Everlasting Man: man is a revolution, not an evolution; art separates him from animals."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Heretics, on the family, and What's Wrong with the World: family and neighbours form us, yet the free person matters."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Prefers peasants and small property to industrial cities, but The Everlasting Man praises civilization and mocks the simple life."
+  },
+  "H07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Trusts the common man's decency, though original sin makes law necessary."
+  },
+  "H08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "What's Wrong with the World: the sexes differ naturally in outlook and calling."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Orthodoxy and Heretics: democracy rests on what all share; distrusts claims of a naturally fit ruling class."
+  },
+  "H10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Everlasting Man: man at the beginning was already man; original sin is constant."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Orthodoxy and Heretics: moral ideals must be fixed; Father Brown says reason and justice hold on every star."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Heretics and Orthodoxy: explicitly attacks moral relativism and changing standards."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Heretics and Orthodoxy: fixed ideals, vows and commandments come before calculations of results."
+  },
+  "E04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Catholic moral outlook and love of truth-telling; he did not press absolute cases."
+  },
+  "E05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Values virtues and heroism, but also insists on rules and commandments as freeing."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Orthodoxy: modern pity detached from truth has run wild; morals need doctrine and reason."
+  },
+  "E07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Napoleon of Notting Hill and Heretics: love begins with particular places, neighbours and family."
+  },
+  "E08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Orthodoxy and Heretics: kindness to animals is good, but he ridicules humanitarian equality of beasts and men."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Heretics and Orthodoxy: against Nietzsche, ordinary morality is the wild adventure of sanity."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Orthodoxy: attacks egoism and self-belief; praises martyrdom and self-giving."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Charity is a supreme virtue, but Orthodoxy warns of pity cut loose from justice and truth."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Repeatedly criticised Tolstoyan pacifism and defended just war and patriotic resistance."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Orthodoxy: sin is a fact of the will, not only a mistake of the mind."
+  },
+  "E14": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Orthodoxy: opposing virtues can be kept together at full strength within one Christian order."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Heretics: criticises Pater and Omar Khayyam; pleasure needs something eternal beyond itself."
+  },
+  "L02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He praised beer, cheese and penny dreadfuls against highbrow taste, but also exalted art and worship."
+  },
+  "L03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Orthodoxy: opposes Buddhist renunciation; Christianity wants desire and joy intensified and rightly aimed."
+  },
+  "L04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Orthodoxy ends with joy as gigantic secret, yet life's aim is God and the good."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "St. Francis of Assisi: joyful poverty and gratitude for everything, even in pain."
+  },
+  "L06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Orthodoxy: rejects Stoic resignation; we need fierce loyalty that both loves and wants to change the world."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Orthodoxy: the world has a meaning because someone meant it."
+  },
+  "L08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Orthodoxy: joy is the fundamental thing in man, grief the superficial."
+  },
+  "L09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Orthodoxy: courage despises death while loving life; hope of resurrection, not indifference."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Praises the common man's home, craft and worship above the intellectual's life."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Heroism and adventure need danger, but greatness belongs to ordinary life too."
+  },
+  "L12": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "St. Francis admires poverty and The Outline of Sanity small property, but Heretics mocks self-conscious simple living."
+  },
+  "L13": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Orthodoxy: believing in oneself is a mark of the lunatic; follow truth and vows rather than self."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Orthodoxy: contrasts the Buddhist's closed eyes with the Christian saint's eager love of the world."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "What's Wrong with the World and Heretics: family, marriage and home are the centre of free life."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "What's Wrong with the World and The Outline of Sanity: craft and creative ownership dignify ordinary people."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Accepts law but in distributist writings distrusts the powerful centralized state."
+  },
+  "P02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Hates prohibition and petty bans, but wants law to protect family, property and morals."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "What's Wrong with the World and The Outline of Sanity: property should be widely spread among all."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Policy should serve the poor, as with the little girl's hair in What's Wrong with the World."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Defends real property but wants redistribution of concentrated capitalist wealth."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "What's Wrong with the World: property is the art of democracy; the trouble is too few owners."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Orthodoxy: the most important things must be left to ordinary men themselves; distrusts experts."
+  },
+  "P08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Orthodoxy: tradition is the democracy of the dead, giving votes to our ancestors."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Praised the French Revolution and What's Wrong with the World demands revolution, for the sake of restoring normal life."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Heretics and Orthodoxy: attacks strong-man realism and demands honesty from rulers."
+  },
+  "P11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Wants politics to protect moral family life, but distrusts state moral experts in Eugenics."
+  },
+  "P12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Heretics, on Kipling, and The Napoleon of Notting Hill: true patriotism is local; criticises cosmopolitanism."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Outline of Sanity: rejects both capitalist monopoly and state socialism in favour of small property."
+  },
+  "P14": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Saw rich robbing poor in England's history, but refused Marxist materialist reduction."
+  },
+  "P15": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Backs democratic consent for governments, but holds the Church's authority comes from God."
+  },
+  "P16": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Orthodoxy defends blame and just punishment against treating criminals as patients; he also stressed mercy."
+  },
+  "P17": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Saw poor oppressed by hidden plutocracy, but rejected feminist account of women's lives."
+  },
+  "C01": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Heretics and Orthodoxy: progress is meaningless without a fixed ideal, and modern thought often declines."
+  },
+  "C02": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "The Everlasting Man: history is a story that turns on Christ; Orthodoxy rejects automatic progress."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Outline of Sanity and What I Saw in America: machinery and mass production tend to diminish independent life."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Orthodoxy, 'The Ethics of Elfland': fairy tales taught truths that rationalism missed."
+  },
+  "C05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Charles Dickens and Heretics: truly great men make others feel great; ordinary people carry civilization."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Eugenics and Other Evils and The Outline of Sanity: modern state and capitalism shrink ordinary liberty."
+  },
+  "C07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "What's Wrong with the World: education is only truth being passed on, not a cure in itself."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Creation is good because God made it, but nature is not to be worshipped."
+  },
+  "S01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Orthodoxy and What's Wrong with the World: we need an ideal in order to reform the world."
+  },
+  "S02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Orthodoxy presents creed as sanity against mental imprisonment, but its point is truth."
+  },
+  "S03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Orthodoxy: small perfect systems belong to madmen, but Christianity fits the world like a key."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Autobiography and Orthodoxy: we rightly trust parents, authority and tradition before private proof."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Orthodoxy: the sane man accepts apparent contradictions and keeps both truths together."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Orthodoxy: the logician, not the poet, goes mad; yet he urges clear thinking."
+  }
+ }
+}

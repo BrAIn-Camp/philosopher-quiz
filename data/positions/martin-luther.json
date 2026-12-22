@@ -1,0 +1,598 @@
+{
+ "id": "martin-luther",
+ "profile": {
+  "displayName": "Martin Luther",
+  "dates": "1483–1546",
+  "blurb": "Human beings cannot earn their way to God; they can only trust his promise in Christ. Freed by that faith from fear and striving, they are free to serve their neighbour in ordinary work.",
+  "primaryWork": {
+   "title": "The Freedom of a Christian",
+   "note": "A short, warm statement of faith, freedom, and love of neighbour."
+  },
+  "introBook": {
+   "title": "Martin Luther: A Very Short Introduction",
+   "author": "Scott H. Hendrix"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Small Catechism: God made heaven, earth, body and soul; angels, devils and God are not matter."
+  },
+  "R02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Creation is good and solid, God's \"mask\"; he attacks Platonizing allegory, though God is hidden beneath appearances."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: creatures are perishing and unstable, but God's word and promise abide unchanged."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his sharp Creator-creature and law-gospel distinctions, against mystical absorption."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never considers the status of numbers."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Genesis lectures: God made creatures for human use and his glory, though he distrusted Aristotelian teleology."
+  },
+  "R07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: creation is God's bodily work; he stresses bread, water and flesh rather than mind."
+  },
+  "R08": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "The Bondage of the Will: God foresees and wills immutably, so everything happens by necessity from our viewpoint."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Heidelberg Disputation: reason cannot see God's ways; the hidden God's rule looks absurd to the human mind."
+  },
+  "R10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: things are what God's creating word makes them, though human standing depends wholly on relation to God."
+  },
+  "R11": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Inferred: God's creation stands independently of human perceiving, as does Christ's bodily presence in the Supper."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Large Catechism on the First Commandment and everything he wrote."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "God fills all creatures yet is their Creator; worship of created things is idolatry in the Large Catechism."
+  },
+  "G03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Bondage and Jonah lectures: reason knows there is a God but not who he is or that he is gracious."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Bondage of the Will and Galatians: faith grasps what reason finds foolish and must kill reason's objections."
+  },
+  "G05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Bondage of the Will: what God wills is right because he wills it; natural law itself is God's."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Sermons and catechism: resurrection and eternal life, though he often pictured death as the soul's sleep."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from one life, then resurrection and judgment, decided by grace rather than accumulated deeds."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Bondage of the Will: admits God's justice looks offensive and once drove him to despair, but faith trusts him."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Attacks papal religion and works-righteousness as deadly, but true faith is humanity's only salvation."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Against the Heavenly Prophets: God comes through external word and sacrament, not wordless inner experience."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Knowledge of God comes from Scripture and the Spirit, though experience makes a theologian."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Romans lectures: God's law and a dim knowledge of God are written in all human hearts."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Bondage of the Will: against Erasmus, Christians delight in assertions; the Holy Spirit is no sceptic."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred: truth is God's promise, holding even when everything seems to go badly."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Diet of Worms and Bondage: Scripture's truth is plain and binds popes and councils alike."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from scripture alone as source of saving truth; philosophy and natural reason fail in divine matters."
+  },
+  "K07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Praised natural arts and medicine as gifts, though he mocked an astronomer who set the earth moving."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Bondage and Galatians: sinful reason distorts how we see God, but ordinary perception is trusted."
+  },
+  "K09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Truth lies in the external Word against both reason and feeling; he warns faith must not trust its own feelings."
+  },
+  "K10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Praises reason in earthly affairs, but the gospel contradicts common sense about God, merit and justice."
+  },
+  "K11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "To the Christian Nobility: Rome invented its sole right to interpret Scripture to protect its power."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "He insists on scriptural wording, but sin and salvation are matters of reality, not language confusion."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Faith trusts God's word against appearances; yet at Worms he demanded Scripture or clear reason."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Disputation Concerning Man: a person is body and living soul, distinct but a single creature."
+  },
+  "M02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred: one accountable person stands before God, baptised, dying and raised."
+  },
+  "M03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "The Bondage of the Will: free will is an empty name before God; some liberty remains in lesser matters."
+  },
+  "M04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Bondage of the Will: we sin necessarily but willingly, not under compulsion, and so are justly guilty."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No counterpart in his thought and no clear implication."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Disputation Concerning Man: philosophy scarcely knows what the soul is or its origin."
+  },
+  "M07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Freedom of a Christian: the person is made good by faith given by God, not by works or choices."
+  },
+  "M08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Reason should govern outward life, but it is itself captive to sin; only faith rules the heart."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Romans lectures: the heart curved in on itself hides self-seeking even in its best works."
+  },
+  "M10": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: identity rests in God's word and baptism, not in what we remember of ourselves."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejects mystical identity with God; the believer is united to Christ by faith as bride, not identical."
+  },
+  "H01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Smalcald Articles: original sin is so deep a corruption that reason cannot understand it."
+  },
+  "H02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Romans lectures: fallen humans seek themselves in everything, even in God, until grace."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inherited original sin means we are born corrupt, not blank."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Genesis lectures and Disputation Concerning Man: humans were made in God's image and lords over animals."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Freedom of a Christian: one lives in Christ and in the neighbour, not in oneself."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Paradise was better, but the corruption is sin, not civilization; he values schools, cities and government."
+  },
+  "H07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Temporal Authority: without sword and law the world would devour itself; true Christians are few."
+  },
+  "H08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Genesis lectures and On the Estate of Marriage: God created distinct callings for men and women."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "All are priests, but God gives stations, princes and heroes ordained to rule over others."
+  },
+  "H10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Fallen human nature is the same since Adam until the resurrection."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Large Catechism: the Decalogue restates natural law binding everyone."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "How Christians Should Regard Moses: ceremonial rules vary, but natural law written on hearts binds every people."
+  },
+  "E03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Treatise on Good Works: works are good only by faith and God's command, not by results."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Genesis lectures defend helpful lies like the midwives', though the Eighth Commandment condemns falsehood."
+  },
+  "E05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Freedom of a Christian: a good person does good works, but goodness is from faith, not cultivated virtue."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Morality is God's command, known also in natural reason, though love fulfils the law."
+  },
+  "E07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Freedom of a Christian: be a Christ to any neighbour, but duties run through family and station."
+  },
+  "E08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Tender comments on animals, and hope for their renewal, but they were made for human use."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred: the law restrains and accuses everyone; none are exceptional before God."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Freedom of a Christian: a Christian is dutiful servant of all and lives for the neighbour."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Freedom of a Christian: love for neighbour flows from faith, which remains the heart."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Whether Soldiers, Too, Can Be Saved: just defence is a work of love; he urged crushing rebels."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Bondage of the Will and Romans lectures: people know the law and still hate it; the will is captive."
+  },
+  "E14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "God's Word orders all duties, with faith first; conflicts arise from sin, not plural values."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred: God alone is good and pleasure's rule is the flesh."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ranks music next to theology, yet honors ordinary food, marriage and drink as God's good gifts."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Unbelief is the root; natural desires such as marriage and food are God's gifts, coveting is sin."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Life is for trusting and glorifying God and serving the neighbor; Heidelberg theology of the cross rejects seeking happiness."
+  },
+  "L05": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Freedom of a Christian: hunger, prison or illness cannot harm the inner person who has faith."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fourteen Consolations and letters: entrust everything to God's care and leave off anxious worry."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Meaning is given in God's creating, redeeming word, never self-made."
+  },
+  "L08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Genesis lectures and Table Talk: this life is a vale of tears, though filled with God's daily gifts."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Sermon on Preparing to Die: Christ has conquered death, yet by nature we rightly dread it."
+  },
+  "L10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "To the Christian Nobility and vocation teaching: contemplative life is no higher; the maid's sweeping pleases God."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Tribulation makes a theologian; the cross and Anfechtung strip away false security."
+  },
+  "L12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Condemns greed but rejects monastic poverty as a holier life and enjoys God's gifts with thanks."
+  },
+  "L13": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "At Worms he stood on conscience against Church and Empire, but captive to God's word, not self."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rejects monastic withdrawal; freedom is by faith while living in marriage, work and civil life."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "On the Estate of Marriage and family letters prize household love, though God comes first."
+  },
+  "L16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Sermons on vocation: cobbler, mother and magistrate serve God through ordinary work."
+  },
+  "P01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Temporal Authority: God ordained the sword because the wicked would otherwise tear each other apart."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Temporal Authority forbids coercing belief, but later he let princes punish blasphemy and enforce church order."
+  },
+  "P03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Admonition to Peace: an earthly kingdom cannot stand without inequality of persons; still, the rich must give."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Ordinance of a Common Chest: the community should provide for its poor before other uses."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Taxes are owed to rulers, and common chests should fund the poor, though theft and communism are condemned."
+  },
+  "P06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Against the Robbing Hordes: attacks peasants for making other people's goods common."
+  },
+  "P07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Fears mob rule and Mr Everybody; rulers are ordained by God, though congregations may judge doctrine."
+  },
+  "P08": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "Worms: popes and councils have erred; Scripture outranks custom, yet he kept useful older forms."
+  },
+  "P09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Against the Robbing and Murdering Hordes: rebellion is worse than tyranny; suffer injustice instead."
+  },
+  "P10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Temporal Authority: rulers must act harshly against the wicked, but should be honest and serve subjects."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "To the Councilmen: rulers must maintain schools and restrain sin, but cannot make hearts good."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Two kingdoms: Christians belong first to Christ's kingdom, though he also spoke as a German patriot."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Trade and Usury: merchants must not sell as dear as they can; authorities should regulate prices."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "History is a struggle between God and the devil, not between classes."
+  },
+  "P15": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Temporal authority comes from God, Romans 13, not consent; faith alone must be uncoerced."
+  },
+  "P16": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Temporal Authority: the sword both keeps outward peace and serves God's vengeance on evildoers."
+  },
+  "P17": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Denounced greedy lords and Rome's oppression, but treated estates and gender order as God's design."
+  },
+  "C01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Expected the world to worsen until the Last Day, which he believed close at hand."
+  },
+  "C02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "History runs to the Last Day and Christ's return, which he expected soon."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He praised printing as God's great gift but the modern sense of the question is foreign."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Prefaces on music: music drives off the devil and carries the Word, yet Scripture reveals saving truth."
+  },
+  "C05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Psalm 101 commentary: God raises wonder-men like Samson and David; God is the real mover."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Comparison across history of social freedom would be guesswork for him."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "To the Councilmen of All Cities: a city's best strength is well-educated citizens; yet education cannot cure sin."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Genesis lectures delight in creatures as God's good work, though mostly made for human use."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Theology is practical, lived in faith and love, not speculation; but God's Word, not our program, changes things."
+  },
+  "S02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Theology consoles troubled consciences, but he denies philosophy this power."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Wrote occasional works with paradox rather than a system, and attacked scholastic synthesis."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Challenged taught tradition by Scripture, but attacked scepticism and wanted firm assertion."
+  },
+  "S05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Simul justus et peccator; the Christian is lord of all and servant of all."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Attacks probing the hidden God and scholastic subtlety; cling to the Word, eat, drink and be merry."
+  }
+ }
+}

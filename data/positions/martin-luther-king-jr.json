@@ -1,0 +1,598 @@
+{
+ "id": "martin-luther-king-jr",
+ "profile": {
+  "displayName": "Martin Luther King Jr.",
+  "dates": "1929–1968",
+  "blurb": "He believed every person has sacred worth and that all lives are bound together under a loving God. Injustice must be resisted, but through nonviolent love that aims to win opponents over and build a beloved community.",
+  "primaryWork": {
+   "title": "Strength to Love",
+   "note": "Short sermons that bring together his faith, his ethics and his politics."
+  },
+  "introBook": {
+   "title": "King: A Life",
+   "author": "Jonathan Eig"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Stride Toward Freedom rejects materialism; personalism convinced him that personality, finite and infinite, is what is ultimately real."
+  },
+  "R02": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "Strength to Love: an unseen spiritual order stands behind the visible world, yet this world and its injustices are fully real."
+  },
+  "R03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Strength to Love: times change, but God's purpose and the moral law hold firm."
+  },
+  "R04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Letter from Birmingham Jail calls all life interrelated, but his personalism insists individual persons are real and distinct."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never discussed the existence of mathematical objects."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Strength to Love: the universe is under a loving purpose and creation has moral ends."
+  },
+  "R07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Stride Toward Freedom: calls personal idealism his basic philosophical position; ultimate reality is personal."
+  },
+  "R08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Stride Toward Freedom and Strength to Love reject determinism and insist human beings are free and responsible."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Strength to Love: the universe has a rational and moral order, though finite reason grasps it only partly."
+  },
+  "R10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He says I cannot be what I ought to be until you are, yet each personality has its own God-given worth."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not address a world without minds; his theism assumes a divine mind anyway."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Strength to Love and Stride Toward Freedom affirm a living, personal God."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "His doctoral dissertation criticises Tillich and Wieman for failing to affirm a personal God beyond nature."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Inferred from Strength to Love: reason supports faith, but God is known chiefly through experience and trust."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Strength to Love: science gives facts, religion gives wisdom and values, and faith goes further than reason alone."
+  },
+  "G05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letter from Birmingham Jail ties just law to God's law; Rediscovering Lost Values rests morality on a God-made order."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Strength to Love and his eulogy for the Birmingham girls: death is not the end but a door to eternal life."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his Baptist belief in one earthly life followed by eternal life."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Strength to Love wrestles with evil's reality but affirms that God is able and will defeat it."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Letter from Birmingham Jail rebukes the churches' silence yet treats true religion as a vital force for justice."
+  },
+  "G10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Strength to Love recounts God's presence felt in a midnight kitchen prayer, but he trusted preaching, words and action."
+  },
+  "K01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Strength to Love: moral and religious truth is known beyond scientific observation."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear statement on innate knowledge."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rediscovering Lost Values: some things are absolutely right and wrong, and we can know it."
+  },
+  "K04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Rediscovering Lost Values: rejects a pragmatic test where right is what works."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Rediscovering Lost Values: truth and moral law do not change with time or custom."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Strength to Love: science investigates and religion interprets; each gives something the other cannot."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Strength to Love praises science's real discoveries but says they leave the deepest questions untouched."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not take up this question in his mature writings."
+  },
+  "K09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Strength to Love's A Tough Mind and a Tender Heart demands hard thinking joined with feeling."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "A Tough Mind and a Tender Heart: soft-minded people cling to received opinions and prejudice."
+  },
+  "K11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Where Do We Go from Here: histories and even dictionaries were shaped to erase or degrade Black people."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice: questions of God, evil and justice are real and urgent."
+  },
+  "K13": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Strength to Love condemns gullibility and prejudice, but leaves room for faith beyond proof."
+  },
+  "M01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Strength to Love: human beings are more than bodies; they are spiritual beings made in God's image."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "His personalism holds that the individual personality is real, unified and of ultimate worth."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Stride Toward Freedom and Strength to Love: freedom to deliberate, decide and choose is essential to being human."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from wider views: he holds segregationists and moderates accountable although shaped by unjust systems."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never considered it; only machines as moral risks."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Strength to Love: science cannot capture the spiritual side of human life."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Strength to Love: people are free to choose, but dignity comes from God's image."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Strength to Love: a tough mind should guide us, with a tender heart, against impulse and hatred."
+  },
+  "M09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Where Do We Go from Here: discusses unconscious racism and fears, as well as psychology."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his belief in a soul whose worth and life come from God."
+  },
+  "M11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His dissertation defends a personal God distinct from human persons, against absorbing them into one being."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 3,
+   "basis": "Strength to Love: there is some good in the worst of us and some evil in the best of us."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Good Samaritan sermon: people are capable of dangerous altruism."
+  },
+  "H03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Inferred from Stride Toward Freedom: prejudice is taught, but people also have a God-given nature and freedom."
+  },
+  "H04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Strength to Love: humans are made in God's image, with reason, freedom and spirit beyond other animals."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letter from Birmingham Jail: we are caught in an inescapable network of mutuality."
+  },
+  "H06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Where Do We Go from Here: moral growth lags behind technology, but modern progress is not itself corruption."
+  },
+  "H07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "He argued law may not change hearts but can restrain the heartless, while also trusting conscience."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He assumed traditional roles without giving a developed view."
+  },
+  "H09": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "The Drum Major Instinct: everybody can be great, because everybody can serve."
+  },
+  "H10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Strength to Love: sin persists in every age, but people and societies can be transformed."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Rediscovering Lost Values and Letter from Birmingham Jail: there is a moral law built into the universe."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Rediscovering Lost Values directly rejects the idea that right and wrong are relative."
+  },
+  "E03": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Letter from Birmingham Jail and Stride Toward Freedom: immoral means cannot be justified by moral ends."
+  },
+  "E04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his absolute stress on truth and pure means; did not discuss lying to protect someone."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Strength to Love centres on the kind of person one is, while also upholding a binding moral law."
+  },
+  "E06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Stride Toward Freedom: agape is not a sentimental feeling but understanding goodwill, joined with moral law."
+  },
+  "E07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Where Do We Go from Here calls for a love reaching beyond tribe, race, class and nation."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his focus on human dignity in God's image; he rarely spoke of animals."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Where Do We Go from Here criticises Nietzsche's rejection of Christian love as weakness."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "I've Been to the Mountaintop and Strength to Love: life's question is what you are doing for others."
+  },
+  "E11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Strength to Love: love, including love of enemies, is the supreme moral principle."
+  },
+  "E12": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Stride Toward Freedom makes nonviolence a way of life, though he granted that self-defence is widely seen as legitimate."
+  },
+  "E13": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Strength to Love's Love in Action: crucifiers acted from blindness, yet sin is also a misuse of freedom."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Inferred from Rediscovering Lost Values: one moral law, with love at its centre, orders our values."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Strength to Love and Drum Major Instinct: life is for service, not pleasure."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Three Dimensions of a Complete Life: spiritual and intellectual ends surpass material comfort."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Drum Major Instinct: desire for importance should be redirected to service, not removed."
+  },
+  "L04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Strength to Love: the aim of life is to do God's will, not to be happy at any cost."
+  },
+  "L05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Letter from Birmingham Jail and Shattered Dreams: suffering can be borne creatively in faith."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Shattered Dreams: accept finite disappointment, never lose infinite hope; do not accept injustice."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Strength to Love: life has God-given purpose we are called to find."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Strength to Love: suffering is great, but hope and joy finally prevail."
+  },
+  "L09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "I've Been to the Mountaintop: he feared no man, and death did not concern him."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Strength to Love: learning matters, but the highest life is love and service."
+  },
+  "L11": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Suffering and Faith and Stride Toward Freedom: unearned suffering can be redemptive and make us stronger."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Strength to Love's sermon on the foolish rich man warns against confusing possessions with life's purpose."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Strength to Love's Transformed Nonconformist: Christians must refuse to conform to an unjust society."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his social gospel: religion must transform this world, not only escape it."
+  },
+  "L15": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Strength to Love values family love but ranks agape, love for all people, higher."
+  },
+  "L16": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "The Three Dimensions of a Complete Life: do your work well, even sweeping streets like Michelangelo painted."
+  },
+  "P01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letter from Birmingham Jail and Why We Can't Wait seek strong federal law against racist violence, wary of state abuse."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never stated a general principle limiting liberty to harm."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Where Do We Go from Here demands an end to poverty and a radical redistribution of economic power."
+  },
+  "P04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Where Do We Go from Here and the Poor People's Campaign put the poor first in economic policy."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Where Do We Go from Here calls for a guaranteed income funded by the nation."
+  },
+  "P06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Where Do We Go from Here faults capitalism for exploitation and communism for crushing the person."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letter from Birmingham Jail and his voting rights speeches rest on full democratic participation."
+  },
+  "P08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Letter from Birmingham Jail rejects waiting on custom, while drawing deeply on the Bible and founding ideals."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 3,
+   "basis": "Unjust systems must be dismantled by direct action, but Stride Toward Freedom rules out violence."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Letter from Birmingham Jail; Strength to Love: immoral means corrupt ends, no ruler excepted."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Letter from Birmingham Jail: just laws uplift human personality, though law cannot by itself make people love."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Beyond Vietnam and Where Do We Go from Here: our loyalties must become worldwide rather than sectional."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Where Do We Go from Here: the market leaves people idle and poor, so government must guarantee jobs or income."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Letter from Birmingham Jail: freedom is never voluntarily given by the oppressor, but love can reconcile both sides."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Letter from Birmingham Jail: a law forced on people denied the vote is unjust."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from Strength to Love: forgiveness and redemption should replace vengeance; he opposed the death penalty."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Where Do We Go from Here: racism is built into American housing, schools, jobs and language."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 3,
+   "basis": "Letter from Birmingham Jail: progress is possible but never rolls in on wheels of inevitability."
+  },
+  "C02": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Remaining Awake Through a Great Revolution: the arc of the moral universe bends toward justice."
+  },
+  "C03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Nobel lecture: scientific power outran spiritual power; guided missiles and misguided men."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his use of spirituals and his praise of jazz as expressing life's struggle and hope."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Stride Toward Freedom credits thousands of ordinary people and the spirit of the time, not only himself."
+  },
+  "C06": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Inferred from Why We Can't Wait: freedom is still denied to millions despite modern advances."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Stride Toward Freedom: education changes attitudes, but laws and direct action are also needed."
+  },
+  "C08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Strength to Love: nature is God's creation, though he rarely discussed its worth directly."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Letter from Birmingham Jail and his whole ministry turn ideas into direct action for justice."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice: thought should guide justice and faith, though faith also heals fear."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Stride Toward Freedom takes from Hegel the search for a synthesis joining partial truths into a larger whole."
+  },
+  "S04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Inferred from Strength to Love: think hard and question prejudice, but faith need not wait for proof."
+  },
+  "S05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Strength to Love praises holding opposites together, but he seeks a synthesis rather than permanent contradiction."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Strength to Love: too few people do hard, solid thinking, and shallow thinking is dangerous."
+  }
+ }
+}

@@ -1,0 +1,595 @@
+{
+ "id": "nick-bostrom",
+ "profile": {
+  "displayName": "Nick Bostrom",
+  "dates": "born 1973",
+  "blurb": "He thinks humanity is at an early and dangerous stage of a possibly vast future. Careful reasoning about unlikely, enormous risks, above all from new technology, is among the most important things we can do.",
+  "primaryWork": {
+   "title": "Superintelligence: Paths, Dangers, Strategies",
+   "note": "His best-known book, laying out why advanced AI could decide humanity's future."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Superintelligence: mind supervenes on physical computation, though the simulation argument allows a further base reality."
+  },
+  "R02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Are You Living in a Computer Simulation?: a simulated world inside a deeper reality is a live possibility, but one of three he leaves open."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss change as a metaphysical principle."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Does not address whether everything is ultimately one."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on the existence of mathematical objects."
+  },
+  "R06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Future of Human Evolution treats evolution as aimless and liable to destroy what we value; nature has no built-in goals."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his substrate-independence assumption: consciousness arises from computational structure rather than being the basic stuff of the world."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published commitment on determinism."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Superintelligence: the world yields to reasoning, but humans may be the stupidest species able to build a technological civilisation."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Does not address relational ontology."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Anthropic Bias: observers select which evidence is seen; they do not create the universe they find themselves in."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Simulation argument: simulators would be godlike yet natural; he otherwise writes from secular agnosticism."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not discussed whether nature deserves to be called divine."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Anthropic Bias: fine-tuning supports either design or a multiverse, a matter of probability, not proof."
+  },
+  "G04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from wider views: his method relies on evidence, probability and analysis, with no appeal to faith."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Superintelligence and moral uncertainty work: discusses moral truth without grounding it in God."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "His simulation paper notes an afterlife is possible for simulated beings, but The Fable of the Dragon-Tyrant treats death as real loss."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Only notes in passing that simulators could reward or punish; takes no stand on rebirth."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The simulation paper notes that the world's suffering tells against benevolent creators; no fuller treatment of theodicy."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not published an overall verdict on religion."
+  },
+  "G10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Letter from Utopia says posthuman bliss exceeds present words, yet his method relies wholly on explicit argument."
+  },
+  "K01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Anthropic Bias: a priori reasoning and probability principles matter alongside observation."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on innate knowledge."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "His work is probabilistic throughout, and his talks on crucial considerations stress that one overlooked idea can overturn our conclusions."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Information Hazards: true information can be harmful, so truth and good results come apart."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Bayesian approach and his search for facts about risk that hold whatever people believe."
+  },
+  "K06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his practice: uses philosophical argument and forecasting where direct scientific testing is impossible."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Future of Humanity assumes cumulative scientific and technological discovery of how the world works."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Studies observation selection effects, which is a different issue from the mind constructing experience."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His work favours careful explicit reasoning; the status quo bias paper with Ord shows intuitions leading us astray."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The simulation argument, astronomical waste and crucial considerations all defend conclusions that clash sharply with common sense."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed power and the social construction of knowledge."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from wider views: he treats philosophical problems as substantive, with urgent deadlines."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from his Bayesian method: degree of belief should match the evidence."
+  },
+  "M01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The simulation argument assumes minds can run on any suitable substrate, so they are not a separate immaterial thing."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his writing on uploads and copies, which treats personal identity as loose and a matter of degree."
+  },
+  "M03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on free will."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on responsibility under determinism."
+  },
+  "M05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Substrate independence in the simulation argument, Superintelligence and Sharing the World with Digital Minds: machines could think and be conscious."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not said whether consciousness will ever be fully explained."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "In Defence of Posthuman Dignity: what we are depends on technological and social context and can be reshaped deliberately."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Transhumanist Values and his posthuman essay prize greater control over one's moods and desires, while also valuing richer emotion."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his work on cognitive bias: our judgements are often swayed by forces we do not notice."
+  },
+  "M10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Why I Want to Be a Posthuman: identity depends on largely keeping memories, goals, skills and personality."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has no counterpart to an ultimate self or cosmic reality of this kind."
+  },
+  "H01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published claim that humans are basically good or bad."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his writing on agents' diverse goals and altruistic concern for future generations."
+  },
+  "H03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His work on embryo selection and cognitive enhancement assumes large genetic effects on ability."
+  },
+  "H04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Superintelligence and Digital Minds: humans exceed other animals in intelligence but are not special versus possible minds."
+  },
+  "H05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Does not address whether personhood depends on community."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Transhumanist Values and The Fable of the Dragon-Tyrant: the natural human condition is bleak and technology should improve it."
+  },
+  "H07": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "The Vulnerable World Hypothesis worries about a small destructive minority, not most people."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on the origins of gender roles."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed natural leaders and followers."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Transhumanist Values: human nature is a work in progress, a half-baked beginning we can remould."
+  },
+  "E01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Superintelligence keeps moral realism and its alternatives both open, and Base Camp for Mt. Ethics explores norms arising from agents."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Existential Risk Prevention as Global Priority and Dragon-Tyrant: some practices and attitudes are simply moral mistakes."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Astronomical Waste weighs outcomes for all future people, but he rejects being labelled a utilitarian and favours hedging across moral theories."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Information Hazards: some truths are dangerous, so concealing them can be right."
+  },
+  "E05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Does not rank character against rules and outcomes."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his reliance on argument to settle moral questions and his distrust of status quo intuitions."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Existential Risk Prevention as Global Priority counts all people, even future ones; he does not deny special ties."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Transhumanist Values and work on digital minds: all sentience matters, though moral status can vary in degree."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not discussed morality as a restraint on exceptional people."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his argument that reducing risk to all humanity is a leading moral priority."
+  },
+  "E11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Fable of the Dragon-Tyrant: moral urgency springs from the suffering and death of individuals."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Vulnerable World Hypothesis allows forceful preventive policing and global enforcement to stop civilisational catastrophe."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from the orthogonality thesis: high intelligence and knowledge can go with almost any final goal."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Superintelligence stresses that human values are complex, and he proposes a parliamentary model for weighing rival moral views."
+  },
+  "L01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Deep Utopia and Why I Want to Be a Posthuman value experience, activity, cognition and purpose alongside pleasure."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Why I Want to Be a Posthuman and Letter from Utopia prize deeper understanding and appreciation of music and beauty."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Transhumanist Values: progress comes from fulfilling and widening our aspirations, not from removing desire."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Deep Utopia: pleasure matters greatly, but a good life also has rich experience, activity, purpose and meaning."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed happiness in adversity through virtue."
+  },
+  "L06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Fable of the Dragon-Tyrant attacks calm acceptance of ageing and death as a harmful rationalisation."
+  },
+  "L07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Deep Utopia weighs both self-made and objective accounts of meaning and does not settle on one."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Stresses how bad much of life is, without a clear published overall balance."
+  },
+  "L09": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Fable of the Dragon-Tyrant: death is a great evil we should fight, not accept."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Why I Want to Be a Posthuman ranks cognition with healthy life and emotion among central goods, not alone at the top."
+  },
+  "L11": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Deep Utopia: a world without hardship could still be very good, though some value in striving would need replacing."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Letter from Utopia and Deep Utopia: vast abundance and enhanced pleasures can enrich life."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Transhumanist writings defend personal choice about one's body and life against conventional disapproval."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from wider views: he wants longer, richer engagement with life, not detachment."
+  },
+  "L15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published ranking of personal love against other sources of value."
+  },
+  "L16": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Deep Utopia: jobs are not needed for a good life; people could flourish through leisure culture and chosen activities."
+  },
+  "P01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Vulnerable World Hypothesis: dangerous technologies may require very effective preventive policing and strong global governance."
+  },
+  "P02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "In Defence of Posthuman Dignity backs morphological and reproductive freedom; restrictions are defended by reference to catastrophic harm."
+  },
+  "P03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Superintelligence: wide sharing of windfall gains favored, yet no demand for strict equality."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from the common good principle in Superintelligence: everyone should receive a substantial share of the benefits."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from the windfall clause idea in Superintelligence: very large profits should be shared with all humanity."
+  },
+  "P06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not blamed private property for social evils."
+  },
+  "P07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published general position on popular rule against experts."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The status quo bias paper with Ord and his defence of enhancement distrust deference to the existing order."
+  },
+  "P09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed revolution against unjust regimes."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed deceit or cruelty by rulers."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No general position on the state shaping citizens' character."
+  },
+  "P12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Existential Risk Prevention as Global Priority: the proper concern is humanity as a whole, through global coordination."
+  },
+  "P13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published overall comparison of markets and planning."
+  },
+  "P14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Does not analyse history as a struggle of powerful against powerless."
+  },
+  "P15": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not set out a theory of legitimate authority."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published theory of punishment."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not published on structural oppression."
+  },
+  "C01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Existential Risk Prevention as Global Priority hopes for further moral progress and wants to keep options open for it."
+  },
+  "C02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Future of Humanity and What Is a Singleton? see large-scale trends toward technology and coordination, but outcomes stay open."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Transhumanist Values: technology can greatly deepen life, though he warns it might also destroy us."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published claim about art as a source of truth."
+  },
+  "C05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed great individuals as drivers of history."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published verdict on whether modern people are freest."
+  },
+  "C07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not claimed education is the key to social problems."
+  },
+  "C08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from wider views: value lies in sentient minds; unused matter is wasted potential in Astronomical Waste."
+  },
+  "S01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Superintelligence: philosophy has a deadline, and thinkers should prioritise questions that affect humanity's survival."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his practice: philosophy is for finding crucial considerations that guide action, not for soothing the mind."
+  },
+  "S03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Works problem by problem and has no published view on philosophical system-building."
+  },
+  "S04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his work: questions inherited assumptions, yet stresses humility and probabilities rather than proof."
+  },
+  "S05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed living with unresolvable contradiction."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Why I Want to Be a Posthuman: greater thinking power makes life richer."
+  }
+ }
+}

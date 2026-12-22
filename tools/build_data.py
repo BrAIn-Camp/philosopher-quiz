@@ -23,7 +23,8 @@ thomas-hobbes john-locke jean-jacques-rousseau simone-de-beauvoir mohandas-gandh
 john-stuart-mill baruch-spinoza hannah-arendt augustine soren-kierkegaard niccolo-machiavelli mencius
 arthur-schopenhauer rumi michel-foucault bertrand-russell ayn-rand avicenna-ibn-sina mary-wollstonecraft
 john-rawls frantz-fanon zhuangzi adam-smith peter-singer voltaire bell-hooks nagarjuna w-e-b-du-bois
-leo-tolstoy ralph-waldo-emerson simone-weil g-w-f-hegel""".split()
+leo-tolstoy ralph-waldo-emerson simone-weil g-w-f-hegel charles-darwin albert-einstein sigmund-freud
+martin-luther-king-jr martin-luther carl-jung c-s-lewis george-orwell benjamin-franklin malcolm-x""".split()
 
 # What to call someone after the first mention, where "last word of the name" would be wrong.
 SHORT = {
@@ -36,11 +37,12 @@ SHORT = {
     "william-of-ockham": "Ockham", "miguel-de-unamuno": "Unamuno", "g-w-f-hegel": "Hegel",
     "duns-scotus": "Scotus", "meister-eckhart": "Eckhart", "sri-aurobindo": "Aurobindo",
     "nishida-kitaro": "Nishida", "watsuji-tetsuro": "Watsuji", "byung-chul-han": "Han",
+    "martin-luther-king-jr": "King", "teilhard-de-chardin": "Teilhard", "julian-of-norwich": "Julian",
 }
 # These are normally called by their full name.
 KEEP_WHOLE = """marcus-aurelius sextus-empiricus yang-zhu han-feizi wang-chong zhu-xi wang-yangming
 ajita-kesakambali al-farabi al-ghazali ibn-tufayl ibn-arabi ibn-khaldun mulla-sadra abu-bakr-al-razi
-zera-yacob adam-smith bell-hooks""".split()
+zera-yacob adam-smith bell-hooks thich-nhat-hanh malcolm-x""".split()
 # Besley lacks dotted consonants and draws some long vowels badly, so names and titles use the
 # plain spelling most English books use.
 PLAIN = str.maketrans("ḥṣṅṇṛṭḍḤṢṬḌāīūēōĀĪŪŌ", "hsnnrtdHSTDaiueoAIUO", "ʿʾʻʼ")

@@ -3145,5 +3145,564 @@
    "why": "A student guide that takes his main concepts in turn, including necropolitics and the postcolony.",
    "asin": "0367193000"
   }
+ ],
+ "julian-of-norwich": [
+  {
+   "title": "Revelations of Divine Love",
+   "author": "Julian of Norwich, translated by Barry Windeatt",
+   "why": "Includes both versions of her visions; try the short text before the long one.",
+   "asin": "0199641188"
+  },
+  {
+   "title": "Julian of Norwich: A Very Brief History",
+   "author": "Janina Ramirez",
+   "why": "About a hundred pages on her visions, her walled-in life and the plague years.",
+   "asin": "0281077371"
+  }
+ ],
+ "martin-luther": [
+  {
+   "title": "The Freedom of a Christian, 1520",
+   "author": "Martin Luther, edited by Timothy J. Wengert",
+   "why": "Luther's short case for faith over good works, with notes explaining the history.",
+   "asin": "150641351X"
+  },
+  {
+   "title": "Here I Stand: A Life of Martin Luther",
+   "author": "Roland H. Bainton",
+   "why": "Tells the Reformation as a dramatic life story, from monastery to break with Rome.",
+   "asin": "1426754434"
+  }
+ ],
+ "john-calvin": [
+  {
+   "title": "A Little Book on the Christian Life",
+   "author": "John Calvin, translated by Aaron Denlinger and Burk Parsons",
+   "why": "A small extract from his huge Institutes, about self-denial, suffering and everyday living.",
+   "asin": "1567698166"
+  },
+  {
+   "title": "Calvin",
+   "author": "Bruce Gordon",
+   "why": "A full biography that shows the exile, the quarrels and the Geneva years.",
+   "asin": "030017084X"
+  }
+ ],
+ "benjamin-franklin": [
+  {
+   "title": "The Autobiography and Other Writings",
+   "author": "Benjamin Franklin, edited by Kenneth Silverman",
+   "why": "Look for the section where he charts his progress in thirteen virtues.",
+   "asin": "0142437603"
+  },
+  {
+   "title": "Benjamin Franklin: An American Life",
+   "author": "Walter Isaacson",
+   "why": "A long, story-driven biography covering the printer, the scientist and the diplomat.",
+   "asin": "074325807X"
+  }
+ ],
+ "charles-darwin": [
+  {
+   "title": "On the Origin of Species",
+   "author": "Charles Darwin, edited by Gillian Beer",
+   "why": "Chapters three and four explain the struggle for existence and natural selection.",
+   "asin": "0199219222"
+  },
+  {
+   "title": "Darwin: A Very Short Introduction",
+   "author": "Jonathan Howard",
+   "why": "A biologist sets out Darwin's main arguments in under 150 small pages.",
+   "asin": "0192854542"
+  }
+ ],
+ "oscar-wilde": [
+  {
+   "title": "The Soul of Man Under Socialism and Selected Critical Prose",
+   "author": "Oscar Wilde, edited by Linda Dowling",
+   "why": "The title essay argues for individualism; The Critic as Artist makes his case for art.",
+   "asin": "0140433872"
+  },
+  {
+   "title": "Oscar Wilde",
+   "author": "Richard Ellmann",
+   "why": "A long biography that takes in the wit, the plays, the trials and prison.",
+   "asin": "0394759842"
+  }
+ ],
+ "sigmund-freud": [
+  {
+   "title": "Civilization and Its Discontents",
+   "author": "Sigmund Freud, translated by James Strachey",
+   "why": "A short late work asking why living in society leaves people unhappy.",
+   "asin": "0393304515"
+  },
+  {
+   "title": "Freud: A Very Short Introduction",
+   "author": "Anthony Storr",
+   "why": "A psychiatrist explains the main theories and says which ones have not held up.",
+   "asin": "0192854550"
+  }
+ ],
+ "carl-jung": [
+  {
+   "title": "Memories, Dreams, Reflections",
+   "author": "C. G. Jung, recorded and edited by Aniela Jaffé",
+   "why": "Jung looks back on his life through his dreams, starting in childhood.",
+   "asin": "0679723951"
+  },
+  {
+   "title": "Jung: A Very Short Introduction",
+   "author": "Anthony Stevens",
+   "why": "A Jungian analyst defines the key terms, including archetype, shadow and persona.",
+   "asin": "0192854585"
+  }
+ ],
+ "rosa-luxemburg": [
+  {
+   "title": "The Rosa Luxemburg Reader",
+   "author": "Rosa Luxemburg, edited by Peter Hudis and Kevin B. Anderson",
+   "why": "Skip the economics at first and read Social Reform or Revolution.",
+   "asin": "158367103X"
+  },
+  {
+   "title": "Red Rosa: A Graphic Biography of Rosa Luxemburg",
+   "author": "Kate Evans",
+   "why": "Tells her life and ideas in comic-strip form, often using her own words.",
+   "asin": "1784780995"
+  }
+ ],
+ "emma-goldman": [
+  {
+   "title": "Anarchism and Other Essays",
+   "author": "Emma Goldman",
+   "why": "Start with the first essay, where she says what anarchism means to her.",
+   "asin": "0486224848"
+  },
+  {
+   "title": "Emma Goldman: Revolution as a Way of Life",
+   "author": "Vivian Gornick",
+   "why": "A 160-page portrait of her temper, her love affairs and her politics.",
+   "asin": "030019823X"
+  }
+ ],
+ "albert-einstein": [
+  {
+   "title": "Ideas and Opinions",
+   "author": "Albert Einstein",
+   "why": "Mostly short pieces for general readers; try The World As I See It first.",
+   "asin": "0517884402"
+  },
+  {
+   "title": "Einstein: His Life and Universe",
+   "author": "Walter Isaacson",
+   "why": "A biography that explains the physics in ordinary language as the story goes along.",
+   "asin": "0743264746"
+  }
+ ],
+ "john-maynard-keynes": [
+  {
+   "title": "Essays in Persuasion",
+   "author": "John Maynard Keynes",
+   "why": "Written for the general public; begin with Economic Possibilities for Our Grandchildren.",
+   "asin": "0393001903"
+  },
+  {
+   "title": "Keynes: A Very Short Introduction",
+   "author": "Robert Skidelsky",
+   "why": "His leading biographer covers the life, the ethics and the economics in 200 pages.",
+   "asin": "0199591644"
+  }
+ ],
+ "g-k-chesterton": [
+  {
+   "title": "Orthodoxy",
+   "author": "G. K. Chesterton",
+   "why": "A playful account of how he argued himself into Christianity; try 'The Ethics of Elfland'.",
+   "asin": "0486437019"
+  },
+  {
+   "title": "G. K. Chesterton: Apostle of Common Sense",
+   "author": "Dale Ahlquist",
+   "why": "Takes his main books one chapter at a time, written by a devoted fan.",
+   "asin": "0898708575"
+  }
+ ],
+ "c-s-lewis": [
+  {
+   "title": "Mere Christianity",
+   "author": "C. S. Lewis",
+   "why": "Began as wartime radio talks, so the chapters are short and conversational.",
+   "asin": "0060652926"
+  },
+  {
+   "title": "C. S. Lewis - A Life: Eccentric Genius, Reluctant Prophet",
+   "author": "Alister McGrath",
+   "why": "A biography that follows Lewis from Belfast to Oxford, Narnia and his conversion.",
+   "asin": "1496410459"
+  }
+ ],
+ "dietrich-bonhoeffer": [
+  {
+   "title": "The Cost of Discipleship",
+   "author": "Dietrich Bonhoeffer",
+   "why": "The opening chapter sets cheap grace against costly grace; begin there.",
+   "asin": "0684815001"
+  },
+  {
+   "title": "Strange Glory: A Life of Dietrich Bonhoeffer",
+   "author": "Charles Marsh",
+   "why": "Traces his path from privileged Berlin childhood to prison and execution under Hitler.",
+   "asin": "0307390381"
+  }
+ ],
+ "paul-tillich": [
+  {
+   "title": "The Courage to Be",
+   "author": "Paul Tillich",
+   "why": "Lectures on anxiety, doubt and meaninglessness, and how a person can face them.",
+   "asin": "030018879X"
+  },
+  {
+   "title": "Tillich: A Brief Overview of the Life and Writings of Paul Tillich",
+   "author": "Daniel J. Peterson",
+   "why": "A slim guide to his life and main books, just over a hundred pages.",
+   "asin": "1932688862"
+  }
+ ],
+ "teilhard-de-chardin": [
+  {
+   "title": "The Phenomenon of Man",
+   "author": "Pierre Teilhard de Chardin, translated by Bernard Wall",
+   "why": "Traces evolution from matter to mind; the foreword on seeing sets up the whole argument.",
+   "asin": "0061632651"
+  },
+  {
+   "title": "Spirit of Fire: The Life and Vision of Pierre Teilhard de Chardin",
+   "author": "Ursula King",
+   "why": "A biography linking his fossil hunting, his wartime service and his religious ideas.",
+   "asin": "1626981140"
+  }
+ ],
+ "albert-schweitzer": [
+  {
+   "title": "Out of My Life and Thought: An Autobiography",
+   "author": "Albert Schweitzer, translated by Antje Bultmann Lemke",
+   "why": "He describes how the phrase 'reverence for life' came to him on an African river.",
+   "asin": "0801894123"
+  },
+  {
+   "title": "Albert Schweitzer: A Biography",
+   "author": "James Brabazon",
+   "why": "A detailed life of the organist and theologian who became a doctor in Africa.",
+   "asin": "0815606753"
+  }
+ ],
+ "abraham-joshua-heschel": [
+  {
+   "title": "The Sabbath",
+   "author": "Abraham Joshua Heschel",
+   "why": "A brief, poetic book about treating one day a week as holy time.",
+   "asin": "0374529752"
+  },
+  {
+   "title": "Abraham Joshua Heschel: A Life of Radical Amazement",
+   "author": "Julian E. Zelizer",
+   "why": "Follows him from Hasidic Warsaw to marching at Selma with Martin Luther King.",
+   "asin": "0300233213"
+  }
+ ],
+ "erich-fromm": [
+  {
+   "title": "The Art of Loving",
+   "author": "Erich Fromm",
+   "why": "A small book arguing that love is a skill to practise, like music.",
+   "asin": "0061129739"
+  },
+  {
+   "title": "The Lives of Erich Fromm: Love's Prophet",
+   "author": "Lawrence J. Friedman",
+   "why": "Connects his books to his marriages, his politics and his break with Freud's followers."
+  }
+ ],
+ "viktor-frankl": [
+  {
+   "title": "Man's Search for Meaning",
+   "author": "Viktor E. Frankl",
+   "why": "The first half recalls the concentration camps; the second outlines his therapy.",
+   "asin": "0807014273"
+  },
+  {
+   "title": "Prisoners of Our Thoughts",
+   "author": "Alex Pattakos and Elaine Dundon",
+   "why": "Boils Frankl's thinking down to seven principles, with examples from work and daily life.",
+   "asin": "1626568804"
+  }
+ ],
+ "george-orwell": [
+  {
+   "title": "A Collection of Essays",
+   "author": "George Orwell",
+   "why": "Start with 'Shooting an Elephant', then 'Politics and the English Language'.",
+   "asin": "0156186004"
+  },
+  {
+   "title": "Why Orwell Matters",
+   "author": "Christopher Hitchens",
+   "why": "A short, argumentative defense of Orwell against his critics on left and right.",
+   "asin": "0465030505"
+  }
+ ],
+ "dorothy-day": [
+  {
+   "title": "The Long Loneliness",
+   "author": "Dorothy Day",
+   "why": "Her own life story, from young radical to founder of the Catholic Worker.",
+   "asin": "0060617519"
+  },
+  {
+   "title": "Dorothy Day: An Introduction to Her Life and Thought",
+   "author": "Terrence C. Wright",
+   "why": "A brief overview of her life, her faith and her work with the poor.",
+   "asin": "1621641570"
+  }
+ ],
+ "thich-nhat-hanh": [
+  {
+   "title": "The Heart of the Buddha's Teaching",
+   "author": "Thich Nhat Hanh",
+   "why": "Walks through the Four Noble Truths and the Eightfold Path in short chapters.",
+   "asin": "0767903692"
+  },
+  {
+   "title": "Thich Nhat Hanh: Essential Writings",
+   "author": "Robert Ellsberg (editor)",
+   "why": "Opens with a brief biography by Sister Annabel Laity, then samples over twenty of his books.",
+   "asin": "1570753709"
+  }
+ ],
+ "alan-watts": [
+  {
+   "title": "The Wisdom of Insecurity",
+   "author": "Alan W. Watts",
+   "why": "About 150 pages on why chasing security makes us anxious; read it slowly.",
+   "asin": "0394704681"
+  },
+  {
+   "title": "Zen Effects: The Life of Alan Watts",
+   "author": "Monica Furlong",
+   "why": "A frank biography that covers both his ideas and his messy private life.",
+   "asin": "1893361322"
+  }
+ ],
+ "martin-luther-king-jr": [
+  {
+   "title": "Why We Can't Wait",
+   "author": "Dr. Martin Luther King Jr.",
+   "why": "The story of the 1963 Birmingham campaign; it includes 'Letter from Birmingham Jail'.",
+   "asin": "0451527534"
+  },
+  {
+   "title": "King: A Life",
+   "author": "Jonathan Eig",
+   "why": "A long biography that shows his doubts and flaws as well as his courage.",
+   "asin": "1250335647"
+  }
+ ],
+ "malcolm-x": [
+  {
+   "title": "The Autobiography of Malcolm X: As Told to Alex Haley",
+   "author": "Malcolm X and Alex Haley",
+   "why": "Reads like a novel; watch how his views change after the journey to Mecca.",
+   "asin": "0345350685"
+  },
+  {
+   "title": "The Dead Are Arising: The Life of Malcolm X",
+   "author": "Les Payne and Tamara Payne",
+   "why": "Built on decades of interviews with people who knew him, including his family.",
+   "asin": "1324091053"
+  }
+ ],
+ "james-baldwin": [
+  {
+   "title": "The Fire Next Time",
+   "author": "James Baldwin",
+   "why": "Two essays in little more than 100 pages, opening with a letter to his nephew.",
+   "asin": "067974472X"
+  },
+  {
+   "title": "Begin Again: James Baldwin's America and Its Urgent Lessons for Our Own",
+   "author": "Eddie S. Glaude Jr.",
+   "why": "Mixes Baldwin's life and later writings with reflections on American politics today.",
+   "asin": "0525575332"
+  }
+ ],
+ "audre-lorde": [
+  {
+   "title": "Sister Outsider: Essays and Speeches",
+   "author": "Audre Lorde",
+   "why": "Short pieces to read in any order; try 'The Uses of Anger' first.",
+   "asin": "1580911862"
+  },
+  {
+   "title": "Warrior Poet: A Biography of Audre Lorde",
+   "author": "Alexis De Veaux",
+   "why": "Draws on her private papers to follow her from Harlem childhood to public voice.",
+   "asin": "0393329356"
+  }
+ ],
+ "desmond-tutu": [
+  {
+   "title": "No Future Without Forgiveness",
+   "author": "Desmond Tutu",
+   "why": "His memoir of leading South Africa's Truth and Reconciliation Commission, with some painful testimony.",
+   "asin": "0385496907"
+  },
+  {
+   "title": "Reconciliation: The Ubuntu Theology of Desmond Tutu",
+   "author": "Michael Battle",
+   "why": "A theologian who lived with Tutu explains what he meant by ubuntu.",
+   "asin": "0829818332"
+  }
+ ],
+ "milton-friedman": [
+  {
+   "title": "Free to Choose: A Personal Statement",
+   "author": "Milton Friedman and Rose Friedman",
+   "why": "Written alongside a television series; the opening chapter explains how prices coordinate strangers.",
+   "asin": "0156334607"
+  },
+  {
+   "title": "Milton Friedman: The Last Conservative",
+   "author": "Jennifer Burns",
+   "why": "A long biography by a historian that explains the economics as it goes.",
+   "asin": "1250338204"
+  }
+ ],
+ "thomas-sowell": [
+  {
+   "title": "A Conflict of Visions: Ideological Origins of Political Struggles",
+   "author": "Thomas Sowell",
+   "why": "Traces political quarrels to two views of human nature; the early chapters define both.",
+   "asin": "0465002056"
+  },
+  {
+   "title": "Maverick: A Biography of Thomas Sowell",
+   "author": "Jason L. Riley",
+   "why": "Follows how his ideas developed, with more on the books than the private life.",
+   "asin": "1541619684"
+  }
+ ],
+ "carl-sagan": [
+  {
+   "title": "The Demon-Haunted World: Science as a Candle in the Dark",
+   "author": "Carl Sagan and Ann Druyan",
+   "why": "Try 'The Fine Art of Baloney Detection' first, his toolkit for testing claims.",
+   "asin": "0345409469"
+  },
+  {
+   "title": "Carl Sagan: A Life in the Cosmos",
+   "author": "William Poundstone",
+   "why": "A full biography covering the planetary science, the television fame and the activism.",
+   "asin": "0805057676"
+  }
+ ],
+ "arne-naess": [
+  {
+   "title": "The Ecology of Wisdom: Writings by Arne Naess",
+   "author": "Arne Naess, edited by Alan Drengson and Bill Devall",
+   "why": "Collected essays you can dip into; begin with the one about his mountain hut.",
+   "asin": "1582435928"
+  },
+  {
+   "title": "Deep Ecology: Living as if Nature Mattered",
+   "author": "Bill Devall and George Sessions",
+   "why": "The 1985 book that brought Naess's deep ecology to many American readers.",
+   "asin": "0879052473"
+  }
+ ],
+ "david-graeber": [
+  {
+   "title": "Bullshit Jobs: A Theory",
+   "author": "David Graeber",
+   "why": "Funny and angry, built around workers' own stories of jobs they think pointless.",
+   "asin": "1501143336"
+  },
+  {
+   "title": "As If Already Free: Anthropology and Activism After David Graeber",
+   "author": "Holly High and Joshua O. Reno (editors)",
+   "why": "Essays by fellow anthropologists that explain his main ideas and put them to use.",
+   "asin": "0745348459"
+  }
+ ],
+ "nick-bostrom": [
+  {
+   "title": "Superintelligence: Paths, Dangers, Strategies",
+   "author": "Nick Bostrom",
+   "why": "Dense in places; the opening fable about sparrows and an owl sets up the problem.",
+   "asin": "0198739834"
+  },
+  {
+   "title": "The Precipice: Existential Risk and the Future of Humanity",
+   "author": "Toby Ord",
+   "why": "A former Oxford colleague explains existential risk in plain language, threat by threat.",
+   "asin": "031648492X"
+  }
+ ],
+ "william-macaskill": [
+  {
+   "title": "Doing Good Better",
+   "author": "William MacAskill",
+   "why": "Uses real charity successes and failures to show how to compare good causes.",
+   "asin": "1592409660"
+  },
+  {
+   "title": "The Most Good You Can Do",
+   "author": "Peter Singer",
+   "why": "Profiles people who live by effective altruism, the movement MacAskill helped to found.",
+   "asin": "0300219865"
+  }
+ ],
+ "steven-pinker": [
+  {
+   "title": "Enlightenment Now: The Case for Reason, Science, Humanism, and Progress",
+   "author": "Steven Pinker",
+   "why": "Long but easy to sample; pick a chapter such as health, wealth or peace.",
+   "asin": "0143111388"
+  },
+  {
+   "title": "The Blank Slate: The Modern Denial of Human Nature",
+   "author": "Steven Pinker",
+   "why": "His earlier book, arguing that we are born with more than culture gives us.",
+   "asin": "0142003344"
+  }
+ ],
+ "sam-harris": [
+  {
+   "title": "Free Will",
+   "author": "Sam Harris",
+   "why": "Under 100 pages arguing that free will is an illusion; read it in one sitting.",
+   "asin": "1451683405"
+  },
+  {
+   "title": "The Moral Landscape: How Science Can Determine Human Values",
+   "author": "Sam Harris",
+   "why": "His longer case that questions of right and wrong have scientific answers.",
+   "asin": "143917122X"
+  }
+ ],
+ "robin-wall-kimmerer": [
+  {
+   "title": "Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge and the Teachings of Plants",
+   "author": "Robin Wall Kimmerer",
+   "why": "Linked essays on plants, family and gratitude; the first tells the Skywoman story.",
+   "asin": "1571313567"
+  },
+  {
+   "title": "Gathering Moss: A Natural and Cultural History of Mosses",
+   "author": "Robin Wall Kimmerer",
+   "why": "Her earlier, shorter book, which looks closely at mosses and what they teach.",
+   "asin": "0870714996"
+  }
  ]
 }

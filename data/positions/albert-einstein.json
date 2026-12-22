@@ -1,0 +1,598 @@
+{
+ "id": "albert-einstein",
+ "profile": {
+  "displayName": "Albert Einstein",
+  "dates": "1879–1955",
+  "blurb": "The universe follows deep, beautiful laws that our minds can partly grasp, and wonder at them is the truest religious feeling. There is no God who rewards and punishes; kindness and justice are up to us.",
+  "primaryWork": {
+   "title": "Ideas and Opinions",
+   "note": "His clearest short essays on science, religion, politics and how to live."
+  },
+  "introBook": {
+   "title": "Einstein: His Life and Universe",
+   "author": "Walter Isaacson"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his field physics and rejection of a soul without a body; yet reality's rational order inspires awe."
+  },
+  "R02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Physics and Reality: senses give clues to a hidden objective order, but the physical world is no mere copy."
+  },
+  "R03": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Relativity: The Special and the General Theory presents events within a spacetime structure governed by unchanging laws."
+  },
+  "R04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "A 1950 condolence letter calls separateness from the whole a kind of optical delusion; his physics keeps distinct events."
+  },
+  "R05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Geometry and Experience: mathematical propositions are certain only as they do not refer to reality; concepts are free inventions."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Religion and Science: scientific causality leaves no room for purposes or a God who rewards and punishes."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Nature of Reality talk with Tagore defends a reality independent of human minds."
+  },
+  "R08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Letters to Born and Religion and Science: he held strictly to causal determinism and rejected divine dice."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Physics and Reality marvels that the world is comprehensible; Religion and Science calls this order inspiring."
+  },
+  "R10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Relativity makes some measured quantities frame-dependent, but the spacetime interval and laws are objective."
+  },
+  "R11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "His talk with Tagore defends truth and physical reality independent of humanity."
+  },
+  "G01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Affirmed Spinoza's God shown in the harmony of what exists, but rejected any personal God."
+  },
+  "G02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "1929 telegram and Science and Religion: God is revealed in the orderly harmony of what exists."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: he gave awe and lawful order as inspiration, not a formal proof of a deity."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Science and Religion: religion sets aims, science gives facts; faith does not reveal supernatural facts."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Religion and Science: ethical conduct rests on sympathy, education and social ties, without religious authority."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The World As I See It: he cannot conceive of an individual surviving bodily death."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from The World As I See It's rejection of personal survival."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Out of My Later Years: an all-powerful God would be responsible for human deeds, making reward and punishment incoherent."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Science and Religion criticises priestly fear and personal God, but values religion's moral aims and cosmic feeling."
+  },
+  "G10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The World As I See It: the mysterious is the finest experience, though science still seeks conceptual expression."
+  },
+  "K01": {
+   "score": -0.5,
+   "confidence": 3,
+   "basis": "On the Method of Theoretical Physics: knowledge starts and ends in experience, but concepts are freely invented."
+  },
+  "K02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Autobiographical Notes: concepts are free creations of thought, not innate certainties."
+  },
+  "K03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Physics and Reality and Autobiographical Notes: theories remain open to revision and never final."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Predictive success tests theories, but he wanted them to describe reality, not merely work."
+  },
+  "K05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Tagore conversation: scientific truth is valid independent of humanity."
+  },
+  "K06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Science and Religion gives science authority over facts, but not over ends and values."
+  },
+  "K07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Physics and Reality: theories advance toward deeper comprehension, though no final picture is assured."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Autobiographical Notes says concepts are mental constructions, but he remains a realist about what they aim at."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Principles of Research: no logical path leads to elementary laws, only intuition resting on sympathetic understanding."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Relativity overturns common ideas of time and space; Physics and Reality refines everyday thinking."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Why Socialism: privileged classes control education and the press, forming people's values and information."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he analyses concepts carefully, but thinks questions about reality are substantive."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Autobiographical Notes values independent proof and experience, while theoretical leaps go beyond current evidence."
+  },
+  "M01": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Letters say the idea of a soul without a body is empty."
+  },
+  "M02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he praises freedom from the narrow self and saw a separate self as misleading."
+  },
+  "M03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The World As I See It: we can do what we want, but cannot choose what we want."
+  },
+  "M04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The World As I See It uses determinism to ease blame and foster tolerance, while accepting practical social rules."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not offer a considered view on conscious computers."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he respected inner experience and doubted that physics captures its lived now."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The World As I See It: causes set our wishes; training matters, but choice is not self-creation."
+  },
+  "M08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Moral aims need feeling, while reason should help us act on them; he admired freedom from selfish desire."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Why War? correspondence with Freud and causal determinism recognise hidden drives, though he doubted psychoanalysis."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address personal identity after memory loss."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he felt joined to the cosmos, but no mystical identity between self and ultimate mind."
+  },
+  "H01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Why War? recognises lust for hatred and destruction, though The World As I See It trusts human kindness."
+  },
+  "H02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Why Socialism?: humans have both egoistic and social drives; society can strengthen either."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Why Socialism?: biological nature is relatively fixed, but social environment greatly shapes conduct."
+  },
+  "H04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: human reasoning and ethics are special, though cosmic feeling reduces human pride."
+  },
+  "H05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Why Socialism and The World As I See It: individual is what he is through society; we depend on others' labor."
+  },
+  "H06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Ideas and Opinions: modern failings are ethical and social, not a reason to return to simpler nature."
+  },
+  "H07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Why War? says aggressive drives make strong international law and enforcement necessary, but not constant domestic fear."
+  },
+  "H08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: his remarks about women's scientific interest assume natural differences, despite support for some women scientists."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The World As I See It says groups need leaders, but leaders must be freely chosen, never imposed."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Why War? sees durable aggressive drives; Why Socialism? says society and education can alter behaviour."
+  },
+  "E01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Science and Religion: moral ends rest on human commitments and feeling, not superhuman authority or scientific proof."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from wider views: ethical axioms are not provable, yet he judged barbarism and Nazism wrong without hesitation."
+  },
+  "E03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "He judges policies by human wellbeing but does not support a single rule of maximising outcomes."
+  },
+  "E04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he prized honesty but accepted practical judgement and humane ends over rigid rules."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The World As I See It praises kindness, truth and beauty as ideals, though public results also matter."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Religion and Science: ethical conduct rests on sympathy, education and social ties; reason alone cannot set ends."
+  },
+  "E07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from his cosmopolitan humanism and Out of My Later Years' appeal beyond nation and family."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "1950 letter and late support for vegetarianism: compassion should embrace all living creatures."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he hated social conformity but believed ethical aims bind people together."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The World As I See It: only a life lived for others is worthwhile."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The World As I See It and Religion and Science put sympathy at the base of ethics."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 3,
+   "basis": "He called himself a convinced but not absolute pacifist; Hitler changed his view on armed defence."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Why War? says hatred and destructiveness can be stirred even among educated people."
+  },
+  "E14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Science and Religion says reason cannot itself choose final ends; values need commitment and judgement."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The World As I See It: ease and happiness as ends are the ideal of a pigsty."
+  },
+  "L02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The World As I See It: kindness, beauty and truth light the way; comfort is trivial."
+  },
+  "L03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Principles of Research and 1950 letter: personal desires imprison us, though longing also drives everything worthwhile."
+  },
+  "L04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The World As I See It rejects happiness and comfort as life's highest goals."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from wider views: inner freedom and simple life sustain happiness; but he stressed social conditions."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The World As I See It: determinism is a source of tolerance and comfort in hardship."
+  },
+  "L07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The World As I See It finds no external purpose given to life, but service to others makes it worthwhile."
+  },
+  "L08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he knew war and suffering but valued wonder, humour and work; he gives no clear balance."
+  },
+  "L09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The World As I See It rejects fear of death and personal immortality."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The World As I See It and Religion and Science see understanding as a high joy, alongside service to others."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: independent work and hardship can strengthen people, though he did not praise suffering itself."
+  },
+  "L12": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "The World As I See It says a simple, modest life is good for body and mind."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The World As I See It: he prized the independent, creative individual against the herd and authority."
+  },
+  "L14": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The World As I See It wants freedom from self-centred wants, but service and curiosity engage the world."
+  },
+  "L15": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The World As I See It: he calls himself a lone traveler who never belonged wholly even to family."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The World As I See It and essays on education praise creative work done for its own joy."
+  },
+  "P01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Why War? and world government essays want law strong enough to stop war, but not oppressive states."
+  },
+  "P02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: he strongly defends free thought but supports social duties and planned economic justice."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Why Socialism; The World As I See It: class distinctions are unjustified and ultimately rest on force."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Why Socialism? wants economic planning to secure everyone's livelihood and develop each person."
+  },
+  "P05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Why Socialism? sees capitalist claims to unlimited private profit as harmful, not sacred rights."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 3,
+   "basis": "Why Socialism? blames private ownership of productive capital for major economic evils, not all social ills."
+  },
+  "P07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "He supported democracy in The World As I See It, yet valued independent scientific and moral leaders."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "He respected moral and cultural heritage, but trusted critical thought over inherited authority."
+  },
+  "P09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Letters: he backed armed resistance to Nazism but preferred democratic, Gandhian change."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from his criticism of power politics, nationalism and dishonest rulers."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Out of My Later Years says education should cultivate moral character and social duty, but state power must stay limited."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The World As I See It and world government essays reject nationalism in favour of humanity."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Why Socialism? argues that private capitalism causes waste and insecurity; it proposes planned production."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Why Socialism? sees private economic power controlling political life, though history has other forces too."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The World As I See It rejects coercive autocracy and insists that leaders be chosen freely."
+  },
+  "P16": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The World As I See It: determinism removes desire for vengeance; punishment should protect society."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Why Socialism? sees economic power in schools and press; his later essays call American racism a deep disease."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Technical power outran moral growth, but education and world law could still improve humanity."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: his physics and secular ethics give no destined historical goal."
+  },
+  "C03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Education for Independent Thought and later essays value science but warn of specialisation, bombs and moral blindness."
+  },
+  "C04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The World As I See It links art and science through wonder, but scientific knowledge has its own role."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ideas and Opinions: valuable achievements come from creative individuals, though needing community soil."
+  },
+  "C06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Science brings chances for freedom, but Why Socialism? says economic power still limits it."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Education essays hope to cultivate independent, ethical people, but Why Socialism? also needs economic change."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Religion and Science and letters express awe at nature's harmony and care for all living beings."
+  },
+  "S01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "He valued understanding for itself, yet thought scientists owe moral and political action."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: wonder and determinism comfort him, but understanding reality is philosophy's main task."
+  },
+  "S03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Physics and Reality and unified field work seek one logically simple account, though he knew it stayed incomplete."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Autobiographical Notes tells how doubts about religious stories led him to distrust every authority."
+  },
+  "S05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "He opposed settling for quantum theory's tensions and searched for a deeper coherent reality."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The World As I See It delights in thinking and independent reflection, though he also valued service."
+  }
+ }
+}

@@ -43,6 +43,65 @@
    "E04": {
     "basis": "Inferred from Principal Doctrine 34: injustice is bad because of the fear of being caught, which leaves no reason to forbid every lie."
    }
+  },
+  "sam-harris": {
+   "G07": {
+    "score": -1,
+    "confidence": 2,
+    "basis": "Killing the Buddha: the Buddha's methods need no faith in rebirth, though he does not rule the evidence out."
+   },
+   "P05": {
+    "score": -2,
+    "confidence": 2,
+    "basis": "How to Lose Readers: tax may be a form of theft, but one we need."
+   }
+  },
+  "thomas-sowell": {
+   "E02": {
+    "score": -2,
+    "confidence": 2,
+    "basis": "Conquests and Cultures: cultures are tools for living and some work better than others."
+   }
+  },
+  "alan-watts": {
+   "P12": {
+    "score": 2,
+    "confidence": 2,
+    "basis": "The Book: the separate self and its boundaries are conventions; what is real is the whole."
+   }
+  },
+  "benjamin-franklin": {
+   "K04": {
+    "score": 0,
+    "confidence": 2,
+    "basis": "Autobiography: a doctrine might be true and still not be useful."
+   },
+   "P16": {
+    "score": 0,
+    "confidence": 2,
+    "basis": "Letter to Benjamin Vaughan: punishment should fit the offense and not be used only to frighten others."
+   }
+  },
+  "viktor-frankl": {
+   "M04": {
+    "score": 0,
+    "confidence": 1,
+    "basis": "Man's Search for Meaning: we are responsible because we are never fully determined."
+   }
+  },
+  "dorothy-day": {
+   "G02": {
+    "score": -3,
+    "confidence": 2,
+    "basis": "The Long Loneliness: natural happiness led her to a Creator beyond nature."
+   }
+  },
+  "william-macaskill": {
+   "E07": {
+    "score": 1,
+    "confidence": 2,
+    "basis": "Doing Good Better: strangers count equally, though special ties may carry some extra weight."
+   }
   }
  }
 }

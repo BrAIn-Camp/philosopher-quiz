@@ -1,0 +1,598 @@
+{
+ "id": "albert-schweitzer",
+ "profile": {
+  "displayName": "Albert Schweitzer",
+  "dates": "1875–1965",
+  "blurb": "I am life that wants to live, surrounded by life that wants to live. From that simple fact comes reverence for every living thing, and a duty to help and heal wherever you can.",
+  "primaryWork": {
+   "title": "Out of My Life and Thought",
+   "note": "His own short account of his life and how reverence for life came to him."
+  },
+  "introBook": {
+   "title": "Albert Schweitzer: A Biography",
+   "author": "James Brabazon"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: the infinite will-to-live in all things cannot be captured as mere matter."
+  },
+  "R02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Indian Thought and Its Development criticises world-negation; the living world is real, though its inner being is mysterious."
+  },
+  "R03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: life is ceaseless creation and destruction, but he does not make change a metaphysical principle."
+  },
+  "R04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: mystical union with infinite Being through all life, but individual lives are real and at odds."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss the status of numbers."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Civilization and Ethics: no purpose for the universe can be discovered; nature creates and destroys senselessly."
+  },
+  "R07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his Schopenhauerian will-to-live: every phenomenon is, at its core, will like my own."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Civilization and Ethics treats determinism as a theoretical puzzle and stresses inner freedom in ethical action."
+  },
+  "R09": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Civilization and Ethics: thought must resign itself to not understanding the meaning of the world."
+  },
+  "R10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: each being has its own will-to-live, though all lives are bound together."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: will-to-live exists in all beings whether or not we understand them."
+  },
+  "G01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Out of My Life and Thought: God as the infinite ethical will within us, known through love, not doctrine."
+  },
+  "G02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: devotion to infinite Being through all life; yet God speaks as ethical will, not nature itself."
+  },
+  "G03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: knowledge of the world gives no proof of an ethical God."
+  },
+  "G04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Out of My Life and Thought: true religion comes by thinking to its end; thinking itself becomes mystical."
+  },
+  "G05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Civilization and Ethics grounds ethics in reverence for life, a necessity of thought open to all."
+  },
+  "G06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He rarely affirms personal survival; he redirects hope toward ethical life and union with God."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Indian Thought and Its Development: criticizes doctrines of rebirth as grounding ethics in self-perfection."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: nature's cruelty makes it impossible to read a loving God from the world."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Christianity and the Religions of the World values ethical religion highly while criticising dogma."
+  },
+  "G10": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Reverence for life is lived mysticism, but Out of My Life and Thought insists it is reached by thinking."
+  },
+  "K01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: the most immediate fact is inner experience of willing to live, not outer observation."
+  },
+  "K02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: reverence for life lies within everyone but must be awakened by thought."
+  },
+  "K03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Civilization and Ethics: we cannot know the world's meaning, but our will-to-live is certain."
+  },
+  "K04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Out of My Life: truthfulness must be followed even where unwelcome or costly."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Reverence for life is a necessity of thought valid for all peoples in Civilization and Ethics."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: science describes phenomena but cannot tell us what life is or how to live."
+  },
+  "K07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: science describes phenomena more exactly, but life itself stays a mystery."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Accepts Kantian limits after his thesis on Kant's religion; inner will gives one direct access."
+  },
+  "K09": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Out of My Life and Thought is a plea for elemental thinking, joined with inward experience of life."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he trusts plain elemental thinking, but ordinary habit hides reverence for life."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Decay and the Restoration of Civilization: mass organisations and propaganda shape opinion and stifle thought."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he sees the key questions as real problems of life and ethics."
+  },
+  "K13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Quest of the Historical Jesus and Out of My Life prize truthfulness above comforting belief."
+  },
+  "M01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: ethics concerns the whole living being; he does not defend a separate soul substance."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he begins from a definite self as will-to-live among wills-to-live."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: inner freedom and responsibility are real in ethical life, though theory cannot settle determinism."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Out of My Life and Thought: responsibility toward all life is boundless whatever the theory of freedom."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never addressed machine consciousness."
+  },
+  "M06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: science describes life's phenomena, but life felt from within stays a mystery."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: ethical devotion shapes who we become, but we share a given will-to-live."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Philosophy of Civilization: thought deepens the will-to-live, but its root is devotion, not rational rule."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Memoirs of Childhood and Youth: we go through life in semi-darkness, mysteries even to ourselves."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address identity without memory."
+  },
+  "M11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: the will-to-live in us joins the infinite will, through active devotion rather than identity."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Memoirs of Childhood: there is much more hidden good in people than usually shows."
+  },
+  "H02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: devotion to other life arises naturally when the will-to-live thinks clearly."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: reverence for life is rooted in every living being, though upbringing awakens or dulls it."
+  },
+  "H04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Philosophy of Civilization: rejects ranking lives as higher and lower, though only humans can know reverence."
+  },
+  "H05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: devotion to others fulfils us, but each must stand as an independent thinker."
+  },
+  "H06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Decay and the Restoration of Civilization: modern life harms the spirit, but he seeks renewed civilisation, not return."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he trusts inner ethical thought more than external rules, while admitting nature's cruelty."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He left no clear view on the origin of gender differences."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "On the Edge of the Primeval Forest called Africans younger brothers, giving Europeans authority, a view he later softened."
+  },
+  "H10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: elemental will-to-live is constant, but ethics and civilisation can advance or decline."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Philosophy of Civilization: preserving and promoting life is good, destroying it evil, as an absolute principle."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Reverence for life is universal and the standard for judging civilisation; he criticises some traditions for world-negation."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics rejects utilitarian sums; responsibility is personal and boundless, though helping life matters."
+  },
+  "E04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: he prized sincerity as basic, but reverence for life guides choices case by case."
+  },
+  "E05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: ethics is inner self-perfection and devotion rather than rules or calculated results."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: ethics springs from compassion for life, but becomes necessary through thought."
+  },
+  "E07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: responsibility extends without limit to all that lives, far beyond kin."
+  },
+  "E08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: ethics means the same reverence toward all will-to-live, animals included."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "He criticises Nietzsche in Civilization and Ethics for limiting ethics to the individual's self-assertion."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Civilization and Ethics: self-realisation finds fulfilment in self-devotion to other life."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Compassion is central, though Civilization and Ethics says reverence includes joy and striving too."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: harm is always guilt, yet necessity may force it; he opposed nuclear war."
+  },
+  "E13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Clear thinking leads to ethics for him, but laziness, habit and thoughtlessness also block it."
+  },
+  "E14": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: reverence conflicts with itself in practice and each person must decide with guilt."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics rejects pleasure-based ethics as shallow; good is maintaining and advancing life."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Bach, music and thought were spiritual goods for him, but he refused to rank whole lives."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from his affirmation of will-to-live against Indian world-negation and Schopenhauer."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Memoirs of Childhood: we have no right to happiness as a private possession; service is owed."
+  },
+  "L05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Out of My Life: true happiness lies in serving, open even to those who suffer."
+  },
+  "L06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Out of My Life and Thought: resignation is the door to ethics and inner freedom from outside events."
+  },
+  "L07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: no meaning is found in the world, but life affirms itself and calls us to serve."
+  },
+  "L08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Memoirs of Childhood: he felt the world's suffering outweighed what others seemed to notice."
+  },
+  "L09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Inferred from sermons and Out of My Life: inner peace lets one face death, though life is sacred."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Out of My Life: he left scholarship to serve directly as a doctor."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Out of My Life: honest struggle and disappointment ripen us without destroying ideals."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Lived simply at Lambarene, but defended rather than despised technical progress that helps life."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Memoirs of Childhood and Decay of Civilization: resist public opinion, keep ideals, think for yourself."
+  },
+  "L14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Indian Thought and Its Development defends world- and life-affirmation against world-negation."
+  },
+  "L15": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Civilization and Ethics widens love beyond family to all life; gratitude and friendship still matter."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Out of My Life: each person should find a second work of service that gives life meaning."
+  },
+  "P01": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Inferred from wider views: he hopes for ethical persons, not strong states, to secure order."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never set out a principle limiting state coercion of the individual."
+  },
+  "P03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Philosophy of Civilization: wealth is held in trust for society, but he leaves arrangements to individual conscience."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from service to the suffering, though he offers no distributive principle."
+  },
+  "P05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics keeps private property but says it is a moral trust owed to others."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: property is acceptable when held responsibly for the good of all."
+  },
+  "P07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Decay of Civilization distrusts mass opinion; thinking individuals must renew society."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Decay and Restoration: old ideals of the Enlightenment deserve renewal, but traditions need thinking."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he preferred inner renewal and service to political upheaval."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics refuses exemption of the state from ethics."
+  },
+  "P11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "He wanted an ethical state but thought ethics is awakened in individuals, not imposed by institutions."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Peace or Atomic War and Civilization and Ethics condemn nationalism and appeal to shared humanity."
+  },
+  "P13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: criticises economic pressures that overwork people, but does not offer a planning programme."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he sees civilisation's fate as mainly ethical and spiritual, not a class struggle."
+  },
+  "P15": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Prized independent thought, but accepted paternal authority in Lambarene and colonial settings."
+  },
+  "P16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from reverence for life, which rejects vengeance."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "On the Edge of the Primeval Forest: Europeans owe atonement for colonial wrongs, though he was paternalist."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Decay and Restoration of Civilization: material progress has outrun moral progress; civilization is declining."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Philosophy of Civilization: the world process shows no goal we can discover."
+  },
+  "C03": {
+   "score": 1.5,
+   "confidence": 3,
+   "basis": "Decay of Civilization: technical progress overworks and disperses people unless ethics masters it."
+  },
+  "C04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "J.S. Bach shows music expressing spiritual depths, though he looks to thought for ethics."
+  },
+  "C05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Quest of the Historical Jesus shows Jesus as a towering figure, but renewal needs many thinking individuals."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Decay and Restoration of Civilization: modern people are unfree, overworked and herded by organizations."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Decay of Civilization: educators should help people think; renewal starts in independent minds, more than schools alone."
+  },
+  "C08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Civilization and Ethics: every living thing has a will-to-live deserving reverence."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Out of My Life and Thought: thought should lead to active ethical service."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: thought gives inner strength and peace, but its core aim is ethics."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Civilization and Ethics gives up a complete worldview explaining the universe and starts from life-view instead."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Out of My Life and Thought: refuse belief on authority and think for yourself; truth is found by thought."
+  },
+  "S05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Civilization and Ethics: living means both harming and helping life; we carry that contradiction responsibly."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Out of My Life and Thought: thoughtlessness is the disease of the age; thinking brings reverence for life."
+  }
+ }
+}

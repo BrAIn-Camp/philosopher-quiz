@@ -1,0 +1,598 @@
+{
+ "id": "emma-goldman",
+ "profile": {
+  "displayName": "Emma Goldman",
+  "dates": "1869–1940",
+  "blurb": "The state, private property and organised religion chain people's bodies and minds. Freedom, love and beauty are not rewards for after the revolution; they are the point of it, and nobody can grant them to you.",
+  "primaryWork": {
+   "title": "Anarchism and Other Essays",
+   "note": "Short, fiery essays on freedom, marriage, prisons, patriotism and women's emancipation."
+  },
+  "introBook": {
+   "title": "Emma Goldman: Revolution as a Way of Life",
+   "author": "Vivian Gornick"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from The Philosophy of Atheism, which rejects any world beyond nature and life."
+  },
+  "R02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Philosophy of Atheism: belief in a beyond robs the real, living world of its worth."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "\"Anarchism: What It Really Stands For\": society and individuals are in constant growth, never finally fixed."
+  },
+  "R04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: she stresses unique individuality, though she sees individual and society as naturally in harmony."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She did not address the status of mathematical truths."
+  },
+  "R06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her atheist naturalism, which gives no cosmic plan to nature."
+  },
+  "R07": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "\"The Philosophy of Atheism\" places mind in the natural world rather than making it reality's base."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: Anarchism blames conditions for crime, but her praise of will and rebellion leaves real initiative."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: she trusts science and reason against superstition but does not claim a rational cosmic order."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She did not address whether things have their own natures in this metaphysical sense."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her naturalism."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Philosophy of Atheism: God is a human invention that has kept people enslaved."
+  },
+  "G02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: she rejects God but The Philosophy of Atheism affirms life, nature and beauty in their place."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "\"The Philosophy of Atheism\": theist arguments are vague and collapse under modern science."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "\"The Philosophy of Atheism\" and \"The Failure of Christianity\": faith paralyzes mind instead of revealing truth."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Philosophy of Atheism: morality based on God is hypocrisy; justice and truth need no divine command."
+  },
+  "G06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Philosophy of Atheism rejects hopes of a beyond in favour of life here."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from her atheism and rejection of any afterlife."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Philosophy of Atheism: a God who allows such misery is powerless, indifferent or unjust."
+  },
+  "G09": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Anarchism and The Failure of Christianity: religion rules the human mind and teaches submission."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: she trusts public speech, art and argument, not wordless mystical truth."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Anarchism draws from living experience and natural science, though feeling and ideals also inform her."
+  },
+  "K02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she speaks of social instincts, not inborn knowledge."
+  },
+  "K03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: she rejects dogma and fixed programmes, but states ethical and political truths boldly."
+  },
+  "K04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "My Disillusionment in Russia judges politics by its results, but she never reduces truth to success."
+  },
+  "K05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: she treats religious and moral superstition as false everywhere, though ideas grow with conditions."
+  },
+  "K06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Anarchism honours science, yet The Modern Drama says art can awaken people better than theory."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Philosophy of Atheism, which credits science with undoing superstition."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: she sees society distorting our view, not the mind permanently hiding things from us."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Emotion, passion and art matter greatly in her essays, though she also trusts critical reason."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Minorities versus Majorities: common opinion is the mass's cowardly habit, not a guide."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Anarchism and The Modern School: church, state and capital train people to accept their rule."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: she takes disputes over freedom and property as real, not word puzzles."
+  },
+  "K13": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "The Philosophy of Atheism rejects belief upheld by faith rather than knowledge and experience."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her atheist naturalism."
+  },
+  "M02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: The Individual, Society and the State treats individuality as the living centre of action."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "She celebrates individual will and revolt, but often explains conduct by social conditions."
+  },
+  "M04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Prisons blames conditions for crime, yet she holds herself and rulers answerable for choices."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She did not address thinking machines."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She did not discuss whether science can explain experience."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Individual, Society and the State: individuality is self-assertion, though social conditions often crush it."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Marriage and Love and Living My Life defend passion, instinct and joy against cold rules."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Traffic in Women and essays on puritanism cite Freud on repression; she heard him lecture."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She did not address memory and identity."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from her atheist, this-worldly view."
+  },
+  "H01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Anarchism: people have latent social and creative goodness once freed from domination."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Anarchism: individual interest and social instincts fit together; people can act from solidarity."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Anarchism: conditions largely make conduct, but every person has inner individuality."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She did not say enough about humans versus animals to score fairly."
+  },
+  "H05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Anarchism: individual and society are like heart and lungs, but the individual comes first."
+  },
+  "H06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Attacks capitalist civilization, not modern culture; wants art, invention and luxury open to all."
+  },
+  "H07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Prisons and Anarchism: rules, police and prisons create much of the crime they claim to stop."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Tragedy of Woman's Emancipation: women's limits come from law, custom and inner tyrants, though she values motherhood."
+  },
+  "H09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Minorities versus Majorities exalts daring individuals, but she rejects rule over followers."
+  },
+  "H10": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Anarchism: human nature cannot be judged while caged; freedom will show its possibilities."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: she treats freedom and dignity as real goods, though The Victims of Morality attacks conventional codes."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she condemns oppression in every culture, though she rejects official moral codes."
+  },
+  "E03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "My Disillusionment in Russia: bad means shape and corrupt the end, so results alone cannot excuse them."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she prized honesty and fought hypocrisy, but no exceptionless rule against protective lies."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: she admires free, brave personality over external rules and scorns legalism."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: sympathy and love feed solidarity, but so do justice and freedom."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Patriotism: A Menace to Liberty calls for human solidarity across borders, though close loves mattered to her."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She rarely if ever discussed the moral status of animals."
+  },
+  "E09": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "Minorities versus Majorities and Victims of Morality: conventional morality protects property and crushes free spirits, mostly for women."
+  },
+  "E10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Anarchism joins individual freedom with solidarity; she sacrificed greatly for the cause but hated compulsory duty."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Inferred: feeling for the oppressed is central, but justice and rebellion are too."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Psychology of Political Violence explains attentats as answers to greater violence; Russia made her more critical."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: she blames harmful conditions, power and submission more than simple ignorance."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: she sees freedom and shared life as harmonious ideally, but values individual paths over one ranking."
+  },
+  "L01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: joy matters, but freedom, love and justice matter in themselves."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Modern Drama and Living My Life treasure art and beauty without despising bodily pleasures."
+  },
+  "L03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Marriage and Love and Living My Life affirm desire; its repression causes misery."
+  },
+  "L04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Living My Life claims joy as part of revolution, but freedom and justice also matter."
+  },
+  "L05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Living My Life shows friendship and inner freedom in prison, though she fights misery's causes."
+  },
+  "L06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: she demands that people rebel against injustice instead of accepting it."
+  },
+  "L07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Philosophy of Atheism: without God, people must create life's worth on earth."
+  },
+  "L08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: she sees great misery under oppression but insists joy and beauty are possible."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her courage in persecution and atheist acceptance of mortality."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Living My Life values passionate action, art, love and revolt more than detached thinking."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Minorities versus Majorities honours those shaped by struggle, though needless oppression is not good."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Living My Life: her ideal includes beauty, joy and fine things for everyone, not self-denial."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Individual, Society and the State: individuality must resist mass conformity and authority."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "\"The Philosophy of Atheism\" and \"The Failure of Christianity\": reject renunciation; affirm this world."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Marriage and Love calls love life's strongest force, but solidarity and freedom matter too."
+  },
+  "L16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Anarchism: work should be a free, creative expression, not wage slavery."
+  },
+  "P01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Anarchism: government rests on violence and creates the disorder it claims to prevent."
+  },
+  "P02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Anarchism rejects rulers deciding limits at all; free people should prevent domination by voluntary agreement."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Anarchism: private property creates poverty and dependence; common wealth should be shared freely."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "She fights for the poorest, but wants equal freedom, not improved bottom rungs in a hierarchy."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Anarchism holds much wealth is already taken from labour, but also rejects taxation by the state."
+  },
+  "P06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Anarchism names property as the dominion of human needs, one of three great enslavers."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Minorities versus Majorities distrusts mass opinion, yet she rejects all rule by elites and experts."
+  },
+  "P08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Tragedy of Woman's Emancipation and Anarchism attack dead custom and inherited authority."
+  },
+  "P09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Anarchism calls for direct action and overthrow of oppressive power, though My Disillusionment warns about means."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "My Further Disillusionment in Russia: Bolshevik lies and terror destroy the revolution they claim to save."
+  },
+  "P11": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "\"Anarchism\": government cannot produce virtue; coercive moralizing corrupts."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Patriotism: A Menace to Liberty rejects national borders and military loyalty."
+  },
+  "P13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Anarchism attacks capitalism; it rejects government planning too in favour of voluntary cooperation."
+  },
+  "P14": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Anarchism portrays history as liberty and the individual fighting authority and domination."
+  },
+  "P15": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Anarchism: no state, church or property authority has a rightful claim over free people."
+  },
+  "P16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Prisons: A Social Crime and Failure rejects vengeance and says prisons harden people and increase crime."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Tragedy of Woman's Emancipation and Anarchism: inner and social tyrannies hide in custom, sex and work."
+  },
+  "C01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Anarchism trusts humanity's struggle toward freedom, though Russia and fascism badly tested hope."
+  },
+  "C02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Anarchism imagines freedom growing, but gives no fixed blueprint or destined end."
+  },
+  "C03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: machines under capitalism make people cogs, but they could free time in a free society."
+  },
+  "C04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Modern Drama says theatre can reveal social wrongs and stir people more deeply than lectures."
+  },
+  "C05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Minorities versus Majorities: progress starts with brave individuals and small groups, not the mass."
+  },
+  "C06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Anarchism and The Individual, Society and the State: democracy and wages still hide domination."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Modern School and Ferrer essay: free education can make independent people, but structures must also change."
+  },
+  "C08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Named her magazine Mother Earth but left no argument for nature's independent value."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Living My Life and \"Anarchism\": ideas matter as means to transform social life."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: she wants social liberation, though she values inner freedom and Freud's insight."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Anarchism refuses an ironclad future programme; living movements must adapt."
+  },
+  "S04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Philosophy of Atheism and Anarchism demand that people question church, state and convention."
+  },
+  "S05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: she embraces life's conflicts but thinks many political contradictions can be ended by freedom."
+  },
+  "S06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: she dislikes lifeless theorising but loves books, critique and lectures."
+  }
+ }
+}

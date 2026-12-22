@@ -24,6 +24,7 @@ TITLES = {   # where the plain name leads to someone else or to a list
 
 
 FILES = {   # better than the article's lead picture
+    "teilhard-de-chardin": "TeilhardP 1955.jpg",
     "laozi": "Lao Tzu - Project Gutenberg eText 15250.jpg", "han-feizi": "Statue Of Han Fei.png",
     "rudolf-carnap": "Rudolf Carnap in 1929.jpeg", "diogenes-of-sinope": "Jean-Léon Gérôme - Diogenes - Walters 37131.jpg",
 }
@@ -57,8 +58,9 @@ names = {}
 for p in people:
     if only and p["id"] not in only:
         continue
-    prof = json.loads((ROOT / "data" / "positions" / f"{p['id']}.json").read_text(encoding="utf-8"))["profile"]
-    names[p["id"]] = TITLES.get(p["id"]) or p.get("wikipedia") or prof["displayName"]
+    path = ROOT / "data" / "positions" / f"{p['id']}.json"
+    full = json.loads(path.read_text(encoding="utf-8"))["profile"]["displayName"] if path.exists() else p["name"]
+    names[p["id"]] = TITLES.get(p["id"]) or p.get("wikipedia") or full
 
 found = {}
 for group in chunks(sorted(set(names.values())), 50):

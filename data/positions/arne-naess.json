@@ -1,0 +1,598 @@
+{
+ "id": "arne-naess",
+ "profile": {
+  "displayName": "Arne Næss",
+  "dates": "1912–2009",
+  "blurb": "Every living thing has a right to live and flourish, whether or not it is useful to us. As we mature, our sense of self widens to take in all of nature.",
+  "primaryWork": {
+   "title": "Life's Philosophy: Reason and Feeling in a Deeper World",
+   "note": "A gentle, personal late book on feeling, reason and living well."
+  },
+  "introBook": {
+   "title": "Is It Painful to Think? Conversations with Arne Naess",
+   "author": "David Rothenberg"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The World of Concrete Contents: physics describes abstract structures, not the full reality of qualities and feelings."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The World of Concrete Contents: spontaneously experienced qualities are reality itself, not a copy of something hidden."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Life is process and relations in flux, with structure, following Spinoza and Heraclitus."
+  },
+  "R04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Shallow and the Deep: organisms are knots in a field, yet he refuses to dissolve individuals completely."
+  },
+  "R05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The World of Concrete Contents, where mathematical structures are abstractions belonging to our models of reality."
+  },
+  "R06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Beings strive to persevere, conatus, but nature as a whole has no aim."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Rejects subject-object split, without idealism; nature is not made of consciousness."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Spinozist, but his possibilism says anything can happen and the future is open."
+  },
+  "R09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Sympathetic to Spinoza's intelligible nature, but his Scepticism and possibilism doubt any final rational account."
+  },
+  "R10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "\"The Shallow and the Deep\": organisms are knots in a field of intrinsic relations."
+  },
+  "R11": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "The World of Concrete Contents: nature is no human projection, but its qualities exist in relations that include perceivers."
+  },
+  "G01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Speaks warmly of Spinoza's immanent God, but affirms no personal supreme being."
+  },
+  "G02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Spinoza and the Deep Ecology Movement: God as immanent in nature, not a being beyond it."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from possibilist scepticism and tolerant pluralism about ultimate premises."
+  },
+  "G04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Deep ecology's ultimate premises may be religious, but he treats them as chosen starting points, not proven truths."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Ecosophy T builds norms without God, on Self-realization."
+  },
+  "G06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Spinozist naturalism; he offers no doctrine of personal survival."
+  },
+  "G07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his secular naturalism; he borrows the Gita's wide Self but not rebirth."
+  },
+  "G08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his rejection of a transcendent personal ruler; he did not make much of the argument."
+  },
+  "G09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Welcomes Christian, Buddhist and other religious foundations for deep ecology."
+  },
+  "G10": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Values wordless mountain experience, but wanted views articulated and argued."
+  },
+  "K01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Early radical empiricist; later prizes immediate experience but holds norms and intuitions also ground a total view."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gave no clear view on inborn knowledge."
+  },
+  "K03": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Scepticism (1968) sympathetically defends Pyrrhonian doubt; his possibilism keeps every question open."
+  },
+  "K04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Discussed truth pluralistically; surveyed ordinary usage in Truth as Conceived by Non-Philosophers."
+  },
+  "K05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Pluralism: several incompatible total views may be equally reasonable; no single absolute standpoint."
+  },
+  "K06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ecology, Community and Lifestyle: science cannot supply norms and gives only abstract structure."
+  },
+  "K07": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Pluralist and Possibilist Aspect of the Scientific Enterprise denies convergence on one true picture."
+  },
+  "K08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The World of Concrete Contents rejects an unknowable thing in itself behind experienced qualities."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Life's Philosophy gives feeling and intuition a leading place, but as partners of reason rather than rivals."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Studied ordinary people's views respectfully, but common sense about human domination must be questioned."
+  },
+  "K11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of technocratic experts; power was not his main account of knowledge."
+  },
+  "K12": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Interpretation and Preciseness treats vagueness and misunderstanding as serious, but his ecosophy offers substantive answers."
+  },
+  "K13": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "Values argumentation and objective reporting, while Pyrrhonism allows ultimate norms without proof."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Follows Spinoza in Life's Philosophy: feeling, thinking and bodily life are not separate substances."
+  },
+  "M02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Self is process and expands with identification, not mere bundle."
+  },
+  "M03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Freedom of Spinoza: acting from one's nature, with an open future."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his combination of Spinozist causation with active responsibility for the environment."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gave no clear published view on conscious computers."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The World of Concrete Contents: science captures structure, not felt qualities."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Nature gives capacities, but we mature and widen self through choice and active emotions."
+  },
+  "M08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Life's Philosophy: reason and feeling should work together; rejects reason ruling emotion."
+  },
+  "M09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Trained in psychoanalysis in Vienna, but his mature work stresses conscious maturity and articulated values."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss memory loss and identity."
+  },
+  "M11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Self-realization: the large Self identifies with all life, influenced by atman, though individuals remain."
+  },
+  "H01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Self-Realization: sufficiently all-sided maturity naturally brings care; we underestimate ourselves."
+  },
+  "H02": {
+   "score": -1,
+   "confidence": 2,
+   "basis": "\"Self-Realization\" argues widened identification makes care natural, not narrow selfishness."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of inborn potentials maturing through surroundings."
+  },
+  "H04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Shallow and the Deep: rejects anthropocentrism for biospherical equality in principle."
+  },
+  "H05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Self-Realization: the self is formed through relations with people, places and other living beings."
+  },
+  "H06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Praises simpler lifestyles and local community, but wants a new direction rather than return to the past."
+  },
+  "H07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Gandhian writings trust people's better potential and nonviolent communication more than coercion."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not write enough on sex differences to rate."
+  },
+  "H09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his anti-class posture and support for local autonomy and nonviolent equality."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Self can mature and widen; future possibilities are open."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Ecosophy T affirms intrinsic value firmly, but he presents ultimate norms without claiming proof."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Celebrates cultural diversity but judges exploitation and ecological destruction as wrong."
+  },
+  "E03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his norm of Self-realization and Gandhian insistence that means matter."
+  },
+  "E04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Gandhian nonviolence requires honest, unbiased accounts and truthful conduct."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Self-Realization prefers Kant's 'beautiful action' from inclination to moral duty."
+  },
+  "E06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Self-Realization and Life's Philosophy: identification and positive feeling motivate better than moral exhortation."
+  },
+  "E07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Ecology, Community and Lifestyle accepts stronger obligations to what is near, alongside wide solidarity."
+  },
+  "E08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Equal right to live in principle, but closeness lets us favour humans in conflict."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarian, anti-class outlook; he criticises moralising for other reasons."
+  },
+  "E10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Self-Realization: avoids self-sacrifice by widening the self, but rejects narrow self-interest."
+  },
+  "E11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Self-Realization grounds care in identification, as when he saw a dying flea's suffering."
+  },
+  "E12": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "Gandhi's group norms call for nonviolence, though Næss joined the wartime resistance and allowed exceptions."
+  },
+  "E13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Spinozist: deeper understanding of relations changes conduct, but feeling is needed."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The deep ecology platform allows many ultimate views; norm conflicts need judgment, not one formula."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Pleasure or happiness is one goal, but Self-realization is the ultimate norm."
+  },
+  "L02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Life quality beats material standard; richness of experience outranks comfort."
+  },
+  "L03": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his Spinozist view of active striving and joy as good."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Ecosophy T makes Self-realization the ultimate norm; joy accompanies it."
+  },
+  "L05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Praises joy amid adversity: \"How My Philosophy Seemed to Develop\" and Spinoza."
+  },
+  "L06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Values calm and equanimity, but urges active nonviolent resistance."
+  },
+  "L07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of intrinsic value in nature, though each person must work out a total view."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Life's Philosophy and Spinoza-inspired essays make joy fundamental and criticise gloomy environmentalism."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his Spinozist and mountaineering outlook; death was not a central topic."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Philosophy matters, but feeling, mountain life and activism stand equal."
+  },
+  "L11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Mountaineering and adversity build maturity, but pain is not a goal."
+  },
+  "L12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Ecology, Community and Lifestyle: simple in means, rich in ends."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ecosophy T urges each person to work out a personal total view and live by it."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Self-Realization: maturity means wider identification with the world, not release from it."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Near ties matter, but identification should widen to all life."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Values active creative engagement and craft, but not work as life's centre."
+  },
+  "P01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Favours local autonomy and decentralisation, though strong international action may be ecologically needed."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Limits on population and consumption protect nonhuman life as well as persons."
+  },
+  "P03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Shallow and the Deep: an anti-class posture is a principle of deep ecology."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his anti-exploitation norms and concern for poor countries' vital needs."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Vital needs and nature override private accumulation; endorses redistribution to poor nations."
+  },
+  "P06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Private ownership is only one factor; industrial growth and values matter also."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Shallow and the Deep: supports local autonomy and decision making near those affected."
+  },
+  "P08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Respects traditional and local cultures, but calls for new ecosophy."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Wants deep social change, but through Gandhian nonviolent direct action."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Gandhi and Group Conflict makes truthfulness and nonviolent means essential in politics."
+  },
+  "P11": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Wants policies supporting life quality, but Self-realization cannot be imposed by the state."
+  },
+  "P12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Global ecological solidarity matters, but he deeply values local belonging and cultural diversity."
+  },
+  "P13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Ecology, Community and Lifestyle criticises growth economics and market valuation of nature."
+  },
+  "P14": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Exploitation matters, but nature and human value outlook are broader than class struggle."
+  },
+  "P15": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his support for local self-government and Gandhian civil disobedience."
+  },
+  "P16": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Gandhian ethics separates person from act and seeks change, not suffering."
+  },
+  "P17": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "His anti-class posture recognises exploitation, though gender and race receive less analysis."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Called himself an optimist about the twenty-second century, but expected worsening destruction first."
+  },
+  "C02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His possibilism holds the future radically open."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Ecology, Community and Lifestyle criticises technology that raises consumption and lowers life quality."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Music, landscape and spontaneous experience disclose concrete qualities science omits."
+  },
+  "C05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Admired Gandhi and Spinoza, but expected change from a broad movement of many people."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Modern affluence limits real quality of life and self-determination."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Wants education to cultivate feeling, questioning and ecological maturity."
+  },
+  "C08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Deep ecology platform, written with George Sessions: nonhuman life has value in itself."
+  },
+  "S01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Deep ecology platform obliges those agreeing to work for change; he joined protests."
+  },
+  "S02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Philosophy clarifies total views and commitment, though it aids joyful living."
+  },
+  "S03": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "Ecosophy T orders norms and hypotheses into a total view, always provisional and one among many."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Scepticism and his call for deeper questioning favour doubt, but he did not expect proof."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Accepts plural and incompatible views as fruitful, but still sharpens arguments."
+  },
+  "S06": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Life's Philosophy: thought without feeling impoverishes life, yet deep questioning is essential."
+  }
+ }
+}

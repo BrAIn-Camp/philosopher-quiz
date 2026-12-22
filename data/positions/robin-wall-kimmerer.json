@@ -1,0 +1,595 @@
+{
+ "id": "robin-wall-kimmerer",
+ "profile": {
+  "displayName": "Robin Wall Kimmerer",
+  "dates": "born 1953",
+  "blurb": "She sees plants, animals, waters and land as living relatives whose gifts call for gratitude and care in return. Science and Indigenous knowledge together can teach people to live well on the earth.",
+  "primaryWork": {
+   "title": "Braiding Sweetgrass",
+   "note": "Warm essays joining Potawatomi teachings, botany and personal story."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: the living world is full of spirit and personhood that a purely material description leaves out."
+  },
+  "R02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Braiding Sweetgrass finds the sacred in living land itself, attended to closely, not behind it."
+  },
+  "R03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Gathering Moss and Braiding Sweetgrass: life moves in cycles of loss, change and renewal."
+  },
+  "R04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "All beings are kin in reciprocity, but each has its own gifts, name and personhood."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the existence of numbers."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: every being has its own gift and a responsibility that goes with it."
+  },
+  "R07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Learning the Grammar of Animacy: the world is alive and aware, but she does not deny matter."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on determinism."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: science reveals real patterns in nature, but much knowledge comes through relationship and remains mystery."
+  },
+  "R10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: beings live by reciprocity, and whether a thing is gift or commodity depends on our relationship to it."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: the land lives and acts on its own, whether or not humans notice."
+  },
+  "G01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass gives thanks to the Creator and tells the Skywoman story, without arguing for a supreme being."
+  },
+  "G02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: the earth and its beings are sacred, and gratitude is directed to the living world."
+  },
+  "G03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not discussed proofs of God."
+  },
+  "G04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Braiding Sweetgrass: Indigenous knowing uses mind, body, emotion and spirit, reaching beyond science's questions."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Honorable Harvest: ethics grows from reciprocity with the living world, not divine command."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on personal survival after death."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on rebirth."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not discussed the problem of evil."
+  },
+  "G09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Criticizes Christian dominion and boarding schools, but honors Indigenous ceremony and gratitude."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: plants teach through quiet attention, and wordless being has its own language, though she shares it in words."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Gathering Moss and Braiding Sweetgrass value close attention, but include spirit, emotion and inherited teaching as knowing."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on inborn knowledge."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on certainty."
+  },
+  "K04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated theory of truth."
+  },
+  "K05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Braiding Sweetgrass sets several valid ways of knowing side by side, tied to place."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Braiding Sweetgrass: Indigenous knowledge is a true way of knowing beside science, using mind, body, emotion and spirit."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Gathering Moss celebrates what science reveals, but says it sees only part of the living world."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Learning the Grammar of Animacy: language shapes whether we meet a being as someone or something."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Values intuition, emotion and spirit alongside careful observation, not above it."
+  },
+  "K10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated position on common sense."
+  },
+  "K11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: boarding schools and academic science silenced Indigenous languages and knowledge."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not claimed philosophical problems are confusions about language."
+  },
+  "K13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: as a scientist she values evidence, but honours story and teaching too."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: treats mind, body, emotion and spirit as parts of one way of being."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated theory of the self."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: humans can choose between the Windigo path and gratitude."
+  },
+  "M04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not addressed responsibility and determinism."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on machine consciousness."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on explaining consciousness."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from In the Footsteps of Nanabozho: people can choose to become native to a place through care."
+  },
+  "M08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Braiding Sweetgrass wants mind, body, emotion and spirit together, not reason ruling."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on unconscious motives."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on identity through memory loss."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear counterpart in her published thought."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: people can be good medicine for the land, though the Windigo lies within us too."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Serviceberry and Braiding Sweetgrass: gift-giving and sharing are natural, and all flourishing is mutual."
+  },
+  "H03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: stories and language teach people to exploit or to care for the land."
+  },
+  "H04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Braiding Sweetgrass: humans are the younger brothers of creation, with most to learn from other beings."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass and The Serviceberry: people live within webs of giving; all flourishing is mutual."
+  },
+  "H06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: consumer society broke older reciprocal ways of living with land that worked better, though she uses modern science."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Honorable Harvest: shared gratitude and responsibility can restrain taking without force."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on the origin of gender roles."
+  },
+  "H09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on natural leaders."
+  },
+  "H10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: cultures of taking can become cultures of reciprocity again."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: our duties to the living world are real, whether or not we recognise them."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Honors cultural difference, but judges extractive settler ethics worse than reciprocity."
+  },
+  "E03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Honorable Harvest: right action follows respect, permission and thanks, not totals of benefit alone."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on lying."
+  },
+  "E05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: gratitude, humility and generosity make a good life more than rules do."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Love, gratitude and reciprocity move ethics, though observation and teaching inform it."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: kinship reaches across all peoples and species, though duty begins with one's own place."
+  },
+  "E08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: animals and plants are persons and relatives owed respect, even when taken for food."
+  },
+  "E09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not discussed morality as a limit on exceptional people."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass uses the Windigo to condemn selfish taking, and The Serviceberry praises sharing."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass puts gratitude and reciprocity at the centre, with compassion for all beings beside them."
+  },
+  "E12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Has not published a general position on violence."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on whether wrongdoing is ignorance."
+  },
+  "E14": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on conflict among values."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: gratitude, belonging and responsibility are good, not pleasure alone."
+  },
+  "L02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published ranking of pleasures."
+  },
+  "L03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: endless wanting, the Windigo's hunger, destroys people and land, though desire to give is good."
+  },
+  "L04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: a good life centres on giving our gifts and caring in return."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on happiness under hardship."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Stresses grief turned into restoration, with no clear view on acceptance."
+  },
+  "L07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Braiding Sweetgrass: every being has gifts and responsibilities within a meaningful world."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: she chooses joy over despair because the earth gives daily gifts."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on fearing death."
+  },
+  "L10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: knowing should lead to loving care and work with one's hands."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published claim that hardship is needed for greatness."
+  },
+  "L12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass and The Serviceberry: take only what you need; recognising enough is a radical act."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Tells of resisting botany teachers' dismissal of beauty, but self is formed by community."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Braiding Sweetgrass: deep attachment to land and other beings is the goal."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Braiding Sweetgrass writes lovingly of daughters and community, but extends this love to land and all species."
+  },
+  "L16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: using one's gifts and restoring land give life purpose."
+  },
+  "P01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on strong government."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Honorable Harvest: freedom also carries positive duties to the living world."
+  },
+  "P03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Serviceberry: hoarding wealth is shameful, and abundance should circulate through the community."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Serviceberry: gifts should flow so that everyone has enough."
+  },
+  "P05": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "The Serviceberry treats abundance as gift to share, not solely earned property."
+  },
+  "P06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: treating land as property rather than gift drives ecological and social harm."
+  },
+  "P07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Allegiance to Gratitude: admires Haudenosaunee consensus and shared responsibility."
+  },
+  "P08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: old Indigenous teachings hold needed wisdom, which can be renewed alongside science."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Serviceberry: favours growing gift economies beside the current system to replace it over time."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on rulers' deceit."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Allegiance to Gratitude: public life and schooling should teach gratitude and responsibility."
+  },
+  "P12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Braiding Sweetgrass speaks of citizenship in a more-than-human community, yet stresses Potawatomi nationhood and place."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Serviceberry: market economies create scarcity and reward hoarding; gift economies serve life better."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Colonization and dispossession matter greatly, but her history also centers relationship and renewal."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Honorable Harvest: consent and mutual agreement should govern relations."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on punishment."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: the erasure of Indigenous peoples and the objectifying of nature hide within ordinary language and habits."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Inferred from Braiding Sweetgrass: modern society lost moral wisdom that Indigenous cultures preserved, though it can be recovered."
+  },
+  "C02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass tells the Seventh Fire prophecy but presents time as a circle and the future as our choice."
+  },
+  "C03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: consumer technology can cut us off from the land, though some tools can serve care."
+  },
+  "C04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass's Asters and Goldenrod: beauty asks and answers questions that science alone does not."
+  },
+  "C05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: change comes through communities, teachings and other species, not lone heroes."
+  },
+  "C06": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: consumer life leaves people cut off from land and trapped by wanting."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Inferred from her teaching and Braiding Sweetgrass: learning gratitude and plant knowledge from the land is vital."
+  },
+  "C08": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Learning the Grammar of Animacy: other beings are persons in their own right, not objects for our use."
+  },
+  "S01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass: knowledge brings responsibility, and restoration is its proper result."
+  },
+  "S02": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Braiding Sweetgrass offers stories as medicine for our broken relationship with earth, more than for private troubles."
+  },
+  "S03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Braiding Sweetgrass weaves science, Indigenous knowledge and story together while keeping each distinct."
+  },
+  "S04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Braiding Sweetgrass begins from trust in elders, stories and plants as teachers, though she tests claims scientifically."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Braiding Sweetgrass: she lives with tensions such as taking life in order to live, meeting them with gratitude."
+  },
+  "S06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear published view on overthinking."
+  }
+ }
+}

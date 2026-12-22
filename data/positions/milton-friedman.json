@@ -1,0 +1,598 @@
+{
+ "id": "milton-friedman",
+ "profile": {
+  "displayName": "Milton Friedman",
+  "dates": "1912–2006",
+  "blurb": "Free people trading voluntarily solve more problems than planners can. Government power should be small, scattered and judged by its results rather than its intentions.",
+  "primaryWork": {
+   "title": "Free to Choose",
+   "note": "Written with Rose Friedman for general readers, full of concrete examples."
+  },
+  "introBook": {
+   "title": "Milton Friedman: A Biography",
+   "author": "Lanny Ebenstein"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not publish a view on whether everything is physical."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No statement of his on a deeper reality behind appearances."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He wrote on economic change, not on change as the basic nature of reality."
+  },
+  "R04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never addressed metaphysical oneness."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He used mathematics and statistics but gave no view of their existence."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not write about purposes in nature."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never discussed whether mind is fundamental."
+  },
+  "R08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He gave no clear view on metaphysical determinism."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his positive economics, which finds regularities, though theories remain simplified and provisional."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address whether things have intrinsic natures."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Mind-independence is not a topic he took up."
+  },
+  "G01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Interviews describe him as an agnostic, neither affirming nor strongly denying God."
+  },
+  "G02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He expressed no view on nature as divine."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his stated agnosticism."
+  },
+  "G04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his agnosticism and reliance on testable evidence."
+  },
+  "G05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his agnosticism together with firm ethical commitment to individual freedom."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not publish a clear view about survival after death."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Rebirth does not appear in his work."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss the problem of evil."
+  },
+  "G09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He was agnostic but published no overall verdict on religion's effects."
+  },
+  "G10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his method of public argument, testing and data."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Methodology of Positive Economics: theories earn trust through predictions checked against experience."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address innate knowledge."
+  },
+  "K03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Methodology of Positive Economics: evidence can fail to disprove a hypothesis but can never prove it."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Methodology of Positive Economics judges theories by predictions, not realistic assumptions, though about usefulness more than truth itself."
+  },
+  "K05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his claim that positive economics is in principle independent of ethical position."
+  },
+  "K06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his faith in empirical testing, though economics includes judgment and practical knowledge."
+  },
+  "K07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Methodology of Positive Economics stresses better predictions, not a claim that models picture reality exactly."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Methodology of Positive Economics says facts are chosen through theory, but remains committed to empirical checks."
+  },
+  "K09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "\"The Methodology of Positive Economics\": discovery may be creative, but hypotheses must face systematic evidence."
+  },
+  "K10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Methodology of Positive Economics accepts theories with unrealistic assumptions if they predict well."
+  },
+  "K11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Tyranny of the Status Quo stresses interest groups, but he trusted open evidence and argument."
+  },
+  "K12": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not offer a view about philosophical problems and language."
+  },
+  "K13": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his empirical method and criticism of policies defended without results."
+  },
+  "M01": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address mind and body."
+  },
+  "M02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss personal identity."
+  },
+  "M03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Capitalism and Freedom's emphasis on responsible individual choice."
+  },
+  "M04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of personal responsibility amid causal economic explanation."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not publish a clear view on conscious computers."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss explaining subjective experience."
+  },
+  "M07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on choice and responsibility, though he also acknowledged inherited talents."
+  },
+  "M08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He analyzed rational choice, not whether reason ought to govern feelings."
+  },
+  "M09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from economic methods that model purposeful choices, though he did not require conscious calculation."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss memory and identity."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No ultimate-self doctrine in his work."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Capitalism and Freedom relies on institutions that let imperfect people cooperate, not on goodness."
+  },
+  "H02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Free to Choose uses self-interest broadly, including charitable and scientific aims as well as selfishness."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Free to Choose recognises natural differences as well as inequalities caused by background."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address human standing over animals."
+  },
+  "H05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Capitalism and Freedom treats the individual or family as basic, while recognising voluntary cooperation."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Free to Choose credits trade and industry with improving ordinary life."
+  },
+  "H07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Capitalism and Freedom: government must enforce rules, but most cooperation follows voluntary incentives and norms."
+  },
+  "H08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not develop a view of sex differences beyond opposing discrimination."
+  },
+  "H09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Accepted unequal abilities, but Capitalism and Freedom distrusts leaders over free people."
+  },
+  "H10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his use of incentives across societies, though institutions strongly change behaviour."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Capitalism and Freedom treats freedom as a basic value, though he was modest about proving ultimate morals."
+  },
+  "E02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of tyranny and defence of freedom across nations."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Usually judges policy by consequences, but Capitalism and Freedom also gives freedom independent importance."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never published a general stance on lying."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his focus on institutions and results rather than personal virtue."
+  },
+  "E06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not provide a theory of moral feeling or reason."
+  },
+  "E07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Capitalism and Freedom emphasises family and voluntary responsibility, though free trade benefits strangers."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not give a clear view of animal moral status."
+  },
+  "E09": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Free to Choose defends nonconformity, but he does not portray morality mainly as a tool against greatness."
+  },
+  "E10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Free to Choose defends pursuing one's own aims, while including charity and concern for others among them."
+  },
+  "E11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his warning that good intentions need freedom and good results."
+  },
+  "E12": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Capitalism and Freedom accepts police and national defense, while he fought conscription."
+  },
+  "E13": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not explain wrongdoing by ignorance."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Capitalism and Freedom: free people have different values, and politics should not force one ranking."
+  },
+  "L01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Capitalism and Freedom treats freedom and family as goods beyond mere pleasure."
+  },
+  "L02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Free to Choose: he rejects outsiders ranking what other people should enjoy."
+  },
+  "L03": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his support for people pursuing and satisfying their chosen wants."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Capitalism and Freedom says freedom does not tell people what their ultimate aims must be."
+  },
+  "L05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss whether virtue makes a prisoner happy."
+  },
+  "L06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not offer an ethic of acceptance."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Capitalism and Freedom leaves ultimate ends to individuals; he offers no cosmic theory of meaning."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not weigh life's suffering against joy."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He published no developed view about fearing death."
+  },
+  "L10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never ranked the contemplative life above others."
+  },
+  "L11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Free to Choose values opportunity and risk, but did not call suffering necessary for greatness."
+  },
+  "L12": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Free to Choose celebrates rising living standards and consumer choice."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Capitalism and Freedom defends the freedom to dissent and live differently."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his interest in practical freedom and prosperity."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Capitalism and Freedom makes the family a central social unit, but he did not rank life's deepest values."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on voluntary occupation and opportunity."
+  },
+  "P01": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Capitalism and Freedom: government is umpire and rule enforcer, necessary but strictly limited."
+  },
+  "P02": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Capitalism and Freedom largely follows Mill, with limited exceptions for children, the insane and neighbourhood effects."
+  },
+  "P03": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Free to Choose: equality of outcome conflicts with freedom, although markets often reduce inequality."
+  },
+  "P04": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Supported a negative income tax, but rejected organising society around equal outcomes."
+  },
+  "P05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Capitalism and Freedom finds redistribution by coercion hard to justify, yet accepts taxes and a basic safety net."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Capitalism and Freedom: private property helps disperse power and protect freedom."
+  },
+  "P07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Trusts people through markets more than elites, but limits majority politics by constitutional rules."
+  },
+  "P08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Valued tested institutions, but proposed radical reforms such as vouchers and ending the draft."
+  },
+  "P09": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Capitalism and Freedom prefers persuasion, competition and gradual constitutional reform to force."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Capitalism and Freedom: limits rulers and distrusts concentrated discretion, even with good intentions."
+  },
+  "P11": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Capitalism and Freedom: government should not impose citizens' ultimate values."
+  },
+  "P12": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Supported free international trade but treated nations and national defence as practical political units."
+  },
+  "P13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Capitalism and Freedom and Free to Choose: voluntary markets usually outperform political direction."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Free to Choose stresses voluntary mutual gain, though he condemned coercive political privilege."
+  },
+  "P15": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Capitalism and Freedom puts voluntary consent first, while accepting limited majority government."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his consequentialist approach to crime policy and opposition to drug prohibition."
+  },
+  "P17": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Capitalism and Freedom acknowledges prejudice, but expects competitive markets to reduce it better than controls."
+  },
+  "C01": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Saw great gains in freedom and prosperity, but warned that they can be reversed."
+  },
+  "C02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Capitalism and Freedom sees freedom as rare and fragile, not history's assured destination."
+  },
+  "C03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Free to Choose praises technical progress for improving ordinary people's lives."
+  },
+  "C04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never claimed that art surpasses science as a source of truth."
+  },
+  "C05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Free to Choose praises individual innovators, though decentralised markets matter more than heroes."
+  },
+  "C06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Capitalist societies brought unusual freedom, but Free to Choose warns of expanding government."
+  },
+  "C07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Free to Choose places great hope in better schooling through choice, not education alone."
+  },
+  "C08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Capitalism and Freedom treats environmental harm through human costs, with no stated intrinsic value of nature."
+  },
+  "S01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Capitalism and Freedom offers ideas ready for policy change, while positive economics must remain objective."
+  },
+  "S02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not define philosophy as therapy."
+  },
+  "S03": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Valued unified economic theory, but The Methodology of Positive Economics favours useful simple models over completeness."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his demand for evidence against official claims, not total private doubt."
+  },
+  "S05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Capitalism and Freedom sees conflicting freedoms as requiring compromise, without celebrating contradictions."
+  },
+  "S06": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his faith in open argument and careful economic reasoning."
+  }
+ }
+}

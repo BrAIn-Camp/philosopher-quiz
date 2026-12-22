@@ -1,0 +1,598 @@
+{
+ "id": "john-calvin",
+ "profile": {
+  "displayName": "John Calvin",
+  "dates": "1509–1564",
+  "blurb": "Nothing falls outside God's will, from the fall of a sparrow to who is saved. True wisdom is knowing God and knowing ourselves, and the whole of ordinary life belongs to his glory.",
+  "primaryWork": {
+   "title": "Institutes of the Christian Religion",
+   "note": "His life's work; start with the opening chapters and Book III on Christian living."
+  },
+  "introBook": {
+   "title": "John Calvin: A Very Short Introduction",
+   "author": "Jon Balserak"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Institutes I.15: God is spirit and the soul is an immortal, incorporeal essence."
+  },
+  "R02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Institutes: the world is a shadow compared with heavenly life, but it is a real theatre of God's glory."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Institutes: earthly things are fleeting, but God and his decree never change."
+  },
+  "R04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Institutes I.15: rejects the Manichean and Servetus view that souls are portions of God's substance."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not address the status of mathematical objects."
+  },
+  "R06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Institutes I.14-16: God made and directs every creature to its appointed end by his providence."
+  },
+  "R07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Created matter is real and good; God is spirit but the world is not made of mind."
+  },
+  "R08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Institutes I.16-17: nothing happens by chance; every event is governed by God's secret plan, not Stoic fate."
+  },
+  "R09": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Institutes I.5: creation displays wise order, but sin blinds us and God's counsel is incomprehensible."
+  },
+  "R10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: each thing has the nature God assigned it and sustains, not merely relations to others."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: creation depends upon God alone, not human perception."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Institutes I.3: a sense of divinity is engraved on every human heart."
+  },
+  "G02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Institutes I.5: calling nature God confuses the Creator with his works; attacks Lucretius and Virgil's world soul."
+  },
+  "G03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Institutes I: nature leaves people without excuse, but true knowledge needs Scripture and the Spirit's testimony."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Institutes III.2: faith is sure knowledge revealed by the Spirit, beyond the mind's own capacity."
+  },
+  "G05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Institutes III.23: God's will is the highest rule of righteousness; what he wills is right."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Psychopannychia and Institutes I.15: the immortal soul stays awake after death, awaiting resurrection."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Institutes III: one life, election from eternity, resurrection and final judgment."
+  },
+  "G08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Institutes I.17-18: afflictions come from God's fatherly or just hand; murmuring against him is impious."
+  },
+  "G09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Institutes: human religion is an idol factory, yet true piety is the source of every good."
+  },
+  "G10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Institutes I.9: attacks fanatics who leave Scripture for inner spirit; God teaches through his Word."
+  },
+  "K01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Institutes: saving knowledge comes from Scripture and the Spirit; the sense of God is inborn."
+  },
+  "K02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Institutes I.3 and II.2: sense of divinity and natural law are implanted in human minds."
+  },
+  "K03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Institutes III.2: faith is sure and certain knowledge, though believers fight doubts."
+  },
+  "K04": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from Institutes: truth rests upon God's authority, not on useful outcomes."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Institutes I.7: Scripture is self-authenticating truth for all, above the judgment of any age or Church."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Institutes I.6: without Scripture's spectacles our knowledge of God is blurred."
+  },
+  "K07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Genesis commentary and Institutes II.2: astronomy and medicine are gifts of the Spirit that show God's works."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Institutes: sin darkens the mind about God, but earthly things are reliably known."
+  },
+  "K09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Institutes: trust neither feelings nor bare reason but the Word, sealed inwardly by the Spirit."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Fallen human judgment recoils at predestination; Scripture must overrule it."
+  },
+  "K11": {
+   "score": 0,
+   "confidence": 1,
+   "basis": "Institutes IV: he accuses popes of ruling doctrine by tyranny, yet holds that truth rests on scripture and no human power makes it."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Institutes: disputes concern God and sin; he dislikes scholastic word battles but not as the main issue."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Institutes I.7-8: Scripture needs no proof, though supporting reasons exist; rejects implicit faith without knowledge."
+  },
+  "M01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Institutes I.15: the soul is an incorporeal substance set in the body as in a house."
+  },
+  "M02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Institutes I.15: the soul is a created, enduring essence."
+  },
+  "M03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Institutes II.2-5: the will is bound to sin; he would drop the term free will altogether."
+  },
+  "M04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Institutes II.3-5: people sin necessarily yet willingly, so they are justly blamed."
+  },
+  "M05": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred: understanding belongs to an immortal soul created by God alone."
+  },
+  "M06": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Inferred from Institutes I.15: the soul's workings show something divine beyond bodily explanation."
+  },
+  "M07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Institutes III.21-24: our condition is settled by creation, fall and God's eternal election."
+  },
+  "M08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Institutes I.15: reason was created to govern the appetites; after the fall only Spirit-led reason can."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Institutes II.1-2: the heart has hidden recesses of vanity and self-flattery we do not see."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred: personal identity belongs to the soul God made, not to recollection."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Institutes III.11 against Osiander: even union with Christ involves no mingling of essence with God."
+  },
+  "H01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Institutes II.1: the whole person from head to foot is overwhelmed by sin."
+  },
+  "H02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Institutes II.2 and III.7: by nature we rush into self-love; only grace gives self-denial."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Institutes II.1: we carry inherited corruption from the womb."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Institutes I.15: humans bear God's image, with reason and immortality above brute animals."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Institutes III.7 and II.2: we are bound together as one body; humans are social by nature."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Institutes II.2: arts, law and civil order are gifts of the Spirit; corruption comes from Adam."
+  },
+  "H07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Institutes II.7 and IV.20: law bridles those who would otherwise rage without restraint."
+  },
+  "H08": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Commentaries on Genesis and 1 Timothy: woman's subjection follows the order of creation."
+  },
+  "H09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Institutes IV.20 and II.2: God equips certain people to govern and assigns callings."
+  },
+  "H10": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Institutes: corruption since Adam is the same in every age until renewal in Christ."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Institutes II.8 and IV.20: the moral law is the eternal rule of righteousness for all nations."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Institutes IV.20: nations may differ in statutes, but all must be measured by the same equity."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Institutes II.8: right is what God's law commands, whatever the outcome."
+  },
+  "E04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Commentary on Joshua 2: Rahab's lie, though for a good purpose, was still wrong."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Institutes: inward integrity counts, but the rule is God's law, not self-formed character."
+  },
+  "E06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Institutes II.2: natural law is known by conscience and reason; fallen feeling misleads."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Institutes II.8: whole human race is neighbour, though closer ties bring closer duties."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Animals were made for human use, though he forbids treating them cruelly."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred: God's law binds great and small and humbles pride."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Institutes III.7: we are not our own; self-denial is the sum of Christian life."
+  },
+  "E11": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Institutes: charity matters greatly, but piety toward God is the first foundation of righteousness."
+  },
+  "E12": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Institutes IV.20: magistrates may wage just war and execute criminals."
+  },
+  "E13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Institutes II.2: explicitly rejects Plato's claim that sin is only ignorance."
+  },
+  "E14": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred: God's glory outranks everything and his law orders all duties."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Institutes III.7-10: human good is union with God; living for pleasure is condemned."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Values heavenly contemplation and learning above bodily comforts, while allowing lawful delight in food."
+  },
+  "L03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Institutes III.3 and III.10: disordered desire is sin, but God gives food, colour and wine for enjoyment."
+  },
+  "L04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Geneva Catechism: life's chief end is to know and glorify God, in whom blessedness then lies."
+  },
+  "L05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Institutes III.8: believers can rejoice under poverty, illness and prison because the cross is from God."
+  },
+  "L06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Institutes I.17: knowing providence brings gratitude, patience and incredible freedom from worry."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Geneva Catechism: God made us to glorify him."
+  },
+  "L08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Institutes III.9: this life is troubled and full of misery, though it is also God's kindness."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Institutes III.9: believers should await death and resurrection with joy, though natural shudder is real."
+  },
+  "L10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Institutes III.6: doctrine must pass into the heart and life, not merely be grasped by intellect."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Institutes III.8: bearing the cross trains patience and obedience, though not for personal greatness."
+  },
+  "L12": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Institutes III.10: use the world sparingly and bear poverty patiently, yet enjoy gifts without austerity."
+  },
+  "L13": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Institutes III.7: we are not our own; obey God against society but never follow the self."
+  },
+  "L14": {
+   "score": 1,
+   "confidence": 2,
+   "basis": "Institutes III.9 teaches contempt for the present life beside the life to come; III.10 allows grateful use of its gifts."
+  },
+  "L15": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Commentary on Luke 14: love of family must yield to God, though kinship duties are holy."
+  },
+  "L16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Institutes III.10: every calling, however humble, shines before God."
+  },
+  "P01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Institutes IV.20: civil government is as necessary as bread, water, sun and air."
+  },
+  "P02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Institutes IV.20: magistrates must also uphold worship and punish blasphemy; he defended Servetus's execution."
+  },
+  "P03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Second Corinthians commentary: God wants proportion so none have excess while others lack, but not equality."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sermons and the diaconate demand care for the poor as a duty, not equal arrangement."
+  },
+  "P05": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Institutes IV.20: taxes are lawful public support, though rulers must not waste the people's blood."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Institutes IV.1 and II.8: private property is ordained; attacks Anabaptist community of goods."
+  },
+  "P07": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Institutes IV.20: prefers aristocracy tempered with popular election, distrusting both tyranny and the crowd."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Prefatory Address to Francis I: custom is no authority against Scripture, though he honours early church fathers."
+  },
+  "P09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Institutes IV.20: private persons must obey even wicked rulers; only lesser magistrates may resist."
+  },
+  "P10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: magistrates may be severe as God's ministers, but are bound to truth and equity."
+  },
+  "P11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Institutes IV.20: government should foster piety, morals and right worship, not just peace."
+  },
+  "P12": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: believers are pilgrims whose first citizenship is heaven; he served an international refugee church."
+  },
+  "P13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Letter on usury permits modest interest, but he backed regulation of prices, loans and exploitation."
+  },
+  "P14": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: history unfolds God's providence and the Church's warfare, not class struggle."
+  },
+  "P15": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Institutes IV.20: rulers hold power from God, though he likes election of magistrates and pastors."
+  },
+  "P16": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Institutes IV.20: magistrates execute God's vengeance, while church discipline aims at repentance."
+  },
+  "P17": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Preached against the rich crushing the poor, but regarded ranks and male headship as divinely ordered."
+  },
+  "C01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Institutes: human corruption persists; any improvement is God's grace, not a historical trend."
+  },
+  "C02": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Institutes: providence directs all history toward Christ's kingdom and final judgment."
+  },
+  "C03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Modern technology is outside his horizon and he drew no parallel conclusions."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Institutes: art is God's gift and creation's beauty reveals him, but images teach falsehood in worship."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Institutes I.18: even great rulers are instruments of God's hidden hand."
+  },
+  "C06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He makes no claim comparing social freedom in different eras."
+  },
+  "C07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Founded the Geneva Academy and catechised children, but only the Spirit cures the human heart."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Genesis commentary and Institutes: creation is a theatre of God's glory, yet made chiefly for humankind."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Institutes: knowledge of God must yield obedience, and he reordered Geneva accordingly."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he offers consolation, but true wisdom is knowledge of God and self, not mental healing."
+  },
+  "S03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Institutes ordered doctrine into a unified whole, but he stops where Scripture is silent."
+  },
+  "S04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rejects human tradition only by appeal to Scripture; God's word needs no human proof."
+  },
+  "S05": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Institutes III.23: predestination and responsibility both stand; learned ignorance before God's hidden counsel."
+  },
+  "S06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Institutes III.21: curious speculation is a labyrinth, yet disciplined study of Scripture is essential."
+  }
+ }
+}

@@ -1,0 +1,598 @@
+{
+ "id": "dorothy-day",
+ "profile": {
+  "displayName": "Dorothy Day",
+  "dates": "1897–1980",
+  "blurb": "God is met in the poor, and love must be practised in person, daily and at real cost. War, greed and the impersonal state all betray that love.",
+  "primaryWork": {
+   "title": "The Long Loneliness",
+   "note": "Her own warm, direct account of conversion, community and radical politics."
+  },
+  "introBook": {
+   "title": "All Is Grace: A Biography of Dorothy Day",
+   "author": "Jim Forest"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Long Loneliness: orthodox Catholic faith in God, the soul and the sacraments."
+  },
+  "R02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Sees Christ hidden in the poor and a supernatural order, but affirms the created, visible world as good."
+  },
+  "R03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Catholic faith in an unchanging God beneath a life of upheaval."
+  },
+  "R04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Mystical Body of Christ makes all one, but persons remain distinct in her personalism."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She never discussed the status of mathematics."
+  },
+  "R06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her Catholic belief that creation is ordered to God."
+  },
+  "R07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her sacramental Catholicism: God is spirit, but created matter is real and good."
+  },
+  "R08": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Personalism and Catholic teaching: free personal decision, not determinism, changes society; she rejected Marxist inevitability."
+  },
+  "R09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Catholic faith in a created order, though she stressed love over speculation."
+  },
+  "R10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Catholic personalism: each person has a God-given dignity not made by relations."
+  },
+  "R11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from ordinary Catholic realism about creation; the world depends on God, not on human perception."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Long Loneliness and From Union Square to Rome: her conversion and lifelong Catholic faith."
+  },
+  "G02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Loved nature and was led by it to its Creator, but she worships a personal God."
+  },
+  "G03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Accepted Church teaching, but The Long Loneliness describes joy, beauty and gratitude, not proofs, bringing her to God."
+  },
+  "G04": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Long Loneliness and On Pilgrimage: faith, prayer and grace reach what argument cannot."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her God-centred ethics, though she honoured the goodness of radicals without faith."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Her Catholic Worker columns pray for the dead and affirm eternal life."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from orthodox Catholic belief in one life, judgment and resurrection."
+  },
+  "G08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Long Loneliness and columns: suffering pained her deeply but drew her to the crucified Christ."
+  },
+  "G09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Criticized church wealth and scandal, but gave her life as an obedient Catholic."
+  },
+  "G10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Valued contemplative prayer and silence, but also Scripture, liturgy and works of mercy."
+  },
+  "K01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her reliance on revelation, Church teaching and prayer as well as experience."
+  },
+  "K02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from From Union Square to Rome, where she felt haunted by God from childhood, without a theory of innate knowledge."
+  },
+  "K03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Her columns express settled certainty in the Catholic faith."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Little Way: fidelity, not success or results, shows whether work is right."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from her obedience to Catholic dogma as true for all."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Faith, prayer, literature and love disclose what science cannot."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She did not write on whether science describes ultimate reality."
+  },
+  "K08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She did not consider whether minds distort things in themselves."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Long Loneliness: heart and love led her to God before arguments, though she honored study."
+  },
+  "K10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Calls the folly of the Cross and Sermon on the Mount above prudent worldly sense."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her radical journalism and criticism of the press, schools and wartime propaganda."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her focus on spiritual and practical realities rather than verbal puzzles."
+  },
+  "K13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Faith as gift and trust runs through The Long Loneliness."
+  },
+  "M01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Catholic soul and body union; soul is spiritual yet embodied person matters."
+  },
+  "M02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from Catholic personalism: each person is a lasting, unique child of God."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Catholic Worker personalism: each of us is free and responsible to act now."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from her pity for people shaped by poverty, along with a stress on personal responsibility."
+  },
+  "M05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her belief in the spiritual soul and unique human person."
+  },
+  "M06": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her Catholic view of the soul as more than a scientific object."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Conversion and daily choices make us, though grace and God's image come first."
+  },
+  "M08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Values discipline, will and duty over feeling, but love ranks above reason."
+  },
+  "M09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "She did not develop a view on unconscious motives."
+  },
+  "M10": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Catholic belief in an enduring soul known by God."
+  },
+  "M11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from orthodox Catholicism: we are made for union with God but not identical with God."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Peter Maurin's goal, which she shared, was a society where it is easier to be good; sin remains real."
+  },
+  "H02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Loaves and Fishes and columns show real voluntary generosity and sacrifice."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Social conditions matter greatly, but her personalism insists on soul, freedom and grace."
+  },
+  "H04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Catholic belief that humans are made in God's image."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Long Loneliness: the only solution to loneliness is love, and love comes with community."
+  },
+  "H06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Shared Peter Maurin's green revolution, farming communes and criticism of industrial civilization."
+  },
+  "H07": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Catholic Worker anarchism preferred mutual aid and personal responsibility to coercion."
+  },
+  "H08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Lived independently and led a movement, but wrote warmly of distinct motherhood and disliked feminism's individualism."
+  },
+  "H09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Accepted saints, Maurin as leader and church hierarchy, but community of equals and personal initiative."
+  },
+  "H10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from belief in original sin alongside hope for conversion and new social relations."
+  },
+  "E01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Gospel commandments and Catholic teaching bind regardless of opinion."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from her universal Catholic ethics and condemnation of war by every nation."
+  },
+  "E03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Held to nonviolence and the works of mercy whatever the apparent results, seeking fidelity over success."
+  },
+  "E04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from her Catholic moral seriousness and distrust of deceit, though she did not write a full theory."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Holiness and love matter most, but she also kept Church rules strictly."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Love and compassion drive her ethics, though commandments and doctrine give its standard."
+  },
+  "E07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Catholic Worker writings: every stranger is Christ, and the Mystical Body crosses nations."
+  },
+  "E08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Catholic view of human dignity, with reverence for creation and simple living."
+  },
+  "E09": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from her admiration for saints and ordinary works of mercy rather than superior individuals."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Loaves and Fishes: voluntary poverty and self-giving are the heart of Christian life."
+  },
+  "E11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Loaves and Fishes and columns: love in action, through the works of mercy, is the centre."
+  },
+  "E12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Catholic Worker columns of 1941 and 1942: pacifist even after Pearl Harbor, on the Sermon on the Mount."
+  },
+  "E13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from her Catholic view that sin involves the will as well as blindness."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Love of God and neighbor orders all; she obeyed the Gospel over country."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Joy in God and service, not pleasure, is good; gave up a beloved partner for faith."
+  },
+  "L02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Loved Dostoevsky, opera and beauty, but valued bread and shelter for the poor as holy."
+  },
+  "L03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Accepts Christian detachment, but love and longing for God are central rather than evils."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Speaks of duty of delight, yet life's end is love of God and holiness."
+  },
+  "L05": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Loaves and Fishes and jail writings: joy can live beside voluntary poverty and prison."
+  },
+  "L06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "On Pilgrimage: trust Providence, pray and do the little task before you."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Long Loneliness: meaning is found in God, not invented."
+  },
+  "L08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Saw enormous misery, but urged the duty of delight and recovered joy in ordinary things."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from her Christian hope of eternal life, though she grieved and took death seriously."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Her life and writings put works of mercy and prayer before intellectual contemplation alone."
+  },
+  "L11": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Long Loneliness and columns show sacrifice and suffering as schools of love."
+  },
+  "L12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Loaves and Fishes: voluntary poverty is a freely chosen good, unlike destitution."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Long Loneliness: followed conscience into radicalism, conversion and jail, but not self-expression for its own sake."
+  },
+  "L14": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Retreat notes accept detachment, while her sacramental faith loves creation and stays with the world's poor."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Long Loneliness treasures family love, but widens it into God and community."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Peter Maurin and the Catholic Worker: work as gift, craft and service, not mere wage labour."
+  },
+  "P01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Christian anarchism: distrusts Holy Mother State; personal responsibility should replace it."
+  },
+  "P02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from her anarchist respect for conscience together with acceptance of Church moral authority."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Catholic Worker writings oppose wealth amid destitution and call for shared goods."
+  },
+  "P04": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Her preferential concern for Christ in the poor makes the worst-off the first concern."
+  },
+  "P05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "She refused federal income taxes over war and rejected state welfare, but holds surplus belongs to the poor."
+  },
+  "P06": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Favoured distributist small ownership and common goods while attacking capitalist greed."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Supported strikers, unions and self-organised communities; distrusted political elites."
+  },
+  "P08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Deeply faithful to Catholic tradition, but used it to criticise customs of class and war."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Wanted a revolution of the heart and radical social change, but only nonviolently."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Rejects raison d'état and war lies in favor of Gospel means."
+  },
+  "P11": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Wanted goodness made easier through community and personalism, not state welfare or control."
+  },
+  "P12": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Catholic Worker columns during war refuse to put nation before universal brotherhood in Christ."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Catholic Worker opposes capitalism, but also distrusts state planning."
+  },
+  "P14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Sides with workers and records strikes, but rejects class war for love and conversion."
+  },
+  "P15": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Anarchist about state and bosses, but accepted the teaching authority of the Catholic Church."
+  },
+  "P16": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Prison writings oppose punishment and ask mercy and redemption."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Long Loneliness and columns expose class and racial injustice; she engaged less with feminism."
+  },
+  "C01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her work amid war and poverty: change needs conversion, not automatic progress."
+  },
+  "C02": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Christian hope gives history an end in God, but she rejected inevitable secular progress."
+  },
+  "C03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Shared Maurin's criticism of machines and industrialism that separate people from craft and land."
+  },
+  "C04": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Long Loneliness: natural and artistic beauty helped open her to God."
+  },
+  "C05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Praised Thérèse's little way: small daily acts of love matter more than great figures."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Industrial wage slavery, war state and conscription bind modern people."
+  },
+  "C07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Roundtable discussions for clarification of thought and newspaper mattered, though love must accompany them."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from her sacramental love of sea, land and creation as God's gifts."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Catholic Worker programme: clarify thought in order to practise mercy and remake society."
+  },
+  "S02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from her view of thought as a guide to truth, prayer and action."
+  },
+  "S03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Accepted Catholic doctrine but offered witness and practice, not a system of her own."
+  },
+  "S04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Trusted Church teaching and lived faith rather than methodical doubt."
+  },
+  "S05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "The Long Loneliness and columns keep joy and suffering, obedience and protest together."
+  },
+  "S06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Often warns that abstract talk must give way to works of mercy and prayer."
+  }
+ }
+}

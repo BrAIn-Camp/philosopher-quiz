@@ -1,0 +1,595 @@
+{
+ "id": "david-graeber",
+ "profile": {
+  "displayName": "David Graeber",
+  "dates": "1961–2020",
+  "blurb": "Our society is something we make, and we could just as easily make it differently. People already cooperate freely every day; debt, bosses and bureaucracy persuade us that we cannot.",
+  "primaryWork": {
+   "title": "Debt: The First 5,000 Years",
+   "note": "A lively history that overturns what you assumed about money and obligation."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "\"What's the Point If We Can't Have Fun?\": rejects reductive mechanism and entertains play and freedom reaching down through nature."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Radical Alterity Is Just Another Way of Saying 'Reality', which defends one real world we never fully know."
+  },
+  "R03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Toward an Anthropological Theory of Value draws on Heraclitus and sees things as patterns of action and process."
+  },
+  "R04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his stress on creative persons and social relations, not a single hidden unity."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not publish a clear view on the existence of mathematical objects."
+  },
+  "R06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "What's the Point If We Can't Have Fun? suggests play for its own sake runs through nature, not fixed goals."
+  },
+  "R07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "\"What's the Point If We Can't Have Fun?\" considers panpsychism sympathetically, without claiming matter is unreal."
+  },
+  "R08": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "What's the Point If We Can't Have Fun? prefers self-organising freedom to mechanistic determinism."
+  },
+  "R09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Radical Alterity essay: reality is precisely what can never be completely captured in our descriptions."
+  },
+  "R10": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Toward an Anthropological Theory of Value: persons and things are formed through social action and relations."
+  },
+  "R11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Radical Alterity essay, following Bhaskar's critical realism: reality exists independently of what we know of it."
+  },
+  "G01": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his anthropological, materialist outlook; he did not campaign for atheism."
+  },
+  "G02": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "What's the Point If We Can't Have Fun? finds freedom in nature but does not make nature divine."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his secular outlook and doubt that reasoning captures reality completely."
+  },
+  "G04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his anthropology, which takes religious ideas seriously as thought without endorsing revelation."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from Debt: moral principles emerge through communism, exchange and hierarchy between people."
+  },
+  "G06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never affirmed or denied personal survival after death clearly."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Rebirth was described ethnographically, not advanced as his view."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss suffering as evidence about God."
+  },
+  "G09": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Debt shows religions both sanctifying obligation and inspiring debt relief and resistance."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his view that dialogue, not solitary stillness, is where thought happens."
+  },
+  "K01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Built arguments on ethnography and history, but critical realism adds structures not directly observed."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address innate knowledge."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Radical Alterity essay: our knowledge of reality is always incomplete."
+  },
+  "K04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his critical realism, which separates truth from social success."
+  },
+  "K05": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Radical Alterity essay rejects many separate realities, while learning from every culture's perspective."
+  },
+  "K06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His anthropology treats non-Western thought and dialogue as real sources of insight."
+  },
+  "K07": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Critical realism allows real scientific discovery, but What's the Point attacks ideology inside evolutionary science."
+  },
+  "K08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "\"Radical Alterity\": knowledge is partial and mediated, but this does not erase an independent world."
+  },
+  "K09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Utopia of Rules defends imagination, but he argued through evidence and reason."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Debt attacks the barter myth; Bullshit Jobs questions assumptions about work and markets."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Dawn of Everything and Utopia of Rules: dominant histories and bureaucratic facts can serve power."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Debt: confusing words matter, but behind them lie real power and moral relations."
+  },
+  "K13": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Demanded evidence against myths, but defended acting on hope and possibility without proof."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "What's the Point If We Can't Have Fun? rejects mind as a separate thing imposed on matter."
+  },
+  "M02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his value theory and The Dawn of Everything, where selves are made through relations and dialogue."
+  },
+  "M03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "What's the Point and The Dawn of Everything defend real freedom to act, refuse and create."
+  },
+  "M04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his ethics of action, while resisting explanations that reduce persons to causes."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He joked about missing robots in The Utopia of Rules, but gave no clear view on machine consciousness."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from What's the Point: mechanistic science cannot say why fun is fun, though a better science might."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Dawn of Everything: humans collectively make themselves, rather than following a fixed nature."
+  },
+  "M08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Debt and Utopia of Rules criticize treating rational calculation as superior to human emotion and creativity."
+  },
+  "M09": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Utopia of Rules and Debt expose assumptions we live by without noticing, more social than Freudian."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss memory loss and identity."
+  },
+  "M11": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his naturalistic and social view of the self."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Are You an Anarchist? says people can be reasonable without coercion; The Dawn of Everything rejects simple goodness."
+  },
+  "H02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Debt and What's the Point: everyday communism and play show self-interest is not the basic motive."
+  },
+  "H03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Dawn of Everything: society shapes people, but they remain self-conscious creative agents, not blank slates."
+  },
+  "H04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "What's the Point If We Can't Have Fun? sees play and freedom shared with animals."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Toward an Anthropological Theory of Value and Debt: people create one another through social relations."
+  },
+  "H06": {
+   "score": -1.5,
+   "confidence": 3,
+   "basis": "The Dawn of Everything rejects the Rousseauian fall story, while criticising states and domination."
+  },
+  "H07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Are You an Anarchist?: people behave decently without threat of force."
+  },
+  "H08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Dawn of Everything and feminist writings show varied, socially made gender arrangements."
+  },
+  "H09": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Direct Action and The Democracy Project reject natural rulers in favour of consensus and equality."
+  },
+  "H10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Dawn of Everything: people repeatedly changed social forms; no single human nature dictates inequality."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his firm condemnation of slavery and domination, without a formal theory of moral truth."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Radical Alterity essay and activism reject relativism that protects local authorities from criticism."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Fragments of an Anarchist Anthropology: means must embody the freedom they seek."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not make a general rule about protective lies."
+  },
+  "E05": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Values practices of care and freedom more than either character or rules."
+  },
+  "E06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his stress on care and empathy, especially the interpretive labour of the powerless."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Debt and Direct Action: solidarity should pass borders, though concrete relationships remain important."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He valued animal play but did not clearly compare animal and human suffering."
+  },
+  "E09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Debt attacks conventional morality for serving creditors, not for holding back exceptional individuals."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Debt and Bullshit Jobs value mutual aid and care above self-interest."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Debt and Bullshit Jobs: caring for others lies near the center of worthwhile human life."
+  },
+  "E12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Direct Action favours avoiding harm to persons but supports varied resistance tactics, not absolute pacifism."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his emphasis on structural violence and power, not simple ignorance."
+  },
+  "E14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Fragments of an Anarchist Anthropology: consensus works with incommensurable views rather than one ranking."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "What's the Point values play and freedom for their own sake, not pleasure alone."
+  },
+  "L02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his defence of ordinary play and ridicule of status ranking."
+  },
+  "L03": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his view of desire and imagination as creative powers."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his making freedom and care, not happiness, the central aims."
+  },
+  "L05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Debt and Bullshit Jobs, where oppression causes real moral and psychic damage."
+  },
+  "L06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Direct Action: challenge oppressive structures instead of accepting them as uncontrollable."
+  },
+  "L07": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Toward an Anthropological Theory of Value: people create value together through action, not alone."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not weigh total suffering against joy."
+  },
+  "L09": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He published no clear view about fearing death."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Bullshit Jobs and Direct Action place care, play and political creation alongside thinking."
+  },
+  "L11": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his criticism of the idea in Bullshit Jobs that suffering at work builds character."
+  },
+  "L12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from his anarchism of shared abundance and pleasure, not austerity."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Dawn of Everything and Direct Action prize freedom to disobey and invent new ways of living."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his political commitment to remaking the shared world."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Debt and Bullshit Jobs: caring relationships make human life worthwhile, though solidarity reaches beyond intimates."
+  },
+  "L16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Bullshit Jobs: meaningful, useful and caring work matters, but compulsory work should not define existence."
+  },
+  "P01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Are You an Anarchist? and Fragments: people can organise without a coercive state."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from anarchist freedom, though he preferred collective consent to a state-enforced rule."
+  },
+  "P03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Debt and The Democracy Project attack extreme wealth and the power it buys."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his egalitarian politics, although he rejected distribution managed from above."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Debt argues that everything we have depends on others; he criticised taxes when backed by state violence."
+  },
+  "P06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Dawn of Everything links private property to sacred exclusion and domination, but resists a single root cause."
+  },
+  "P07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Democracy Project: direct democracy lets ordinary people govern themselves."
+  },
+  "P08": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Learns from many traditions, but The Dawn of Everything celebrates deliberate social experiment."
+  },
+  "P09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Revolutions in Reverse favours direct action and building alternatives over violent seizure of the state."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Fragments and Direct Action reject rulers and means that contradict free ends."
+  },
+  "P11": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred: government should not impose virtue; shared decision-making should educate freely."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Direct Action and essays support global movement against borders and national power."
+  },
+  "P13": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Debt: markets have been founded and maintained by states; he rejects both state planning and corporate capitalism."
+  },
+  "P14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Debt centres creditors and debtors, but The Dawn of Everything stresses creativity beyond inevitable conflict."
+  },
+  "P15": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Fragments of an Anarchist Anthropology and The Democracy Project reject authority without free agreement."
+  },
+  "P16": {
+   "score": 2.5,
+   "confidence": 1,
+   "basis": "Inferred from his anarchist opposition to prisons and state violence."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Utopia of Rules and Debt: structural violence and power shape ordinary lives and imagination."
+  },
+  "C01": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Dawn of Everything rejects both a steady rise and a simple fall."
+  },
+  "C02": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Dawn of Everything rejects evolutionary stages and any inevitable direction in history."
+  },
+  "C03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Of Flying Cars and the Declining Rate of Profit: capitalism steered technology toward control, but technology could liberate."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from his defence of play and imagination as revealing possibilities missed by economic reason."
+  },
+  "C05": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Democracy Project and The Dawn of Everything stress collective creativity over great leaders."
+  },
+  "C06": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Dawn of Everything finds modern people losing freedoms to move, disobey and reshape society."
+  },
+  "C07": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Bullshit Jobs and Utopia of Rules, which locate problems in power and bureaucracy, not ignorance."
+  },
+  "C08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from What's the Point, where natural beings act as ends in themselves."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Fragments of an Anarchist Anthropology and Direct Action join theory to building a freer society."
+  },
+  "S02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his treatment of thought as social analysis and creation of possibilities."
+  },
+  "S03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Fragments of an Anarchist Anthropology wants low theory for practical problems, not one total theory."
+  },
+  "S04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Debt's questioning of received stories, though knowledge grows through dialogue rather than private proof."
+  },
+  "S05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Consensus and Radical Alterity essay accept lasting differences and unfinished understanding."
+  },
+  "S06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his delight in debate, imagination and theoretical play."
+  }
+ }
+}

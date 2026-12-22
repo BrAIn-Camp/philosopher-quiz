@@ -1,0 +1,598 @@
+{
+ "id": "teilhard-de-chardin",
+ "profile": {
+  "displayName": "Pierre Teilhard de Chardin",
+  "dates": "1881–1955",
+  "blurb": "The universe is still being born, growing from matter to life to thought. Everything is slowly drawn together by love toward a final unity in God, which he called the Omega Point.",
+  "primaryWork": {
+   "title": "The Phenomenon of Man",
+   "note": "His full story of evolution, from atoms to human thought and beyond."
+  },
+  "introBook": {
+   "title": "Spirit of Fire: The Life and Vision of Teilhard de Chardin",
+   "author": "Ursula King"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Phenomenon of Man: everything has a within; psychic energy is not reducible to physical energy alone."
+  },
+  "R02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Divine Milieu: God shines through matter; the material world is holy, not a pale copy."
+  },
+  "R03": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Phenomenon of Man: evolution is a condition all thought must meet; the universe is a genesis."
+  },
+  "R04": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "He seeks unity, but union differentiates: persons are heightened, not dissolved, in Omega."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address the status of mathematical objects."
+  },
+  "R06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Phenomenon of Man: evolution has a direction, orthogenesis, toward complexity-consciousness and Omega."
+  },
+  "R07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Heart of Matter and Phenomenon: spirit is what matter becomes, and energy is basically psychic; matter is not unreal."
+  },
+  "R08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Phenomenon of Man: evolution gropes by chance, and at the human stage free choice can fail."
+  },
+  "R09": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Phenomenon of Man: the universe is coherent and thinking can see its pattern of convergence."
+  },
+  "R10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "\"My Fundamental Vision\": to be is to unite or be united; yet union deepens each element's own being."
+  },
+  "R11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Phenomenon of Man: consciousness is present within all matter, so a mindless world is an abstraction; prehuman past is real."
+  },
+  "G01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Christian faith central in The Divine Milieu; Omega is a personal, transcendent God."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Divine Milieu sees the world as filled with God, but he denies pantheism that dissolves God into nature."
+  },
+  "G03": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Phenomenon of Man argues to Omega from evolution, not by pure reason alone."
+  },
+  "G04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "How I Believe: faith in the world leads on to Christ's revelation beyond what science shows."
+  },
+  "G05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Without an Omega guaranteeing the future, human effort and moral action would lose sense; moral energy depends on God."
+  },
+  "G06": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Phenomenon of Man: consciousness, being irreversible, survives in Omega beyond death."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Christian framework: single personal lives converge on God; he does not teach reincarnation."
+  },
+  "G08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Phenomenon of Man appendix: evil is a statistical by-product of an unfinished universe, not evidence against God."
+  },
+  "G09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "\"How I Believe\": religion supplies evolution's indispensable faith and energy; it must renew itself, not vanish."
+  },
+  "G10": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Divine Milieu is mystical, but he sought to put his vision in scientific and public words."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Phenomenon of Man claims only to see and describe phenomena, though faith extends vision."
+  },
+  "K02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He says almost nothing on whether knowledge is innate."
+  },
+  "K03": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "How I Believe treats faith as reasoned confidence without demonstration, yet his sense of convergence is firm."
+  },
+  "K04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "How I Believe: the truth of a view shows in its coherence and power to activate human effort."
+  },
+  "K05": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from the noosphere: human thought converges on a common truth; perspectives add to one another."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Science and religion are two phases of one complete act of knowledge in The Phenomenon of Man."
+  },
+  "K07": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Phenomenon of Man: science reveals evolution as the real shape of the world, always enlarging vision."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Opening of The Phenomenon of Man: observer and world shape each other, but seeing can still deepen."
+  },
+  "K09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "\"How I Believe\" starts from primary intuition of the world, but he claims consistency with scientific reasoning."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: evolution and the within of things demand a leap past ordinary static perception."
+  },
+  "K11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not analyse power's shaping of knowledge."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his evolutionary synthesis: philosophical questions concern the universe's structure and destiny, not words."
+  },
+  "K13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "\"How I Believe\": defends a faith ahead of proof, while seeking its reasonableness in phenomena."
+  },
+  "M01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Heart of Matter: spirit and matter are two states of one stuff; yet the soul survives separation."
+  },
+  "M02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Phenomenon of Man: the person is a reflective, incommunicable centre that union intensifies."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Phenomenon of Man: reflective humans can now choose whether to carry evolution forward."
+  },
+  "M04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Building the Earth: responsibility arises within a long causal evolution."
+  },
+  "M05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: he saw computers aiding the noosphere's thinking, but linked consciousness to living centred complexity."
+  },
+  "M06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "The Phenomenon of Man: outward physical science misses the within, which a wider science can include."
+  },
+  "M07": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Humanity makes itself now, but within a long evolutionary drive and divine attraction."
+  },
+  "M08": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Divine Milieu and Human Energy: passion and love should be harnessed and transformed, not ruled by cold reason."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: he stresses deep currents of evolutionary energy running below reflective awareness."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He never treated identity through loss of memory."
+  },
+  "M11": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The self reaches its fullness in union with Omega, but stays distinct because union differentiates."
+  },
+  "H01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Optimistic about human direction, though evil and refusal are real; Phenomenon of Man."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Human Energy: love is a universal force that draws beyond egoism."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: humans inherit evolutionary structures; culture and education add a new layer."
+  },
+  "H04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Phenomenon of Man: reflection is a threshold that opens an entirely new sphere, the noosphere."
+  },
+  "H05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Phenomenon of Man: egoism and isolation are dead ends; we personalise through union."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Future of Man: planetary civilisation is evolution's advance, not a fall from nature."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his trust in love and shared aim as cohesive forces over coercion."
+  },
+  "H08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "L'Éternel Féminin gives woman a natural spiritual role as attraction and unifying love."
+  },
+  "H09": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from writings on unequal races and elites leading evolution; he expects an advancing vanguard."
+  },
+  "H10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Phenomenon of Man and The Future of Man: humanity is still evolving into the ultra-human."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Inferred from his view that the convergence toward Omega gives action an objective direction."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred: values are judged by whether they promote union and consciousness, though cultures contribute."
+  },
+  "E03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Human Energy and other essays: good is what brings greater consciousness and unity, a forward-looking measure."
+  },
+  "E04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not discuss lying to protect others."
+  },
+  "E05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Divine Milieu stresses attitude and devotion, but also the actual work done."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Love is central, but it is a cosmic energy joined with thought, not mere sentiment."
+  },
+  "E07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Building the Earth: solidarity should reach all humanity, though he rarely compares family claims."
+  },
+  "E08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: he ranks human consciousness far above animals and centres his concern on human progress."
+  },
+  "E09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: morality must become dynamic and unite people; it does not mainly protect the exceptional."
+  },
+  "E10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Divine Milieu: self-development must pass into self-giving and communion."
+  },
+  "E11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Love is the highest moral energy, but his ethics is about building and uniting more than pity."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "War essays find spiritual meaning at the front, though he hopes humanity will outgrow war."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: resistance to union and refusal are possible, though wider vision should convert people."
+  },
+  "E14": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he expects values to converge in Omega, though he knows tensions between God and world."
+  },
+  "L01": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Reflections on Happiness sets pleasure-seeking below growth and love."
+  },
+  "L02": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Reflections on Happiness ranks the joy of growing and loving above comfort."
+  },
+  "L03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Divine Milieu affirms desire and passion for the world as fuel for God."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Reflections on Happiness: happiness comes as a by-product of growing, loving and surrendering to something greater."
+  },
+  "L05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Divine Milieu: passivities and diminishments can become communion with God."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Divine Milieu: after fighting evil fully, we adore God in what cannot be changed."
+  },
+  "L07": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Phenomenon of Man: life has an evolutionary direction that we discover and join."
+  },
+  "L08": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Acknowledges world's groaning but sees suffering as cost of an overall ascending creation."
+  },
+  "L09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Divine Milieu: death is a critical point of transformation and union with God."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Research is a sacred duty in The Phenomenon of Man and other essays, but union and love crown it."
+  },
+  "L11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Divine Milieu and essay on suffering: effort and trial fuel growth."
+  },
+  "L12": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: praises detachment but also using and developing the earth's riches."
+  },
+  "L13": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Held to his ideas despite censorship but obeyed his superiors and did not break with the Church."
+  },
+  "L14": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Divine Milieu: attachment and detachment alternate; God is reached through the world, not by leaving it."
+  },
+  "L15": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Human Energy: personal love matters, yet it should widen into universal and divine love."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Divine Milieu: human work itself, however ordinary, is a way to God and completes creation."
+  },
+  "P01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: he trusts attraction and shared purpose over coercive order, though needs organisation."
+  },
+  "P02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he defends persons but expects shared organisation for evolution, not a harm-only limit."
+  },
+  "P03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from hopes of a united humanity sharing earth's resources, though he rarely discusses class."
+  },
+  "P04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: his standard is humanity's collective ascent rather than the worst-off in particular."
+  },
+  "P05": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his collective view of earth's resources and humanity."
+  },
+  "P06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred: he finds isolation and lack of a shared spirit, not property, the main problem."
+  },
+  "P07": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Admires democratic ideals and personal dignity, but his talk of elites and scientific organisation pulls the other way."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Future of Man: truth lies ahead in evolution's advance, though Christian tradition remains vital."
+  },
+  "P09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred: he respects revolutionary energy but seeks convergence rather than class war."
+  },
+  "P10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not address the ethics of rulers' deceit."
+  },
+  "P11": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred: society should organise research and spiritual growth, not only security."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Building the Earth: the age of nations is past; we must build the earth."
+  },
+  "P13": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "The Future of Man: supports planetary planning and organized research over scattered individualism."
+  },
+  "P14": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Phenomenon of Man: history is a rise of consciousness and convergence, not class struggle."
+  },
+  "P15": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: totality must be freely chosen, but he accepted Church authority."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He does not discuss punishment's aims in his works."
+  },
+  "P17": {
+   "score": null,
+   "confidence": 0,
+   "basis": "He did not analyse hidden structures of class, race or gender oppression."
+  },
+  "C01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Future of Man: humanity rises spiritually, despite wars and setbacks."
+  },
+  "C02": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Phenomenon of Man: evolution and history converge on Omega."
+  },
+  "C03": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "The Future of Man: machines, radio and computers bind the noosphere and free minds to advance."
+  },
+  "C04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Art expresses the feeling of the world's spiritual energy; science and mysticism matter more in his work."
+  },
+  "C05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Human evolution is a collective tide, though pioneers and Christ focus it."
+  },
+  "C06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred: rising complexity widens human choice, but totalitarian collectivism threatens it."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Future of Man's essay on education: education transmits and advances humanity's collective consciousness."
+  },
+  "C08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Divine Milieu: matter is holy; still, nature finds its peak in human consciousness."
+  },
+  "S01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Human Energy: we are now called to steer evolution, not merely watch it."
+  },
+  "S02": {
+   "score": -2,
+   "confidence": 1,
+   "basis": "Inferred: his thought is a cosmic synthesis and call to action, not therapy."
+  },
+  "S03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Phenomenon of Man aims at one coherent vision of matter, life, mind and God."
+  },
+  "S04": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "\"How I Believe\": begins with trust in the world and convergent faith, not methodical doubt."
+  },
+  "S05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "His project reconciles science and faith, matter and spirit; tensions converge in the end."
+  },
+  "S06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Phenomenon of Man: to think and see more is to be more; reflection is life's advance."
+  }
+ }
+}

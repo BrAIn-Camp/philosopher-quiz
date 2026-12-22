@@ -1,0 +1,595 @@
+{
+ "id": "steven-pinker",
+ "profile": {
+  "displayName": "Steven Pinker",
+  "dates": "born 1954",
+  "blurb": "He sees people as evolved creatures with a rich inborn nature, capable of both cruelty and cooperation. Reason, science and humane institutions have made life measurably better, and can keep doing so.",
+  "primaryWork": {
+   "title": "Enlightenment Now",
+   "note": "His fullest statement of why reason, science and humanism improve human life."
+  },
+  "introBook": null
+ },
+ "answers": {
+  "R01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "How the Mind Works: mind is information processing in the brain, with no soul; Enlightenment Now adopts a naturalistic worldview."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Inferred from Enlightenment Now: science studies this one natural world; there is no higher realm behind it."
+  },
+  "R03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Discusses entropy but does not make change the basic metaphysical fact."
+  },
+  "R04": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his scientific naturalism, which has no place for mystical oneness."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Blank Slate takes mathematical realism seriously, comparing moral truths to numbers that our minds evolved to grasp."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Enlightenment Now: the laws of nature have no goals, and natural selection only mimics design."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from How the Mind Works: consciousness depends on brain activity and is not the stuff of the universe."
+  },
+  "R08": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "The Blank Slate: genes and environment affect behaviour by probabilities rather than fixing it."
+  },
+  "R09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now: the commitment of science is that the world is intelligible, though our minds need tools and institutions to understand it."
+  },
+  "R10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on relational ontology."
+  },
+  "R11": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Inferred from Rationality and Enlightenment Now: there is an objective reality that beliefs can get right or wrong."
+  },
+  "G01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Enlightenment Now argues there is no good reason to believe God exists; he is openly atheist."
+  },
+  "G02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Enlightenment Now: humanism needs no object of worship, natural or supernatural."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now reviews and rejects the cosmological, ontological and design arguments."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Enlightenment Now: faith means believing without good reason, and so conflicts with reason."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Enlightenment Now and The Blank Slate use Plato's Euthyphro to show morality cannot rest on God's command."
+  },
+  "G06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "How the Mind Works and The Blank Slate: the mind is what the brain does and ends with it."
+  },
+  "G07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from his denial of any soul that could outlive the body."
+  },
+  "G08": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now treats the problem of evil as a serious objection to a benevolent, all-powerful God."
+  },
+  "G09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Better Angels and Enlightenment Now blame religion for much cruelty while granting some religious movements did good."
+  },
+  "G10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Rationality: claims to truth must be open to statement, argument and test."
+  },
+  "K01": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Language Instinct and The Blank Slate reject pure empiricism; Rationality adds logic and mathematics as sources of knowledge."
+  },
+  "K02": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "The Language Instinct and How the Mind Works: we are born with a language faculty and intuitive ideas of objects, number and minds."
+  },
+  "K03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now and Rationality: we are fallible, and beliefs should be held with degrees of confidence."
+  },
+  "K04": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Rationality separates useful or comforting myths from beliefs that are actually true."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Blank Slate and Rationality attack relativism: objective truth exists even if no one has perfect access to it."
+  },
+  "K06": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now defends a broad view of science alongside philosophy, reason and the humanities."
+  },
+  "K07": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Enlightenment Now: scientific knowledge is a triumph that genuinely explains the world, though always open to correction."
+  },
+  "K08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Stuff of Thought: inborn concepts frame our thinking, but science and metaphor let us get past their limits."
+  },
+  "K09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rationality: intuition is prone to bias, and tools of reasoning correct it."
+  },
+  "K10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Rationality defends everyday good sense but shows it goes wrong about probability, statistics and causation."
+  },
+  "K11": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Blank Slate and Enlightenment Now reject postmodern claims that knowledge is mainly a product of power."
+  },
+  "K12": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "How the Mind Works suggests hard philosophical puzzles come from limits of our evolved minds, not mainly from language."
+  },
+  "K13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Rationality endorses the ideal that beliefs should rest on good grounds, citing Bertrand Russell."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Blank Slate attacks the Ghost in the Machine: mind is brain activity."
+  },
+  "M02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Blank Slate: the sense of a single inner controller is partly an illusion produced by many brain systems."
+  },
+  "M03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Blank Slate rejects an uncaused chooser, but keeps choice as a real, complex brain process."
+  },
+  "M04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Blank Slate: explaining behaviour does not excuse it, and responsibility works because people respond to consequences."
+  },
+  "M05": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "How the Mind Works: thinking is computation machines could perform, but whether they would have feelings remains puzzling."
+  },
+  "M06": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "How the Mind Works, following Colin McGinn, suggests subjective experience may stay beyond our minds' grasp."
+  },
+  "M07": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Blank Slate: genes and chance shape personality and talent far more than fashionable theories admit."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Better Angels and Rationality: self-control and reason should govern impulse, though goals themselves come from desires."
+  },
+  "M09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "How the Mind Works and The Blank Slate: evolved motives and self-deception operate largely outside awareness."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published position on identity through memory loss."
+  },
+  "M11": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Rejects mystical self; person is an evolved brain's activity."
+  },
+  "H01": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Better Angels of Our Nature: we have inner demons as well as better angels."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "How the Mind Works: genes being selfish does not make people selfish; love and generosity are genuine."
+  },
+  "H03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Blank Slate is a book-length attack on this idea."
+  },
+  "H04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "How the Mind Works: humans are evolved animals, but with unusual powers of language, reasoning and cooperation."
+  },
+  "H05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Blank Slate rejects the view that the individual is a creation of society, while accepting we are social."
+  },
+  "H06": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Blank Slate and Better Angels reject the noble savage: earlier societies were more violent and poorer."
+  },
+  "H07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Blank Slate and Better Angels: when policing vanishes, as in the 1969 Montreal strike, violence quickly rises."
+  },
+  "H08": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "The Blank Slate's chapter on gender: several average differences between the sexes have biological roots."
+  },
+  "H09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Abilities differ innately, but political equality does not depend on sameness."
+  },
+  "H10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Blank Slate: human nature is universal and stable; Better Angels says institutions change which parts are expressed."
+  },
+  "E01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Blank Slate and Better Angels lean toward moral realism, grounded in the logic of impartial, mutually beneficial reasoning."
+  },
+  "E02": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now condemns moral relativism; societies that respect human flourishing are better."
+  },
+  "E03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Enlightenment Now defends utilitarian thinking as a sound public morality, while valuing rights as safeguards."
+  },
+  "E04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Stuff of Thought and Rationality: indirect speech, politeness and some concealment serve good ends."
+  },
+  "E05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Enlightenment Now: judges conduct and institutions by human flourishing more than by personal virtue."
+  },
+  "E06": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Better Angels: sympathy helps, but the escalator of reason widens moral concern more reliably than empathy."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Better Angels praises the expanding circle and impartiality, while The Blank Slate sees family love as natural and valuable."
+  },
+  "E08": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Better Angels welcomes concern for animals but doubts their interests will or should fully equal human ones."
+  },
+  "E09": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now attacks Nietzsche's contempt for ordinary morality as repellent and incoherent."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Enlightenment Now: no one can demand that only their own interests count; humanism rests on impartial concern."
+  },
+  "E11": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Better Angels: empathy is one better angel but is biased, so reason, norms and rights must do more."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Better Angels: a state's limited force prevents greater violence, and self-defence can be legitimate."
+  },
+  "E13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Better Angels: violence also springs from predation, dominance, revenge and sadism, though ideology and error play a part."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Blank Slate accepts a tragic vision: freedom, equality and other goods trade off and cannot all be maximised."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now lists life, health, knowledge, freedom, love and rich experience as goods, not pleasure alone."
+  },
+  "L02": {
+   "score": 1,
+   "confidence": 1,
+   "basis": "Art and knowledge count as flourishing, though he explains art partly as pleasure technology."
+  },
+  "L03": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred: suffering comes from entropy, disease and violence, not desire."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now: happiness matters, but meaning, freedom and knowledge matter as well."
+  },
+  "L05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Enlightenment Now: poverty and pain matter; material conditions improve lives."
+  },
+  "L06": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Enlightenment Now: problems are inevitable but solvable, so the stress is on solving them."
+  },
+  "L07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Enlightenment Now: the universe has no purpose for us, but humans can find purpose in flourishing and helping others."
+  },
+  "L08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now: evidence shows most people report being happy, and life has greatly improved."
+  },
+  "L09": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Enlightenment Now: life is better than death, and longer lives are a central achievement."
+  },
+  "L10": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Knowledge and reason are intrinsic goods, but one among many of flourishing."
+  },
+  "L11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No published claim that hardship is needed for greatness."
+  },
+  "L12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now defends material progress and mocks romantic scorn for consumer comforts."
+  },
+  "L13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Better Angels and Enlightenment Now praise individual freedom over conformity to tribe and tradition."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from Enlightenment Now: the goal is flourishing in this world, not release from it."
+  },
+  "L15": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Blank Slate and Enlightenment Now treat love of family and friends as a leading human good among others."
+  },
+  "L16": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now counts meaningful work and less drudgery among the marks of progress."
+  },
+  "P01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Better Angels: Hobbes was largely right that a Leviathan reduces violence, though it must be democratic and limited."
+  },
+  "P02": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Inferred from Better Angels: defends classical liberal freedom and criticises punishing victimless acts."
+  },
+  "P03": {
+   "score": -2.0,
+   "confidence": 3,
+   "basis": "Enlightenment Now: inequality is not itself a basic part of wellbeing; what matters is that people have enough."
+  },
+  "P04": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now stresses lifting the poor and social spending, following a have-enough view rather than strict maximin."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now praises social spending in every rich country and rejects libertarian extremes."
+  },
+  "P06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now: markets and property helped end mass poverty, while communist abolition brought disaster."
+  },
+  "P07": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Enlightenment Now: democracy works mainly by removing bad governments peacefully; voters are poorly informed and expertise matters."
+  },
+  "P08": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Enlightenment Now: progress comes from questioning tradition, though The Blank Slate respects some conservative insights."
+  },
+  "P09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Better Angels: violent revolutions usually end badly, and nonviolent movements succeed more often."
+  },
+  "P10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Better Angels: condemns raison d'etat cruelty and prizes accountable, rights-bound government."
+  },
+  "P11": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Government should enable flourishing and rights, not moral perfection by dogma."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now and Better Angels favour cosmopolitanism over nationalism."
+  },
+  "P13": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now credits markets with vast gains but insists on regulation and social spending."
+  },
+  "P14": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Enlightenment Now rejects seeing society as zero-sum struggle; history is better read as problem-solving."
+  },
+  "P15": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Government should rest on consent by social contract, yet police and taxes bind individuals."
+  },
+  "P16": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "The Blank Slate and Better Angels: punishment is justified chiefly by deterrence, though the desire for just deserts is a useful adaptation."
+  },
+  "P17": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now argues bigotry has declined sharply and criticises theories that see hidden oppression everywhere."
+  },
+  "C01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Better Angels of Our Nature: violence, cruelty and prejudice have declined over the centuries."
+  },
+  "C02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now: progress is real but is no mystical force or destiny; it depends on human effort."
+  },
+  "C03": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Enlightenment Now: technology has given longer, richer lives and more leisure; panic over it is overblown."
+  },
+  "C04": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now values the arts but wants them joined with science, not treated as a rival source of truth."
+  },
+  "C05": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Inferred from Better Angels: ideas, institutions and broad trends drive change, though single leaders can cause catastrophe."
+  },
+  "C06": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Enlightenment Now: democracy, rights and choices have expanded to historic highs."
+  },
+  "C07": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Enlightenment Now: education makes people healthier, more tolerant and more democratic."
+  },
+  "C08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Enlightenment Now backs a humanistic environmentalism that protects nature largely for the sake of people."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now: knowledge should be applied to enhance flourishing, though understanding is also good in itself."
+  },
+  "S02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his view of philosophy as part of rational inquiry continuous with science."
+  },
+  "S03": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Enlightenment Now and The Blank Slate favour consilience, linking the humanities and sciences."
+  },
+  "S04": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Enlightenment Now: do not accept claims on authority or tradition; but trust well-tested expert institutions."
+  },
+  "S05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Blank Slate accepts tragic trade-offs, and How the Mind Works accepts possibly unsolvable puzzles, but reason should shrink them."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Rationality: thinking well leads to better lives and a better world."
+  }
+ }
+}

@@ -532,7 +532,7 @@
       el("div", { class: "about" }, [note ? el("p", { class: "lead", text: note.blurb }) : el("div", { class: "missing" }, [
         el("p", { text: "The description and book list didn’t load. The match is still right." }),
         el("button", { type: "button", text: "Try again", onclick: function () { location.reload(); } })])].concat(extra.map(function (t) { return el("p", { class: "lead", text: t }); }))),
-      el("dl", {}, [["Lived", p.y], ["Known for", p.k]].concat(fields).map(function (f) {
+      el("dl", {}, [/^born /i.test(p.y) ? ["Born", p.y.slice(5)] : ["Lived", p.y], ["Known for", p.k]].concat(fields).map(function (f) {
         return el("div", {}, [el("dt", { text: f[0] }), el("dd", { text: f[1] })]);
       }))
     ]);

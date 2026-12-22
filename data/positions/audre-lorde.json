@@ -1,0 +1,598 @@
+{
+ "id": "audre-lorde",
+ "profile": {
+  "displayName": "Audre Lorde",
+  "dates": "1934–1992",
+  "blurb": "She saw differences of race, sex, age and sexuality as sources of creative power, not threats. Deep feeling, including anger and joy, is a form of knowledge that must be spoken and turned into action.",
+  "primaryWork": {
+   "title": "Sister Outsider",
+   "note": "Short essays and speeches holding her most influential ideas."
+  },
+  "introBook": {
+   "title": "Warrior Poet: A Biography of Audre Lorde",
+   "author": "Alexis De Veaux"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Uses of the Erotic: the spiritual is a real dimension of life, joined to body and politics."
+  },
+  "R02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Speaks of depths within us, not of a truer world behind this one."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "A Burst of Light and \"The Transformation of Silence\": living means continual change, growth and becoming."
+  },
+  "R04": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "\"Age, Race, Class, and Sex\": differences are real and creative; trouble comes from denying them."
+  },
+  "R05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed the existence of numbers."
+  },
+  "R06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on purposes in nature."
+  },
+  "R07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed whether reality is mental."
+  },
+  "R08": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Transformation of Silence: we can choose to speak and so change what happens."
+  },
+  "R09": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "\"Poetry Is Not a Luxury\": criticizes the European idea that living is a problem for reason to solve."
+  },
+  "R10": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred: identities are shaped by relations of power, yet each person has a deep self to define."
+  },
+  "R11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed a mind-independent world."
+  },
+  "G01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Poems in The Black Unicorn call on West African goddesses, but whether literally or as symbols is unclear."
+  },
+  "G02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Uses of the Erotic and The Black Unicorn: sacred power lies within life, body and earth."
+  },
+  "G03": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her distrust of abstract reason as the path to deep truths."
+  },
+  "G04": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Poetry Is Not a Luxury: spiritual feeling reaches truths before ideas do, though this is not religious faith."
+  },
+  "G05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Sister Outsider: her ethics rests on human need, feeling and justice, not God's command."
+  },
+  "G06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from A Burst of Light: speaks of her work and energy continuing in others, not clearly of a surviving soul."
+  },
+  "G07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on rebirth."
+  },
+  "G08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Did not discuss the problem of evil."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: critical of patriarchal Christianity in the Open Letter to Mary Daly, but drew strength from African spirituality."
+  },
+  "G10": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Transformation of Silence into Language and Action: deep feeling must be put into words, as poetry does."
+  },
+  "K01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Sister Outsider grounds knowledge in lived experience and feeling, more than detached observation."
+  },
+  "K02": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Poetry Is Not a Luxury: each woman holds an ancient, deep reserve of feeling and power."
+  },
+  "K03": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on certainty."
+  },
+  "K04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Sister Outsider: truth is tested by honest feeling and speaking, not usefulness alone."
+  },
+  "K05": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Open Letter to Mary Daly and Age, Race, Class, and Sex: white women's experience is wrongly presented as everyone's."
+  },
+  "K06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Inferred from Poetry Is Not a Luxury: poetry and feeling are vital ways of knowing."
+  },
+  "K07": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed scientific realism."
+  },
+  "K08": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Poetry Is Not a Luxury: the quality of light by which we examine our lives shapes what we see."
+  },
+  "K09": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "Poetry Is Not a Luxury: feeling is the source of knowledge; but she told Adrienne Rich rationality is also needed."
+  },
+  "K10": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from \"The Uses of Anger\": accepted common sense often carries unexamined racism and sexism."
+  },
+  "K11": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Master's Tools and Age, Race, Class, and Sex: dominant groups define whose knowledge counts."
+  },
+  "K12": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred: real oppression, not verbal confusion, lies behind the questions she cares about."
+  },
+  "K13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from Uses of the Erotic: deep feeling can rightly guide us before outside proof exists."
+  },
+  "M01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Uses of the Erotic refuses to split body, mind and spirit."
+  },
+  "M02": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "Age, Race, Class, and Sex: she has many parts, but insists on joining them into one whole self."
+  },
+  "M03": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "\"The Transformation of Silence\": we can choose to speak and act despite fear."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Uses of Anger: people are taught racism, yet remain answerable for changing it."
+  },
+  "M05": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed machine thought."
+  },
+  "M06": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed scientific accounts of consciousness."
+  },
+  "M07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Scratching the Surface: if we do not define ourselves, others will define us, to our loss."
+  },
+  "M08": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "Uses of the Erotic and Poetry Is Not a Luxury: deep feeling should guide us and not be ruled by reason."
+  },
+  "M09": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Uses of the Erotic and Eye to Eye: unrecognised feelings, power and self-hatred lie deep within us."
+  },
+  "M10": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Never addressed identity through memory loss."
+  },
+  "M11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear counterpart in her thought."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred from Eye to Eye: people hold great creative power but also absorb hatred and cruelty."
+  },
+  "H02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Sister Outsider: shared power and care among women are real."
+  },
+  "H03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Age, Race, Class, and Sex: we are all programmed to respond to difference with fear, yet have an inner core."
+  },
+  "H04": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated comparison of humans with other animals."
+  },
+  "H05": {
+   "score": 2.0,
+   "confidence": 3,
+   "basis": "The Master's Tools: without community there is no liberation, though each person's difference must be kept."
+  },
+  "H06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Poetry Is Not a Luxury contrasts the European mode of living with older, non-European ways in touch with feeling."
+  },
+  "H07": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Sister Outsider: blames domination, not lack of punishment, for harm."
+  },
+  "H08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Inferred from Man Child and Age, Race, Class, and Sex: gender roles are taught and can be changed."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "\"Learning from the 60s\": rejects waiting for a single charismatic leader; everyone must act."
+  },
+  "H10": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Learning from the 60s and other essays: old patterns within us are deep, but can be changed."
+  },
+  "E01": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Sister Outsider: oppression is wrong whoever approves of it, though truth is spoken from differing positions."
+  },
+  "E02": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "\"An Open Letter to Mary Daly\" and African essays respect cultures, yet she condemns practices harming women, including genital cutting."
+  },
+  "E03": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "The Master's Tools: oppressive methods cannot bring real change even when they win for a while."
+  },
+  "E04": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Transformation of Silence: honesty is vital; no absolute rule stated."
+  },
+  "E05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Uses of the Erotic: living from inner depth makes us responsible, more than outer rules do."
+  },
+  "E06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Uses of the Erotic: deep feeling gives an inner measure of what is right for us."
+  },
+  "E07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "\"Grenada Revisited\" and A Burst of Light: responsibility extends to South African and Caribbean women; she also stresses her own people."
+  },
+  "E08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on animal suffering."
+  },
+  "E09": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: conventional morality suppresses women, queer and Black people, not exceptional individuals."
+  },
+  "E10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "A Burst of Light calls self-care self-preservation and political warfare, serving shared struggle rather than selfishness."
+  },
+  "E11": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Uses of Anger: anger can serve justice; guilt and polite sympathy often do not."
+  },
+  "E12": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Grenada Revisited and essays on South Africa: supports peoples who fight for liberation."
+  },
+  "E13": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "\"The Uses of Anger\": racism persists through fear, guilt and benefit, not ignorance alone; the oppressed need not teach."
+  },
+  "E14": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Age, Race, Class, and Sex: differences are many and should not be forced into one ranking."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Uses of the Erotic separates deep satisfaction from mere sensation, which she calls pornographic."
+  },
+  "L02": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Uses of the Erotic: building a bookcase, dancing and writing a poem can share the same deep joy."
+  },
+  "L03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Uses of the Erotic: desire, fully felt, is a source of power and guidance."
+  },
+  "L04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Uses of the Erotic: joy is vital, but so are work, truth and change."
+  },
+  "L05": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from The Cancer Journals: joy is possible within pain, but injustice and illness must be fought."
+  },
+  "L06": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "The Cancer Journals and A Burst of Light: face mortality honestly, but do not become passive or silent."
+  },
+  "L07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Scratching the Surface: we must define our lives ourselves, though meaning is found deep within."
+  },
+  "L08": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No clear stated balance of suffering and joy."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Cancer Journals and The Transformation of Silence: facing death freed her, though she admitted fear."
+  },
+  "L10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Poetry Is Not a Luxury: a life of thought without feeling and action is incomplete."
+  },
+  "L11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Cancer Journals and Eye to Eye: pain that is faced and used becomes strength; suffering alone does not."
+  },
+  "L12": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred: attacks profit and consumerism, but encourages deep wanting."
+  },
+  "L13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Sister Outsider: your silence will not protect you; define and speak as yourself."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Uses of the Erotic: live more fully in the body, work and love."
+  },
+  "L15": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Zami: A New Spelling of My Name: her life and self were formed by the women she loved."
+  },
+  "L16": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Uses of the Erotic: work should be a longed-for source of deep satisfaction, not only a duty for profit."
+  },
+  "P01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from Grenada Revisited and Apartheid U.S.A.: the state itself inflicts much of the violence."
+  },
+  "P02": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated general principle on limiting freedom."
+  },
+  "P03": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Inferred from Age, Race, Class, and Sex and Learning from the 60s: class oppression must end along with the rest."
+  },
+  "P04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Master's Tools: poor, Black, Third World and lesbian women must be at the centre."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from her condemnation of an economy built on profit instead of human need."
+  },
+  "P06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Age, Race, Class, and Sex: a profit economy needs outsiders as surplus people, but racism and sexism matter equally."
+  },
+  "P07": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "\"Learning from the 60s\": change is everyone's work and does not come from leaders or elites."
+  },
+  "P08": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "Honours West African and foremothers' traditions, while rejecting inherited patterns of oppression in Age, Race, Class, and Sex."
+  },
+  "P09": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Master's Tools calls for dismantling the whole house; Grenada Revisited defends the Grenadian revolution."
+  },
+  "P10": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Grenada Revisited condemns the lies told to justify the American invasion."
+  },
+  "P11": {
+   "score": null,
+   "confidence": 0,
+   "basis": "No stated view on government making citizens good."
+  },
+  "P12": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Essays such as Apartheid U.S.A. and Grenada Revisited put solidarity across borders above loyalty to the United States."
+  },
+  "P13": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Uses of the Erotic: a system defined by profit rather than human need is a horror."
+  },
+  "P14": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Age, Race, Class, and Sex: much of Western history sets dominant against subordinate groups."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from The Master's Tools: rejects power over others in favour of shared power."
+  },
+  "P16": {
+   "score": null,
+   "confidence": 0,
+   "basis": "Attacked police violence but did not state what punishment should aim at."
+  },
+  "P17": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Age, Race, Class, and Sex: oppression of many kinds is built in, and even feminists miss their own part in it."
+  },
+  "C01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Inferred from Learning from the 60s: gains are fragile and must be fought for again."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from Learning from the 60s: the future is made through daily work, not guaranteed."
+  },
+  "C03": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Inferred: criticises profit-driven society and medicine in The Cancer Journals more than technology itself."
+  },
+  "C04": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Poetry Is Not a Luxury: poetry gives name to what is still nameless, before it can become thought."
+  },
+  "C05": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Learning from the 60s warns against waiting for a single great leader."
+  },
+  "C06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from The Uses of Anger: she is not free while any woman is unfree."
+  },
+  "C07": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from The Master's Tools and her teaching: learning across difference is vital, but not enough without action."
+  },
+  "C08": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from A Burst of Light and her poems: deep respect for earth and living things."
+  },
+  "S01": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Transformation of Silence into Language and Action: words and thought must lead to change."
+  },
+  "S02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "The Cancer Journals and Eye to Eye use reflection for healing, always tied to political action."
+  },
+  "S03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Inferred from Age, Race, Class, and Sex: difference should be kept in play, not smoothed into one scheme."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "\"Age, Race, Class, and Sex\" and \"Eye to Eye\": unlearn what oppressive society planted in us; the test is feeling, not proof."
+  },
+  "S05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Master's Tools: difference is a store of needed opposites whose tension sparks creativity."
+  },
+  "S06": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "\"Poetry Is Not a Luxury\": thought cut off from feeling impoverishes life, but thought joined to feeling is needed."
+  }
+ }
+}

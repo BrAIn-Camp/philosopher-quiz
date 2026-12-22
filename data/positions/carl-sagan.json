@@ -1,0 +1,598 @@
+{
+ "id": "carl-sagan",
+ "profile": {
+  "displayName": "Carl Sagan",
+  "dates": "1934–1996",
+  "blurb": "We are star-stuff on a small, fragile planet, slowly learning how the cosmos works. Wonder and skepticism belong together, and caring for one another is up to us.",
+  "primaryWork": {
+   "title": "The Demon-Haunted World",
+   "note": "A warm, practical defence of science and clear thinking for everyone."
+  },
+  "introBook": {
+   "title": "Carl Sagan: A Life",
+   "author": "Keay Davidson"
+  }
+ },
+ "answers": {
+  "R01": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Cosmos and Dragons of Eden: we are collections of atoms, and mind is a consequence of brain anatomy."
+  },
+  "R02": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Cosmos: Plato's contempt for the observed world held back science; nature itself is reality."
+  },
+  "R03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Cosmos presents evolving stars, continents, species and universe, governed by stable laws."
+  },
+  "R04": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Cosmos stresses that we are star-stuff and kin to all life, but does not call separate things illusion."
+  },
+  "R05": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Contact and Cosmos, where mathematics works across civilizations, though its existence is not a settled doctrine."
+  },
+  "R06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Cosmos and Pale Blue Dot: evolution and astronomy show no built-in human or cosmic purpose."
+  },
+  "R07": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Dragons of Eden: mind is a consequence of the brain, not the stuff of the universe."
+  },
+  "R08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Works with natural causes but notes quantum chance; he did not defend complete determinism."
+  },
+  "R09": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Cosmos and Broca's Brain: the universe is orderly and knowable, though never completely."
+  },
+  "R10": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Emphasises evolutionary and physical connection, but not that things wholly lack natures."
+  },
+  "R11": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Pale Blue Dot: the universe existed long before us and was not made for our perception."
+  },
+  "G01": {
+   "score": -1.5,
+   "confidence": 3,
+   "basis": "The Varieties of Scientific Experience: finds no good evidence for a traditional God, while keeping agnostic openness."
+  },
+  "G02": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pale Blue Dot and The Varieties of Scientific Experience: cosmic grandeur deserves reverence, if God means natural law."
+  },
+  "G03": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "Varieties of Scientific Experience reviews the classic proofs and finds them unconvincing."
+  },
+  "G04": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World: extraordinary claims need evidence; faith alone is not a dependable route."
+  },
+  "G05": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Varieties of Scientific Experience and Billions and Billions ground ethics in human consequences and cooperation."
+  },
+  "G06": {
+   "score": -2.5,
+   "confidence": 3,
+   "basis": "Billions and Billions: he longed for an afterlife but found no evidence for it."
+  },
+  "G07": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World notes some claimed childhood memories deserve study, but he does not accept reincarnation."
+  },
+  "G08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Varieties of Scientific Experience raises suffering as a serious problem for a caring all-powerful God."
+  },
+  "G09": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World attacks superstition and persecution, but he sought religious allies for peace and the environment."
+  },
+  "G10": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Pale Blue Dot values awe, but truths should be expressed and tested publicly."
+  },
+  "K01": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World: observation and experiment test ideas, though imagination and mathematics help form them."
+  },
+  "K02": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "The Dragons of Eden describes inherited brain tendencies, not ready-made certain knowledge."
+  },
+  "K03": {
+   "score": 2.5,
+   "confidence": 3,
+   "basis": "The Demon-Haunted World: science never reaches absolute certainty and always remains correctable."
+  },
+  "K04": {
+   "score": 0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World: science earns trust because it delivers the goods, but what makes a claim true is that nature agrees."
+  },
+  "K05": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Cosmos and The Demon-Haunted World: natural laws are the same for every nation and culture."
+  },
+  "K06": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World: science is imperfect but the best tool we have for learning about nature."
+  },
+  "K07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Cosmos: successive scientific ideas bring better, though incomplete, understanding of the real universe."
+  },
+  "K08": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "The Demon-Haunted World stresses bias and misperception, while science partly corrects them."
+  },
+  "K09": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Dragons of Eden values intuition as a source of ideas, but critical thought must test them."
+  },
+  "K10": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Cosmos: relativity and quantum physics show that everyday intuition can mislead."
+  },
+  "K11": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World discusses political misuse of science, but insists free inquiry can correct it."
+  },
+  "K12": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his treatment of major questions as problems about the world and evidence."
+  },
+  "K13": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "The Demon-Haunted World: belief should fit the evidence, using a baloney detection kit."
+  },
+  "M01": {
+   "score": -3.0,
+   "confidence": 3,
+   "basis": "The Dragons of Eden: mind is what the brain does."
+  },
+  "M02": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Inferred from his brain-based account of mind, though he did not advance a no-self doctrine."
+  },
+  "M03": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Appeals to responsible choice, but The Dragons of Eden places thought inside natural causes."
+  },
+  "M04": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his naturalism together with strong appeals to human responsibility."
+  },
+  "M05": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Dragons of Eden takes machine intelligence seriously as a possible natural development."
+  },
+  "M06": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Dragons of Eden's hope that brain science can explain mind."
+  },
+  "M07": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "The Dragons of Eden recognises inherited brain structures but emphasises learning and cultural choice."
+  },
+  "M08": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Dragons of Eden: thoughtful parts of the brain should guide aggressive and ritual impulses."
+  },
+  "M09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Dragons of Eden recognises evolutionarily old and nonverbal processes beneath conscious language."
+  },
+  "M10": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Inferred from his linking of mind and personality to brain states."
+  },
+  "M11": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Cosmos: we are a way for the cosmos to know itself, but poetically, not mystical identity."
+  },
+  "H01": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Shadows of Forgotten Ancestors finds both violence and cooperation in our evolutionary inheritance."
+  },
+  "H02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Shadows of Forgotten Ancestors describes care and cooperation, not selfishness alone."
+  },
+  "H03": {
+   "score": -1.0,
+   "confidence": 2,
+   "basis": "The Dragons of Eden gives both genes and extragenetic learning important roles."
+  },
+  "H04": {
+   "score": -2.5,
+   "confidence": 2,
+   "basis": "Shadows of Forgotten Ancestors: humans are primates, different by degree rather than cosmic privilege."
+  },
+  "H05": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Cosmos and Pale Blue Dot: human knowledge is collective and species survival is social."
+  },
+  "H06": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Cosmos celebrates knowledge and civilization while warning against war and environmental harm."
+  },
+  "H07": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his faith in education and cooperation as well as laws."
+  },
+  "H08": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Shadows of Forgotten Ancestors and The Demon-Haunted World reject using biology to excuse women's exclusion."
+  },
+  "H09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Demon-Haunted World distrusts authority and leaders and defends democratic questioning."
+  },
+  "H10": {
+   "score": -0.5,
+   "confidence": 2,
+   "basis": "The Dragons of Eden sees durable evolved tendencies but emphasises learning and cultural change."
+  },
+  "E01": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Billions and Billions, which argues for widely valid ethical rules without divine commands."
+  },
+  "E02": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Values cultural variety but condemns slavery, sexism and genocide as moral error."
+  },
+  "E03": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Billions and Billions compares moral strategies partly by their consequences for cooperation and survival."
+  },
+  "E04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his consequence-minded ethics, despite his high regard for truth."
+  },
+  "E05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Values character and compassion, but also uses rules and consequences to judge action."
+  },
+  "E06": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Combines evolved sympathy with rational comparison of consequences."
+  },
+  "E07": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cosmos and Pale Blue Dot call for loyalty to the whole human species."
+  },
+  "E08": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Shadows of Forgotten Ancestors urges kinship and moral concern for other animals, without exact equality."
+  },
+  "E09": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his support for shared ethics, together with his defence of dissent."
+  },
+  "E10": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Billions and Billions rejects pure self-interest; urges concern for species and planet."
+  },
+  "E11": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Pale Blue Dot draws from our tiny planet a duty to treat one another kindly."
+  },
+  "E12": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Opposed nuclear war strongly, but Billions and Billions does not endorse absolute nonresistance."
+  },
+  "E13": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Values education, but Shadows of Forgotten Ancestors also stresses aggression and power."
+  },
+  "E14": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Inferred from Billions and Billions, which weighs competing moral strategies without absolute certainty."
+  },
+  "L01": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Inferred from his valuing of knowledge, love, survival and wonder beyond pleasure alone."
+  },
+  "L02": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from Cosmos, which gives understanding and wonder special importance."
+  },
+  "L03": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Inferred from his praise of curiosity, exploration and love."
+  },
+  "L04": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Inferred from his wide concern with understanding and human survival, not happiness alone."
+  },
+  "L05": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Billions and Billions finds love and gratitude amid grave illness, but does not minimise poverty or pain."
+  },
+  "L06": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Pale Blue Dot: face the universe as it is, not with comforting stories."
+  },
+  "L07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "Pale Blue Dot: we give our lives significance through the questions, courage and care we choose."
+  },
+  "L08": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Billions and Billions and his gratitude for life affirm joy despite risks."
+  },
+  "L09": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Billions and Billions rejects comforting illusions about death but expresses sorrow at leaving loved ones."
+  },
+  "L10": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Cosmos treats understanding the universe as one of humanity's noblest pursuits, alongside caring for life."
+  },
+  "L11": {
+   "score": 0.0,
+   "confidence": 1,
+   "basis": "Admired courage in discovery but did not treat hardship itself as necessary."
+  },
+  "L12": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Billions and Billions urges less waste, but he did not present simple living as the best life."
+  },
+  "L13": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World encourages questioning authority and following evidence despite pressure."
+  },
+  "L14": {
+   "score": -3.0,
+   "confidence": 1,
+   "basis": "Pale Blue Dot cherishes this world as the only home."
+  },
+  "L15": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "Contact and Billions and Billions: love makes the vast universe bearable."
+  },
+  "L16": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Inferred from his writings, which show science as deeply meaningful work."
+  },
+  "P01": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Demon-Haunted World distrusts state power and defends Bill of Rights; favors regulation on environment."
+  },
+  "P02": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World defends speech and inquiry, while Billions and Billions supports public environmental rules."
+  },
+  "P03": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Billions and Billions and Pale Blue Dot decry poverty and vast military spending."
+  },
+  "P04": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from his support for using public resources to reduce child poverty and disease."
+  },
+  "P05": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Supports public spending on science, health and children."
+  },
+  "P06": {
+   "score": -2.0,
+   "confidence": 1,
+   "basis": "Criticizes greed, not private property itself; favored democratic mixed economy."
+  },
+  "P07": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World defends democratic citizens, but says they need scientific education and expertise."
+  },
+  "P08": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World: inherited beliefs must meet evidence, however old."
+  },
+  "P09": {
+   "score": -1,
+   "confidence": 1,
+   "basis": "Admires American revolutionaries and civil disobedience, but urges peaceful democratic change."
+  },
+  "P10": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World insists on public honesty and accountability."
+  },
+  "P11": {
+   "score": 1.0,
+   "confidence": 1,
+   "basis": "Supports education for critical citizenship, but not state control of belief."
+  },
+  "P12": {
+   "score": 3.0,
+   "confidence": 3,
+   "basis": "Pale Blue Dot and Cosmos: seen from space, national borders matter less than one humanity."
+  },
+  "P13": {
+   "score": -1.5,
+   "confidence": 1,
+   "basis": "Billions and Billions argues environment needs public action as markets ignore long-term harm."
+  },
+  "P14": {
+   "score": 0.5,
+   "confidence": 1,
+   "basis": "Cosmos and Shadows see dominance hierarchies recurring in history, not only explanation."
+  },
+  "P15": {
+   "score": 2.0,
+   "confidence": 1,
+   "basis": "Demon-Haunted World defends consent of governed and constitutional checks on authority."
+  },
+  "P16": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from Billions and Billions' practical, consequence-based approach to conflict and cooperation."
+  },
+  "P17": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World and Shadows of Forgotten Ancestors criticise sexism, racism and unnoticed bias."
+  },
+  "C01": {
+   "score": 1.5,
+   "confidence": 2,
+   "basis": "Cosmos notes expanding moral concern, but warns that nuclear war can destroy it."
+  },
+  "C02": {
+   "score": -1.5,
+   "confidence": 2,
+   "basis": "Pale Blue Dot offers possible futures, not a built-in human destiny."
+  },
+  "C03": {
+   "score": -2.0,
+   "confidence": 2,
+   "basis": "Demon-Haunted World and Billions: technology is powerful and risky, but has saved lives."
+  },
+  "C04": {
+   "score": -0.5,
+   "confidence": 1,
+   "basis": "Contact values poetry and beauty, but factual truths still need evidence."
+  },
+  "C05": {
+   "score": 0.0,
+   "confidence": 2,
+   "basis": "Cosmos celebrates Hypatia, Kepler and others, while also stressing social conditions and generations of inquiry."
+  },
+  "C06": {
+   "score": 1.5,
+   "confidence": 1,
+   "basis": "Inferred from The Demon-Haunted World: science and democracy expand freedom, but superstition and power threaten it."
+  },
+  "C07": {
+   "score": 3.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World makes wide scientific education vital for democracy and survival."
+  },
+  "C08": {
+   "score": 2.5,
+   "confidence": 2,
+   "basis": "Cosmos and Pale Blue Dot express kinship with life, though practical human survival also motivates protection."
+  },
+  "S01": {
+   "score": 1.0,
+   "confidence": 2,
+   "basis": "Cosmos treasures understanding itself, but Pale Blue Dot and Billions and Billions urge responsible action."
+  },
+  "S02": {
+   "score": -2.5,
+   "confidence": 1,
+   "basis": "Inferred from his aim of understanding nature, not mainly healing private confusion."
+  },
+  "S03": {
+   "score": 0.5,
+   "confidence": 2,
+   "basis": "Cosmos seeks unified understanding, but The Demon-Haunted World keeps every account open to correction."
+  },
+  "S04": {
+   "score": 2.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World urges checking authority, though he accepts well-tested shared evidence."
+  },
+  "S05": {
+   "score": -1.0,
+   "confidence": 1,
+   "basis": "Accepts uncertainty but expects evidence and better ideas to resolve many contradictions."
+  },
+  "S06": {
+   "score": -3.0,
+   "confidence": 2,
+   "basis": "The Demon-Haunted World: clear thinking helps us live wisely and safely."
+  }
+ }
+}
