@@ -24,7 +24,7 @@ const server = http.createServer((req, res) => {
   fs.createReadStream(file).pipe(res);
 });
 await new Promise(r => server.listen(0, "127.0.0.1", r));
-const site = `http://127.0.0.1:${server.address().port}/quiz/`;
+const site = process.env.SITE || `http://127.0.0.1:${server.address().port}/quiz/`; // SITE tests the published page
 
 const exe = [process.env.BROWSER_EXE, "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe", "C:/Program Files/Google/Chrome/Application/chrome.exe",
   "/usr/bin/google-chrome", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"].find(f => f && fs.existsSync(f));
@@ -165,9 +165,10 @@ async function flow(size) {
   check("shared page leads into the quiz", await t.js(`return !document.querySelector("#quiz").hidden`));
   await t.js(`document.querySelector("#back").click()`); await sleep(200);
   check("Back works after coming from a shared link", await at() === "6", await at());
-  await t.js(play("epictetus")); await sleep(100);
+  const ready = async () => { for (let i = 0; i < 80 && !await t.js(`return !document.querySelector("#result").hidden && !!document.querySelector("#result h1")`); i++) await sleep(100); };
+  await t.js(play("epictetus")); await ready();
   const again = `[...document.querySelectorAll("button")].find(b => b.textContent === "Answer ten more").click()`;
-  for (let i = 0; i < 3; i++) { await t.js(again); await sleep(80); await t.js("history.back()"); await sleep(250); if (await t.js(`return document.querySelector("#result").hidden`)) { await t.js(`document.querySelector("#ahead").click()`); await sleep(150); await t.js("history.back()"); await sleep(150); await t.goto(site); break; } }
+  for (let i = 0; i < 3; i++) { await ready(); await t.js(again); await sleep(80); await t.js("history.back()"); await sleep(250); if (await t.js(`return document.querySelector("#result").hidden`)) { await t.js(`document.querySelector("#ahead").click()`); await sleep(150); await t.js("history.back()"); await sleep(150); await t.goto(site); break; } }
   const asked = await t.js(`return JSON.parse(localStorage.getItem("philosopher-quiz-1")).asked.map(x => x.q)`);
   check("no statement is ever asked twice", new Set(asked).size === asked.length, asked);
   await t.js(`localStorage.clear(); location.hash = ""`); await t.goto(site + "?y");
