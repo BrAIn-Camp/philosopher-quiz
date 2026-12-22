@@ -122,6 +122,10 @@ async function flow(size) {
   check("skipping moves on", before !== await t.js(`return document.querySelector("#statement").textContent`));
   await t.js(play("epictetus"));
   check("a Stoic-minded player gets a Stoic", /Epictetus|Marcus|Seneca|Zeno/.test(await t.js(`return document.querySelector("#result h1").textContent`)), await t.js(`return document.querySelector("#result h1")?.textContent`));
+  const rare = await t.js(`const r = document.querySelector(".rare"), P = QUIZ.people, st = [...r.querySelectorAll("li")].map(l => ({ q: QUIZ.questions.findIndex(x => x.t === l.querySelector(":scope > span").textContent), no: /disagree/.test(l.firstChild.textContent) }));
+    await new Promise(done => setTimeout(done, 100)); const me = P.find(p => p.n === document.querySelector("#result h1").textContent), split = p => st.some(x => p.s[x.q] !== null && (x.no ? p.s[x.q] > 0 : p.s[x.q] < 0));
+    return { n: st.length, said: r.querySelector(".field").getAttribute("aria-label"), real: Math.floor(100 * P.filter(split).length / P.length), me: me && split(me) };`);
+  check("the rarity figure is true for the three statements shown", rare.n === 3 && rare.said.includes(" " + rare.real + "% ") && rare.me === false, rare);
   check("results do not scroll sideways", await t.js(wide));
   check("profile has a row for each scale and three lines", await t.js(`return document.querySelectorAll(".chart .marks").length === QUIZ.scales.length && document.querySelectorAll(".chart polyline").length === 3`));
   await t.js(`document.querySelector(".near button").click()`);
@@ -189,7 +193,7 @@ async function flow(size) {
 async function motion(t) {
   const still = on => t.send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value: on ? "reduce" : "no-preference" }] });
   const text = `return document.body.textContent`;
-  check("the size of the pool is never given as a number", !/\b225\b/.test(await t.js(text) + await t.js(`return [...document.querySelectorAll("meta")].map(m => m.content).join()`)));
+  check("the size of the pool is never given as a number", !new RegExp("\\b" + await t.js("return QUIZ.people.length") + "\\b").test(await t.js(text) + await t.js(`return [...document.querySelectorAll("meta")].map(m => m.content).join()`)));
   await t.js(`localStorage.clear()`); await t.goto(site + "?m");
   await t.js(play("epictetus", 1)); await sleep(800);
   const first = await t.js(`return document.querySelector("#left").textContent`);

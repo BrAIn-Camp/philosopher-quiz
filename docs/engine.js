@@ -196,25 +196,75 @@
       return { agree: best("agree"), clash: best("clash") };
     }
 
+    // How well each philosopher fits the whole outlook: the answers given, plus an estimate for every statement
+    // that wasn't asked. An estimate counts for less, and its likely error counts against the fit.
+    function outlook(answers) {
+      var e = estimate(answers), noise = data.model.noise;
+      return P.map(function (p) {
+        var num = 0.7 * 12, den = 12;   // thinkers with few known views are pulled toward an ordinary fit
+        for (var q = 0; q < nq; q++) {
+          var s = p.s[q];
+          if (s === null) continue;
+          var gap = Math.abs(e.value[q] - s), w = 1;
+          if (!e.said[q]) { gap = Math.sqrt(gap * gap + 0.64 * noise[q]); w = 0.5; }
+          num += w * (1 - gap / 6);
+          den += w;
+        }
+        return num / den;
+      });
+    }
+
+    function standard(list) {
+      var mean = list.reduce(function (a, b) { return a + b; }, 0) / list.length;
+      var spread = Math.sqrt(list.reduce(function (a, b) { return a + (b - mean) * (b - mean); }, 0) / list.length) || 1;
+      return list.map(function (x) { return (x - mean) / spread; });
+    }
+
+    // The final ranking weighs two things equally: whose views best explain the answers, and who fits the whole outlook.
+    function ranking(answers) {
+      var score = evidence(answers), top = Math.max.apply(null, score);
+      var a = standard(score.map(function (x) { return Math.max(x, top - 30); })), b = standard(outlook(answers));
+      return a.map(function (x, i) { return x + b[i]; });
+    }
+
+    // The share of philosophers known to take the other side on at least one of these answers.
+    function against(rows) {
+      return P.filter(function (p) { return rows.some(function (x) { return p.s[x.q] !== null && p.s[x.q] * x.a < 0; }); }).length / np;
+    }
+
+    // Three things the person and philosopher p agree on, from three areas, that the fewest others would let pass.
+    function rarest(answers, p) {
+      var list = given(answers).filter(function (x) { return Math.abs(x.a) >= 1 && P[p].s[x.q] !== null && P[p].s[x.q] * x.a >= 1; });
+      var foes = list.map(function (x) { return P.map(function (o) { return o.s[x.q] !== null && o.s[x.q] * x.a < 0; }); });
+      var best = null, most = 0;
+      for (var i = 0; i < list.length; i++) for (var j = i + 1; j < list.length; j++) for (var k = j + 1; k < list.length; k++) {
+        var a = Q[list[i].q].d, b = Q[list[j].q].d, c = Q[list[k].q].d, n = 0;
+        if (a === b || b === c || a === c) continue;
+        for (var o = 0; o < np; o++) if (foes[i][o] || foes[j][o] || foes[k][o]) n++;
+        if (n > most) { most = n; best = [list[i], list[j], list[k]]; }
+      }
+      return best && { rows: best, share: most / np };
+    }
+
     function result(answers) {
-      var score = evidence(answers), post = posterior(answers);
+      var score = ranking(answers), post = posterior(answers);
       var order = score.map(function (s, i) { return i; })
         .sort(function (a, b) { return score[b] - score[a]; });
       var match = order[0], opposite = furthest(answers);
       return {
-        order: order, match: match, opposite: opposite, sure: post[match],
+        order: order, match: match, opposite: opposite, sure: post[match], lead: score[match] - score[order[1]],
         matchFit: fit(answers, match), oppositeFit: fit(answers, opposite)
       };
     }
 
-    // Where the person sits on each of the scales, 0 to 1 across the range of the philosophers. Statements they
-    // haven't seen are filled in from the ones they have, using how answers go together across the whole pool.
-    function profile(answers) {
+    // The person's view on every statement. Those they haven't seen are filled in from the ones they have,
+    // using how answers go together across the whole pool.
+    function estimate(answers) {
       var L = data.model.load, mean = data.model.mean, noise = data.model.noise, n = L[0].length, i, j, k;
       var A = [], said = {};
       for (i = 0; i < n; i++) { A.push(new Array(n + 1).fill(0)); A[i][i] = 1; }
       given(answers).forEach(function (x) {
-        said[x.q] = x.a;
+        said[x.q] = true;
         for (i = 0; i < n; i++) {
           var l = L[x.q][i] / noise[x.q];
           for (j = 0; j < n; j++) A[i][j] += l * L[x.q][j];
@@ -227,18 +277,25 @@
         for (j = k; j <= n; j++) A[i][j] -= f * A[k][j];
       }
       var z = A.map(function (row, r) { return row[n] / row[r]; });
-      function answer(q) {
-        return q in said ? said[q] : L[q].reduce(function (sum, l, r) { return sum + l * z[r]; }, mean[q]);
-      }
+      var value = L.map(function (row, q) {
+        return Math.max(-3, Math.min(3, row.reduce(function (sum, l, r) { return sum + l * z[r]; }, mean[q])));
+      });
+      given(answers).forEach(function (x) { value[x.q] = x.a; });
+      return { value: value, said: said };
+    }
+
+    // Where the person sits on each of the scales, 0 to 1 across the range of the philosophers.
+    function profile(answers) {
+      var value = estimate(answers).value;
       return data.scales.map(function (s) {
-        var v = s.items.reduce(function (sum, it) { return sum + it[1] * answer(it[0]); }, 0) / s.items.length;
+        var v = s.items.reduce(function (sum, it) { return sum + it[1] * value[it[0]]; }, 0) / s.items.length;
         return Math.max(0, Math.min(1, (v - s.lo) / (s.hi - s.lo)));
       });
     }
 
     return {
       nextQuestion: nextQuestion, isDone: isDone, inRunning: inRunning, posterior: posterior,
-      result: result, compare: compare, fit: fit, profile: profile, given: given,
+      result: result, compare: compare, fit: fit, against: against, rarest: rarest, profile: profile, given: given,
       MIN_ASKED: MIN_ASKED, MAX_ASKED: MAX_ASKED
     };
   }

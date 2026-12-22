@@ -29,6 +29,7 @@ The Associates tracking ID is `amazonTag` in `docs/config.js`. Every book link c
 | Portraits | `data/portraits/crops.json` for the framing, then `python tools/make_portraits.py`. To look for new ones: `tools/find_portraits.py`, then `tools/get_portraits.py` |
 | The 16 scales on the results page | `SCALES` in `tools/build_data.py` |
 | Book covers | `python tools/find_covers.py`, then look at them; bad ones go in `data/cover-fixes.json`. They are shown straight from Open Library, as it asks, and a plain cover is drawn for books it has no picture of |
+| How often each philosopher is looked up on Wikipedia | `python tools/find_readers.py` |
 | Books | `data/books/<id>.json`, then run `python tools/check_books.py` |
 
 Positions that are weak or rest on little evidence have no note, so nothing is shown under them.
@@ -46,6 +47,12 @@ A new or reworded statement needs a rating from every philosopher before it mean
 ## How the matching works
 
 Each philosopher is rated from -3 (strongly disagree) to 3 (strongly agree) on 116 statements, with a confidence for each rating. The engine (`docs/engine.js`) asks which philosopher's ratings best explain the visitor's answers, counting statements the visitor cares about more heavily. After each answer it picks the statement that best separates the philosophers still in the running, and it stops between 15 and 40 answers, once one is clearly ahead. A philosopher with no known view on a statement neither gains nor loses by it.
+
+The final ranking gives equal weight to two things: that evidence, and how well each philosopher fits the visitor's whole outlook, including an estimate for the statements they weren't asked. In simulated quizzes this gives ordinary visitors a closer match than the evidence alone, and followers of one philosopher still get that philosopher.
+
+## How the rarity figures work
+
+"You're in rare company" picks three things the visitor and their match agree on, from three areas, that the most other philosophers are known to disagree with. The percentage is the share who disagree with at least one of them. The line about Wikipedia compares visits to each philosopher's English article over sixty days, and shows only when at least half of the others are looked up more. Neither is about other people who took the quiz: the site collects nothing, so it has no such figures.
 
 The ratings were made by AI research agents from the philosophers' works and standard scholarship: two separate passes, with a third settling the clear disagreements. They are careful readings, not settled facts, and no human scholar has checked them.
 

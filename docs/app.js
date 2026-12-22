@@ -554,6 +554,30 @@
     return list ? el("section", { class: "reading" }, [el("h2", { text: title }), list]) : null;
   }
 
+  function percent(share) { return Math.floor(100 * share) + "%"; }   // rounded down, so it never claims too much
+  // How unusual the result is: first the person's own mix of views, then how little read the philosopher is.
+  function rareBlock(rare, match, note) {
+    var m = people[match], who = capital(short(m).replace(/^(early|late) /, "")), known = note && note.known;
+    if (!rare) return null;
+    var field = svg("svg", { viewBox: "0 0 300 " + (Math.ceil(people.length / 25) * 12 + 4), "class": "field", role: "img", "aria-label": "A dot for each philosopher. " + percent(rare.share) + " of them are red." });
+    people.forEach(function (p, i) {
+      var foe = rare.rows.some(function (x) { return p.s[x.q] !== null && p.s[x.q] * x.a < 0; });
+      field.append(svg("circle", { cx: 6 + (i % 25) * 12, cy: 8 + Math.floor(i / 25) * 12, r: i === match ? 5.6 : 3.8, "class": i === match ? "one" : foe ? "foe" : "" }));
+    });
+    return el("section", { class: "rare" }, [
+      el("div", {}, [
+        el("h2", { text: "You’re in rare company" }),
+        el("p", { class: "lead" }, [el("b", { class: "big", text: percent(rare.share) }), " of the philosophers here disagree with you on at least one of these three. " + who + " is with you on all of them."]),
+        el("ul", {}, rare.rows.map(function (x) { return el("li", {}, [el("b", { class: x.a < 0 ? "no" : "yes", text: "You " + wording(x.a).toLowerCase() }), el("span", {}, whole(questions[x.q].t))]); }))
+      ]),
+      el("div", {}, [
+        field,
+        el("p", { class: "note", text: "Every dot is a philosopher. The red ones disagree with you somewhere in those three. The big one is " + who + "." }),
+        known && known.more >= 50 ? el("p", { class: "lead unsung" }, [el("strong", { text: "Hardly a household name, either." }), " " + known.more + "% of the philosophers here get looked up on Wikipedia more often than " + who + ". For every visit to " + who + "’s page, Nietzsche’s gets " + known.times + "."]) : null
+      ])
+    ]);
+  }
+
   function showResult(answers, r, notes) {
     var m = people[r.match], o = people[r.opposite], mNote = notes[m.id], oNote = notes[o.id];
     var page = openPage("I think like " + m.say);
@@ -562,9 +586,10 @@
     var yes = same.agree.filter(function (x) { return x.you > 0; }), no = same.agree.filter(function (x) { return x.you < 0; });
     var agree = varied(yes, 4).concat(varied(no, 4)).slice(0, 4), differ = varied(same.clash, 1), clash = varied(other.clash, 3);
     var count = engine.given(answers).length, extra = [];
-    if (r.sure < 0.5) extra.push("It was close. " + capital(people[r.order[1]].say) + " came a near second, and more questions would help tell them apart.");
+    if (r.lead < 0.08) extra.push("It was close. " + capital(people[r.order[1]].say) + " came a near second, and more questions would help tell them apart.");
 
     page.append(front("The philosopher who agrees with you most is", "h1", m, mNote, extra, [["With you on", sideCount(answers, r.match, count)]]));
+    page.append(rareBlock(engine.rarest(answers, r.match), r.match, mNote) || "");
     page.append(el("div", { class: "split" }, [
       el("section", {}, [
         agree.length ? el("h2", { text: "Where you agree" }) : null, points(agree, m, mNote),
@@ -626,9 +651,10 @@
     var canvas = el("canvas", { width: 1080, height: 1350, role: "img", "aria-label": "Picture of your result: you think like " + m.say });
     motion.lean(canvas);
     var said = el("p", { "aria-live": "polite" });
+    function mine(x) { return { q: x.q, a: x.you }; }
     var strong = yes.filter(function (x) { return x.you === 3 && snap(x.them) === 3; }), firm = yes.filter(function (x) { return x.you > 1 && snap(x.them) > 1; });
-    var shared = { head: "We strongly agree:", rows: varied(strong, 3) };
-    if (strong.length < 2) shared = { head: "We agree:", rows: varied(firm.length ? firm : yes, 3) };
+    var shared = { head: "We strongly agree:", rows: varied(strong, 3).map(mine) };
+    if (strong.length < 2) shared = { head: "We agree:", rows: varied(firm.length ? firm : yes, 3).map(mine) };
     var face = null;
     function paint() { drawCard(canvas, m, shared, face, note && note.face); }
     if (note && note.face) { var img = new Image(); img.onload = function () { face = img; paint(); }; img.src = note.face.src; }
@@ -714,7 +740,7 @@
     y -= size * 0.7;
     if (m.u) { write(m.u, "600 42" + display, pad, y + 42, BLUE); y += 72; }
 
-    var top = y + 26, foot = H - 142, left = pad, room = wide;
+    var top = y + 26, foot = H - 196, left = pad, room = wide;
     if (face) {
       var fh = Math.min(foot - top, 690), fw = Math.round(fh * 0.8);
       top += Math.round((foot - top - fh) * 0.45);
@@ -739,6 +765,8 @@
         b.forEach(function (l) { write(l, "600 " + t + display, left, at); at += t * 1.2; });
         at += t * 0.85;
       });
+      var split = engine.against(shared.rows.slice(0, blocks.length));
+      if (split >= 0.5) write(percent(split) + " of the quiz’s philosophers disagree with part of this.", "600 32" + plain, pad, H - 134, BLUE);
     }
 
     var site = /^http/.test(location.protocol) && !/^(localhost|127\.)/.test(location.host) ? location.host + location.pathname.replace(/(index\.html)?$/, "").replace(/\/$/, "") : "";

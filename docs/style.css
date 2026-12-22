@@ -156,6 +156,18 @@ h1.small { font-size: clamp(2rem, 7vw, 3.5rem); font-weight: 800; line-height: 1
 #result h3 { font-size: 1.1875rem; font-weight: 600; line-height: 1.35; }
 .lead { font-size: 1.25rem; line-height: 1.45; max-width: 41rem; }
 .lead + .lead, .lead + p, p + p, h2 + p { margin-top: 0.9rem; }
+/* How unusual the result is */
+.rare { display: grid; grid-template-columns: minmax(0, 34rem) minmax(0, 1fr); gap: 2rem 4rem; margin-top: clamp(2.5rem, 6vw, 4.5rem); align-items: start; }
+.rare .big { display: block; font: 800 clamp(4.5rem, 20vw, 8.5rem)/1 var(--display); letter-spacing: -0.03em; color: var(--agree); font-variant-numeric: tabular-nums; }
+.rare ul { list-style: none; margin-top: 1.5rem; }
+.rare li { border-top: 1px solid var(--ink); padding: 0.7rem 0 0.85rem; }
+.rare li b { display: block; font-size: 1rem; font-weight: 600; color: var(--c); }
+.rare li span:not(.whole) { font-family: var(--display); font-weight: 600; font-size: 1.1875rem; line-height: 1.35; }
+.field { display: block; width: 100%; max-width: 30rem; height: auto; overflow: visible; }
+.field circle { fill: var(--agree); transform-box: fill-box; transform-origin: center; transition: fill 0.25s, scale 0.25s; }
+.field .foe { fill: var(--disagree); scale: 0.55; }
+.rare .note { color: var(--soft); margin-top: 0.75rem; max-width: 30rem; }
+.rare .unsung { margin-top: 1.75rem; }
 .split { display: grid; grid-template-columns: minmax(0, 40rem) minmax(0, 1fr); gap: 3rem 4rem; margin-top: clamp(2.5rem, 6vw, 4.5rem); }
 .points { list-style: none; margin-top: 1.5rem; display: grid; gap: 2.25rem; }
 .why { color: var(--soft); margin-top: 0.6rem; }
@@ -243,7 +255,7 @@ select { font: inherit; color: inherit; background: var(--page); border: 2px sol
   #bar { display: block; position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--agree); transform-origin: left; }
   #running { position: absolute; width: 1px; min-height: 0; height: 1px; overflow: hidden; clip-path: inset(50%); }   /* already said at the top */
   #sides { margin-top: 0; }
-  .split, .share, .front { grid-template-columns: minmax(0, 1fr); }
+  .split, .share, .front, .rare { grid-template-columns: minmax(0, 1fr); }
   .books li { align-items: start; }
   .pictured { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1fr); grid-template-rows: none; column-gap: 1.25rem; row-gap: 1.25rem; }
   .pictured > .lead, .pictured > h1, .pictured > h2, .pictured > .about { grid-column: 1 / -1; }

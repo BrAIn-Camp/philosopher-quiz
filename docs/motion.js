@@ -251,6 +251,19 @@
     // Landing on the same spot sends out a ring.
     run(li.querySelector(".line.same i"), [{ boxShadow: "0 0 0 0 rgba(27,70,143,.55)" }, { boxShadow: "0 0 0 22px rgba(27,70,143,0)" }], 700, wait + 760, "ease-out");
   }
+  function dwindle(node) {   // everyone starts out in blue; one by one they turn red as the number climbs
+    rise(node);
+    var big = node.querySelector(".big"), end = parseInt(big.textContent, 10), foes = Array.from(node.querySelectorAll(".foe")), gone = 0;
+    if (!ok()) return;
+    foes.sort(function () { return Math.random() - 0.5; }).forEach(function (d) { d.classList.remove("foe"); });
+    clock(1600, function (t) {
+      var part = 1 - Math.pow(1 - t, 2.2);
+      big.textContent = Math.round(part * end) + "%";
+      while (gone < Math.round(part * foes.length)) foes[gone++].classList.add("foe");
+    });
+    run(node.querySelector(".one"), [{ transform: "scale(1)" }, { transform: "scale(2.1)" }, { transform: "scale(1)" }], 700, 1500, SPRING);
+    node.querySelectorAll("li").forEach(function (li, i) { rise(li, 350 + i * 220); });
+  }
   function shelve(li, wait) {   // a book swings round from its spine to face you
     fade(li, wait, 300);
     run(li.querySelector(".volume"), [{ transform: "rotateY(-88deg) translateX(-30px)" }, { transform: "rotateY(-16deg)" }], 1100, wait, "cubic-bezier(.2, 1.2, .4, 1)");
@@ -327,6 +340,7 @@
     var first = page.querySelector(".front");
     if (first) hold(first, band);
     page.querySelectorAll(".front.red").forEach(function (n) { hold(n, wipe); });
+    page.querySelectorAll(".rare").forEach(function (n) { hold(n, dwindle); });
     page.querySelectorAll(".points li").forEach(function (n) { hold(n, point); });
     page.querySelectorAll(".books li").forEach(function (n, i) { hold(n, shelve, i % 2 * 160); });
     page.querySelectorAll(".chart").forEach(function (n) { hold(n, chart); });

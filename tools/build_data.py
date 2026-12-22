@@ -177,6 +177,8 @@ def main():
     faces_path = ROOT / "data" / "portraits" / "faces.json"   # from tools/make_portraits.py
     faces = load(faces_path) if faces_path.exists() else {}
 
+    readers = load(ROOT / "data" / "readers.json")   # from tools/find_readers.py
+
     people, notes = [], {}
     for entry in listing["philosophers"]:
         path = ROOT / "data" / "positions" / f"{entry['id']}.json"
@@ -212,6 +214,10 @@ def main():
                       for b, line in zip(books.get(pid, []), lines_for)],
             "why": {i: curly(american(re.sub(r" ?\([^()]*our reading[^()]*\)", "", text))) for i, text in better["why"].items()},
         }
+
+        # How many of the others are looked up more often, and how that compares with a famous one.
+        notes[pid]["known"] = {"more": 100 * sum(v > readers[pid] for v in readers.values()) // len(readers),
+                               "times": round(readers["friedrich-nietzsche"] / readers[pid])}
 
         if pid in faces:
             people[-1]["pic"] = 1
