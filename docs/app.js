@@ -307,6 +307,7 @@
   });
 
   // One strip per scale, a fine mark on it for every philosopher, and a line down through all of them for each person compared.
+  // On a result, the opposite is left off: its line would cross all the others. It can still be picked from the list.
   function drawProfile(you, match, opposite, near) {
     var scales = data.scales, extra = null, place = null;
     var note = el("p", { class: "who", "aria-live": "polite" });
@@ -328,13 +329,14 @@
       });
       function lay(values, colour, cls) {
         var g = svg("g", { "class": "lay " + (cls || "") });
-        g.append(svg("polyline", { points: values.map(function (v, i) { return x(v).toFixed(1) + "," + y(i); }).join(" "), fill: "none", stroke: colour, pathLength: 1, "stroke-width": cls === "you" ? 3.5 : 2.5, "stroke-linejoin": "round" }));
+        g.append(svg("polyline", { points: values.map(function (v, i) { return x(v).toFixed(1) + "," + y(i); }).join(" "), fill: "none", stroke: colour, pathLength: 1, "stroke-width": cls === "you" ? 3.5 : 2.5, "stroke-opacity": 0.4, "stroke-linejoin": "round" }));
         values.forEach(function (v, i) {
           g.append(svg("circle", { cx: x(v), cy: y(i), r: cls === "you" ? 6 : 5.5, fill: cls === "you" ? "#fff" : colour, stroke: colour, "stroke-width": cls === "you" ? 3.5 : 0 }));
         });
         return g;
       }
-      pic.append(lay(people[opposite].x, RED), lay(people[match].x, BLUE));
+      if (!you) pic.append(lay(people[opposite].x, RED));
+      pic.append(lay(people[match].x, BLUE));
       var over = svg("g", {});
       pic.append(over);
       if (you) pic.append(lay(you, INK, "you"));
@@ -363,11 +365,11 @@
     function spoken() {
       if (!you) return "How " + people[match].n + " and " + people[opposite].n + " compare on " + scales.length + " scales.";
       return "Where you stand on " + scales.length + " scales. " + scales.map(function (s, i) {
-        return s.l + " to " + s.r + ": you " + Math.round(you[i] * 100) + ", " + short(people[match]) + " " + Math.round(people[match].x[i] * 100) + ", " + short(people[opposite]) + " " + Math.round(people[opposite].x[i] * 100);
+        return s.l + " to " + s.r + ": you " + Math.round(you[i] * 100) + ", " + short(people[match]) + " " + Math.round(people[match].x[i] * 100);
       }).join(". ") + ".";
     }
     function show(i) {
-      extra = i === match || i === opposite ? null : i;
+      extra = i === match || (!you && i === opposite) ? null : i;
       place(true);
       motion.fade(note);
       note.textContent = people[i].n + " (" + people[i].y + "): " + people[i].k + ".";
@@ -390,7 +392,7 @@
     return el("section", { class: "profile" }, [
       el("h2", { text: you ? "Your whole outlook, side by side" : "The two of them, side by side" }),
       el("p", { class: "lead", text: "The match weighs " + questions.length + " statements, each a dimension of its own. Here they’re gathered into " + scales.length + " of philosophy’s longest arguments. Every fine mark is a philosopher." }),
-      el("p", { class: "key" }, [you ? el("span", { class: "k-you", text: "You" }) : null, el("span", { class: "k-match", text: capital(short(people[match])) }), el("span", { class: "k-opposite", text: capital(short(people[opposite])) })]),
+      el("p", { class: "key" }, [you ? el("span", { class: "k-you", text: "You" }) : null, el("span", { class: "k-match", text: capital(short(people[match])) }), you ? null : el("span", { class: "k-opposite", text: capital(short(people[opposite])) })]),
       draw(),
       el("div", { class: "finder" }, [el("label", { "for": "find", text: "Compare with" }), find, note]),
       row ? el("h3", { text: "Also close to you" }) : null, row

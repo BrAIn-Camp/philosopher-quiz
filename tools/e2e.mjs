@@ -153,9 +153,9 @@ async function flow(size) {
     return (!on[0] || on[0][1] / on[0][2] >= 0.9) && (!on[1] || on[1][1] / on[1][2] <= 0.2) && dd.filter(s => /^(With you on|Most alike on|Furthest apart on)./.test(s)).length === 2 && !/With you on/.test(document.querySelector(".near").textContent);`));
   check("the rarity figure is small and true", /^Less than [\d.]+% of quiz takers/.test(rare.said) && share < claim && claim <= 10 && rare.dots === 1000 && rare.few === Math.max(1, Math.round(claim * 10)), { ...rare, share });
   check("results do not scroll sideways", await t.js(wide));
-  check("profile has a row for each scale and three lines", await t.js(`return document.querySelectorAll(".chart .marks").length === QUIZ.scales.length && document.querySelectorAll(".chart polyline").length === 3`));
+  check("profile has a row for each scale and a line each for you and your twin", await t.js(`return document.querySelectorAll(".chart .marks").length === QUIZ.scales.length && document.querySelectorAll(".chart polyline").length === 2`));
   await t.js(`document.querySelector(".near button").click()`);
-  check("a close philosopher can be laid over the profile", await t.js(`return document.querySelectorAll(".chart polyline").length === 4 && document.querySelector(".who").textContent.includes("(")`));
+  check("a close philosopher can be laid over the profile", await t.js(`return document.querySelectorAll(".chart polyline").length === 3 && document.querySelector(".who").textContent.includes("(")`));
   check("profile words and facts stay inside the page", await t.js(`const w = document.documentElement.clientWidth; return [...document.querySelectorAll(".chart text, .front dd, .near b, .near span")].every(e => { const r = e.getBoundingClientRect(); return r.left >= -1 && r.right <= w + 1; })`));
   check("portraits load", await t.js(`const all = [...document.querySelectorAll("#result img")]; await Promise.all(all.map(i => i.decode().catch(() => 0))); return all.length >= 3 && all.every(i => i.naturalWidth > 0)`));
   check("no hedging on the page", !/our reading|judgment call|None of them took/i.test(await t.js(`return document.body.textContent`)));
