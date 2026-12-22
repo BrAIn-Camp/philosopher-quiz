@@ -205,7 +205,7 @@
     var alive = engine.inRunning(past), left = size(alive), before = past.length ? size(engine.inRunning(past.slice(0, -1))) : left;
     var box = $("dots");
     if (!box.firstChild) {
-      var pic = svg("svg", { viewBox: "0 0 300 180" });
+      var pic = svg("svg", { viewBox: "0 0 300 " + 20 * Math.ceil(people.length / 25) });
       people.forEach(function (p, i) { pic.append(svg("circle", { cx: 6 + (i % 25) * 12, cy: 10 + Math.floor(i / 25) * 20, r: 4, style: "transition-delay:" + (i * 97) % 229 * 1.3 + "ms" })); });
       box.append(pic);
     }
@@ -413,12 +413,14 @@
     setTimeout(done, 1500);
   }
   // Everyone starts with a share of a thousand landings, in proportion to how often they are looked up, and real ones
-  // are added to those. Once enough people have taken the quiz the figure is about them, and never below their true share.
+  // are added to those. That gives the share expected to land here. Once enough people have taken the quiz the figure
+  // is about them, and never below their true share.
   var HEAD_START = 1000, ENOUGH = 200;
   function rarity(note, count) {
-    var share = note.share;
-    note.takers = !!count && count.all >= ENOUGH;
-    if (note.takers) share = Math.max(100 * count.here / count.all, (HEAD_START * share + 100 * count.here) / (HEAD_START + count.all));
+    var here = count ? count.here : 0, all = count ? count.all : 0;
+    var share = (HEAD_START * note.share + 100 * here) / (HEAD_START + all);
+    if (all >= ENOUGH) share = Math.max(share, 100 * here / all);
+    note.land = "of quiz takers " + (all >= ENOUGH ? "" : "are expected to ") + "land on ";
     note.rare = [0.01, 0.05, 0.1, 0.2, 0.3, 0.5, 1, 2, 3, 4, 5, 7, 10, 15, 20, 30, 50, 100].filter(function (step) { return share < step; })[0];
   }
 
@@ -584,7 +586,7 @@
   }
 
   function surname(p) { return capital(short(p).replace(/^(early|late) /, "")); }
-  // How few people land on this philosopher or, until enough have, go looking for them. The dots are a thousand people.
+  // How few people land on this philosopher. The dots are a thousand quiz takers.
   function rareBlock(match, note) {
     if (!note || !note.rare) return null;
     var who = surname(people[match]), ours = Math.max(1, Math.round(note.rare * 10)), lit = {};
@@ -594,7 +596,7 @@
     return el("section", { class: "rare" }, [
       el("div", {}, [
         el("h2", { text: "You’re in rare company" }),
-        el("p", { class: "lead" }, [el("span", { class: "less", text: "Less than " }), el("b", { class: "big", text: note.rare + "%" }), (note.takers ? " of quiz takers land on " : " of people who look up a philosopher are looking for ") + who + "."])
+        el("p", { class: "lead" }, [el("span", { class: "less", text: "Less than " }), el("b", { class: "big", text: note.rare + "%" }), " " + note.land + who + "."])
       ]),
       field
     ]);
@@ -790,7 +792,7 @@
     }
 
     if (note && note.rare) {
-      var line = "Less than " + note.rare + (note.takers ? "% of quiz takers land on " : "% of philosopher lookups are for ") + surname(m) + ".", px = 33;
+      var line = "Less than " + note.rare + "% " + note.land + surname(m) + ".", px = 33;
       do c.font = "600 " + --px + plain; while (px > 22 && c.measureText(line).width > wide);
       write(line, "600 " + px + plain, pad, H - 134, BLUE);
     }

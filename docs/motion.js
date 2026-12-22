@@ -157,10 +157,10 @@
     scale.addEventListener("change", function () { scale.classList.add("awake"); });
   }
 
-  // Those just ruled out drop off the field.
+  // Those just ruled out drop off the field, and are gone before they reach the words under it.
   function drop(dots) {
     dots.forEach(function (c, i) {
-      var far = 90 + (i * 53) % 70, side = (i * 37) % 41 - 20;
+      var room = c.ownerSVGElement.viewBox.baseVal.height - c.getAttribute("cy") - 4, far = Math.min(90 + (i * 53) % 70, room), side = (i * 37) % 41 - 20;
       run(c, [{ transform: "none", fill: "#16202e", r: "5px", opacity: 1 }, { transform: "translate(" + side * 0.3 + "px,-9px)", fill: "#16202e", r: "5px", opacity: 1, offset: 0.2, easing: "cubic-bezier(.5, 0, 1, .6)" },
         { transform: "translate(" + side + "px," + far + "px)", fill: "#16202e", r: "4px", opacity: 0, offset: 0.85 }, { transform: "none", r: "0px", opacity: 0, offset: 0.86 }, { transform: "none", opacity: 1 }], 900, (i * 97) % 229 * 1.6, "linear");
     });
@@ -366,8 +366,8 @@
     box.append(sheet, said); document.body.append(box);
     var W = box.clientWidth, H = box.clientHeight, dense = Math.min(2, root.devicePixelRatio || 1), g = sheet.getContext("2d");
     sheet.width = W * dense; sheet.height = H * dense; g.scale(dense, dense);
-    var cell = Math.min(W * 0.88, 560) / 25, left = (W - cell * 25) / 2, top = H * 0.42 - cell * 4.5;
-    said.style.top = top + cell * 9 + 30 + "px";
+    var cell = Math.min(W * 0.88, 560) / 25, rows = Math.ceil(stay.length / 25), left = (W - cell * 25) / 2, top = H * 0.42 - cell * rows / 2;
+    said.style.top = top + cell * rows + 30 + "px";
     var here = curtain = { box: box, thin: false, then: null, at: { x: W / 2, y: H * 0.42, r: cell * 0.36 } };
     var dots = stay.map(function (n, i) { return { x: left + (i % 25 + 0.5) * cell, y: top + (Math.floor(i / 25) + 0.5) * cell, r: cell * 0.36, vx: 0, vy: 0, off: false }; });
     var going = stay.map(function (n, i) { return i; }).filter(function (i) { return i !== last; })

@@ -113,9 +113,14 @@ async function flow(size) {
   check("keyboard: number then Enter answers", await t.js(`return document.querySelector("#count").textContent .startsWith("Question 2 of")`));
   await t.js(play("epictetus", 4));
   const before = await t.js(`return document.querySelector("#statement").textContent`);
+  const clear = `const at = e => e.getBoundingClientRect(), words = [...document.querySelectorAll("#percent, #sides")].map(at).filter(r => r.width > 1 && r.height > 1);
+    return [...document.querySelectorAll("#dots circle")].filter(d => getComputedStyle(d).opacity > 0.05).map(at).filter(d => words.some(w => d.bottom > w.top && d.top < w.bottom && d.right > w.left && d.left < w.right)).length;`;
+  let over = 0; for (let i = 0; i < 12; i++) { over += await t.js(clear); await sleep(70); }
+  check("dots falling away never cross the words", over === 0, over);
   await sleep(700);   // the bars glide into place after the cover
   const spots = await t.js(`const y = () => Math.round(document.querySelector("#scale").getBoundingClientRect().top + scrollY); const out = [y()];
     for (let i = 0; i < 5; i++) { document.querySelector('input[value="1"]').click(); document.querySelector("#care [value='1']").click(); await new Promise(r => setTimeout(r, 30)); out.push(y()); } return out;`);
+  check("the dots keep clear of the words beside them", await t.js(clear) === 0 && await t.js(`return document.querySelectorAll("#dots circle").length === QUIZ.people.length`));
   check("answer buttons stay put between questions", new Set(spots).size === 1, spots);
   const tall = await t.js(`const s = document.querySelector("#statement"), kids = [...s.childNodes], room = s.getBoundingClientRect().height;
     const over = QUIZ.questions.filter(q => { s.textContent = q.t; return s.getBoundingClientRect().height > room + 1; }).map(q => q.id); s.replaceChildren(...kids); return over;`);
@@ -137,7 +142,7 @@ async function flow(size) {
   const views = JSON.parse(fs.readFileSync(path.join(root, "data/readers.json"), "utf8")), all = Object.values(views).reduce((a, b) => a + b, 0);
   const rare = await t.js(`await new Promise(done => setTimeout(done, 100)); const r = document.querySelector(".rare"); return { id: QUIZ.people.find(p => p.n === document.querySelector("#result h1").textContent)?.id, said: r.querySelector(".lead").textContent, few: r.querySelectorAll(".field .one").length, dots: r.querySelectorAll(".field circle").length };`);
   const claim = parseFloat(rare.said.replace(/^Less than /, "")), share = 100 * views[rare.id] / all;
-  check("the rarity figure is small and true", /^Less than [\d.]+% of people who/.test(rare.said) && share < claim && claim <= 10 && rare.dots === 1000 && rare.few === Math.max(1, Math.round(claim * 10)), { ...rare, share });
+  check("the rarity figure is small and true", /^Less than [\d.]+% of quiz takers/.test(rare.said) && share < claim && claim <= 10 && rare.dots === 1000 && rare.few === Math.max(1, Math.round(claim * 10)), { ...rare, share });
   check("results do not scroll sideways", await t.js(wide));
   check("profile has a row for each scale and three lines", await t.js(`return document.querySelectorAll(".chart .marks").length === QUIZ.scales.length && document.querySelectorAll(".chart polyline").length === 3`));
   await t.js(`document.querySelector(".near button").click()`);
@@ -205,10 +210,10 @@ async function flow(size) {
     landed.counts = { all: 50000, [id]: 40 }; const settled = await read();
     landed.down = true; const from = Date.now(), away = await read(), took = Date.now() - from; landed.down = false;
     await calm("no-preference");
-    check("few landings yet: the figure is about lookups", /people who look up/.test(early), early);
+    check("few landings yet: the figure is what is expected", /^Less than [\d.]+% of quiz takers are expected to land on /.test(early), early);
     check("enough landings: the figure is about quiz takers, and true", /^Less than 7% of quiz takers land on /.test(later), later);
     check("many landings outweigh the head start", /^Less than 0\.1% of quiz takers/.test(settled), settled);
-    check("counter away: the result still arrives", /people who look up/.test(away) && took < 6000, [away, took]);
+    check("counter away: the result still arrives", /^Less than 0\.3% of quiz takers are expected/.test(away) && took < 6000, [away, took]);
   }
   await t.js(`localStorage.clear(); location.hash = ""`); await t.goto(site + "?y");
   await t.js(`for (let i = 0; i < 116; i++) document.querySelector("#skip").click()`); await sleep(150);
@@ -239,6 +244,7 @@ async function motion(t) {
   // Answer to the end by hand, so the narrowing-down plays.
   await t.js(play("epictetus").replace(/for \(let i = 0; i < 40[^;]*;[^;]*;[^)]*\)[^;]*;/, ""));
   check("the field narrows before the result", await t.js(`return !!document.querySelector("#curtain")`));
+  check("its count sits below the dots", await t.js(`const box = document.querySelector("#curtain"), cell = Math.min(box.clientWidth * 0.88, 560) / 25; return document.querySelector("#curtain b").offsetTop >= box.clientHeight * 0.42 + cell * Math.ceil(QUIZ.people.length / 25) / 2;`));
   for (let i = 0; i < 60 && await t.js(`return !!document.querySelector("#curtain")`); i++) await sleep(100);
   check("and then gets out of the way", await t.js(`return !document.querySelector("#curtain") && !!document.querySelector("#result h1")`));
   await t.js(`for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight / 2) { scrollTo(0, y); await new Promise(r => setTimeout(r, 60)); } scrollTo(0, document.documentElement.scrollHeight);`);
