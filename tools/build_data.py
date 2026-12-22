@@ -7,6 +7,7 @@ Writes  docs/data.js            everything the quiz needs up front
 
 Usage: python tools/build_data.py
 """
+import hashlib
 import html
 import json
 import pathlib
@@ -121,7 +122,8 @@ TWIN_PAGE = """<!DOCTYPE html>
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="Somewhere in 2,500 years of thinkers is one who sees the world the way you do. Find out who.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="{home}share.png?twin">
+<meta property="og:image" content="{picture}">
+<meta property="og:image:alt" content="{title}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -290,7 +292,9 @@ def main():
         old.unlink()
     for person in people:
         title = html.escape(f"My philosophical twin is {person['say']}. Who’s yours?")
-        (docs / "twin" / f"{person['id']}.html").write_text(TWIN_PAGE.format(title=title, home=home, id=person["id"]), encoding="utf-8")
+        shot = docs / "twin" / f"{person['id']}.jpg"   # from "node tools/e2e.mjs twins"; the tag makes sites fetch a changed one
+        picture = f"{home}twin/{shot.name}?{hashlib.sha256(shot.read_bytes()).hexdigest()[:8]}" if shot.exists() else f"{home}share.png?twin"
+        (docs / "twin" / f"{person['id']}.html").write_text(TWIN_PAGE.format(title=title, picture=picture, id=person["id"]), encoding="utf-8")
 
     stamp()
     size = (docs / "data.js").stat().st_size / 1024

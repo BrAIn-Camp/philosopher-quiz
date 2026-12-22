@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8">
+<!-- Source of docs/twin/<id>.jpg, the picture shown when a result is linked. Rebuild: node tools/e2e.mjs twins -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Besley:wght@600;800&family=Libre+Franklin:wght@400&display=swap">
+<style>body{margin:0;width:1200px;height:630px;background:#bfd8ea;color:#16202e;font-family:Besley,serif;position:relative;overflow:hidden}
+img{position:absolute;left:0;top:0;width:504px;height:630px;object-fit:cover;mix-blend-mode:multiply}
+div{position:absolute;left:560px;width:586px;top:50%;transform:translateY(-50%)}
+.plain div{left:72px;width:1056px}
+p{margin:0;font-weight:600;font-size:42px;line-height:1.2}
+.plain p{font-size:52px}
+b{display:block;color:#1b468f;font-weight:800;line-height:1.02;letter-spacing:-.02em;margin:12px 0 0;text-wrap:balance}
+.also{color:#1b468f;margin-top:10px}
+.last{margin-top:34px}
+small{position:absolute;right:24px;bottom:16px;font:400 18px 'Libre Franklin',sans-serif}</style>
+<div><p>My philosophical twin is</p><b></b><p class="also"></p><p class="last">Who’s yours?</p></div>
+<script src="../docs/data.js"></script>
+<script>
+var note, big = document.querySelector("b"), also = document.querySelector(".also");
+window.PERSON = function (id, about) { note = about; };
+function fit(cap, tall) {   // as large as it will go, on one line or two if that's nearly as large
+  var best = { score: 0 };
+  for (var z = 48; z <= cap; z++) {
+    big.style.fontSize = z + "px";
+    if (big.scrollWidth > big.clientWidth || big.offsetHeight > tall) break;
+    var lines = Math.round(big.offsetHeight / (z * 1.02)), score = z * (lines > 2 ? 0.85 : 1);
+    if (score >= best.score) best = { score: score, z: z, lines: lines };
+  }
+  big.style.fontSize = best.z + "px";
+  return best;
+}
+async function show(id) {
+  var p = QUIZ.people.find(function (x) { return x.id === id; });
+  await new Promise(function (ok, no) { var s = document.createElement("script"); s.src = "../docs/people/" + id + ".js"; s.onload = ok; s.onerror = no; document.head.append(s); });
+  document.querySelectorAll("img, small").forEach(function (n) { n.remove(); });
+  // Never broken: at a hyphen, before a middle initial or a lone last letter, or after "the".
+  var said = id.indexOf("ludwig") && p.say.slice(0, 4) === "the " ? p.say : p.h;
+  big.textContent = "";
+  said.replace(/^the /, "the\u00a0").replace(/([^ .]{2,}) (?=[A-Z](\.|$))/g, "$1\u00a0").split(" ").forEach(function (word, i) {
+    var s = document.createElement("span"); s.style.whiteSpace = "nowrap"; s.textContent = word;
+    big.append(i ? " " : "", s);
+  });
+  also.textContent = p.u || ""; also.hidden = !p.u;
+  document.body.className = note.face ? "" : "plain";
+  if (note.face) {
+    var img = new Image(); img.src = note.face.src; await img.decode(); document.body.append(img);
+    if (note.face.credit) { var c = document.createElement("small"); c.textContent = note.face.credit; document.body.append(c); }
+  }
+  await Promise.all(["800 90px Besley", "600 42px Besley", "400 18px 'Libre Franklin'"].map(function (f) { return document.fonts.load(f, document.body.innerText); }));
+  var best = fit(note.face ? 138 : 210, 330), box = document.querySelector("div").getBoundingClientRect(), credit = document.querySelector("small");
+  await new Promise(function (r) { requestAnimationFrame(function () { requestAnimationFrame(r); }); });
+  return { id: id, size: best.z, lines: best.lines, over: big.scrollWidth > big.clientWidth, top: Math.round(box.top), gap: credit ? Math.round(credit.getBoundingClientRect().top - box.bottom) : null, creditLeft: credit ? Math.round(credit.getBoundingClientRect().left) : null, font: document.fonts.check("800 90px Besley") };
+}
+</script></html>

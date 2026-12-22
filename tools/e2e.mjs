@@ -2,6 +2,7 @@
 //   node tools/e2e.mjs flow [size]   full play-through with checks (sizes: phone, small, desktop)
 //   node tools/e2e.mjs shots <folder>         screenshots of every screen
 //   node tools/e2e.mjs share                  rebuild docs/share.png
+//   node tools/e2e.mjs twins                  rebuild docs/twin/*.jpg, the picture for each shared result
 import { execFileSync, spawn } from "node:child_process";
 import fs from "node:fs";
 import http from "node:http";
@@ -15,7 +16,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 const SIZES = { phone: [375, 780, 2, true], small: [320, 640, 2, true], desktop: [1280, 860, 1, false] };
 
 // Serve docs/ under a sub-path, the way GitHub Pages serves a project site.
-const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png" };
+const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg" };
 // It also stands in for the landing counter, so testing never changes the real figures.
 const landed = { counts: {}, down: false };
 const server = http.createServer((req, res) => {
@@ -192,6 +193,8 @@ async function flow(size) {
   const twin = posts[0]?.[2], twinPage = twin && await (await fetch(twin)).text();
   check("share buttons for three sites, all with the link to this result", posts.map(p => p[0] + p[1]).join() === "Facebookwww.facebook.com,Twittertwitter.com,LinkedInwww.linkedin.com" && posts.every(p => p[2] === twin && p[4] === "_blank") && twin.startsWith(site + "twin/") && /^My philosophical twin is .+ Who’s yours\?$/.test(posts[1][3]), posts);
   check("the shared page is titled for this result", twinPage.includes(`og:title" content="${posts[1][3]}"`), twinPage);
+  const shown = /og:image" content="([^"]+)"/.exec(twinPage)?.[1] || "", shot = await fetch(site + "twin/" + shown.split("/twin/")[1]);
+  check("the shared page has a picture of its own", shown.endsWith(".jpg?" + shown.slice(-8)) && shown.includes("/twin/" + new URL(twin).pathname.split("/").pop().replace(".html", ".jpg")) && shot.ok && shot.headers.get("content-type") === "image/jpeg", shown);
   const name = await t.js(`return document.querySelector("#result h1").textContent`);
   await t.goto(site); await sleep(400);
   check("refresh keeps the result", name === await t.js(`return document.querySelector("#result h1")?.textContent`));
@@ -314,6 +317,25 @@ try {
     const t = await open("card");
     await t.goto("file:///" + path.join(root, "tools", "share-image.html").replace(/\\/g, "/")); await sleep(600);
     await t.shot(path.join(root, "docs", "share.png")); t.close(); console.log("wrote docs/share.png");
+  }
+  else if (mode === "twins") {
+    SIZES.card = [1200, 630, 1, false];
+    const ids = fs.readdirSync(path.join(root, "docs", "people")).map(f => f.replace(".js", "")), made = [];
+    for (const f of fs.readdirSync(path.join(root, "docs", "twin"))) if (f.endsWith(".jpg") && !ids.includes(f.slice(0, -4))) fs.unlinkSync(path.join(root, "docs", "twin", f));
+    await Promise.all([1, 2, 3, 4].map(async () => {
+      const t = await open("card");
+      await t.goto("file:///" + path.join(root, "tools", "twin-image.html").replace(/\\/g, "/")); await sleep(600);
+      for (let id; id = ids.pop();) {
+        made.push(await t.js(`return show(${JSON.stringify(id)})`));
+        const { data } = await t.send("Page.captureScreenshot", { format: "jpeg", quality: 82 });
+        fs.writeFileSync(path.join(root, "docs", "twin", id + ".jpg"), Buffer.from(data, "base64"));
+      }
+      t.close();
+    }));
+    const wrong = made.filter(m => m.over || !m.size || !m.font || m.top < 30 || (m.gap !== null && m.gap < 8) || (m.creditLeft !== null && m.creditLeft < 520));
+    if (wrong.length) { bad++; console.log("check these", wrong); }
+    if (arg) fs.writeFileSync(arg, JSON.stringify(made));
+    console.log("wrote", made.length, "pictures to docs/twin; now run python tools/build_data.py");
   }
 } catch (err) { bad++; console.error(err); }
 finally {
