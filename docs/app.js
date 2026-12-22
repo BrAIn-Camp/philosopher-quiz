@@ -311,7 +311,7 @@
   function drawProfile(you, match, opposite, near) {
     var scales = data.scales, extra = null, place = null;
     var note = el("p", { class: "who", "aria-live": "polite" });
-    function hint() { return "Pick a name, or " + (window.matchMedia("(hover: hover)").matches ? "point at" : "tap") + " any mark, to lay that philosopher over the top."; }
+    function hint() { return "Pick a name, or " + (window.matchMedia("(hover: hover)").matches ? "click" : "tap") + " any mark, to lay that philosopher over the top."; }
 
     function draw() {
       var box = document.querySelector(".profile") || $("result"), room = box.clientWidth, narrow = room < 660;
@@ -356,9 +356,8 @@
         var b = pic.getBoundingClientRect(), px = (e.clientX - b.left) * w / b.width, py = (e.clientY - b.top) * h / b.height;
         var i = Math.max(0, Math.min(scales.length - 1, Math.round((py - y(0)) / row))), best = -1, d = 14;
         people.forEach(function (p, k) { var gap = Math.abs(x(p.x[i]) - px); if (gap < d) { d = gap; best = k; } });
-        if (best >= 0 && best !== extra) show(best);
+        if (best >= 0) show(best);
       }
-      pic.addEventListener("pointermove", function (e) { if (e.pointerType === "mouse") nearest(e); });
       pic.addEventListener("click", nearest);
       return pic;
     }
@@ -368,7 +367,15 @@
         return s.l + " to " + s.r + ": you " + Math.round(you[i] * 100) + ", " + short(people[match]) + " " + Math.round(people[match].x[i] * 100);
       }).join(". ") + ".";
     }
+    function clear() {
+      extra = null;
+      place(true);
+      note.textContent = hint(); note.classList.remove("over");
+      find.value = "";
+      if (row) row.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+    }
     function show(i) {
+      if (i === extra) { clear(); return; }   // choosing the same one again takes it away
       extra = i === match || (!you && i === opposite) ? null : i;
       place(true);
       motion.fade(note);
@@ -378,7 +385,7 @@
       if (row) row.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(Number(b.value) === i)); });
     }
 
-    var find = el("select", { id: "find", onchange: function () { if (this.value) show(Number(this.value)); } }, [el("option", { value: "", text: "Choose a name" })]);
+    var find = el("select", { id: "find", onchange: function () { if (this.value) show(Number(this.value)); else clear(); } }, [el("option", { value: "", text: "Choose a name" })]);
     people.map(function (p, i) { return [p.n, i]; }).sort(function (a, b) { return a[0].localeCompare(b[0]); })
       .forEach(function (n) { find.append(el("option", { value: n[1], text: n[0] })); });
     var row = near && near.length ? el("div", { class: "near" }, near.map(function (n) {
@@ -678,7 +685,10 @@
   /* ---------- share ---------- */
 
   function shareBlock(m, o, yes, note) {
-    var link = location.href.split("#")[0] + "#" + m.id + "/" + o.id;
+    // Each philosopher has a page of their own, because social sites ignore anything after a #. It leads on to showShared.
+    var link = location.href.split(/[?#]/)[0].replace(/[^\/]*$/, "") + "twin/" + m.id + ".html?o=" + o.id;
+    var words = "My philosophical twin is " + m.say + ". Who’s yours?";
+    function post(name, address) { return el("a", { class: "button", href: address + encodeURIComponent(link), target: "_blank", rel: "noopener", text: name }); }
     var canvas = el("canvas", { width: 1080, height: 1350, role: "img", "aria-label": "Picture of your result: your philosophical twin is " + m.say });
     motion.lean(canvas);
     var said = el("p", { "aria-live": "polite" });
@@ -724,10 +734,16 @@
       el("h2", { text: "See who your friends get" }),
       el("div", { class: "row" }, [
         navigator.share ? el("button", { type: "button", class: "main", text: "Share", onclick: function () {
-          navigator.share({ title: document.title, text: "My philosophical twin is " + m.say + ". Who’s yours?", url: link }).catch(function () {});
+          navigator.share({ title: document.title, text: words, url: link }).catch(function () {});
         } }) : null,
         el("button", { type: "button", class: navigator.share ? "" : "main", text: "Copy link", onclick: copy }),
         el("button", { type: "button", text: "Save picture", onclick: savePicture })
+      ]),
+      el("p", { class: "on", text: "Share on" }),
+      el("div", { class: "row" }, [
+        post("Facebook", "https://www.facebook.com/sharer/sharer.php?u="),
+        post("Twitter", "https://twitter.com/intent/tweet?text=" + encodeURIComponent(words) + "&url="),
+        post("LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url=")
       ]), said
     ])]);
   }

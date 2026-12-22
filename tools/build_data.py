@@ -7,6 +7,7 @@ Writes  docs/data.js            everything the quiz needs up front
 
 Usage: python tools/build_data.py
 """
+import html
 import json
 import pathlib
 import re
@@ -109,6 +110,27 @@ def american(text):
             return w
         return new[0].upper() + new[1:] if w[0].isupper() else new
     return re.sub(r"[A-Za-z']+", word, text)
+
+
+TWIN_PAGE = """<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="Somewhere in 2,500 years of thinkers is one who sees the world the way you do. Find out who.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{home}share.png?twin">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+var other = /[?&]o=([a-z0-9-]+)/.exec(location.search);
+location.replace((location.protocol === "file:" ? "../index.html" : "../") + (other ? "#{id}/" + other[1] : ""));
+</script>
+<p><a href="../">{title}</a></p>
+"""
 
 
 def curly(text):
@@ -260,6 +282,15 @@ def main():
     for pid, note in notes.items():
         (docs / "people" / f"{pid}.js").write_text(
             f"window.PERSON({compact(pid)},{compact(note)});\n", encoding="utf-8")
+
+    # A page for each philosopher, for shared results. Social sites read its title and picture; people go straight on.
+    home = re.search(r'og:url" content="([^"]+)"', (docs / "index.html").read_text(encoding="utf-8")).group(1)
+    (docs / "twin").mkdir(exist_ok=True)
+    for old in (docs / "twin").glob("*.html"):
+        old.unlink()
+    for person in people:
+        title = html.escape(f"My philosophical twin is {person['say']}. Who’s yours?")
+        (docs / "twin" / f"{person['id']}.html").write_text(TWIN_PAGE.format(title=title, home=home, id=person["id"]), encoding="utf-8")
 
     stamp()
     size = (docs / "data.js").stat().st_size / 1024

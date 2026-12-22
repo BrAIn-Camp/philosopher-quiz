@@ -8,6 +8,8 @@ To try it on your own computer, open `docs/index.html` in a browser.
 
 If the address ever changes, update the two full addresses near the top of `docs/index.html`; some apps only show a link's picture when its address is complete.
 
+Shared results use `docs/twin/<id>.html`, one small page per philosopher, so that social sites can show whose twin the sender is. `tools/build_data.py` writes them, with the address from `docs/index.html`.
+
 ## Amazon links
 
 The Associates tracking ID is `amazonTag` in `docs/config.js`. Every book link carries it, and the disclosure Amazon requires shows at the foot of the page.

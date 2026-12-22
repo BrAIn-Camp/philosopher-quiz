@@ -19,7 +19,8 @@ def stamp():
     for f in FILES:
         text, n = re.subn(rf'(src|href)="{re.escape(f)}(\?v=\w+)?"', rf'\1="{f}?v={tag}"', text)
         assert n == 1, f
-    page.write_bytes(text.encode("utf-8"))
+    if text.encode("utf-8") != page.read_bytes():
+        page.write_bytes(text.encode("utf-8"))
     return tag
 
 

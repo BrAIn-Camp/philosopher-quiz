@@ -156,6 +156,8 @@ async function flow(size) {
   check("profile has a row for each scale and a line each for you and your twin", await t.js(`return document.querySelectorAll(".chart .marks").length === QUIZ.scales.length && document.querySelectorAll(".chart polyline").length === 2`));
   await t.js(`document.querySelector(".near button").click()`);
   check("a close philosopher can be laid over the profile", await t.js(`return document.querySelectorAll(".chart polyline").length === 3 && document.querySelector(".who").textContent.includes("(")`));
+  await t.js(`document.querySelector(".near button").click()`);
+  check("choosing the same one again takes it away", await t.js(`return document.querySelectorAll(".chart polyline").length === 2 && !document.querySelector(".near [aria-pressed=true]") && /any mark/.test(document.querySelector(".who").textContent)`));
   check("profile words and facts stay inside the page", await t.js(`const w = document.documentElement.clientWidth; return [...document.querySelectorAll(".chart text, .front dd, .near b, .near span")].every(e => { const r = e.getBoundingClientRect(); return r.left >= -1 && r.right <= w + 1; })`));
   check("portraits load", await t.js(`const all = [...document.querySelectorAll("#result img")]; await Promise.all(all.map(i => i.decode().catch(() => 0))); return all.length >= 3 && all.every(i => i.naturalWidth > 0)`));
   check("no hedging on the page", !/our reading|judgment call|None of them took/i.test(await t.js(`return document.body.textContent`)));
@@ -170,12 +172,26 @@ async function flow(size) {
   check("each cover leads to the same book as its button", await t.js(`return [...document.querySelectorAll(".books li")].every(l => l.querySelector(".stand").href === l.querySelector(".buy").href)`));
   for (let i = 0; i < 100 && await t.js(`return !!document.querySelector("#curtain")`); i++) await sleep(100);   // the dots cover the page until they finish
   check("every book can be clicked", await t.js(`return [...document.querySelectorAll(".books .stand, .books .buy")].every(e => { e.scrollIntoView({ block: "center", behavior: "instant" }); const r = e.getBoundingClientRect(); return e.contains(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)); })`));
+  await t.js(`document.querySelector(".chart").scrollIntoView({ block: "center", behavior: "instant" })`); await sleep(2600);   // the lines are plucked into place
+  const mark = await t.js(`const c = document.querySelector(".chart"); c.scrollIntoView({ block: "start", behavior: "instant" }); const b = c.getBoundingClientRect(), k = b.width / c.viewBox.baseVal.width, you = [...c.querySelectorAll(".lay")].flatMap(g => [...g.querySelectorAll("circle")].slice(0, 1)).map(d => Number(d.getAttribute("cx")));
+    const m = [...c.querySelector(".marks").getAttribute("d").matchAll(/M([\\d.]+) ([\\d.]+)/g)].map(x => [Number(x[1]), Number(x[2]) + 7]).find(x => you.every(y => Math.abs(y - x[0]) > 30)); return { x: b.left + m[0] * k, y: b.top + m[1] * k };`);
+  const mouse = (type, more = {}) => t.send("Input.dispatchMouseEvent", { type, ...mark, ...more }), lines = () => t.js(`return document.querySelectorAll(".chart polyline").length`);
+  await mouse("mouseMoved"); await sleep(120);
+  check("pointing at a mark changes nothing", await lines() === 2);
+  const press = async () => { for (const type of ["mousePressed", "mouseReleased"]) await mouse(type, { button: "left", clickCount: 1 }); await sleep(120); };
+  await press(); const on = await lines(), who = await t.js(`return document.querySelector(".who").textContent`);
+  check("clicking a mark adds that philosopher", on === 3 && who.includes("("), [on, who]);
+  await press(); check("clicking it again removes them", await lines() === 2);
   check("books stay inside the page", await t.js(`const w = document.documentElement.clientWidth; return [...document.querySelectorAll(".books li > *, .books cite, .buy")].every(e => { const r = e.getBoundingClientRect(); return r.left >= -1 && r.right <= w + 1; })`));
   check("four Amazon links", links.length === 4 && links.every(l => /^https:\/\/www\.amazon\.com\/(dp\/[A-Z0-9]{10}|s\?k=)/.test(l)), links);
   check("nothing overflows its line", await t.js(`return [...document.querySelectorAll(".line span")].every(s => { const a = s.getBoundingClientRect(), b = s.parentNode.getBoundingClientRect(); return a.left >= b.left - 1 && a.right <= b.right + 1; })`));
   const longTags = await t.js(`const s = document.querySelector(".line .them") || document.querySelector(".line span"), keep = s.textContent, room = s.parentNode.getBoundingClientRect().width;
     const over = QUIZ.people.filter(p => { s.textContent = p.f + ": strongly disagree"; return s.getBoundingClientRect().width > room + 1; }).map(p => p.f); s.textContent = keep; return over;`);
   check("every philosopher's label fits the comparison line", !longTags.length, longTags);
+  const posts = await t.js(`return [...document.querySelectorAll(".share a.button")].map(a => { const u = new URL(a.href); return [a.textContent, u.host, u.searchParams.get("u") || u.searchParams.get("url"), u.searchParams.get("text") || "", a.target]; })`);
+  const twin = posts[0]?.[2], twinPage = twin && await (await fetch(twin)).text();
+  check("share buttons for three sites, all with the link to this result", posts.map(p => p[0] + p[1]).join() === "Facebookwww.facebook.com,Twittertwitter.com,LinkedInwww.linkedin.com" && posts.every(p => p[2] === twin && p[4] === "_blank") && twin.startsWith(site + "twin/") && /^My philosophical twin is .+ Who’s yours\?$/.test(posts[1][3]), posts);
+  check("the shared page is titled for this result", twinPage.includes(`og:title" content="${posts[1][3]}"`), twinPage);
   const name = await t.js(`return document.querySelector("#result h1").textContent`);
   await t.goto(site); await sleep(400);
   check("refresh keeps the result", name === await t.js(`return document.querySelector("#result h1")?.textContent`));
@@ -193,6 +209,9 @@ async function flow(size) {
   await t.js(`document.querySelector("#ahead").click()`); await sleep(100); await t.js(`document.querySelector("#back").click()`); await sleep(150);
   check("Back steps one question after jumping ahead", was === "3" && await at() === "6", [was, await at()]);
   await t.js(`document.querySelector("#ahead").click()`); await sleep(80);
+  await t.send("Page.navigate", { url: site + "twin/epictetus.html?fbclid=x&o=friedrich-nietzsche" }); await sleep(900);
+  for (let i = 0; i < 80 && !await t.js(`return !!document.querySelector("#result h1")`).catch(() => false); i++) await sleep(100);
+  check("a shared page leads to the sender's match", await t.js(`return location.hash === "#epictetus/friedrich-nietzsche" && document.querySelector("#result h1")?.textContent === "Epictetus"`));
   await t.goto(site + "#epictetus/friedrich-nietzsche"); await t.js("location.reload()"); await sleep(300);
   for (let i = 0; i < 80 && !await t.js(`return !!document.querySelector("#result h1")`).catch(() => false); i++) await sleep(100);
   check("shared link shows the sender's match", await t.js(`return document.querySelector("#result h1")?.textContent`) === "Epictetus" && await t.js(wide));
