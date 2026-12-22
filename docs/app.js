@@ -383,7 +383,7 @@
       var p = people[n.i];
       return el("button", { type: "button", value: n.i, "aria-pressed": "false", onclick: function () { show(n.i); } }, [
         el("i", {}, [p.pic ? el("img", { src: "portraits/" + p.id + ".jpg", alt: "", width: 80, height: 100 }) : p.h.charAt(0)]),
-        el("span", {}, [el("b", { text: capital(short(p)) }), "With you on " + n.same])
+        el("span", {}, [el("b", { text: capital(short(p)) }), n.on < 0 ? "" : "Like you on " + topic(n.on).replace(/^(?!God)./, function (c) { return c.toLowerCase(); })])
       ]);
     })) : null;
     note.textContent = hint();
@@ -569,17 +569,21 @@
       }))
     ]);
   }
-  function sideCount(answers, i, total) {
-    var both = answers.filter(function (x) { return x.a !== null && people[i].s[x.q] !== null; });
-    var same = both.filter(function (x) { var s = people[i].s[x.q]; return x.a * s > 0 || (x.a === 0 && Math.abs(s) < 1); }).length;
-    return same + " of " + both.length + (total ? " statements" : "");
+  // A subject, worded to follow "alike on".
+  function topic(d) { return { "Reality": "What’s real", "Doing philosophy": "What philosophy is for" }[data.domains[d]] || data.domains[d]; }
+  // What the two have in common, for the line of facts under the name. The count is given only when it is striking:
+  // nearly everything for the match, next to nothing for the opposite. Otherwise it's the subject that stands out most.
+  function common(answers, i, apart) {
+    var n = engine.sides(answers, i), d = engine.subject(answers, i, apart), part = n.of ? n.same / n.of : 0;
+    if (n.of >= 10 && (apart ? part <= 0.2 : part >= 0.9)) return [["With you on", n.same + " of " + n.of + " statements"]];
+    return d < 0 ? [] : [[apart ? "Furthest apart on" : "Most alike on", topic(d)]];
   }
   // The next four by plain agreement, among philosophers with a view on most of what was asked.
   function closest(answers, r, count) {
     return people.map(function (p, i) { return { i: i, fit: engine.fit(answers, i) }; })
       .filter(function (n) { return n.i !== r.match && n.i !== r.opposite && n.fit.shared >= count * 0.8; })
       .sort(function (a, b) { return b.fit.percent - a.fit.percent || r.order.indexOf(a.i) - r.order.indexOf(b.i); }).slice(0, 4)
-      .map(function (n) { return { i: n.i, same: sideCount(answers, n.i) }; });
+      .map(function (n) { return { i: n.i, on: engine.subject(answers, n.i) }; });
   }
   function reading(title, note) {
     var list = bookList(note);
@@ -613,7 +617,7 @@
     var count = engine.given(answers).length, extra = [];
     if (r.lead < 0.08) extra.push("It was close. " + capital(people[r.order[1]].say) + " came a near second, and more questions would help tell them apart.");
 
-    page.append(front("Your philosophical twin is", "h1", m, mNote, extra, [["With you on", sideCount(answers, r.match, count)]]));
+    page.append(front("Your philosophical twin is", "h1", m, mNote, extra, common(answers, r.match)));
     page.append(rareBlock(r.match, mNote) || "");
     page.append(el("div", { class: "split" }, [
       el("section", {}, [
@@ -623,7 +627,7 @@
       reading("Read " + short(m).replace(/^(early|late) /, ""), mNote)
     ]));
     page.append(drawProfile(engine.profile(answers), r.match, r.opposite, closest(answers, r, count)));
-    page.append(front("And the one you’d argue with most is", "h2", o, oNote, [], [["With you on", sideCount(answers, r.opposite, count)]], true));
+    page.append(front("And the one you’d argue with most is", "h2", o, oNote, [], common(answers, r.opposite, true), true));
     page.append(el("div", { class: "split" }, [
       el("section", {}, clash.length ? [el("h2", { text: "What you’d argue about" }), points(clash, o, oNote, true)]
         : [el("h2", { text: "No head-on clashes" }), el("p", { text: "You just have very little in common." })]),

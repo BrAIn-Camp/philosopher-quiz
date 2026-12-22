@@ -196,6 +196,25 @@
       return { agree: best("agree"), clash: best("clash") };
     }
 
+    // How many of the statements both have a view on they come down on the same side of.
+    function sides(answers, p) {
+      var both = given(answers).filter(function (x) { return P[p].s[x.q] !== null; });
+      return { of: both.length, same: both.filter(function (x) { var s = P[p].s[x.q]; return x.a * s > 0 || (x.a === 0 && Math.abs(s) < 1); }).length };
+    }
+
+    // The subject on which the two are most alike, or furthest apart. Gives -1 if none stands out.
+    function subject(answers, p, apart) {
+      var score = {}, best = -1;
+      given(answers).forEach(function (x) {
+        var s = P[p].s[x.q], d = Q[x.q].d;
+        if (s === null) return;
+        var gap = Math.abs(x.a - s), same = x.a * s > 0 || gap < 1;
+        score[d] = (score[d] || 0) + (apart ? (same ? -1.5 : gap - 1) : (same ? 2.5 - gap : -1 - gap / 2));
+      });
+      Object.keys(score).forEach(function (d) { if (score[d] > 0 && (best < 0 || score[d] > score[best])) best = Number(d); });
+      return best;
+    }
+
     // How well each philosopher fits the whole outlook: the answers given, plus an estimate for every statement
     // that wasn't asked. An estimate counts for less, and its likely error counts against the fit.
     function outlook(answers) {
@@ -276,7 +295,7 @@
 
     return {
       nextQuestion: nextQuestion, isDone: isDone, inRunning: inRunning, posterior: posterior,
-      result: result, compare: compare, fit: fit, profile: profile, given: given,
+      result: result, compare: compare, sides: sides, subject: subject, fit: fit, profile: profile, given: given,
       MIN_ASKED: MIN_ASKED, MAX_ASKED: MAX_ASKED
     };
   }

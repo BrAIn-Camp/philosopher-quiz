@@ -148,6 +148,9 @@ async function flow(size) {
   const views = JSON.parse(fs.readFileSync(path.join(root, "data/readers.json"), "utf8")), all = Object.values(views).reduce((a, b) => a + b, 0);
   const rare = await t.js(`await new Promise(done => setTimeout(done, 100)); const r = document.querySelector(".rare"); return { id: QUIZ.people.find(p => p.n === document.querySelector("#result h1").textContent)?.id, said: r.querySelector(".lead").textContent, few: r.querySelectorAll(".field .one").length, dots: r.querySelectorAll(".field circle").length };`);
   const claim = parseFloat(rare.said.replace(/^Less than /, "")), share = 100 * views[rare.id] / all;
+  check("a match count is only shown when it is striking", await t.js(`const dd = [...document.querySelectorAll(".front dl div")].map(d => d.textContent), n = s => /With you on(\\d+) of (\\d+)/.exec(s);
+    const on = [...document.querySelectorAll(".front")].map(f => [...f.querySelectorAll("dl div")].map(d => n(d.textContent)).find(Boolean));
+    return (!on[0] || on[0][1] / on[0][2] >= 0.9) && (!on[1] || on[1][1] / on[1][2] <= 0.2) && dd.filter(s => /^(With you on|Most alike on|Furthest apart on)./.test(s)).length === 2 && !/With you on/.test(document.querySelector(".near").textContent);`));
   check("the rarity figure is small and true", /^Less than [\d.]+% of quiz takers/.test(rare.said) && share < claim && claim <= 10 && rare.dots === 1000 && rare.few === Math.max(1, Math.round(claim * 10)), { ...rare, share });
   check("results do not scroll sideways", await t.js(wide));
   check("profile has a row for each scale and three lines", await t.js(`return document.querySelectorAll(".chart .marks").length === QUIZ.scales.length && document.querySelectorAll(".chart polyline").length === 3`));
