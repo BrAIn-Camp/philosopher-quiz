@@ -10,9 +10,13 @@ If the address ever changes, update the two full addresses near the top of `docs
 
 Shared results use `docs/twin/<id>.html`, one small page per philosopher, so that social sites can show whose twin the sender is. `tools/build_data.py` writes them, with the address from `docs/index.html`. The picture on each is `docs/twin/<id>.jpg`, drawn from `tools/twin-image.html`. After changing a name or a portrait, run `python tools/build_data.py`, `node tools/e2e.mjs twins`, then `python tools/build_data.py` again.
 
+## Android app
+
+`android/` packs the same files into an app for Google Play. See [android/README.md](android/README.md).
+
 ## Amazon links
 
-The Associates tracking ID is `amazonTag` in `docs/config.js`. Every book link carries it, and the disclosure Amazon requires shows at the foot of the page.
+The Associates tracking ID is `amazonTag` in `docs/config.js`. Every book link carries it, and the disclosure Amazon requires shows at the foot of the page. The app has its own, `amazonTagInApp`.
 
 ## Movement
 

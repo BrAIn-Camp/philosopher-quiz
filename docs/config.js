@@ -3,6 +3,9 @@ window.CONFIG = {
   // While this is empty the book links still work, but they carry no tag and
   // the affiliate disclosure stays hidden.
   amazonTag: "conduitapp-20",
+  // The same for the Android app. Amazon approves apps separately, and only once they are in the store, so leave this
+  // empty until it has approved yours and given it an ID; then fill it in and send Google Play an update.
+  amazonTagInApp: "",
   amazonHost: "https://www.amazon.com",
 
   // Where landings are counted: one public counter per philosopher, plus "all". Only visits to "site" count,

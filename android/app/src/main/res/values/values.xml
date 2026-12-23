@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Philosophical Twin</string>
+    <string name="no_app">No app on this phone can open that link.</string>
+    <string name="folder" translatable="false">Philosophical Twin</string>
+    <color name="cover">#BFD8EA</color>
+    <color name="ink_blue">#1B468F</color>
+
+    <style name="Theme.Twin" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/cover</item>
+        <item name="android:colorBackground">@color/cover</item>
+        <item name="android:colorAccent">@color/ink_blue</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

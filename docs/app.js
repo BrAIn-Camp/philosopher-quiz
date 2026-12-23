@@ -8,6 +8,7 @@
   var WORDS = { "-3": "Strongly disagree", "-2": "Disagree", "-1": "Lean disagree", "0": "Torn", "1": "Lean agree", "2": "Agree", "3": "Strongly agree" };
   var RED = "#a61c35", BLUE = "#1b468f", INK = "#16202e", COVER = "#bfd8ea";
   var $ = function (id) { return document.getElementById(id); };
+  var phone = window.TwinApp;   // only inside the Android app: what a page can't do there by itself. See android/
 
   // asked: every statement shown so far, in order. pos: the one on screen.
   var state = { asked: [], pos: 0, target: 0, done: false, run: Date.now() };
@@ -76,6 +77,7 @@
   }
 
   function choose(v, byHand) {
+    if (phone && byHand) phone.tick();
     var was = $("chosen").textContent;
     $("scale").querySelectorAll("label").forEach(function (label, i) {
       var here = i - 3, input = label.firstChild;
@@ -144,6 +146,8 @@
     $("quiz").hidden = false;
     $("result").hidden = true;
     $("foot").hidden = true;
+    if (first) fit([$("intro").firstElementChild]);
+    if (phone) phone.first(state.pos === 0);
     $("statement").replaceChildren(el("span", {}, [el("span", { class: "ink" }, whole(questions[x.q].t))]));
     var number = countLine();
     $("count").textContent = number;
@@ -411,12 +415,16 @@
   // Counts this person's landing, once per browser, and fetches how many people have landed here and in all.
   // Gives null if the counter is slow or away; the result never waits long for it.
   function landings(id, fresh, then) {
-    var c = config.counter, got = {}, left = 2, over = false, first = false;
+    var c = config.counter, got = {}, left = 2, over = false, first = false, lost = 0;
     function done() { if (!over) then(left ? null : { here: got[id], all: got.all }); over = true; }
     if (!c || !window.fetch || location.host !== c.site) return done();
     try { first = fresh && !localStorage.getItem(STORE + "-counted"); if (first) localStorage.setItem(STORE + "-counted", "1"); } catch (e) { first = false; }
     [id, "all"].forEach(function (key) {
       fetch(c.url + (first ? "/hit/" : "/get/") + c.space + "/" + key, { credentials: "omit", referrerPolicy: "no-referrer", keepalive: true })
+        .catch(function (e) {   // no connection: if neither message left, the next finish counts instead
+          if (first && ++lost === 2) try { localStorage.removeItem(STORE + "-counted"); } catch (x) { /* nothing was marked */ }
+          throw e;
+        })
         .then(function (r) { if (!r.ok && r.status !== 404) throw r; return r.status === 404 ? { value: 0 } : r.json(); })   // 404: nobody yet
         .then(function (v) { if (!(v.value >= 0)) throw v; got[key] = v.value; if (!--left) done(); }).catch(done);
     });
@@ -450,8 +458,8 @@
     setTimeout(done, 6000);   // show the match without the notes if they never arrive
   }
 
+  var tag = phone ? config.amazonTagInApp : config.amazonTag;
   function amazon(book) {
-    var tag = config.amazonTag;
     if (book.asin) return config.amazonHost + "/dp/" + book.asin + (tag ? "?tag=" + encodeURIComponent(tag) : "");
     return config.amazonHost + "/s?k=" + encodeURIComponent(book.title + " " + book.author) + "&i=stripbooks" + (tag ? "&tag=" + encodeURIComponent(tag) : "");
   }
@@ -555,11 +563,27 @@
     document.body.classList.remove("cover");
     $("intro").hidden = true; $("quiz").hidden = true;
     $("foot").hidden = false;
+    if (phone) phone.first(false);
     document.title = title;
     var page = $("result");
     page.hidden = false; page.replaceChildren();
     window.scrollTo(0, 0);
     return page;
+  }
+
+  // Headings are as wide as the screen allows, so with the phone's text size turned up a long word could run off the side.
+  function fit(headings) {
+    headings.forEach(function (h) {
+      for (var size = parseFloat(getComputedStyle(h).fontSize), n = 0; n < 30 && h.scrollWidth > h.clientWidth + 1; n++) h.style.fontSize = size * Math.pow(0.95, n + 1) / zoom() + "px";
+    });
+  }
+  // How much the phone enlarges text on top of what the page asks for.
+  function zoom() {
+    var probe = el("span", { style: "position:absolute;visibility:hidden;font-size:100px" });
+    document.body.append(probe);
+    var size = parseFloat(getComputedStyle(probe).fontSize) / 100;
+    probe.remove();
+    return size || 1;
   }
 
   // The front of the book: who it is, with the facts written in on ruled lines.
@@ -653,6 +677,7 @@
         el("button", { type: "button", class: "plain", text: "Start again", onclick: restart })
       ])
     ]));
+    fit(page.querySelectorAll(".front h1, .front h2, .big"));
     page.querySelector("h1").focus({ preventScroll: true });
     motion.open(motion.stage(page));
   }
@@ -669,6 +694,7 @@
         ] : [el("button", { type: "button", text: "Find your own twin", onclick: restart })]),
         drawProfile(null, i, j),
         el("div", { class: "split" }, [reading("Read " + short(m).replace(/^(early|late) /, ""), notes[m.id]), reading("Read " + short(o).replace(/^(early|late) /, ""), notes[o.id])]));
+      fit(page.querySelectorAll(".front h1"));
       page.querySelector("h1").focus({ preventScroll: true });
       motion.stage(page)();
     });
@@ -727,7 +753,20 @@
       var button = this;
       motion.run(canvas, [{ transform: "none" }, { transform: "scale(.97)" }, { transform: "none" }], 420);
       canvas.toBlob(function (blob) {
-        var a = el("a", { href: URL.createObjectURL(blob), download: "my-philosophical-twin-" + m.id + ".png" });
+        var file = "my-philosophical-twin-" + m.id + ".png";
+        if (phone) {
+          var reader = new FileReader();
+          reader.onload = function () {
+            var kept = phone.savePicture(file, reader.result.split(",")[1]);
+            said.className = "";
+            said.textContent = kept ? "It’s with your photos, in Pictures." : "Your phone wouldn’t save the picture. It may be out of space.";
+            motion.fade(said);
+            if (kept) done(button, "Saved");
+          };
+          reader.readAsDataURL(blob);
+          return;
+        }
+        var a = el("a", { href: URL.createObjectURL(blob), download: file });
         a.click();
         done(button, "Saved");
         setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
@@ -736,16 +775,17 @@
     function copy() {
       var button = this;
       said.className = "";
+      if (phone) { phone.copy(link); said.textContent = ""; done(button, "Copied"); return; }
       if (!navigator.clipboard) { said.textContent = link; return; }
       navigator.clipboard.writeText(link).then(function () { said.className = "unseen"; said.textContent = "Link copied."; done(button, "Copied"); }, function () { said.textContent = link; });
     }
+    var send = phone ? function () { phone.share(words, link); }
+      : navigator.share ? function () { navigator.share({ title: document.title, text: words, url: link }).catch(function () {}); } : null;
     return el("section", { class: "share" }, [canvas, el("div", {}, [
       el("h2", { text: "See who your friends get" }),
       el("div", { class: "row" }, [
-        navigator.share ? el("button", { type: "button", class: "main", text: "Share", onclick: function () {
-          navigator.share({ title: document.title, text: words, url: link }).catch(function () {});
-        } }) : null,
-        el("button", { type: "button", class: navigator.share ? "" : "main", text: "Copy link", onclick: copy }),
+        send ? el("button", { type: "button", class: "main", text: "Share", onclick: send }) : null,
+        el("button", { type: "button", class: send ? "" : "main", text: "Copy link", onclick: copy }),
         el("button", { type: "button", text: "Save picture", onclick: savePicture })
       ]),
       el("p", { class: "on", text: "Share on" }),
@@ -840,8 +880,30 @@
     var here = people.filter(function (p) { return p.t === ti; });
     if (here.length) $("names").append(el("section", {}, [el("h3", { text: t }), el("p", {}, here.reduce(function (list, p, i) { return list.concat(i ? ", " : "", el("span", { "data-id": p.pic ? p.id : "", text: p.n })); }, []))]));
   });
-  $("foot").append(el("p", {}, ["Portraits from Wikimedia Commons (", el("a", { href: "portraits.html", text: "credits" }), "). Book covers from ", el("a", { href: "https://openlibrary.org", rel: "noopener", text: "Open Library" }), ".", config.counter ? " We count how many people land on each philosopher, and nothing about who they are." : ""]), config.madeBy || config.contact ? el("p", { text: (config.madeBy ? "Made by " + config.madeBy + ". " : "") + (config.contact ? "Spotted a mistake? Write to " + config.contact + "." : "") }) : "",
-    config.amazonTag ? el("p", { text: "As an Amazon Associate we earn from qualifying purchases." }) : "");
+  $("foot").append(el("p", {}, ["Portraits from Wikimedia Commons (", el("a", { href: "portraits.html", text: "credits" }), "). Book covers from ", el("a", { href: "https://openlibrary.org", rel: "noopener", text: "Open Library" }), ".", config.counter ? " We count how many people land on each philosopher, and nothing about who they are." : "", " ", el("a", { href: "privacy.html", text: "Privacy" }), "."]), config.madeBy || config.contact ? el("p", { text: (config.madeBy ? "Made by " + config.madeBy + ". " : "") + (config.contact ? "Spotted a mistake? Write to " + config.contact + "." : "") }) : "",
+    tag ? el("p", { text: "As an Amazon Associate we earn from qualifying purchases." }) : "");
+
+  // The app colours the strips behind the clock and the navigation bar to match whatever the page shows beside them.
+  if (phone) {
+    document.documentElement.classList.add("app");
+    var due = false, colourAt = function (y) {
+      for (var node = document.elementFromPoint(1, y); node; node = node.parentElement) {
+        var c = getComputedStyle(node).backgroundColor.match(/[\d.]+/g) || [];
+        if (c.length === 3) return "#" + c.map(function (n) { return ("0" + Number(n).toString(16)).slice(-2); }).join("");
+      }
+      return "#ffffff";
+    };
+    var bars = function () {
+      if (due) return;
+      due = true;
+      requestAnimationFrame(function () { due = false; phone.bars(colourAt(1), colourAt(window.innerHeight - 2)); });
+    };
+    window.addEventListener("scroll", bars, { passive: true });
+    window.addEventListener("resize", bars);
+    new MutationObserver(bars).observe(document.body, { attributes: true, childList: true });
+    new MutationObserver(bars).observe($("result"), { attributes: true, childList: true });
+    bars();
+  }
 
   restore();
   if (!state.run) state.run = Date.now();
